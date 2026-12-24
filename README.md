@@ -25,6 +25,7 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 | Publicar na WikiTau | [`02_WriteUp_WikiTau/WriteUp_WhiteTeam1.md`](02_WriteUp_WikiTau/WriteUp_WhiteTeam1.md) |
 | Montar o exercício-exemplo | [`05_Kit_do_Exercicio/`](05_Kit_do_Exercicio/) |
 | Conhecer a história | [`06_Historia_Noite_do_Pacto/Pagina_interativa/index.html`](06_Historia_Noite_do_Pacto/Pagina_interativa/index.html) |
+| Conhecer o mundo expandido | [`09_Universo_Expandido/`](09_Universo_Expandido/) |
 
 ## Estrutura
 
@@ -38,7 +39,8 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 ├── 05_Kit_do_Exercicio/         roteiro do SENTINELA-1, matriz de ameaças e riscos, pasta de controle
 ├── 06_Historia_Noite_do_Pacto/  personagens e história, cartas pra imprimir, página interativa e sprites
 ├── 07_Para_o_Publico/           folha de uma página pra quem assistiu e o PDF do público
-└── 08_Identidade_e_Creditos/    guia do visual, logos, fontes e licenças das artes e dos ícones
+├── 08_Identidade_e_Creditos/    guia do visual, logos, fontes e licenças das artes e dos ícones
+└── 09_Universo_Expandido/       o mundo além da Noite do Pacto: povos, bestiário, mapas e arte
 ```
 
 ## Antes de apresentar
@@ -108,6 +110,10 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 - **Arte dos agentes:** releiam a política da Riot antes de publicar a apresentação fora do grupo.
 
 ## Histórico de versões
+
+**Universo expandido (24/12/2026)**
+- Pasta 09 com o mundo de Arrebol: 11 povos, 34 espécies de monstro e 21 variantes, 14 lugares, mapas, cronologia e 72 figuras em pixel art. As pastas 01 a 08 não mudaram.
+- Dois projetos derivados, cada um na sua branch: `rpg-de-mesa` e `jogo-pixel-2d`. Os motivos estão em [`09_Universo_Expandido/DECISOES.md`](09_Universo_Expandido/DECISOES.md).
 
 **v9 (20/11/2026): campeonato pra iniciante**
 - O paralelo com o Valorant passou pro João, que é de quem são as referências do jogo: ele apresenta os slides 7 a 9 e narra o Vava no campeonato.
