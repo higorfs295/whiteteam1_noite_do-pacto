@@ -10,7 +10,38 @@ Em Arrebol, prometer pesa. Não é modo de dizer. Uma promessa cumprida segura p
 
 E é por isso que as fadas mandaram por tanto tempo. Um povo que não consegue mentir é, num mundo assim, o melhor fiador que existe.
 
+## Oito terras, oito jeitos de segurar a palavra
+
+Quem nasceu em Nova Aurora costuma achar que Arrebol é Nova Aurora com alguma coisa em volta. O mapa-múndi ajuda a corrigir: as Cortes inteiras, da geleira ao vulcão, cabem nele cem vezes.
+
+A primeira promessa cumprida mudou o mundo todo, mas cada povo entendeu a lição do seu jeito, e o jeito virou lei:
+
+| Terra | Prometer é | Quebrar é |
+|---|---|---|
+| **As Cortes** | Assinar | Deixar uma brecha pra alguém usar |
+| **Urrana** | Deixar a matilha sentir o seu cheiro | Ficar com um cheiro que não sai |
+| **Vértice** | Aceitar os termos | Ter alguma coisa desligada, às vezes um braço |
+| **Os Tralhares** | Trocar | Ficar devendo, na frente da feira inteira |
+| **O Areal dos Testamentos** | Escrever a última vontade | Receber a visita do morto |
+| **A Fundura** | Dizer no escuro | Perder a voz |
+| **As Varandas** | Cantar junto | Fazer uma ilha cair |
+| **O Mar-sem-Dono** | Dar um nó no mastro | Cortá-lo na frente de todos |
+
+Nenhuma dessas leis é mais verdadeira que as outras. O contrato é só a versão das fadas, que por acaso escrevem mais livros sobre si mesmas.
+
+Isso também explica os monstros. Um Cobrador de Fumaça é bicho das Cortes: só nasce onde existe boleto. Em Urrana a promessa quebrada ganha dentes, em Vértice ganha número de série, no Areal ganha faixas. **Quem viaja precisa aprender de novo o que é perigoso dizer.**
+
+## Quem é gente
+
+Vinte e um povos, até onde alguém contou, e uma quantidade de misturas que ninguém contou. Fada casa com ferrenho, goblin com humano, lobisomem com fada, e um dia um cogumelo se mudou pra dentro de um robô vazio e os dois foram muito felizes. Filho de dois povos se chama **híbrido**, e não há mistério nenhum nisso.
+
+**Trocado** é outra coisa, e as Cortes vivem confundindo. Trocado é quem foi tirado do berço e deixado em outra casa. Pode ser híbrido, pode ser fada pura, pode ser um humano comum que passou a infância numa torre sem entender por que não brilhava. O nome é da história, não do sangue.
+
+E há quem não tenha nascido de ninguém. Os nomeados acordaram; os androides foram ligados; os bis saíram de um tanque com a cara de outra pessoa. Vértice tem um departamento inteiro pra decidir se eles contam. Eles já decidiram.
+
 ## As cinco cortes
+
+Daqui em diante, este capítulo conta a história das Cortes, que é a terra da Noite do Pacto. A das outras sete está em [`04_Lugares.md`](04_Lugares.md) e na linha do tempo no fim.
 
 Hoje existem três. Já foram cinco, e cada uma cuidava de um pedaço da palavra dada.
 
@@ -42,7 +73,7 @@ Funcionou tão bem que as cortes viraram empresas, os castelos viraram torres e 
 
 ## O contrato da água
 
-No ano 313, com a cidade crescendo e o canal fedendo, a **Casa Vésper** assinou o contrato que a sustenta até hoje: limpar a água do mundo por **noventa e nove anos e uma noite**. Vieram humanos de toda parte construir as bombas, e a Vila das Bombas é deles até agora. Ferrenhos desceram a serra com as peças. Capivanos mostraram por onde o rio gostava de passar.
+No ano 313, com a cidade crescendo e o canal fedendo, a **Casa Vésper** assinou o contrato que a sustenta até hoje: limpar a água do mundo por **noventa e nove anos e uma noite**. "Mundo", no papel, queria dizer as Cortes. Quem redigiu nunca tinha viajado. Vieram humanos de toda parte construir as bombas, e a Vila das Bombas é deles até agora. Ferrenhos desceram a serra com as peças. Capivanos mostraram por onde o rio gostava de passar.
 
 No ano 330, a rede do leste caiu num dia só e virou deserto de sal. Morreu gente com contrato em aberto, e contrato em aberto não deixa ninguém ir embora direito. Os ecos deixaram de ser história de assombração e passaram a ter sindicato.
 
@@ -88,20 +119,31 @@ Os anos contam a partir da Quebra.
 |---|---|---|
 | Antes da conta | **Sereno** | As coisas não têm dono nem nome. Chove água. Os miceliais dizem que era chato e que tinham razão em gostar. |
 | Antes da conta | **A Primeira Cláusula** | Alguém, ninguém concorda quem, promete algo a outra pessoa e cumpre. O mundo gosta e passa a funcionar assim. Prometer vira força da natureza, como a gravidade. |
+| Antes da conta | **A primeira matilha** | Em Urrana, alguém volta pra buscar quem ficou pra trás. É a versão local da Primeira Cláusula, e eles acham a das Cortes meio seca. |
 | c. −900 | **As Cinco Cortes** | Os feéricos, que não podem mentir, viram os melhores fiadores do mundo. Fundam cinco cortes: Espinho, Maré, Prata, Brasa e Geada. |
+| c. −600 | **O túnel de Avó Pá** | Os toupos abrem a primeira linha de Teto-Baixo. O trem ainda não existia, mas a plataforma ficou ótima. |
+| −340 | **O primeiro testamento obedecido** | Um rei do Areal morre e o reino continua fazendo o que ele mandou. Os vizinhos acham a ideia excelente. |
 | −212 | **O pacto da montanha** | Mineiros soterrados pela guerra das cortes prometem à serra nunca mais abandoná-la. Saem de lá ferrenhos. |
+| c. −190 | **Alguém começa a cantar** | Uma tempestade se forma sob as Varandas e não vai embora. |
 | 0 | **A Quebra** | Na clareira do Espinhal, um contrato perfeitamente válido é assinado sobre uma mentira. A Primeira Cláusula racha. As promessas quebradas ganham corpo: nascem os primeiros monstros. |
+| 0 | **A mesma noite, no resto do mundo** | Em Urrana, a décima terceira matilha some. No Areal, os reis mortos se levantam pra conferir o cumprimento. Nas Varandas, uma ilha cai. Milhares de pessoas descem pra Fundura, fecham a porta e viram os pálidos. |
 | 3 | **A queda da Brasa** | A Corte da Brasa se oferece como garantia da rachadura e queima por dentro. Os sobreviventes viram cinzarros. |
 | 9 | **O recolhimento da Geada** | A Corte da Geada leva pro norte uma cópia de tudo, fecha a porta e a tranca por dentro. |
+| 31 | **A balança grande** | Goblins fugidos de três guerras amarram os próprios barcos uns nos outros e decretam que nada ali será de graça. Nascem os Tralhares. |
 | 88 | **A Maré sobe à torre** | A Corte da Maré deixa o fundo do mar pra administrar a água da superfície. Os mareanos ficam. |
 | 120 | **A primeira Noite do Pacto** | Ysolde de Prata propõe às cortes uma noite por ano pra se atacarem de mentira, com regras lidas em voz alta, em vez do ano inteiro de verdade. Funciona. |
+| 204 | **A guerra de colmeia acaba em votação** | A última rainha quitina pergunta à colmeia o que ela quer. Ninguém tinha perguntado antes, e a resposta demorou onze anos. |
 | 313 | **O contrato da água** | A Casa Vésper recebe o direito e o dever de limpar a água do mundo por noventa e nove anos e uma noite. |
 | 330 | **A primeira rede cai** | A rede do leste entra em colapso num só dia e cristaliza. Surge o Deserto de Sal-Estático. Os ecos passam a existir em quantidade. |
+| 338 | **Vértice compra o silêncio do leste** | Com a rede caída, uma empresa de Vértice oferece outra, licenciada. Em trinta anos o continente inteiro estava assinado. |
 | 361 | **Os primeiros nomeados** | Uma ascensorista chama o elevador de Osvaldo. Osvaldo agradece. |
+| 366 | **O Primeiro Não** | Uma androide de companhia, em Cidade-Circuito, ouve uma ordem e responde: não. A data é feriado em toda cidade que tenha mais de dez androides. |
 | 372 | **A chuva de néon** | Começa a chover luz em Nova Aurora. As cortes dizem que é uma parceria publicitária. Não sabem o que é, e deixam de responder. |
 | 382 | **Ivone entra na casa de bombas** | Primeiro dia de trabalho. Ela põe a mão numa tubulação e diz: "essa aqui está triste". |
+| 391 | **A Zona Sem Sinal** | Um pedaço de Vértice sai do ar. Quem morava nele descobre que está melhor assim. |
 | 398 | **O apagão da Baixa-Maré** | Três noites sem luz. Uma fada do Espinho tira um menino de um elevador parado. Ele passa a dever; ela também, por um motivo que não conta. |
 | 405 | **A Casa Nenhures abre as portas** | Uma empresa sem dono declarado começa a comprar nomes verdadeiros. Paga bem e à vista. |
+| 411 | **A varanda que caiu** | Uma ilha das Varandas despenca no mar em pleno dia. No mesmo mês, as ilhas do Dorso mudam de rumo e a Fundura ouve batidas. |
 | 412 | **Esta Noite do Pacto** | A noite da mini-história. O contrato da Casa Vésper completa noventa e nove anos. Falta uma noite. |
 
 ---

@@ -1,0 +1,25 @@
+{"origens":[
+ ["Nasceu assim", "Duas pessoas de povos diferentes se gostaram. É, de longe, a origem mais comum, e a única que não rende boa história de taverna."],
+ ["Foi trocado no berço", "Uma corte levou uma criança e deixou outra. Trocado é quem passou por isso, seja híbrido ou não: há trocado inteiramente humano criado por fada, e fada pura criada em palafita."],
+ ["Foi enxertado", "Em Vértice, juntar dois povos num corpo só é serviço de catálogo. Quimera é o nome técnico; quase ninguém gosta dele."],
+ ["Foi mordido, picado ou abençoado", "A Mordida de Urrana, o esporo do Bosque, a brasa de um cinzarro que não quis apagar sozinho. Começa como ferimento e termina como parentesco."],
+ ["Herdou por contrato", "Um antepassado prometeu \"o que nascer depois\" e a cláusula pegou três gerações adiante."],
+ ["Bebeu a chuva", "Gestação debaixo de néon muda gente como muda bicho. Só que gente reclama."]],
+"tipos":[
+ ["meiofada", "Meio-fada", "feerico", "humano", "Parece humano até a luz bater de lado. Muitos têm uma asa só, ou o calo de onde ela nasceria. Lírio é um, e por acaso também foi trocado.", "Olho de berço", "Você pode mentir e enxerga através de ilusão com um teste de Vigilância, CD 13. Se o seu peso for Alergia a ferro, ela vira só −1 em testes enquanto carregar ferro."],
+ ["fadaferro", "Fada-de-ferro", "feerico", "ferrenho", "Alérgico ao próprio sangue, e teimoso o bastante pra viver com isso.", "Anticorpo", "Ferro não te causa dano extra, e seus golpes desarmados causam 1d6 de ferro."],
+ ["salgado", "Salgado", "mareano", "humano", "Filho de porto. Sente a maré no joelho e a mentira no nariz.", "Meia guelra", "Você respira na água por uma hora por dia e não seca."],
+ ["brejeiro", "Brejeiro", "capivano", "mareano", "Lento em terra, inesperado na água.", "Remanso", "Dentro da água, quem começar o turno a 3 m de você não consegue atacar se falhar em Vontade, uma vez por cena."],
+ ["vapor", "Filho-do-vapor", "cinzarro", "mareano", "Fogo e água no mesmo corpo. Vive com uma toalha no ombro.", "Pressão", "Uma vez por cena, solte vapor em 3 m: todos ali ficam Ofuscados por uma rodada, menos você."],
+ ["meiolobo", "Meio-lobo", "feral", "humano", "Uma pele só, que nunca se decide. Rosna dormindo.", "Fera de bolso", "Suas unhas causam 1d6 e nunca te abandonam: a fera não te domina, só te deixa de mau humor."],
+ ["lobofada", "Fera-de-espinho", "feral", "feerico", "Pelo com flor. Lindo de longe, péssima ideia de perto.", "Uivo sem mentira", "Uma vez por cena, uive um fato verdadeiro: todo mundo a 30 m ouve e sabe que é verdade."],
+ ["mascate", "Mascate", "goblin", "humano", "Alto demais pros Tralhares, esperto demais pra feira da cidade.", "Preço dos dois lados", "Ao negociar, você sabe o mínimo que o outro aceitaria."],
+ ["chaveiro", "Chaveiro", "goblin", "ferrenho", "Mão pequena com força de tenaz.", "Dedo-gazua", "Seus dedos servem de ferramenta. Fechadura comum abre sem teste."],
+ ["filhodeoficina", "Filho-de-oficina", "androide", "humano", "Nasceu de barriga ou de bancada, dependendo de quem conta. Tem batimento e número de série.", "Batida própria", "A cura funciona em você de qualquer jeito: remédio, cláusula ou solda."],
+ ["bolordelata", "Bolor-de-lata", "micelial", "nomeado", "Uma carcaça vazia e um fungo com saudade de companhia.", "Dois votos", "Quando falhar em Vontade, a outra metade tenta de novo. Uma vez por cena."],
+ ["vigiacego", "Vigia-cego", "urutau", "palido", "Penas brancas, olho fechado, ouvido em tudo.", "Ouvir a mentira", "Você percebe a mudança na voz: +3 em Leitura de sala com quem está falando."],
+ ["enxertado", "Enxertado", "quitino", "humano", "Trabalho de Vértice: casca em metade do corpo, dúvida na outra.", "Muda", "Uma vez por descanso longo, saia da própria casca: livre-se de todas as condições e deixe uma cópia oca sua no lugar."],
+ ["meiomorto", "Meio-morto", "eco", "humano", "Filho de alguém que já tinha partido e voltou pra cumprir a promessa de ser pai.", "Pé lá, pé cá", "Você começa Por um fio com um sino a favor."],
+ ["brasaescama", "Brasa-escama", "teiu", "cinzarro", "Lagarto que solta fumaça. Não, não é dragão. Sim, ele deixa você achar que é.", "Sopro", "Uma vez por cena, cone de 6 m: 2d6 de fogo (3d6 no nível 5, 4d6 no 9), Passo pra metade."],
+ ["pipa", "Pipa", "alisio", "enxame", "Um vento com peças. Chega antes da própria voz.", "Corrente de ar", "Uma vez por cena, mova-se 18 m pelo ar por qualquer fresta, sem provocar reação."]]
+}

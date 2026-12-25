@@ -2,8 +2,10 @@
 Desenha os mapas em pixel art. Uso: python3 gerar_mapas.py
 
 Saída em ../Mapas:
-  Mapa_de_Arrebol.png           mundo, versão da mesa (sem segredos)
-  Mapa_de_Arrebol_Mestre.png    mundo, com os lugares secretos marcados
+  Mapa_do_Mundo.png             as oito terras (1 célula = 20 km)
+  Mapa_da_Fundura.png           corte vertical do mundo de baixo
+  Mapa_das_Cortes.png           a terra das Cortes, sem segredos (1 célula = 2 km)
+  Mapa_das_Cortes_Mestre.png    a mesma, com os lugares secretos marcados
   Mapa_de_Nova_Aurora.png       a cidade e seus onze bairros
 
 O terreno é ruído fractal com semente fixa: rodar de novo dá o mesmo mapa.
@@ -57,7 +59,7 @@ BIOMAS = {
 
 
 def mundo():
-    regs = {r["id"]: r for r in json.loads((RAIZ / "dados/regioes.json").read_text(encoding="utf-8"))}
+    regs = {r["id"]: r for r in json.loads((RAIZ / "dados/regioes.json").read_text(encoding="utf-8")) if "terra" not in r}
     pos = {k: (r["mapa"][0] / 2, r["mapa"][1] / 2) for k, r in regs.items()}
     yy, xx = np.mgrid[0:H, 0:W].astype(float)
     n1, n2, n3 = ruido(W, H, 48, 7), ruido(W, H, 40, 21), ruido(W, H, 18, 5)
@@ -75,6 +77,7 @@ def mundo():
     for cx, cy, rx, ry in ilhas:
         terra = np.maximum(terra, (1 - np.sqrt(((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2)) + (n3 - .5) * .7)
     solo = terra > .06
+    mundo.solo = solo                                    # o mapa-múndi recorta as Cortes daqui
     # biomas: região mais próxima, com a fronteira torcida por ruído
     centros = {k: pos[k] for k in ("espinhal", "ferro", "sal", "geleira", "prata", "semnome", "nucleo", "cidade")}
     peso = {"geleira": 1.25, "nucleo": .95, "ferro": 1.15, "cidade": .8, "prata": .85, "espinhal": 1.1}
@@ -221,13 +224,13 @@ def rotulo(d, x, y, txt, f, cor="#fff8e8", borda="#0e1a28", anc="mm", esp=4):
     d.text((x, y), txt, font=f, fill=cor, stroke_width=esp, stroke_fill=borda, anchor=anc)
 
 
-def moldura(im, titulo, sub):
+def moldura(im, titulo, sub, x=60):
     d = ImageDraw.Draw(im)
     w, h = im.size
     for i, c in ((0, "#0e1a28"), (12, "#d9a441"), (18, "#0e1a28")):
         d.rectangle((i, i, w - 1 - i, h - 1 - i), outline=c, width=12 if i == 0 else 6)
-    rotulo(d, 60, 58, titulo, fonte("TitilliumWeb-Bold.ttf", 60), "#ffe6b0", anc="lt", esp=6)
-    rotulo(d, 62, 128, sub, fonte("TitilliumWeb-Italic.ttf", 26), anc="lt")
+    rotulo(d, x, 58, titulo, fonte("TitilliumWeb-Bold.ttf", 60), "#ffe6b0", anc="lt", esp=6)
+    rotulo(d, x + 2, 128, sub, fonte("TitilliumWeb-Italic.ttf", 26), anc="lt")
 
 
 def rosa(d, x, y, r):
@@ -261,14 +264,14 @@ def mapa_mundo():
         agua = k in ("mar", "fossa")
         t = 38 if k == "cidade" else 26 if k == "canal" else 30
         rotulo(d, x, y, regs[k]["nome"], fonte("TitilliumWeb-Italic.ttf" if agua else "TitilliumWeb-Bold.ttf", t), "#c8f0ff" if agua else "#fff8e8", anc=anc)
-    moldura(g, "Arrebol", "O mundo sob contrato, ano 412 depois da Quebra")
+    moldura(g, "As Cortes", "Uma das oito terras de Arrebol, ano 412 depois da Quebra")
     rosa(d, 1800, 150, 56)
     # escala: 1 célula = 2 km
     d.rectangle((1560, 1020, 1760, 1028), fill="#fff8e8", outline="#0e1a28")
     d.rectangle((1560, 1020, 1660, 1028), fill="#d9a441", outline="#0e1a28")
     rotulo(d, 1660, 1000, "100 km (4 dias a pé)", fonte("TitilliumWeb-Regular.ttf", 22))
     SAIDA.mkdir(exist_ok=True)
-    g.save(SAIDA / "Mapa_de_Arrebol.png", optimize=True)
+    g.save(SAIDA / "Mapa_das_Cortes.png", optimize=True)
     f, f2 = fonte("Dosis-Bold.ttf", 30), fonte("TitilliumWeb-Regular.ttf", 20)
     for l, x, y, _, _ in SECRETOS:
         x, y = x * 2, y * 2
@@ -278,7 +281,7 @@ def mapa_mundo():
     d.text((62, 192), "SÓ PRO MESTRE", font=f, fill="#ff8a86")
     for i, (l, _, _, n, t) in enumerate(SECRETOS):
         d.text((62, 234 + i * 27), f"{l}  {n}", font=fonte("TitilliumWeb-Bold.ttf", 21), fill="#fff8e8")
-    g.save(SAIDA / "Mapa_de_Arrebol_Mestre.png", optimize=True)
+    g.save(SAIDA / "Mapa_das_Cortes_Mestre.png", optimize=True)
 
 
 BAIRROS = [
@@ -376,7 +379,323 @@ def mapa_cidade():
     g.save(SAIDA / "Mapa_de_Nova_Aurora.png", optimize=True)
 
 
+# ------------------------------------------------------------------ mapa-múndi
+CORES = {
+    "uivos": ("#b09a48", "#ccb45e"), "matavelha": ("#1f5a34", "#2f7a44"), "ossadas": ("#c0b8a0", "#dcd6c4"), "luabaixa": ("#565688", "#7676a8"),
+    "circuito": ("#3a4658", "#4e5e76"), "cinturao": ("#5a4a48", "#76625c"), "baterias": ("#3a6236", "#588a3c"), "zona": ("#6a6478", "#868096"),
+    "mortalha": ("#dcc484", "#f0dca4"), "herdeiros": ("#c4a45c", "#dabc74"), "inventario": ("#86a458", "#a4c06a"),
+    "feira": ("#8a6a4a", "#a8825a"), "montes": ("#7a6a64", "#988478"), "funil": ("#8a6a4a", "#a8825a"), "capitania": ("#7a8a5a", "#94a46c"),
+    "dorso": ("#4a8a4a", "#66a458"), "sem": ("#5a7a5a", "#74946c"),
+}
+TERRA_LARGA = {"urrana": [(119, 200, 62, 46), (92, 178, 34, 30), (150, 226, 34, 26)], "vertice": [(385, 66, 66, 36), (352, 84, 30, 24), (418, 86, 36, 24)],
+               "areal": [(304, 150, 50, 34), (328, 162, 34, 24)]}
+ILHOTAS = [(243, 206, 8, 5, "feira"), (264, 223, 9, 6, "montes"), (252, 218, 4, 3, "montes"), (281, 212, 4, 3, "funil"), (234, 214, 4, 3, "feira"), (258, 200, 4, 3, "feira"),
+           (414, 186, 8, 5, "capitania"), (424, 192, 4, 3, "capitania"), (394, 224, 7, 4, "dorso"), (406, 232, 6, 4, "dorso"), (384, 234, 5, 3, "dorso"),
+           (228, 40, 11, 7, "sem"), (246, 52, 5, 3, "sem"), (460, 146, 8, 9, "sem"), (32, 122, 7, 5, "sem"), (330, 246, 13, 7, "sem"), (200, 250, 8, 4, "sem"), (22, 238, 8, 6, "sem")]
+
+
+def mapa_global():
+    regs = json.loads((RAIZ / "dados/regioes.json").read_text(encoding="utf-8"))
+    terras = json.loads((RAIZ / "dados/terras.json").read_text(encoding="utf-8"))
+    pos = {r["id"]: (r["mapa"][0] / 2, r["mapa"][1] / 2, r["terra"]) for r in regs if "terra" in r}
+    yy, xx = np.mgrid[0:H, 0:W].astype(float)
+    n1, n2, n3 = ruido(W, H, 44, 31), ruido(W, H, 36, 12), ruido(W, H, 16, 9)
+    dono = np.full((H, W), "", dtype="<U12")
+    alt = np.full((H, W), -9.0)
+    wx, wy = xx + (n2 - .5) * 34, yy + (n1 - .5) * 34
+    for t, els in TERRA_LARGA.items():
+        a = np.max([1 - np.sqrt(((xx - x) / rx) ** 2 + ((yy - y) / ry) ** 2) for x, y, rx, ry in els], 0) + (n1 - .5) * .8 + (n3 - .5) * .35
+        ids = [k for k, p in pos.items() if p[2] == t]
+        perto = np.stack([np.hypot(wx - pos[k][0], (wy - pos[k][1]) * 1.2) for k in ids]).argmin(0)
+        m = (a > .06) & (a > alt)
+        dono[m] = np.array(ids)[perto[m]]
+        alt = np.maximum(alt, a)
+    for x, y, rx, ry, k in ILHOTAS:
+        a = 1 - np.sqrt(((xx - x) / rx) ** 2 + ((yy - y) / ry) ** 2) + (n3 - .5) * .7
+        m = (a > .06) & (dono == "")
+        dono[m] = k
+        alt = np.maximum(alt, a)
+    # as Cortes: o mapa de perto, reduzido dez vezes
+    perto_im, _ = mundo()
+    cw, ch, cx, cy = W // 10, H // 10, 126, 81
+    mini = np.array(perto_im.resize((cw, ch), Image.BOX), float)
+    mm = np.array(Image.fromarray((mundo.solo * 255).astype("uint8")).resize((cw, ch), Image.BOX)) > 120
+    solo = dono != ""
+    solo[cy:cy + ch, cx:cx + cw] |= mm
+    zy, zx = np.mgrid[0:H, 0:W]
+    litoral = np.clip(np.hypot((zx - 150) / 40, (zy - 95) / 26), 0, 3)
+    alt = np.maximum(alt, .5 - litoral * .6)
+    img = np.zeros((H, W, 3))
+    d4 = np.tile(BAYER, (H // 4 + 1, W // 4 + 1))[:H, :W]
+    fundo = np.clip(-alt, 0, 1.2) / 1.2 + d4 * .10 + (n1 - .5) * .2
+    faixas = [hexa(c) for c in ("#5fb0c8", "#3f86b8", "#2c64a0", "#214c86", "#183a6c")]
+    img[:] = faixas[-1]
+    for i, lim in enumerate((.09, .24, .42, .62)):
+        img[(fundo < lim) & (fundo >= ((-9, .09, .24, .42)[i]))] = faixas[i]
+    luz = (n1 - np.roll(np.roll(n1, 2, 0), 2, 1)) * 9 + d4 * .9 + (n3 - .5) * 1.6
+    for k, (a, b) in CORES.items():
+        img[(dono == k) & (luz <= 0)] = hexa(a)
+        img[(dono == k) & (luz > 0)] = hexa(b)
+    viz = solo & ~(np.roll(solo, 1, 0) & np.roll(solo, -1, 0) & np.roll(solo, 1, 1) & np.roll(solo, -1, 1))
+    img[viz] = img[viz] * .45 + hexa("#e8d8a8") * .55
+    img[~solo & np.roll(solo, 1, 0)] = hexa("#12304e")
+    img[cy:cy + ch, cx:cx + cw][mm] = mini[mm]
+    im = Image.fromarray(img.clip(0, 255).astype("uint8"))
+    d = ImageDraw.Draw(im)
+    rnd = random.Random(8)
+
+    def acacia(x, y):
+        d.line((x, y, x, y - 4), fill="#5a4024")
+        d.rectangle((x - 3, y - 6, x + 3, y - 5), fill="#4a6a28")
+
+    def arvore(x, y):
+        d.polygon([(x - 3, y), (x + 3, y), (x, y - 7)], fill="#123a22")
+        d.polygon([(x - 2, y - 2), (x, y - 2), (x, y - 7)], fill="#46985a")
+
+    def costela(x, y):
+        for i in (-4, 0, 4):
+            d.arc((x + i - 3, y - 6, x + i + 3, y + 4), 180, 290, fill="#f8f4e8")
+
+    def pedra(x, y):
+        d.polygon([(x - 3, y), (x + 3, y), (x + 1, y - 6), (x - 1, y - 6)], fill="#3e3e68")
+        d.line((x - 1, y - 6, x - 2, y - 1), fill="#b0b0e0")
+
+    def torre(x, y):
+        a = rnd.randint(7, 16)
+        d.rectangle((x - 2, y - a, x + 2, y), fill="#1c2430")
+        d.rectangle((x - 2, y - a, x - 1, y), fill="#6a7c94")
+        for j in range(y - a + 2, y, 3):
+            d.point((x + 1, j), fill=rnd.choice(("#5ae0ff", "#ffb03a", "#ff5a9a")))
+
+    def chamine(x, y):
+        d.rectangle((x - 5, y - 3, x + 4, y), fill="#2e2628")
+        d.rectangle((x - 3, y - 9, x - 1, y - 3), fill="#a85a40")
+        d.rectangle((x - 4, y - 13, x + 1, y - 11), fill="#a8a0a4")
+        d.point((x + 2, y - 2), fill="#ffb03a")
+
+    def poca(x, y):
+        d.ellipse((x - 5, y - 2, x + 5, y + 2), fill="#1c3420")
+        d.ellipse((x - 3, y - 1, x + 3, y + 1), fill="#8aff6a")
+
+    def antena(x, y):
+        d.line((x, y, x, y - 7), fill="#2a2634")
+        d.line((x - 2, y - 5, x + 2, y - 7), fill="#d8d0e0")
+
+    def duna(x, y):
+        d.arc((x - 6, y - 4, x + 6, y + 4), 190, 340, fill="#a88848")
+        d.line((x - 3, y - 3, x + 2, y - 4), fill="#fff4d0")
+
+    def piramide(x, y):
+        t = rnd.randint(7, 11)
+        d.polygon([(x - t, y), (x + t, y), (x, y - t)], fill="#8a6a34")
+        d.polygon([(x - t, y), (x - 1, y), (x, y - t)], fill="#f0d488")
+
+    def palma(x, y):
+        d.line((x, y, x + 1, y - 5), fill="#6a4a28")
+        for a in (-3, 0, 3):
+            d.line((x + 1, y - 6, x + 1 + a, y - 7 + abs(a) // 2), fill="#2a7a3a")
+
+    def sucata(x, y):
+        d.polygon([(x - 6, y), (x + 6, y), (x + 2, y - 7), (x - 3, y - 5)], fill="#5a4c48")
+        d.point([(x - 2, y - 3), (x + 1, y - 5), (x + 3, y - 2)], fill="#ff9a4a")
+        d.point([(x, y - 2), (x - 4, y - 1)], fill="#6af0ff")
+
+    alvo = {"uivos": (acacia, 12), "matavelha": (arvore, 5.5), "ossadas": (costela, 14), "luabaixa": (pedra, 10), "circuito": (torre, 6), "cinturao": (chamine, 13), "baterias": (poca, 12),
+            "zona": (antena, 10), "mortalha": (duna, 11), "herdeiros": (piramide, 17), "inventario": (palma, 9), "montes": (sucata, 8), "feira": (sucata, 9), "dorso": (arvore, 5), "sem": (arvore, 8), "capitania": (palma, 6)}
+    livres = [(x, y + 1, 14 if k in ("matavelha", "circuito") else 9) for k, (x, y, t) in pos.items() if t in TERRA_LARGA]
+    postos = []
+    for _ in range(12000):
+        x, y = rnd.uniform(6, W - 6), rnd.uniform(16, H - 5)
+        k = dono[int(y), int(x)]
+        if k not in alvo or dono[min(H - 1, int(y) + 2), int(x)] != k:
+            continue
+        f, e = alvo[k]
+        if any(math.hypot(x - a, (y - c) * 1.4) < max(e, g) * .95 for a, c, g in postos) or any(math.hypot((x - a) * .55, y - c) < r * .6 for a, c, r in livres):
+            continue
+        postos.append((x, y, e))
+    for x, y, _ in sorted(postos, key=lambda p: p[1]):
+        alvo[dono[int(y), int(x)]][0](round(x), round(y))
+
+    # As Varandas: pedra flutuando, com a sombra no mar
+    def varanda(x, y, r, ninho=False):
+        d.ellipse((x - r, y + 15 - r * .3, x + r, y + 15 + r * .3), fill="#122c54")
+        d.polygon([(x - r, y), (x + r, y), (x + r * .3, y + r * .9), (x - r * .1, y + r * 1.15), (x - r * .5, y + r * .7)], fill="#6a5a5a")
+        d.polygon([(x - r, y), (x - r * .1, y), (x - r * .1, y + r * 1.1), (x - r * .5, y + r * .7)], fill="#9a867c")
+        d.ellipse((x - r, y - r * .35, x + r, y + r * .35), fill="#d8d0c0" if ninho else "#7ab85a")
+        d.ellipse((x - r * .7, y - r * .25, x + r * .4, y + r * .1), fill="#f4f0e4" if ninho else "#a0d478")
+        d.rectangle((x, y - 4, x + 2, y - 1), fill="#e8604a")
+    for x, y, r in ((48, 44, 11), (31, 38, 6), (63, 40, 7), (46, 30, 5), (76, 48, 5), (24, 50, 4)):
+        varanda(x, y, r)
+    for x, y, r in ((30, 66, 6), (41, 73, 4), (22, 74, 3)):
+        varanda(x, y, r, True)
+    tx, ty = 72, 72
+    for i in range(420):
+        a = i * .11
+        r = 1.5 + i * .036
+        for b in (0, math.pi):
+            x, y = tx + math.cos(a + b) * r * 1.25, ty + math.sin(a + b) * r * .72
+            d.point((x, y), fill=("#c8d4e8", "#8a9ac0", "#5a6a98")[i * 3 // 420])
+    d.point((tx, ty), fill="#ffe08a")
+    # O Funil
+    fx, fy = (int(v) for v in pos["funil"][:2])
+    for i in range(300):
+        a, r = i * .13, 1 + i * .032
+        d.point((fx + math.cos(a) * r * 1.3, fy + math.sin(a) * r * .75), fill=("#0c2048", "#c8f0ff", "#7ac8e0")[(i // 9) % 3])
+
+    def navio(x, y, c="#f4eee0"):
+        d.polygon([(x - 5, y), (x + 5, y), (x + 3, y + 3), (x - 3, y + 3)], fill="#5a3a24")
+        d.polygon([(x, y - 8), (x, y - 1), (x + 5, y - 1)], fill=c)
+        d.polygon([(x - 1, y - 7), (x - 1, y - 1), (x - 4, y - 1)], fill=c)
+    for x, y, c in ((404, 180, "#f4eee0"), (424, 178, "#e8604a"), (436, 206, "#f4eee0"), (446, 212, "#c8c0b0"), (430, 226, "#a8b0b8"), (452, 226, "#f4eee0"), (232, 196, "#f0b44c"), (204, 214, "#f4eee0"), (260, 100, "#f4eee0"), (340, 214, "#e8604a")):
+        navio(x, y, c)
+    for x, y in ((399, 227), (411, 235), (388, 236)):         # os olhos das ilhas do Dorso
+        d.rectangle((x, y, x + 1, y + 1), fill="#ffffff")
+        d.point((x + 1, y + 1), fill="#101820")
+    # rotas
+    for a, b in (((170, 110), (244, 200)), ((174, 92), (330, 78)), ((160, 112), (128, 164)), ((272, 196), (290, 176)), ((284, 208), (402, 190)), ((78, 58), (126, 84)), ((352, 98), (330, 126))):
+        n = int(math.hypot(b[0] - a[0], b[1] - a[1]) / 4)
+        for i in range(n):
+            x, y = a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n + math.sin(i / n * math.pi) * -7
+            if not solo[int(y), int(x)]:
+                d.rectangle((x, y, x + 1, y), fill="#e8d8a8")
+    # bocas da Fundura
+    for x, y in ((146, 100), (152, 190), (398, 100), (268, 226), (318, 142), (118, 226)):
+        d.ellipse((x - 4, y - 3, x + 4, y + 3), fill="#0a0810", outline="#b28dff")
+    # gelo no alto do mapa
+    for _ in range(46):
+        x, y = rnd.randrange(8, W - 8), rnd.randrange(6, 14)
+        if not solo[y, x]:
+            d.polygon([(x - 4, y + 2), (x + 4, y + 2), (x + rnd.randint(-1, 2), y - 3)], fill="#e8f4fa")
+
+    g = im.resize((W * K, H * K), Image.NEAREST)
+    d = ImageDraw.Draw(g)
+    nomes = {t["id"]: t["nome"] for t in terras}
+    b, i = "TitilliumWeb-Bold.ttf", "TitilliumWeb-Italic.ttf"
+    for k, x, y, t in (("cortes", 600, 462, 38), ("urrana", 430, 940, 46), ("vertice", 1590, 150, 46), ("areal", 1080, 436, 38), ("tralhares", 1010, 956, 36), ("varandas", 228, 214, 38), ("marsemdono", 1690, 640, 42)):
+        rotulo(d, x, y, nomes[k], fonte(b, t), "#ffe6b0", esp=5)
+    rotulo(d, 600, 494, "o mapa de perto está em outra folha", fonte(i, 19), "#c8f0ff")
+    desl = {"circuito": (0, 6), "cinturao": (10, 8), "feira": (-66, -26), "montes": (30, 40), "funil": (46, -40), "jardins": (10, 56), "tormenta": (70, 40), "ninhos": (-36, 54), "capitania": (0, -44), "calmaria": (10, 40), "dorso": (-20, 50)}
+    for r in regs:
+        if r["id"] in pos and r["terra"] != "fundura":
+            dx, dy = desl.get(r["id"], (0, 0))
+            rotulo(d, pos[r["id"]][0] * 4 + dx, pos[r["id"]][1] * 4 + dy, r["nome"], fonte("TitilliumWeb-SemiBold.ttf", 23), esp=4)
+    moldura(g, "Arrebol", "As oito terras, ano 412 depois da Quebra", 400)
+    rosa(d, 1690, 524, 44)
+    d.rectangle((1420, 1020, 1620, 1028), fill="#fff8e8", outline="#0e1a28")
+    d.rectangle((1420, 1020, 1520, 1028), fill="#d9a441", outline="#0e1a28")
+    rotulo(d, 1520, 1000, "1.000 km", fonte("TitilliumWeb-Regular.ttf", 22))
+    d.ellipse((1150, 1012, 1182, 1036), fill="#0a0810", outline="#b28dff", width=4)
+    rotulo(d, 1194, 1024, "boca da Fundura", fonte("TitilliumWeb-Regular.ttf", 22), anc="lm")
+    g.save(SAIDA / "Mapa_do_Mundo.png", optimize=True)
+
+
+def mapa_fundura():
+    """Corte vertical. A profundidade cresce pra baixo e não está em escala com a largura."""
+    rnd = random.Random(3)
+    n1, n3 = ruido(W, H, 40, 77), ruido(W, H, 12, 78)
+    yy, xx = np.mgrid[0:H, 0:W].astype(float)
+    camadas = [(44, "#6a5040", "#7c6250"), (104, "#54444c", "#64525c"), (160, "#3a3450", "#484262"), (212, "#241f38", "#302a48"), (999, "#1c1018", "#2a1620")]
+    img = np.zeros((H, W, 3))
+    img[:] = hexa("#16283c")
+    y = yy + (n1 - .5) * 22
+    d4 = np.tile(BAYER, (H // 4 + 1, W // 4 + 1))[:H, :W]
+    topo = 30 + (n1[0] - .5) * 10
+    ant = -99
+    for lim, a, b in camadas:
+        m = (yy > topo) & (y >= ant) & (y < lim)
+        img[m & (n3 + d4 * .5 <= .5)], img[m & (n3 + d4 * .5 > .5)] = hexa(a), hexa(b)
+        ant = lim
+    im = Image.fromarray(img.astype("uint8"))
+    d = ImageDraw.Draw(im)
+    chao = lambda x: int(topo[min(W - 1, max(0, int(x)))])
+    # superfície, da esquerda pra direita: mata, cidade, mar, dunas, fábricas
+    for x in range(8, 90, 7):
+        d.polygon([(x - 3, chao(x) + 1), (x + 3, chao(x) + 1), (x, chao(x) - 8)], fill="#2f7a44")
+    for i, x in enumerate(range(108, 160, 5)):
+        d.rectangle((x, chao(x) - 6 - (i * 7) % 11, x + 3, chao(x) + 1), fill="#2f3e4c")
+        d.point((x + 1, chao(x) - 4), fill="#ffe08a")
+    d.polygon([(172, 30), (276, 30), (262, 46), (190, 46)], fill="#2c64a0")
+    d.line((172, 30, 276, 30), fill="#8ad8f0")
+    d.polygon([(214, 29), (226, 29), (223, 33), (217, 33)], fill="#5a3a24")
+    d.polygon([(220, 20), (220, 28), (226, 28)], fill="#f4eee0")
+    for x, t in ((300, 9), (322, 13), (346, 8)):
+        d.polygon([(x - t, chao(x) + 1), (x + t, chao(x) + 1), (x, chao(x) - t)], fill="#d8b870")
+    for x in range(384, 470, 13):
+        d.rectangle((x, chao(x) - 4, x + 9, chao(x) + 2), fill="#4a4048")
+        d.rectangle((x + 2, chao(x) - 13, x + 4, chao(x) - 4), fill="#a85a40")
+    oco = "#0c0a12"
+
+    def tunel(pts, l=5, c=oco):
+        p = [pts[0]]
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            for t in range(1, 7):
+                p.append((x0 + (x1 - x0) * t / 6 + rnd.uniform(-1.2, 1.2), y0 + (y1 - y0) * t / 6 + rnd.uniform(-1.2, 1.2)))
+        d.line(p, fill=c, width=l, joint="curve")
+    # Teto-Baixo: três linhas de metrô escoradas
+    for yy0, x0, x1 in ((62, 24, 300), (76, 40, 330), (90, 16, 280)):
+        d.rectangle((x0, yy0 - 4, x1, yy0 + 3), fill=oco)
+        d.line((x0, yy0 + 3, x1, yy0 + 3), fill="#8a8a98")
+        for x in range(x0 + 4, x1, 9):
+            d.line((x, yy0 - 4, x, yy0 + 2), fill="#a87a3a")
+    for x, y0 in ((70, 60), (180, 74), (120, 88)):
+        for i in range(4):
+            d.rectangle((x + i * 9, y0 - 1, x + 7 + i * 9, y0 + 4), fill="#c04a3a")
+            d.rectangle((x + 1 + i * 9, y0, x + 5 + i * 9, y0 + 1), fill="#ffe8a0")
+    for pts in ([(52, 34), (58, 62)], [(130, 34), (136, 62), (128, 76), (140, 90)], [(290, 36), (284, 62), (300, 78)], [(410, 36), (404, 80), (412, 120)], [(230, 90), (222, 128)], [(60, 90), (72, 150)]):
+        tunel(pts)
+    # Bosque de Baixo
+    d.ellipse((150, 104, 246, 140), fill="#0e1a2c")
+    for x, a in ((166, 14), (178, 20), (190, 15), (204, 23), (218, 16), (230, 12)):
+        d.line((x, 134, x, 134 - a), fill="#e0d8c4", width=2)
+        d.pieslice((x - 7, 128 - a, x + 7, 140 - a), 180, 360, fill="#4a70d0")
+        d.point([(x - 3, 131 - a), (x + 2, 130 - a)], fill="#c8e8ff")
+    # Colmeia-Mãe
+    d.polygon([(330, 190), (346, 116), (372, 96), (400, 112), (420, 190)], fill="#a8742a")
+    for j, yh in enumerate(range(108, 188, 8)):
+        for xh in range(336 + (j % 2) * 5, 416, 10):
+            if im.getpixel((xh, yh)) == (168, 116, 42) and im.getpixel((min(W - 1, xh + 6), yh)) == (168, 116, 42):
+                d.polygon([(xh, yh - 3), (xh + 4, yh - 1), (xh + 4, yh + 2), (xh, yh + 4), (xh - 4, yh + 2), (xh - 4, yh - 1)], fill="#3a2410" if (xh + yh) % 3 else "#ffd45a")
+    # Lago Cego
+    d.ellipse((30, 150, 206, 214), fill="#08070e")
+    d.pieslice((30, 150, 206, 214), 8, 172, fill="#101c34")
+    d.line((36, 188, 200, 188), fill="#2a4468")
+    for x in range(48, 194, 11):
+        a = rnd.randint(8, 18)
+        t = 182 - int(math.sqrt(max(0, 1 - ((x - 118) / 88) ** 2)) * 32)
+        d.polygon([(x - 4, t), (x + 4, t), (x, t + a)], fill="#6a6484")
+        d.point((x, t + 4), fill="#d8c8ff")
+    for x in range(50, 184, 22):
+        d.line((x, 166, x + 22, 168), fill="#4a4660")
+    # Raiz do Mundo e a porta
+    d.polygon([(214, 206), (326, 202), (344, 264), (196, 264)], fill="#0a0408")
+    for i in range(9):
+        x = 206 + i * 16
+        tunel([(x, 200), (x + rnd.randint(-9, 9), 226), (x + rnd.randint(-14, 14), 246)], 3, "#5a3a44")
+    d.rectangle((258, 236, 284, 263), fill="#3a2a34", outline="#ff7a2a")
+    d.line((271, 236, 271, 263), fill="#ff7a2a")
+    d.point([(268, 250), (274, 250)], fill="#ffe08a")
+    for r in (22, 30, 38):
+        d.arc((271 - r, 250 - r, 271 + r, 250 + r), 200, 340, fill="#8a3a2a")
+    tunel([(206, 196), (232, 214)]), tunel([(336, 186), (318, 212)])
+    g = im.resize((W * K, H * K), Image.NEAREST)
+    d = ImageDraw.Draw(g)
+    b = "TitilliumWeb-Bold.ttf"
+    for x, y1, n, t in ((640, 400, "Teto-Baixo", 38), (792, 590, "Bosque de Baixo", 28), (1500, 340, "Colmeia-Mãe", 38), (470, 806, "Lago Cego", 38), (1084, 890, "Raiz do Mundo", 38)):
+        rotulo(d, x, y1, n, fonte(b, t), "#ffe6b0", esp=5)
+    for x, y1, n in ((190, 160, "Mata Velha"), (560, 164, "Nova Aurora"), (896, 146, "Mar-sem-Dono"), (1290, 164, "O Areal"), (1700, 158, "Vértice")):
+        rotulo(d, x, y1, n, fonte("TitilliumWeb-Italic.ttf", 24), "#c8f0ff") if x > 500 else rotulo(d, x + 130, y1 + 12, n, fonte("TitilliumWeb-Italic.ttf", 24), "#c8f0ff")
+    for y1, n in ((300, "300 m"), (460, "2 km"), (680, "9 km"), (900, "?")):
+        rotulo(d, 1870, y1, n, fonte("TitilliumWeb-SemiBold.ttf", 24), anc="rm")
+    d.rectangle((1440, 880, 1876, 1036), fill="#0e1a28", outline="#d9a441", width=4)
+    for i, l in enumerate(("Bata três vezes antes de entrar.", "Se baterem quatro de volta, não entre.", "A largura não está em escala: a Fundura", "passa por baixo de todas as terras.")):
+        d.text((1460, 894 + i * 33), l, font=fonte("TitilliumWeb-Regular.ttf", 22), fill="#fff8e8")
+    moldura(g, "A Fundura", "")
+    g.save(SAIDA / "Mapa_da_Fundura.png", optimize=True)
+
+
 if __name__ == "__main__":
     mapa_mundo()
+    mapa_global()
+    mapa_fundura()
     mapa_cidade()
     print("mapas em", SAIDA)
