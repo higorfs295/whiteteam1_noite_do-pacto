@@ -1,0 +1,26 @@
+{"armas":[
+["Caderno pesado","1d4","corpo a corpo","Contundente. Pode anotar com ele depois.",15],
+["Lâmina de caco","1d6","corpo a corpo, leve","Usa Passo. Quebra em falha crítica.",20],
+["Pena de prata","1d6","corpo a corpo, leve","Conjura sem precisar da mão livre.",60],
+["Tubo de néon","1d6","corpo a corpo, leve","Ilumina 6 m. Dano de luz.",40],
+["Bastão de ferro","1d8","corpo a corpo","Ferro.",30],
+["Chave de cano","1d8","corpo a corpo","Conta como ferramenta de Ofício.",25],
+["Espada de vidro-néon","1d8","corpo a corpo","Não é ferro. A preferida das fadas.",80],
+["Marreta","1d10","corpo a corpo, duas mãos","Derruba porta e conversa.",60],
+["Besta de bolso","1d6","distância 18 m","Usa Passo.",45],
+["Arco de cabo","1d8","distância 30 m, duas mãos","Usa Passo. Silencioso.",70],
+["Agulheiro","1d6","distância 24 m","Usa Engenho. Pode levar 1 dose de algo.",75],
+["Revólver de rolha","1d8","distância 24 m","Usa Passo. Barulho que acorda o quarteirão.",90],
+["Funda de plasma","1d8","distância 24 m","Usa Sentidos. Dano elétrico.",90]
+],"armaduras":[
+["Roupa de rua","0","nenhuma","Passa despercebida.",10],
+["Capa de chuva reforçada","+1","leve","Repele néon.",40],
+["Colete de placas","+3","média","−1 em Furtividade.",120],
+["Traje de mergulho pesado","+5","pesada","−3 em Furtividade, 6 m de deslocamento. Respira 1 h na água.",300],
+["Escudo de tampa de bueiro","+1","qualquer","Ocupa uma mão. É ferro.",25]
+],"itens":[
+["Lanterna de mina","Luz a 12 m, 8 horas",8],["Corda de cabo trançado, 15 m","Aguenta 300 kg",10],["Kit de ferramentas","Permite usar Ofício",30],["Kit de primeiros socorros","5 usos; 1d6 de Vida fora de combate",25],
+["Frasco de tinta","Recupera 2 de Tinta",35],["Caldo da Baixa-Maré","1d8 de Vida e boa disposição",12],["Luvas de couro grosso","Fada segura ferro sem dano",15],["Limalha de ferro, saquinho","Joga em 3 m: feéricos fazem Corpo ou ficam Ofuscados",20],
+["Óleo de junta","Ferrenho ou nomeado se livra de Exausto",10],["Lacre de prata","Contrato lacrado com ele não rasga",50],["Lente de realidade aumentada","+3 em Registro",120],["Rádio de válvula","Fala a 5 km, com chiado",60],
+["Balde","É um balde. Pergunte à Goteira",2],["Giz luminoso","Marca que dura uma semana",3],["Máscara de festa","+3 pra não ser reconhecido",15],["Passe de barca","Viagem até as Âncoras",40]
+]}
