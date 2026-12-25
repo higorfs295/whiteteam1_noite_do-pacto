@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Noite do Pacto · jogo 2D</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="tela" aria-label="Jogo"></canvas>
+<div id="hud" hidden>
+  <div id="vitais"><div class="barra vida"><i></i><span></span></div><div class="barra tinta"><i></i><span></span></div><div class="barra ar" hidden><i></i><span>Fôlego</span></div><button id="hab"><b>Q</b><span></span><i></i></button></div>
+  <div id="canto"><div id="relogio"></div><div id="missao"></div></div>
+  <div id="chefe" hidden><span></span><div><i></i></div></div>
+  <div id="cinto" role="toolbar" aria-label="Cinto"></div><div id="nomeitem"></div>
+  <div id="pegou" aria-live="polite"></div>
+  <nav id="menu"><button data-p="inv">Mochila</button><button data-p="mis">Missões</button><button data-p="bes">Bestiário</button><button data-p="map">Mapa</button><button data-p="pausa">Ferro!</button></nav>
+</div>
+<div id="faixa" aria-live="polite"><b></b><span></span></div>
+<div id="aviso" role="status"></div>
+<div id="toque" hidden><div class="e"><button data-t="esq" aria-label="Esquerda">◀</button><button data-t="dir" aria-label="Direita">▶</button><button data-t="baixo" aria-label="Descer">▼</button></div><div class="d"><button data-t="f">F</button><button data-t="q">Q</button><button data-t="pulo" aria-label="Pular">▲</button></div></div>
+<main id="painel" hidden></main>
+<div id="segura" hidden></div>
+<script>/*JS*/</script>
+</body>
+</html>
