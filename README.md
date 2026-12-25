@@ -26,6 +26,7 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 | Montar o exercício-exemplo | [`05_Kit_do_Exercicio/`](05_Kit_do_Exercicio/) |
 | Conhecer a história | [`06_Historia_Noite_do_Pacto/Pagina_interativa/index.html`](06_Historia_Noite_do_Pacto/Pagina_interativa/index.html) |
 | Conhecer o mundo expandido | [`09_Universo_Expandido/`](09_Universo_Expandido/) |
+| Jogar o jogo 2D | [`11_Jogo_2D/`](11_Jogo_2D/) |
 
 ## Estrutura
 
@@ -40,7 +41,8 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 ├── 06_Historia_Noite_do_Pacto/  personagens e história, cartas pra imprimir, página interativa e sprites
 ├── 07_Para_o_Publico/           folha de uma página pra quem assistiu e o PDF do público
 ├── 08_Identidade_e_Creditos/    guia do visual, logos, fontes e licenças das artes e dos ícones
-└── 09_Universo_Expandido/       o mundo além da Noite do Pacto: povos, bestiário, mapas e arte
+├── 09_Universo_Expandido/       o mundo além da Noite do Pacto: povos, bestiário, mapas e arte
+└── 11_Jogo_2D/                  jogo de explorar, minerar e construir, em pixel art, num HTML só
 ```
 
 ## Antes de apresentar

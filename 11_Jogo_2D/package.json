@@ -1,0 +1,13 @@
+{
+  "name": "noite-do-pacto-2d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jogo 2D de explorar, minerar e construir no mundo da Noite do Pacto",
+  "type": "module",
+  "scripts": {
+    "construir": "node construir.mjs",
+    "olhar": "node construir.mjs --olhar",
+    "testar": "node --test testes/mundo.test.mjs testes/monstros.test.mjs testes/jogo.test.mjs"
+  },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}

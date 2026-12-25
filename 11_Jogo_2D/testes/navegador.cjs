@@ -1,0 +1,47 @@
+// Joga o arquivo compilado num Chromium de verdade, com mouse e teclado.   Uso: node testes/navegador.cjs [pasta das imagens]
+const { chromium, devices } = require('playwright'), path = require('path'), assert = require('assert'), fs = require('fs');
+const URL_ = 'file://' + path.join(__dirname, '../jogar/Noite_do_Pacto_2D.html'), SAI = process.argv[2]; if (SAI) fs.mkdirSync(SAI, { recursive: true });
+const dorme = ms => new Promise(r => setTimeout(r, ms)); let feitos = 0; const ok = (c, t) => { assert.ok(c, t); feitos++; console.log('ok  ' + t); };
+(async () => {
+  const b = await chromium.launch(), erros = [], abrir = async o => { const c = await b.newContext(o), p = await c.newPage(); p.on('pageerror', e => erros.push(e.stack)); p.on('console', m => m.type() === 'error' && erros.push(m.text())); p.on('request', r => /^https?:/.test(r.url()) && erros.push('pediu rede: ' + r.url())); p.on('dialog', d => d.accept()); await p.goto(URL_); await p.waitForSelector('#titulo'); return p; };
+  const foto = (p, n) => SAI && p.screenshot({ path: path.join(SAI, n + '.png') }), J = (p, f, a) => p.evaluate(`(${f})(window.__jogo, ${JSON.stringify(a ?? null)})`);
+  const p = await abrir({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: SAI ? 2 : 1 }); await dorme(500); await foto(p, 'titulo');
+  await p.click('[data-a=creditos]'); ok(await p.isVisible('text=Svetlana'), 'créditos das artes dentro do arquivo'); await p.click('#volta'); await p.waitForSelector('#titulo');
+
+  for (const q of ['corvina', 'doc', 'lirio', 'ivone', 'ysolde', 'bene']) {
+    await p.click(`[data-q=${q}]`); await p.click('[data-a=novo]'); const x0 = await J(p, g => { g.J.aparecer = () => {}; return g.J.eu.x; });
+    await p.keyboard.down('d'); await dorme(500); await p.keyboard.press('Space'); await dorme(300); await p.keyboard.up('d'); await p.mouse.move(900, 300); await p.mouse.down(); await dorme(400); await p.mouse.up(); const x1 = await J(p, g => g.J.eu.x); await p.keyboard.press('q'); await dorme(200);
+    const s = await J(p, g => ({ id: g.J.eu.id, x: g.J.eu.x, esp: g.J.eu.espera })); ok(s.id === q && x1 > x0 + 30 && s.esp > 0 && (q !== 'bene' || s.x < x1 - 20), `${q}: anda, pula, ataca e usa a habilidade`);
+    if (q !== 'bene') { await p.keyboard.press('Escape'); await p.click('[data-a=sair]'); }
+  }
+  // minerar um bloco apontando com o mouse, depois pôr de volta
+  const alvo = await J(p, g => { const e = g.J.eu, m = g.J.m; e.x = 455 * 16; e.y = (m.sup[455] - 3) * 16; e.sel = e.inv.v.findIndex(c => c && c[0].startsWith('chave')); return [456, m.sup[455]]; }); await dorme(900);
+  const naTela = (x, y) => J(p, (g, a) => [(a[0] * 16 + 8 - g.cam.x) * g.cam.z, (a[1] * 16 + 8 - g.cam.y) * g.cam.z], [x, y]);
+  const real = await J(p, (g, a) => { let y = a[1] - 4; while (!g.J.m.solido(a[0], y)) y++; return [a[0], y]; }, alvo); await p.mouse.move(...await naTela(...real)); await dorme(500); await p.mouse.move(...await naTela(...real)); await p.mouse.down(); await dorme(4500); await p.mouse.up();
+  ok(!(await J(p, (g, a) => g.J.m.solido(...a), real)), 'minera o bloco que está embaixo do mouse'); await dorme(600);
+  const bl = await J(p, g => { const i = g.J.eu.inv.v.findIndex(c => c && ['concreto', 'pedra', 'terra'].includes(c[0])); if (i >= 0) { const v = g.J.eu.inv.v; [v[9], v[i]] = [v[i], v[9]]; g.J.eu.sel = 9; } return i; }); ok(bl >= 0, 'o bloco caiu na mochila');
+  await p.mouse.move(...await naTela(...real)); await dorme(400); await p.mouse.move(...await naTela(...real)); await p.mouse.down(); await dorme(400); await p.mouse.up(); ok(await J(p, (g, a) => g.J.m.solido(...a), real), 'põe o bloco de volta');
+  // mochila: montar e arrastar
+  await J(p, g => { g.J.eu.inv.por('madeira', 60); g.J.eu.inv.por('pedra', 60); }); await p.keyboard.press('e'); await p.click('.rec:has-text("Bancada")'); ok(await J(p, g => g.J.eu.inv.conta('bancada') === 1), 'monta a bancada pela mochila'); await foto(p, 'mochila');
+  const antes = await J(p, g => g.J.eu.inv.v[0]?.[0]); await p.click('[data-v="0"]'); await p.click('[data-v="35"]'); ok(await J(p, (g, a) => g.J.eu.inv.v[35]?.[0] === a && !g.J.eu.inv.v[0], antes), 'move item de um espaço pro outro'); await p.keyboard.press('Escape');
+  for (const [t, s, n] of [['j', '.passos', 'missoes'], ['b', '.bes', 'bestiario'], ['m', '#mapa', 'mapa']]) { if (t === 'b') await J(p, g => { for (const k of Object.keys(g.ESPECIES).slice(0, 23)) g.J.mortes[k] = 3; }); if (t === 'm') await J(p, g => g.J.m.visto.fill(1)); await p.keyboard.press(t); ok(await p.isVisible(s), `abre ${n}`); await foto(p, n); await p.keyboard.press('Escape'); }
+  // conversa e pedido
+  await J(p, g => { const n = g.J.gente.find(n => n.id === 'corvina'); g.J.eu.x = n.x + 14; g.J.eu.y = n.y - 2; }); await dorme(300); await p.keyboard.press('f'); ok(await p.isVisible('.fala'), 'conversa com quem está perto'); await foto(p, 'conversa'); if (await p.isVisible('[data-o=pedido]')) await p.click('[data-o=pedido]'); ok(await J(p, g => g.J.pedidos.corvina === 1), 'aceita o pedido'); await p.keyboard.press('Escape');
+  // gravar e voltar
+  const s1 = await J(p, g => { g.salvar(); return [g.J.eu.id, g.J.eu.inv.conta('madeira'), g.J.semente ?? 0, g.J.pedidos.corvina]; }); await p.reload(); await p.waitForSelector('#titulo'); await p.click('[data-a=continuar]'); const s2 = await J(p, g => [g.J.eu.id, g.J.eu.inv.conta('madeira'), g.J.semente ?? 0, g.J.pedidos.corvina]); assert.deepStrictEqual(s2, s1); ok(true, 'fecha, abre e continua igual');
+  // finais, um por um
+  for (const k of ['renovar', 'reescrever', 'vencer', 'nome']) {
+    await J(p, (g, k) => { g.J.fim = null; if (k === 'nome') { g.J.eu.inv.por('nome_presente', 1); g.J.avisa('mesa'); } else { g.J.chefes.tabeliao = 1; g.J.avisa('final'); } }, k); if (k === 'nome') await p.click('[data-o=nome]'); else await p.click(`[data-fim=${k}]`);
+    if (await p.isVisible('#escrito')) { await p.fill('#escrito', k === 'nome' ? 'Aurélio' : 'Ninguém promete pelo outro'); await p.click('[data-assina]'); } if (k === 'reescrever') await foto(p, 'final'); await p.click('[data-a=segue]'); ok(await J(p, (g, k) => g.J.fim.qual === k && !g.UI.aberto, k), `final "${k}" e volta ao mundo`);
+  }
+  // morrer e acordar
+  await J(p, g => { g.J.eu.imune = 0; g.J.machucar(9999, 'O teste'); }); await dorme(500); ok(await J(p, g => !!g.J.eu.morto), 'cai'); await p.waitForFunction(() => !window.__jogo.J.eu.morto, null, { timeout: 15000 }); ok(true, 'acorda');
+  // cenas pras fotos e pra medir velocidade
+  const cena = async (n, x, y, h, ms) => { await J(p, (g, [x, y, h, ms]) => { const j = g.J, e = j.eu; j.aparecer = () => {}; j.monstros = []; j.projeteis = []; j.t = 43200 * h / 24 | 0; e.vida = e.vidaMax; e.ar = 600; while (j.m.solido(x, y) || j.m.solido(x, y + 1)) y--; e.x = x * 16; e.y = y * 16; ms.forEach((m, i) => j.nascer(m, (x + 6 + i * 4) * 16, (y + 1) * 16)); }, [x, y, h, ms]); await dorme(1300); await foto(p, n); };
+  await cena('cidade', 398, 90, 22, ['pixel', 'cobrador']); await cena('espinhal', 200, 80, 10, ['espinheiro', 'recibo']); await cena('geleira', 865, 65, 12, ['lobo']); await cena('mar', 112, 92, 17, []); await cena('bomba', 452, 160, 12, ['bomba']);
+  const q = await p.evaluate(() => new Promise(r => { let n = 0; const t0 = performance.now(), f = t => { n++; t - t0 < 3000 ? requestAnimationFrame(f) : r(n / (t - t0) * 1000); }; requestAnimationFrame(f); })), ms = await J(p, g => { const t = performance.now(); for (let i = 0; i < 300; i++) g.J.atualizar(); return (performance.now() - t) / 300; }); console.log(`    ${q.toFixed(0)} quadros por segundo nesta máquina, ${ms.toFixed(2)} ms de regra por passo`); ok(ms < 8, 'a regra cabe folgada em 1/60 s');
+  // celular, deitado e em pé
+  for (const [n, o] of [['celular', devices['iPhone 13']], ['celular_deitado', devices['iPhone 13 landscape']]]) { const c = await abrir({ ...o, defaultBrowserType: undefined }); await c.tap('[data-q=ysolde]'); await c.tap('[data-a=novo]'); await dorme(700); const x = await J(c, g => g.J.eu.x); const d = await c.locator('[data-t=dir]').boundingBox(); await c.locator('[data-t=dir]').dispatchEvent('pointerdown'); await dorme(500); await c.locator('[data-t=dir]').dispatchEvent('pointerup'); ok(d && await J(c, (g, x) => g.J.eu.x > x + 20, x), `${n}: botões de toque andam`); ok(await c.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${n}: nada vaza pros lados`); await foto(c, n);
+    const bate = await c.evaluate(() => { const r = [...document.querySelectorAll('#toque button,#menu button,#cinto button,#hab')].map(e => [e.textContent.trim() || e.dataset.c, e.getBoundingClientRect()]), o = []; for (const [k, a] of r) { if (a.left < 0 || a.right > innerWidth || a.bottom > innerHeight) o.push(k + ' fora'); for (const [q, z] of r) if (z !== a && a.left < z.right - 1 && z.left < a.right - 1 && a.top < z.bottom - 1 && z.top < a.bottom - 1) o.push(k + ' x ' + q); } return o; }); assert.deepStrictEqual(bate, []); ok(true, `${n}: nenhum botão por cima do outro`); await c.tap('[data-p=inv]'); ok(await c.evaluate(() => document.querySelector('#painel').scrollTop === 0), `${n}: mochila abre do começo`); await foto(c, n + '_mochila'); await c.context().close(); }
+  assert.deepStrictEqual(erros, []); console.log(`\n${feitos} verificações, nenhum erro no console e nenhum pedido de rede`); await b.close();
+})().catch(e => { console.error('FALHOU', e.message); process.exit(1); });
