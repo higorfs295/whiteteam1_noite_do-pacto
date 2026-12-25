@@ -201,6 +201,8 @@ def diagrama(corpo):
     def fecha_col():
         fecha_bloco()
         if col:
+            if len(col) == 1:   # bloco sozinho pode partir ao meio; inteiro, deixaria a coluna direita vazia
+                col[0] = col[0].replace('<section class="bloco">', "<section>", 1)
             out.append('<div class="colunas">' + "".join(col) + "</div>")
             col.clear()
 

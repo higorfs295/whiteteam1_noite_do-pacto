@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ficha · Pacto & Brecha</title>
+<style>
+/*FONTES*/
+:root{--navy:#12324A;--tinta:#18222D;--suave:#44505D;--painel:#F1F3F5;--linha:#9AA5AF;--ambar:#94600E;--realce:#FBE3B0}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--tinta);font:15px/1.4 Titillium,system-ui,sans-serif}
+h1,h2{font-family:Dosis,sans-serif;margin:0;line-height:1.1}h2{font-size:20px;color:var(--navy);border-top:2px solid var(--navy);padding-top:4px;margin:0 0 8px}h2 small{font:13px Titillium;color:var(--suave);float:right;margin-top:4px}
+input,select,textarea,button{font:inherit;color:inherit}input,select,textarea{background:var(--painel);border:1px solid var(--linha);padding:5px 7px;width:100%;min-width:0;min-height:34px}
+textarea{resize:vertical;min-height:84px;display:block}button{background:#fff;border:1.5px solid var(--navy);color:var(--navy);padding:6px 12px;min-height:38px;cursor:pointer}button:hover{background:var(--realce)}
+:focus-visible{outline:3px solid #2C74C9;outline-offset:1px}
+header{background:var(--navy);color:#fff;padding:14px 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}header h1{font-size:30px;margin-right:auto}header button,header select{min-height:40px;width:auto;background:transparent;color:#fff;border:1.5px solid #8ea4b4}header button:hover{background:#1d4866}header option{color:#000}
+main{max-width:1080px;margin:auto;padding:18px 20px 40px;display:grid;gap:20px}
+label{font-size:12.5px;color:var(--suave);display:block}label input,label select,label textarea{font-size:15px;color:var(--tinta);display:block}
+.id{display:grid;grid-template-columns:2fr 1.3fr 1.3fr 70px;gap:10px}.id .g{grid-column:span 2}
+.dois{display:grid;grid-template-columns:1.05fr 1fr;gap:24px}
+.atr{display:grid;grid-template-columns:96px 1fr;margin-bottom:8px}.atr>div:first-child{background:var(--navy);color:#fff;text-align:center;padding:8px;font:700 17px Dosis}.atr>div:first-child input{font:700 24px Titillium;text-align:center;color:var(--tinta);margin-top:4px}
+.per{display:grid;grid-template-columns:52px 1fr 108px;align-items:center;gap:8px;padding:2px 0 2px 8px}.per button{min-height:32px;padding:0;font:700 16px Titillium;background:var(--painel);border:1px solid var(--linha);color:var(--tinta)}.per select{min-height:32px;padding:2px 4px}
+.num{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px;text-align:center}.num output,.num input{display:block;font:700 24px Titillium;text-align:center;background:var(--painel);border:1px solid var(--linha);padding:4px;color:var(--tinta);min-height:46px}
+.marcas{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:10px}.marcas input{width:22px;height:22px;min-height:0;vertical-align:middle;margin:0 2px;accent-color:var(--navy)}
+.arma{display:grid;grid-template-columns:1.6fr 1fr 62px 90px;gap:6px;margin-bottom:6px}
+.hab p{margin:0 0 6px}.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.meio{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#rola{position:sticky;bottom:0;background:var(--navy);color:#fff;padding:10px 20px;font-size:17px;min-height:46px}#rola b{font:700 24px Dosis;color:var(--realce)}
+.aviso{color:var(--ambar);font-weight:600}
+@media(max-width:760px){.dois,.tres,.meio{grid-template-columns:1fr}.id{grid-template-columns:1fr 1fr}.arma{grid-template-columns:1fr 1fr}}
+@media print{@page{size:A4;margin:10mm}header button,header select,#rola{display:none}body{font-size:11px}main{padding:8px 0;gap:10px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.per select{border:0}section{break-inside:avoid}.dois{break-inside:auto}}
+</style>
+<header><h1>Ficha de personagem</h1><select id="prontos" aria-label="Abrir personagem pronto"><option value="">Abrir um pronto…</option></select><button id="nova">Nova</button><button id="exp">Salvar arquivo</button><button id="imp">Abrir arquivo</button><button id="pri">Imprimir</button><input type="file" id="arq" accept="application/json,.json" hidden></header>
+<main>
+<div class="id"><label>Nome que todo mundo usa<input data-c="nome"></label><label>Jogador<input data-c="jogador"></label><label>Corte ou patrão<input data-c="corte"></label><label>Nível<input data-c="nivel" type="number" min="1" max="10"></label>
+<label>Povo<select data-c="povo" id="povo"></select></label><label>Ofício<select data-c="oficio" id="oficio"></select></label><label class="g">Conceito em uma frase<input data-c="conceito"></label></div>
+<div class="dois">
+<section><h2>Atributos e perícias <small id="conta"></small></h2><div id="atr"></div></section>
+<div style="display:grid;gap:16px;align-content:start">
+<section><h2>Conflito</h2>
+<div class="num"><label>Defesa<output id="o_def"></output></label><label>Domínio<output id="o_dom"></output></label><label>Iniciativa<output id="o_ini"></output></label><label>CD do ofício<output id="o_cd"></output></label></div>
+<div class="num"><label>Vida agora<input data-c="vida" type="number"></label><label>Vida máxima<output id="o_vida"></output></label><label>Tinta agora<input data-c="tinta" type="number"></label><label>Tinta máxima<output id="o_tinta"></output></label></div>
+<div class="marcas" id="marcas"></div>
+<div class="meio"><label>Armadura<select data-c="armadura" id="armadura"></select></label><label>Condição<select data-c="condicao" id="condicao"></select></label></div>
+<label style="display:flex;gap:8px;align-items:center;margin-top:8px;font-size:14px"><input type="checkbox" data-c="escudo" style="width:20px;min-height:20px">Escudo de tampa de bueiro (+1, é ferro)</label>
+<p id="resist" style="margin:8px 0 0"></p></section>
+<section><h2>Ataques</h2><div id="armas"></div></section>
+<section class="hab"><h2>Traços e habilidades</h2><div id="hab"></div></section>
+</div></div>
+<section><h2>O que move você</h2><div class="tres"><label>O que você quer<textarea data-c="querer"></textarea></label><label>A quem você deve<textarea data-c="divida"></textarea></label><label>Sua brecha: como alguém te dobraria<textarea data-c="brecha"></textarea></label></div></section>
+<section id="secclau"><h2>Cláusulas</h2><div id="claus"></div><label>Aprender uma<select id="maisclau"></select></label></section>
+<div class="meio"><section><h2>Equipamento</h2><textarea data-c="equip" rows="6" aria-label="Equipamento"></textarea><label style="margin-top:8px">Gotas (g)<input data-c="gotas" type="number"></label></section><section><h2>Contratos e promessas</h2><textarea data-c="notas" rows="9" aria-label="Contratos e promessas"></textarea></section></div>
+</main>
+<div id="rola" aria-live="polite">Toque num número de perícia ou ataque pra rolar.</div>
+<script>/*DADOSJS*/</script>
+<script>
+const D = /*JSON*/null, $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const sg = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
+const ATR = Object.keys(D.pericias);
+const NOVA = () => ({ nome: '', jogador: '', corte: '', nivel: 1, povo: 'humano', oficio: 'quebra', conceito: '', atr: Object.fromEntries(ATR.map(a => [a, 0])), per: {}, vida: '', tinta: '', brechas: 3, bom: 0, ruim: 0, armadura: 1, escudo: false, condicao: '', armas: [0, 1, 2].map(() => ({ n: '', a: 'Corpo' })), clausulas: [], querer: '', divida: '', brecha: '', equip: '', gotas: 50, notas: '' });
+let F = NOVA();
+try { F = { ...F, ...JSON.parse(localStorage.getItem('ficha-pacto') || '{}') }; } catch {}
+const of = () => D.oficios.find(o => o.id === F.oficio), po = () => D.povos.find(p => p.id === F.povo);
+const nv = () => Math.min(10, Math.max(1, +F.nivel || 1)), dom = () => 2 + (nv() >= 4) + (nv() >= 7) + (nv() >= 10);
+const per = (a, p) => (+F.atr[a] || 0) + ({ T: 2, M: 4, D: -2 }[F.per[p]] || 0);
+const vidaMax = () => of().vida + (+F.atr.Corpo || 0) + (nv() - 1) * Math.max(1, of().ganho + (+F.atr.Corpo || 0));
+const tintaMax = () => { const [b, r] = of().tinta.split(' + '); return +b + (r === 'nível' ? nv() : Math.floor(nv() / 2)); };
+const defesa = () => 10 + (+F.atr.Passo || 0) + (+D.armaduras[F.armadura][1] || 0) + (F.escudo ? 1 : 0);
+function rola(nome, bonus) { const d = sorteia(20); $('#rola').innerHTML = `${esc(nome)}: <b>${d + bonus}</b> (dado ${d}, bônus ${sg(bonus) || 0})${d === 20 ? ' · Vinte!' : d === 1 ? ' · Um. O mestre ganha uma Brecha.' : ''}`; }
+const opt = (v, t, s) => `<option value="${v}"${s ? ' selected' : ''}>${esc(t)}</option>`;
+$('#prontos').innerHTML += D.prontos.map((p, i) => opt(i, p.nome)).join('');
+$('#povo').innerHTML = D.povos.map(p => opt(p.id, p.singular)).join(''); $('#oficio').innerHTML = D.oficios.map(o => opt(o.id, o.nome)).join('');
+$('#armadura').innerHTML = D.armaduras.map((a, i) => a[0].startsWith('Escudo') ? '' : opt(i, `${a[0]} (${a[1]})`)).join('');
+$('#condicao').innerHTML = ['', 'Abalado', 'Caído', 'Envenenado', 'Exausto', 'Marcado', 'Ofuscado', 'Preso', 'Indeferido'].map(c => opt(c, c || 'Nenhuma')).join('');
+$('#atr').innerHTML = ATR.map(a => `<div class="atr"><div><label style="color:#fff;font:inherit">${a}<input type="number" min="-3" max="4" data-a="${a}"></label></div><div>${D.pericias[a].map(([p]) => `<div class="per"><button data-r="${p}" data-ra="${a}" aria-label="Rolar ${p}"></button><span>${p}</span><select data-p="${p}" aria-label="Preparo em ${p}">${[['', 'nenhum'], ['T', 'treino +2'], ['M', 'mestre +4'], ['D', 'defeito −2']].map(x => opt(...x)).join('')}</select></div>`).join('')}</div></div>`).join('');
+$('#armas').innerHTML = F.armas.map((_, i) => `<div class="arma"><select data-w="${i}" aria-label="Arma ${i + 1}">${opt('', 'arma…')}${D.armas.map(a => opt(a[0], a[0])).join('')}</select><select data-wa="${i}" aria-label="Atributo da arma ${i + 1}">${ATR.map(a => opt(a, a)).join('')}</select><button data-wr="${i}" style="padding:0"></button><output data-wd="${i}" style="align-self:center"></output></div>`).join('');
+const marcas = (r, k, n) => `<span>${r} ${Array.from({ length: n }, (_, i) => `<input type="checkbox" data-m="${k}" data-i="${i}" aria-label="${r} ${i + 1}">`).join('')}</span>`;
+$('#marcas').innerHTML = marcas('Brechas', 'brechas', 6) + marcas('Sinos a favor', 'bom', 3) + marcas('Contra', 'ruim', 3);
+$('#maisclau').innerHTML = opt('', 'escolha…') + D.clausulas.map(c => opt(c[1], `${c[0]}º · ${c[1]}`)).join('');
+function pinta() {
+  document.querySelectorAll('[data-c]').forEach(e => { if (e === document.activeElement && e.type !== 'checkbox') return; if (e.type === 'checkbox') e.checked = !!F[e.dataset.c]; else e.value = F[e.dataset.c] ?? ''; });
+  document.querySelectorAll('[data-a]').forEach(e => { if (e !== document.activeElement) e.value = F.atr[e.dataset.a]; });
+  document.querySelectorAll('[data-p]').forEach(e => e.value = F.per[e.dataset.p] || '');
+  document.querySelectorAll('[data-r]').forEach(e => e.textContent = sg(per(e.dataset.ra, e.dataset.r)));
+  document.querySelectorAll('[data-m]').forEach(e => e.checked = +e.dataset.i < F[e.dataset.m]);
+  F.armas.forEach((w, i) => { const a = D.armas.find(x => x[0] === w.n), at = +F.atr[w.a] || 0, n = 1 + (nv() >= 5) + (nv() >= 9); $(`[data-w="${i}"]`).value = w.n; $(`[data-wa="${i}"]`).value = w.a; $(`[data-wr="${i}"]`).textContent = a ? sg(at + dom()) : ''; $(`[data-wd="${i}"]`).textContent = a ? n + a[1].slice(1) + (at ? sg(at) : '') : ''; });
+  $('#o_def').textContent = defesa(); $('#o_dom').textContent = sg(dom()); $('#o_ini').textContent = sg(+F.atr.Passo || 0); $('#o_cd').textContent = 10 + (+F.atr[of().atr] || 0) + dom(); $('#o_vida').textContent = vidaMax(); $('#o_tinta').textContent = tintaMax();
+  $('#resist').innerHTML = `Resistências: <b>${of().resist.map(r => `${r} ${sg((+F.atr[r] || 0) + dom())}`).join(', ')}</b>. Atributo do ofício: <b>${of().atr}</b>. Armadura até <b>${of().armadura}</b>.`;
+  const v = Object.values(F.per), usa = v.filter(x => x === 'T').length + 2 * v.filter(x => x === 'M').length, def = v.filter(x => x === 'D').length;
+  const tem = 4 + Math.max(0, Math.min(3, def) - 1) + (nv() >= 3) + (nv() >= 6) + (nv() >= 9), soma = ATR.reduce((s, a) => s + (+F.atr[a] || 0), 0), alvo = 3 + (nv() >= 4) + (nv() >= 8);
+  $('#conta').innerHTML = `treinos <span class="${usa > tem ? 'aviso' : ''}">${usa} de ${tem}</span> · defeitos <span class="${def < 1 || def > 3 ? 'aviso' : ''}">${def}</span> · soma <span class="${soma !== alvo ? 'aviso' : ''}">${soma} de ${alvo}</span>`;
+  $('#hab').innerHTML = po().traco.map(t => `<p><b>${t[0]}.</b> ${t[1]}</p>`).join('') + of().hab.filter(h => h[0] <= nv()).map(h => `<p><b>${h[1]}</b> (nível ${h[0]}). ${h[2]}</p>`).join('');
+  $('#claus').innerHTML = F.clausulas.map((n, i) => { const c = D.clausulas.find(x => x[1] === n); return c ? `<p style="margin:0 0 8px"><button data-x="${i}" style="min-height:28px;padding:0 8px;margin-right:6px" aria-label="Esquecer ${c[1]}">×</button><b>${c[1]}</b> · ${c[0]} de Tinta · <i>${c[2]}</i> ${c[3]} <span style="color:var(--ambar)">Brecha: ${c[4]}</span></p>` : ''; }).join('') || '<p style="margin:0 0 8px;color:var(--suave)">Nenhuma ainda.</p>';
+  document.title = (F.nome || 'Ficha') + ' · Pacto & Brecha';
+  try { localStorage.setItem('ficha-pacto', JSON.stringify(F)); } catch {}
+}
+document.addEventListener('input', e => { const t = e.target, d = t.dataset;
+  if (d.c) F[d.c] = t.type === 'checkbox' ? t.checked : t.value; else if (d.a) F.atr[d.a] = t.value === '' ? 0 : +t.value; else if (d.p) { if (t.value) F.per[d.p] = t.value; else delete F.per[d.p]; }
+  else if (d.m) { const i = +d.i; F[d.m] = t.checked ? i + 1 : i; } else if (d.w) { F.armas[d.w].n = t.value; const a = D.armas.find(x => x[0] === t.value); const m = a && /Usa (Passo|Engenho|Sentidos)/.exec(a[3]); F.armas[d.w].a = m ? m[1] : 'Corpo'; } else if (d.wa) F.armas[d.wa].a = t.value;
+  else if (t.id === 'maisclau' && t.value) { if (!F.clausulas.includes(t.value)) F.clausulas.push(t.value); t.value = ''; } else return; pinta(); });
+document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (d.r) rola(d.r, per(d.ra, d.r)); else if (d.wr && F.armas[d.wr].n) rola(F.armas[d.wr].n, (+F.atr[F.armas[d.wr].a] || 0) + dom()); else if (d.x) { F.clausulas.splice(+d.x, 1); pinta(); } });
+const troca = msg => !F.nome || confirm(msg);
+$('#nova').onclick = () => { if (troca('Começar uma ficha em branco? A atual só fica guardada se você salvar em arquivo.')) { F = NOVA(); pinta(); } };
+$('#prontos').onchange = e => { const p = D.prontos[e.target.value]; e.target.value = ''; if (!p || !troca(`Abrir ${p.nome} no lugar da ficha atual?`)) return;
+  F = { ...NOVA(), nome: p.nome, corte: 'Corte: ' + p.corte, nivel: 3, povo: p.povo, oficio: p.oficio, atr: { ...p.atr }, per: Object.fromEntries([...p.treino.map(x => [x, 'T']), ...p.mestre.map(x => [x, 'M']), ...p.defeito.map(x => [x, 'D'])]), armadura: p.def === 3 ? 2 : 1, armas: [0, 1, 2].map(i => p.arma[i] ? { n: p.arma[i][0], a: p.arma[i][2] } : { n: '', a: 'Corpo' }), clausulas: [...(p.clausulas || [])], querer: p.querer, divida: p.divida, brecha: p.brecha, equip: p.equip.join('\n') };
+  F.conceito = of().lema; F.vida = vidaMax(); F.tinta = tintaMax(); pinta(); };
+$('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(F, null, 1)], { type: 'application/json' })); a.download = (F.nome || 'ficha').normalize('NFD').replace(/[^\w ]/g, '').trim().replace(/ +/g, '_') + '.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
+$('#imp').onclick = () => $('#arq').click();
+$('#arq').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; try { const j = JSON.parse(await f.text()); if (!j || typeof j.atr !== 'object' || !D.povos.some(p => p.id === j.povo) || !D.oficios.some(o => o.id === j.oficio) || !D.armaduras[j.armadura] || !Array.isArray(j.armas)) throw 0; const n = NOVA(); F = { ...n, ...j, atr: { ...n.atr, ...j.atr }, armas: n.armas.map((w, i) => ({ ...w, ...j.armas[i] })), per: { ...j.per }, clausulas: [].concat(j.clausulas || []) }; pinta(); } catch { $('#rola').textContent = 'Esse arquivo não é uma ficha salva por aqui.'; } };
+$('#pri').onclick = () => print();
+pinta();
+</script>
+</html>
