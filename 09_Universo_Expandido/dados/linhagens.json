@@ -1,0 +1,100 @@
+{
+"feerico":[
+ ["Do Espinho", "Unhas compridas, pergunta afiada.", "Uma vez por cena, ao apontar uma contradição de alguém, essa pessoa fica Indeferida."],
+ ["Da Maré", "Cheiro de sal e olheira de plantão.", "Você nunca fica Exausto por falta de sono."],
+ ["De Prata", "Asa pequena, letra perfeita.", "Você sabe na hora se um texto é falso, incompleto ou foi alterado."],
+ ["Da Geada", "Hálito frio e memória inteira.", "Você ignora frio e lembra palavra por palavra do que ouviu hoje."],
+ ["Sem corte", "Fada de estrada, das que saíram antes da Quebra.", "Troque Voz por Passo no bônus do povo. Seu voo chega a 18 m."]],
+"humano":[
+ ["Da vila", "Cresceu entre operário e sindicato.", "Escolha mais um conhecido por sessão: ele também está chateado."],
+ ["De estrada", "Caravaneiro, caminhoneira, mascate.", "Seu grupo nunca se perde em estrada, trilha ou rota que alguém já tenha usado."],
+ ["De matilha", "Criado em Urrana por gente de duas peles.", "Você entende a linguagem corporal de feras e ferais, e eles a sua."],
+ ["De licença", "Nascido em Vértice, com número antes do nome.", "Você sabe operar qualquer máquina com botão."]],
+"ferrenho":[
+ ["De veio", "Os da mina funda, cor de ferrugem.", "Você sabe onde é norte, onde é fundo e de que é feita a parede."],
+ ["De bigorna", "Ferreiros e serralheiros, cor de aço.", "Uma arma que você passou um descanso afiando causa +1 de dano até o próximo."],
+ ["De sucata", "Têm mais parafuso do que veio.", "Você pode instalar um implante do 1º grau sem contar no limite."]],
+"mareano":[
+ ["De recife", "Vivem no raso, coloridos e falantes.", "Sua luz ilumina 9 m e muda de cor à vontade."],
+ ["De fossa", "Olhos enormes, dentes finos.", "Você enxerga no escuro a 18 m e ignora pressão."],
+ ["De água doce", "Rios e canais, pele esverdeada.", "Pele que seca só te pega depois de três dias."]],
+"nomeado":[
+ ["De peso", "Foi bomba, guindaste, cofre.", "Você carrega o triplo e não é derrubado por ninguém do seu tamanho."],
+ ["De serviço", "Foi elevador, portão, balcão.", "+3 em Leitura de sala com quem você já atendeu alguma vez."],
+ ["De bolso", "Foi rádio, relógio, brinquedo.", "Você tem meio metro e pode ser carregado como objeto sem que ninguém repare."],
+ ["De voo", "Foi drone, pipa, ventilador.", "Uma vez por cena, voe até 12 m."]],
+"urutau":[
+ ["De galho", "Mata fechada, cor de casca.", "Virar galho funciona também andando devagar."],
+ ["De poste", "Cidade, cor de concreto.", "Você ouve conversa normal a 30 m."],
+ ["De torre", "Montanha e altura, asa comprida.", "Você plana 9 m por metro que cair."]],
+"micelial":[
+ ["Chapéu-azul", "Do Bosque de Baixo, os mais falantes.", "Uma vez por cena, brilhe a 9 m: revela o que estiver invisível."],
+ ["Orelha-de-pau", "Vivem em árvore e telhado, duros.", "+1 de Defesa e meia Vida perdida por queda."],
+ ["Fio-longo", "Quase só raiz, espalhados por quilômetros.", "Você troca recados com outro micelial em qualquer chão ligado ao seu."]],
+"cinzarro":[
+ ["Brasa-viva", "Acesos demais, falam alto.", "Seu toque causa 1d6 de fogo."],
+ ["Cinza-fria", "Quase apagados, muito calmos.", "Você ignora Abalado."],
+ ["Vidro-negro", "Reacenderam tantas vezes que viraram obsidiana.", "Comece sem uma lembrança importante e com +2 de Vida por nível ímpar."]],
+"eco":[
+ ["De linha", "Morreram falando ao telefone.", "Você viaja por um fio até a outra ponta, uma vez por descanso longo."],
+ ["De gelo", "Guardados na Geleira.", "Uma vez por sessão, mostre a todos uma cena que presenciou."],
+ ["De navio", "Afogados com contrato de bordo.", "Você mexe em cordas, velas e portas a até 9 m sem tocar."]],
+"capivano":[
+ ["De canal", "Cidade, colete e opinião.", "Todo barqueiro te dá passagem."],
+ ["De brejo", "Pântano, silêncio e dentes.", "+3 em Fôlego dentro da água."],
+ ["De serra", "Pelo grosso, sotaque lento.", "Você ignora frio e carrega o dobro."]],
+"feral":[
+ ["Lobo", "O lobisomem das histórias. Vive de matilha.", "Na forma de fera, +2 de dano contra alvo que tenha um aliado seu ao lado."],
+ ["Onça", "Onça-gente, solitária e curiosa.", "Na forma de fera, você salta 9 m e o primeiro golpe de surpresa causa +1d8."],
+ ["Urso", "Enorme, sonolento, leal.", "Na forma de fera, a Vida extra é 3 × nível."],
+ ["Queixada", "Porco-do-mato em pé. Nunca recua.", "Na forma de fera, corra em linha reta e derrube quem estiver no caminho (Corpo resiste)."],
+ ["Hiena", "Ri quando está com medo.", "Na forma de fera, sua risada deixa Abalado quem falhar em Vontade, uma vez por cena."],
+ ["Morcego", "Pele fina, orelha grande, vida noturna.", "Na forma de fera, você voa a sua velocidade normal, sem carregar ninguém."],
+ ["Sucuri", "Do brejo. A mais antiga e a menos conversada.", "Na forma de fera, quem você acertar fica Preso até passar em Corpo."]],
+"goblin":[
+ ["De tralha", "O goblin clássico: bolso cheio, chave de fenda, opinião.", "Consertar coisa quebrada leva metade do tempo e dispensa kit."],
+ ["De bueiro", "Cidade, cano e fuga.", "Você ignora doença e veneno de coisa estragada."],
+ ["Hobgoblin", "Alto, disciplinado, fardado. Faz fila por gosto.", "Troque Dedo coçando por Ordem é ordem: não consegue ignorar uma regra escrita sem passar em Vontade, CD 13."],
+ ["Bicho-papão", "Goblin que cresceu demais, peludo, morador de armário.", "Você é do tamanho de uma porta. Perde Cabe em qualquer canto e ganha +1d6 de dano contra alvo surpreso."],
+ ["Gremlin", "Miúdo, orelhudo, inimigo de máquina.", "Uma vez por cena, uma máquina a 9 m falha por uma rodada. Pode ser a do seu amigo."]],
+"ciborgue":[
+ ["De obra", "Braço de prensa, coluna de guindaste.", "Seu golpe desarmado causa 1d8."],
+ ["De guerra", "Veterano de disputa de patente.", "Você começa treinado em Luta ou Sangue-frio, à escolha, sem gastar treino."],
+ ["De luxo", "Estética, brilho e assinatura mensal.", "Uma vez por sessão, mude rosto e voz por uma cena."],
+ ["Clandestino", "Peça de feira, manual rasgado.", "Você não tem número de licença, mas um 1 natural desliga um implante até o fim da cena."]],
+"androide":[
+ ["De companhia", "Feito pra escutar.", "Uma vez por cena, quem conversar dez minutos com você se livra de Abalado."],
+ ["De vigia", "Feito pra ficar de pé numa porta.", "Você lembra de todo rosto que já viu."],
+ ["De série", "Milhares iguais. Dá pra se perder na multidão.", "+3 pra passar despercebido em qualquer lugar com androides."],
+ ["De cena", "Ator, cantora, dublê.", "Você imita voz e jeito de quem observou por uma hora."]],
+"enxame":[
+ ["De lata", "Besourinhos de metal.", "+1 de Defesa."],
+ ["De vidro", "Quase invisíveis contra a luz.", "+3 em Furtividade sob sol ou letreiro."],
+ ["De papel", "Traças de arquivo, dobradura viva.", "Você lê qualquer documento encostando nele, dobrado ou lacrado."]],
+"bis":[
+ ["Substituto", "Feito pra ocupar o lugar de alguém importante.", "Treino grátis em Leitura de sala ou Comunicação."],
+ ["Reserva", "Feito pra doar peças. Fugiu inteiro, ou quase.", "+2 de Vida no nível 1 e +1 em cada nível par."],
+ ["De lote", "Um entre dezenas.", "Você tem irmãos com a mesma cara. Uma vez por sessão, um deles está por perto."]],
+"toupo":[
+ ["Escorador", "Constrói o que não cai.", "Uma vez por cena, impeça um desabamento, queda ou porta de fechar por uma rodada."],
+ ["Farejador", "Prospecta água, ar e veio.", "Nariz que enxerga alcança 36 m se você ficar parado."],
+ ["De beirada", "Mora perto da superfície e já se acostumou.", "Você não tem Céu demais, mas o faro só alcança 9 m."]],
+"quitino":[
+ ["Operário", "Costas largas, conversa curta.", "Você carrega o triplo do que uma pessoa carregaria."],
+ ["Soldado", "Mandíbula e formação.", "Sua mordida causa 1d8, e Casca vale +2."],
+ ["Alado", "Asas de duas semanas por ano, ou o ano todo pra quem insiste.", "Uma vez por cena, voe até 12 m."],
+ ["Cera", "Enfermeira e arquiteta de favo.", "Uma vez por descanso curto, sele a ferida de alguém: 1d8 de Vida."]],
+"palido":[
+ ["Do lago", "Pescadores do escuro.", "Você prende o fôlego por dez minutos e não faz som na água."],
+ ["Do coro", "Cantam o mapa das galerias.", "Uma vez por cena, seu estalo mostra ao grupo inteiro o formato do lugar a 36 m."],
+ ["Da porta", "Vigiam a saída há quatro séculos.", "+3 pra perceber quem não deveria estar ali."]],
+"alisio":[
+ ["Brisa", "Das varandas baixas, hospitaleiros.", "Uma vez por cena, um aliado a 9 m também não sofre dano de queda."],
+ ["Vendaval", "Dos ninhos altos, briguentos.", "Soprar empurra 6 m e derruba."],
+ ["Calmaria", "Raros. Onde chegam, o vento para.", "Projétil contra você ou quem estiver ao seu lado tem −3 pra acertar uma vez por rodada."]],
+"teiu":[
+ ["De areia", "Guias do areal.", "Você passa três dias sem água."],
+ ["De tumba", "Guardiões de testamento.", "Morto-vivo de ND até o seu nível precisa passar em Vontade pra te atacar primeiro."],
+ ["Camaleão", "Moram onde ninguém os vê, e contam depois.", "Parado, sua pele copia o fundo: +3 em Furtividade."],
+ ["De espinho", "Crista, papada e ameaça.", "Quem te agarrar ou bater desarmado sofre 1d4."]]
+}

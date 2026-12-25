@@ -1,7 +1,7 @@
 """
 Gera todos os sprites do universo em ../Arte. Uso: python3 gerar_arte.py
 
-- personagens/ e povos/: folha de 6 quadros de 24x34 (parado, 4 de andar, pulo)
+- personagens/, povos/ (com linhagens e híbridos) e aventureiros/: folha de 6 quadros de 24x34 (parado, 4 de andar, pulo)
 - monstros/: folha de 2 quadros, um arquivo por espécie e por variante
 - grandes/: o primeiro quadro de cada um, ampliado 8x, pra documento e impressão
 - catalogo.png: todo mundo numa imagem só
@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 from PIL import Image
 from pixel import amplia, tira
-from gente import PERSONAGENS, POVOS, folha, corpo
+from gente import PERSONAGENS, POVOS, LINHAGENS, HIBRIDOS, AVENTUREIROS, folha, corpo
 from feras import DESENHO
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -25,7 +25,7 @@ def salva(img, *partes):
 
 def main():
     amostras = []
-    for pasta, grupo in (("personagens", PERSONAGENS), ("povos", POVOS)):
+    for pasta, grupo in (("personagens", PERSONAGENS), ("aventureiros", AVENTUREIROS), ("povos", POVOS), ("povos", LINHAGENS), ("povos", HIBRIDOS)):
         for k, p in grupo.items():
             salva(folha(p), pasta, k + ".png")
             salva(amplia(corpo(p, 0), 8), "grandes", k + ".png")

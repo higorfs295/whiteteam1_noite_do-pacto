@@ -1,6 +1,6 @@
 # Universo expandido: Arrebol
 
-A história da Noite do Pacto ganhou um mundo em volta: onze povos, um bestiário, dois mapas, quatro séculos de cronologia e um motivo pra bomba continuar cantando depois que o exercício acabou.
+A história da Noite do Pacto ganhou um mundo em volta: oito terras, 21 povos e os híbridos deles, um bestiário, cinco mapas, quatro séculos de cronologia e um motivo pra bomba continuar cantando depois que o exercício acabou.
 
 Esta pasta é a **base comum** de dois projetos, cada um na sua branch:
 
@@ -13,13 +13,13 @@ Esta pasta é a **base comum** de dois projetos, cada um na sua branch:
 
 | Arquivo | Conteúdo |
 |---|---|
-| [`01_Historia_do_Mundo.md`](01_Historia_do_Mundo.md) | O mundo, as cinco cortes, a Quebra, a chuva e a linha do tempo |
-| [`02_Povos.md`](02_Povos.md) | 11 povos inteligentes: os 3 da história original e 8 novos |
-| [`03_Bestiario.md`](03_Bestiario.md) | 34 espécies, sendo 4 chefes, e 21 variantes e mutantes |
-| [`04_Lugares.md`](04_Lugares.md) | 14 lugares do mundo e os 11 bairros de Nova Aurora |
+| [`01_Historia_do_Mundo.md`](01_Historia_do_Mundo.md) | O mundo, as oito terras, as cinco cortes, a Quebra, a chuva e a linha do tempo |
+| [`02_Povos.md`](02_Povos.md) | 21 povos inteligentes, 77 linhagens e 16 tipos de híbrido |
+| [`03_Bestiario.md`](03_Bestiario.md) | 62 espécies, sendo 9 chefes, e 34 variantes e mutantes |
+| [`04_Lugares.md`](04_Lugares.md) | 8 terras, 38 lugares e os 11 bairros de Nova Aurora |
 | [`05_Segredos.md`](05_Segredos.md) | **Spoiler.** A verdade por trás de tudo e os finais. Só pro mestre |
-| [`Mapas/`](Mapas/) | Mundo (versão da mesa e do mestre) e cidade, em PNG 1920 × 1080 |
-| [`Arte/`](Arte/) | 72 figuras em pixel art, com folhas de animação. [Catálogo](Arte/catalogo.png) |
+| [`Mapas/`](Mapas/) | Mundo, Fundura, Cortes (mesa e mestre) e Nova Aurora, em PNG 1920 × 1080 |
+| [`Arte/`](Arte/) | 154 figuras em pixel art, com folhas de animação. [Catálogo](Arte/catalogo.png) |
 | [`dados/`](dados/) | Os JSON de onde sai tudo |
 | [`ferramentas/`](ferramentas/) | Os scripts que geram arte, mapas e documentos |
 | [`DECISOES.md`](DECISOES.md) | O que foi decidido e por quê |
@@ -36,7 +36,7 @@ pip install pillow numpy
 cd 09_Universo_Expandido/ferramentas && python3 gerar_arte.py && python3 gerar_mapas.py && python3 gerar_documentos.py
 ```
 
-Pra um monstro novo: acrescente a entrada em `dados/monstros.json` e uma função com o mesmo `id` em `ferramentas/feras.py`.
+Pra um povo novo: entradas em `dados/povos.json` e `dados/linhagens.json` e a aparência em `POVOS`, em `ferramentas/gente.py`. Pra um monstro novo: acrescente a entrada em `dados/monstros.json` e uma função com o mesmo `id` em `ferramentas/feras.py`.
 
 ## Licença da arte
 

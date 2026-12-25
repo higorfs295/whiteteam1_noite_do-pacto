@@ -114,7 +114,7 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 ## Histórico de versões
 
 **Universo expandido (24/12/2026)**
-- Pasta 09 com o mundo de Arrebol: 11 povos, 34 espécies de monstro e 21 variantes, 14 lugares, mapas, cronologia e 72 figuras em pixel art. As pastas 01 a 08 não mudaram.
+- Pasta 09 com o mundo de Arrebol: 8 terras, 21 povos com 77 linhagens, 16 tipos de híbrido, 62 espécies de monstro e 34 variantes, 38 lugares, cinco mapas, cronologia e 154 figuras em pixel art. As pastas 01 a 08 não mudaram.
 - Dois projetos derivados, cada um na sua branch: `rpg-de-mesa` e `jogo-pixel-2d`. Os motivos estão em [`09_Universo_Expandido/DECISOES.md`](09_Universo_Expandido/DECISOES.md).
 
 **v9 (20/11/2026): campeonato pra iniciante**
