@@ -683,7 +683,7 @@ Um gatinho branco de olho cor de cobre, com uma coleira metade ferro, metade pra
 - **Corpo de linguiça.** Passa por qualquer vão de um palmo e se enrola em alguém no caminho: Passo, ou Preso.
 - **Asinhas.** Não voa. Pula 12 m e cai com muita dignidade.
 - **Colo.** No fim da rodada, se estiver encostado em Quebranto, os dois recuperam 2d8.
-- **Uma vida só.** Com 0 de Vida, **morre**, na forma em que estiver. Não rola sinos, não desmaia e não volta. Se Quebranto vir, veja *Irado*.
+- **Uma vida só.** No golpe que o levaria a 0 de Vida, pergunte a quem bateu: *você quer matar o gato?* Com um sim, ele **morre**, na forma em que estiver, e não volta. Com um não, fica com 1 de Vida e continua na luta. Se Quebranto vir, veja *Irado*.
 - **Fraqueza.** Carinho. Com a voz mansa e comida na mão: Paciência ou Leitura de sala, CD 16, com Jogada Boa pra quem ele já escolheu no jantar. Ele volta a ser gato e fica fora da luta enquanto ninguém bater em Quebranto com ele olhando
 - **Deixa:** Nada. É um gato. **Onde:** No colo de quem ele escolher.
 
@@ -699,7 +699,16 @@ Um gatinho branco de olho cor de cobre, com uma coleira metade ferro, metade pra
 - **O casaco.** Se alguém o guardou no ato 5, ele só sai de lá se Quebranto gritar.
 - **Pedir.** "Tira ele daqui." Quebranto considera isso justo. Os dois lados perdem uma ação, e o gato sai da luta.
 
-**Matar Cromo é fácil.** Com 0 de Vida ele morre, e não vira gato de novo: fica ali a fera, comprida demais pro chão da cozinha. Não precisa ser de propósito. Um golpe em área, a chaminé caindo ou um erro de conta bastam. Não avise a regra, mas mostre o aviso: na metade da Vida dele, Quebranto erra um golpe porque estava olhando pro gato.
+**Matar Cromo é fácil. Basta dizer sim.** No golpe que o levaria a 0 de Vida, pare a cena e pergunte a quem bateu, com estas palavras:
+
+> "Você quer matar o gato?"
+
+- **Sim:** ele morre, e não vira gato de novo. Fica ali a fera, comprida demais pro chão da cozinha. Se Quebranto estiver vendo, vá pra *Irado*.
+- **Não:** o golpe para a um palmo. Cromo fica com 1 de Vida e continua na luta. No próximo golpe que o derrubaria, pergunte de novo.
+
+Vale também pra golpe em área: pergunte a quem o lançou. Se foi a casa que o acertou, ele fica com 1 de Vida. Não explique o que o sim provoca, mas mostre o aviso: na metade da Vida do gato, Quebranto erra um golpe porque estava olhando pra ele.
+
+**Se disseram sim, leia:**
 
 > A fera cai de lado. As asinhas batem mais duas vezes, por hábito. O rosto fecha os olhos. O meio rosto demora um pouco mais, procura alguém na sala, acha, e ronrona até parar.
 

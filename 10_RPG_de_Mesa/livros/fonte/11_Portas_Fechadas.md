@@ -516,7 +516,16 @@ Escolha uma por rodada. Se a mesa ficar em silêncio depois, você escolheu bem.
 - **O casaco.** Se alguém o guardou no ato 5, ele só sai de lá se Quebranto gritar.
 - **Pedir.** "Tira ele daqui." Quebranto considera isso justo. Os dois lados perdem uma ação, e o gato sai da luta.
 
-**Matar Cromo é fácil.** Com 0 de Vida ele morre, e não vira gato de novo: fica ali a fera, comprida demais pro chão da cozinha. Não precisa ser de propósito. Um golpe em área, a chaminé caindo ou um erro de conta bastam. Não avise a regra, mas mostre o aviso: na metade da Vida dele, Quebranto erra um golpe porque estava olhando pro gato.
+**Matar Cromo é fácil. Basta dizer sim.** No golpe que o levaria a 0 de Vida, pare a cena e pergunte a quem bateu, com estas palavras:
+
+> "Você quer matar o gato?"
+
+- **Sim:** ele morre, e não vira gato de novo. Fica ali a fera, comprida demais pro chão da cozinha. Se Quebranto estiver vendo, vá pra *Irado*.
+- **Não:** o golpe para a um palmo. Cromo fica com 1 de Vida e continua na luta. No próximo golpe que o derrubaria, pergunte de novo.
+
+Vale também pra golpe em área: pergunte a quem o lançou. Se foi a casa que o acertou, ele fica com 1 de Vida. Não explique o que o sim provoca, mas mostre o aviso: na metade da Vida do gato, Quebranto erra um golpe porque estava olhando pra ele.
+
+**Se disseram sim, leia:**
 
 > A fera cai de lado. As asinhas batem mais duas vezes, por hábito. O rosto fecha os olhos. O meio rosto demora um pouco mais, procura alguém na sala, acha, e ronrona até parar.
 
