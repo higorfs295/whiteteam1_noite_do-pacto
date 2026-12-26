@@ -18,7 +18,7 @@ Nenhum destes acontecimentos aparece nos livros que os jogadores leem. Não anun
 
 As durações são estimativas, sem teste em mesa.
 
-**Antes das três, relembrem o Pacto da Mesa.** *O Enjeitado* fala de rejeição, massacre, corrupção do corpo e da **possível morte de um gato**. *Abaixo da Raiz* tem doença, podridão e corpos misturados. *A Paciente do Quarto 7* tem bicho em perigo e luto. Pergunte antes, sem contar o porquê: "tem algum destes temas que alguém prefere fora da mesa?". Se tiver, troque a descrição e mantenha a regra.
+**Antes das três, relembrem o Pacto da Mesa.** *O Enjeitado* fala de rejeição, massacre, corrupção do corpo e da **morte de um gato**. *Abaixo da Raiz* tem doença, podridão e corpos misturados. *A Paciente do Quarto 7* tem bicho em perigo e luto. Pergunte antes, sem contar o porquê: "tem algum destes temas que alguém prefere fora da mesa?". Se tiver, troque a descrição e mantenha a regra.
 
 ### O tamanho do perigo
 
@@ -38,11 +38,11 @@ O simulador roda dois mil combates de cada, com quatro personagens que **só bat
 | O Forno | 10 | 30 | 96% | 6.9 | 52% | 0.6 |
 | A Garganta | 10 | 32 | 96% | 6.4 | 53% | 0.5 |
 | O Cemitério Aceso | 10 | 46 | 37% | 8.2 | 13% | 2.8 |
-| Quebranto e Cromo, só no braço | 10 | 22 | 1% | 6.9 | 0% | 4.0 |
-| Quebranto sozinho, com o Cromo fora da luta | 10 | 14 | 7% | 7.1 | 1% | 3.8 |
-| Quebranto irado, com a Vida cheia | 10 | 14 | 3% | 4.7 | 0% | 4.0 |
+| Quebranto e Cromo, só no braço | 10 | 22 | 0% | 4.8 | 0% | 4.0 |
+| Quebranto sozinho, com o Cromo fora da luta | 10 | 14 | 6% | 7.1 | 1% | 3.8 |
+| Quebranto irado, com a Vida cheia | 10 | 14 | 3% | 4.6 | 0% | 4.0 |
 | Quebranto irado, se estava com um quarto da Vida | 10 | 14 | 30% | 4.5 | 5% | 3.4 |
-| Quebranto com nome e sem Cromo (como ND 12) | 10 | 12 | 58% | 7.0 | 19% | 2.3 |
+| Quebranto com nome e sem Cromo (como ND 12) | 10 | 12 | 59% | 7.0 | 20% | 2.3 |
 
 O recado dos números: **no braço, Quebranto e o último andar matam o grupo.** Isso é de propósito. As fraquezas são o caminho, e a sua obrigação é mostrar pistas delas.
 
@@ -582,7 +582,7 @@ Uma fada-de-ferro alta demais pro casebre: pele malva, barba roxa em tranças, o
 - **Putrefação.** Uma vez por cena, raio de 9 m: madeira, comida, corda, poção e ferida aberta apodrecem. 4d8, Corpo pra metade. A área continua podre.
 - **Corromper.** Quem cair a 0 de Vida perto dele se levanta no turno seguinte com 1 de Vida, lutando ao lado dele. Cura, um dos três sinos a favor ou ouvir o próprio nome de alguém querido desfaz.
 - **Segunda pele.** Na primeira vez que chegar a 0 de Vida, a emenda se abre e a máscara cai em duas. Ele volta com metade da Vida, perde a educação, e a cada rodada usa dois destes poderes sem gastar ação.
-- **Luto.** Se Cromo for **morto** na frente dele, entra em modo berserker: veja *Irado*. Derrubar Cromo não basta.
+- **Luto.** Se Cromo for **morto** na frente dele, entra em modo berserker na mesma hora: veja *Irado*.
 - **Fraqueza.** Um nome, dado de presente, sem medo e sem pedir nada em troca. Ele não deixa de ser quem é, nem se arrepende. Mas perde Ninguém me chamou e O que eu digo, porque passa a existir alguém pra ser contrariado
 - **Deixa:** Berço-de-Garras, a espada. **Onde:** Um casebre no meio de um bosque.
 
@@ -677,13 +677,13 @@ Um gatinho branco de olho cor de cobre, com uma coleira metade ferro, metade pra
 |---|---|---|---|---|---|---|---|
 | 8 | ágil | 56 | 17 | +7 | 3d8+4 (17,5) | 16 | 15 m |
 
-- **Forma de gato.** Enquanto é gato, ninguém o acerta sem querer: golpe em área passa por ele. Muda de forma sem gastar ação, quando Quebranto sofre dano ou quando alguém o ataca.
+- **Forma de gato.** Dorme, ronrona e atrapalha. Golpe em área o acerta como a qualquer um. Muda de forma sem gastar ação, quando Quebranto sofre dano ou quando alguém o ataca.
 - **Três caudas.** Três ataques por turno, um por cauda, cada um com um terço do dano e um veneno. Corpo resiste. *Ferrugem:* −1 na Defesa até um descanso. *Prata:* não pode mentir nem calar, e diz em voz alta o que vai fazer. *Vermelha:* Envenenado.
 - **Rosto e meio.** Não pode ser surpreendido nem cercado. Uma vez por rodada, o meio rosto percebe um golpe antes da hora: o ataque tem −3.
 - **Corpo de linguiça.** Passa por qualquer vão de um palmo e se enrola em alguém no caminho: Passo, ou Preso.
 - **Asinhas.** Não voa. Pula 12 m e cai com muita dignidade.
 - **Colo.** No fim da rodada, se estiver encostado em Quebranto, os dois recuperam 2d8.
-- **Derrubado não é morto.** Com 0 de Vida, volta a ser gato e desmaia. Só morre se alguém **disser** que vai matá-lo, ou se um golpe em área o pegar caído. Avise a mesa antes de valer.
+- **Uma vida só.** Com 0 de Vida, **morre**, na forma em que estiver. Não rola sinos, não desmaia e não volta. Se Quebranto vir, veja *Irado*.
 - **Fraqueza.** Carinho. Com a voz mansa e comida na mão: Paciência ou Leitura de sala, CD 16, com Jogada Boa pra quem ele já escolheu no jantar. Ele volta a ser gato e fica fora da luta enquanto ninguém bater em Quebranto com ele olhando
 - **Deixa:** Nada. É um gato. **Onde:** No colo de quem ele escolher.
 
@@ -697,14 +697,15 @@ Um gatinho branco de olho cor de cobre, com uma coleira metade ferro, metade pra
 
 - **Carinho e comida**, como diz a ficha. Funciona melhor com quem ele escolheu.
 - **O casaco.** Se alguém o guardou no ato 5, ele só sai de lá se Quebranto gritar.
-- **Derrubar.** Com 0 de Vida ele volta a ser gato e desmaia. Quebranto gasta a próxima ação inteira indo até ele, e o põe em cima da pilha de lenha, enrolado no avental. Não faz mais nada naquele turno.
 - **Pedir.** "Tira ele daqui." Quebranto considera isso justo. Os dois lados perdem uma ação, e o gato sai da luta.
 
-**Matar Cromo** é possível, e tem que ser uma decisão. Pergunte com estas palavras: *"você quer matar o gato?"* Se a resposta for sim, e Quebranto estiver vendo, vire a página da luta.
+**Matar Cromo é fácil.** Com 0 de Vida ele morre, e não vira gato de novo: fica ali a fera, comprida demais pro chão da cozinha. Não precisa ser de propósito. Um golpe em área, a chaminé caindo ou um erro de conta bastam. Não avise a regra, mas mostre o aviso: na metade da Vida dele, Quebranto erra um golpe porque estava olhando pro gato.
+
+> A fera cai de lado. As asinhas batem mais duas vezes, por hábito. O rosto fecha os olhos. O meio rosto demora um pouco mais, procura alguém na sala, acha, e ronrona até parar.
 
 ### Irado: o modo berserker
 
-> O barulho para. A chuva para. Quebranto olha pro chão, onde tem uma coisa branca e pequena. Ajoelha. Ajeita a coleira. "Cromo", ele diz. "Ei. Cromo." Espera. "Você disse que não ia."
+> O barulho para. A chuva para. Quebranto olha pro chão. Ajoelha. Põe a mão no meio rosto, que era o lado que ele coçava. Ajeita a coleira. "Cromo", ele diz. "Ei. Cromo." Espera. "Você disse que não ia."
 >
 > A máscara não cai. Ela estoura. E o que levanta não fala mais.
 
@@ -716,7 +717,7 @@ Um gatinho branco de olho cor de cobre, com uma coleira metade ferro, metade pra
 - **Não há segunda pele.** Quando cair desta vez, acabou.
 - **O nome quase não alcança:** CD 22, e só tenta quem não encostou em Cromo.
 
-**O que pode parar isso.** Alguém larga a arma, pega o gato no colo, com cuidado, e fecha os olhos dele. Não precisa de teste. Quebranto para na frente dessa pessoa com a espada levantada, e **perde a rodada inteira**. O nome volta pra CD 19 até o fim dela. É a última chance.
+**O que pode parar isso.** Alguém larga a arma, ajoelha do lado da fera e fecha o olho que ficou aberto, com cuidado. Não precisa de teste. Quebranto para na frente dessa pessoa com a espada levantada, e **perde a rodada inteira**. O nome volta pra CD 19 até o fim dela. É a última chance.
 
 **Se ele não viu,** ele não sabe. Vai perguntar "cadê o Cromo?" uma vez por rodada, cada vez mais baixo. Responder é uma escolha de vocês. Ele não consegue mentir, e vai acreditar no que ouvir.
 
@@ -767,6 +768,8 @@ Vira um veio de ferro com um fio de prata no meio. As duas casas vão ter que de
 Só acontece se ele receber o nome e **uma resposta** pra "por que ninguém ficou?". Não existe resposta certa. "Porque tiveram medo", "porque foram covardes" e "eu não sei, mas eu teria ficado" já funcionam.
 
 > Ele ouve. Assente várias vezes. Pega o caderno, abre na primeira página e escreve uma coisa só: o nome dele, no topo. Fecha. "Aí é por ordem de família", diz. "E eu sou o último da minha." Põe o gato no ombro e abre o tapete. "Eu fecho por dentro. Pode ficar com a panela."
+
+**Se Cromo morreu,** pule a orelha que levanta e o ombro. Antes de descer, ele enrola a fera no avental e a leva no colo. Não culpa ninguém em voz alta. Quem matou pode oferecer ajuda pra carregar: ele aceita.
 
 #### Volta pra baixo
 

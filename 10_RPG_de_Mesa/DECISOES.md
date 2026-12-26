@@ -117,7 +117,7 @@ As criaturas estão em `monstros_secretos.json`, separadas do bestiário. Não a
 - **Quebranto.** Cada poder dele nasce de uma limitação antiga, e a ficha diz qual. O livro separa as coisas: nem o corpo nem a mistura fizeram dele um tirano. Foi uma escolha. O desenho segue o mesmo princípio: ele usa a paleta e os traços da fada-de-ferro comum (pele malva, aro rebitado, barba roxa, asas lilás), e as duas caras são uma máscara, não o corpo. "A 3ª" foi lido como a terceira princesa da Corte de Prata, que é também a terceira das cinco cortes.
 - **A Paciente do Quarto 7.** A afeição do filhote é uma conta secreta com cinco critérios de desempate, e o último sempre decide. Quem não ganha o grimório também leva algo, pra ninguém sair de uma aventura de resgate com a sensação de ter perdido.
 
-**Dificuldade medida.** No simulador, com um grupo que só bate, as gárgulas dão 99% de vitória, o último andar dá 37%, e Quebranto com Cromo dá 1%. O simulador ignora os poderes especiais e o cansaço entre um combate e outro, então a mesa real deve sofrer mais do que esses números mostram.
+**Dificuldade medida.** No simulador, com um grupo que só bate, as gárgulas dão 99% de vitória, o último andar dá 37%, e Quebranto com Cromo dá perto de 0%, porque o gato cai primeiro e solta o modo berserker. O simulador ignora os poderes especiais e o cansaço entre um combate e outro, então a mesa real deve sofrer mais do que esses números mostram.
 
 ## 22. Diagramação: cada verbete é uma caixa fechada
 
@@ -138,7 +138,7 @@ A primeira versão era uma ficha de chefe com uma conversa na frente. Agora são
 - **Todo mundo age no jantar.** Cada prato tem uma pergunta e uma rodada de ações, pra cena não virar monólogo do mestre. O que se faz ali muda números na luta.
 - **Quatro formas, um rosto.** Anfitrião, mascarado, sem máscara e irado. Quando a máscara cai, o rosto é o de quem serviu a sopa.
 - **Cromo é a pista viva.** Quebranto nunca teve nome, mas deu um ao gato. Quem perceber isso achou a fraqueza dele. As partes da fera vêm dos andares de *Abaixo da Raiz*, onde ele foi costurado.
-- **Matar o gato é uma decisão.** Com 0 de Vida ele só desmaia, e o mestre tem que perguntar antes. O Pacto da Mesa avisa do tema.
+- **Cromo morre de verdade, e é fácil.** Na primeira versão ele desmaiava com 0 de Vida e o mestre perguntava antes de valer. Agora morre na forma em que estiver, até por golpe em área, e o modo berserker deixa de ser uma cena rara. O aviso à mesa vem da ficção: Quebranto se distrai olhando pro gato. O Pacto da Mesa cita o tema antes de começar.
 
 **O berserker foi corrigido pela simulação.** Na primeira regra, matar o gato com Quebranto já ferido dava 87% de vitória: era um atalho, e o livro dizia o contrário. Agora ele recupera metade da Vida, que é a que tinha emprestado ao gato, e a chance cai pra 30% mesmo se ele estiver com um quarto da Vida. O caminho bom é outro: tirar Cromo da luta sem matar e dar um nome a Quebranto chega perto de 60%.
 

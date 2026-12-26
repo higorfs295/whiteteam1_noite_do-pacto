@@ -26,7 +26,7 @@ def combate(nivel, nds, rnd, ritmo=0):
         atr = 2 + (nivel >= 4) + (nivel >= 8)
         g.append(dict(v=vida(o, corpo, nivel), m=vida(o, corpo, nivel), d=10 + passo + arm, a=atr + dominio(nivel), dado=dado, b=atr,
                       n=1 + (nivel >= 5) + (nivel >= 9), cura=tinta(o, nivel) if of == "escriba" else 0, of=of, fresta=(1 + (nivel >= 5) + (nivel >= 9)) if of == "quebra" else 0))
-    ms = [dict(ficha_monstro(nd, "chefe" if p.startswith("irado") else p), nd=nd, p=p) for nd, p in nds]
+    ms = [dict(ficha_monstro(nd, "chefe" if p == "dono" or p.startswith("irado") else p), nd=nd, p=p) for nd, p in nds]
     for m in ms:
         if m["p"] == "irado ferido":                         # estava com um quarto; a vida do Cromo devolve metade
             m["p"], m["vida"] = "irado", m["vida"] * 3 // 4
@@ -61,7 +61,10 @@ def combate(nivel, nds, rnd, ritmo=0):
         if not vivos and not fila:
             return True, r, sum(max(0, p["v"]) for p in g) / sum(p["m"] for p in g), sum(p["v"] <= 0 for p in g)
         for m in vivos:
-            for _ in range({"chefe": 2, "irado": 3}.get(m["p"], 1)):
+            if m["p"] == "dono" and len(vivos) < len(ms):    # Quebranto vê o Cromo morrer: metade da Vida volta
+                cheia = ficha_monstro(m["nd"], "chefe")["vida"]
+                m["p"], m["vida"], m["defesa"] = "irado", min(cheia, m["vida"] + cheia // 2), m["defesa"] - 2
+            for _ in range({"chefe": 2, "dono": 2, "irado": 3}.get(m["p"], 1)):
                 de_pe = [p for p in g if p["v"] > 0]
                 if not de_pe:
                     return False, r, 0, 4
@@ -105,7 +108,7 @@ SECRETO = [
     ("O Forno", 10, [(8, "bruto")] * 2 + [(9, "guardiao"), (5, "enxame")], 0),
     ("A Garganta", 10, [(9, "agil")] * 2 + [(8, "bruto"), (6, "enxame")], 0),
     ("O Cemitério Aceso", 10, [(9, "conjurador")] * 2 + [(11, "guardiao"), (9, "agil"), (8, "bruto")], 0),
-    ("Quebranto e Cromo, só no braço", 10, [(14, "chefe"), (8, "agil")], 0), ("Quebranto sozinho, com o Cromo fora da luta", 10, [(14, "chefe")], 0),
+    ("Quebranto e Cromo, só no braço", 10, [(14, "dono"), (8, "agil")], 0), ("Quebranto sozinho, com o Cromo fora da luta", 10, [(14, "chefe")], 0),
     ("Quebranto irado, com a Vida cheia", 10, [(14, "irado")], 0), ("Quebranto irado, se estava com um quarto da Vida", 10, [(14, "irado ferido")], 0), ("Quebranto com nome e sem Cromo (como ND 12)", 10, [(12, "chefe")], 0),
 ]
 

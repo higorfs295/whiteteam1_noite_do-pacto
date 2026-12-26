@@ -16,7 +16,7 @@ Nenhum destes acontecimentos aparece nos livros que os jogadores leem. Não anun
 
 As durações são estimativas, sem teste em mesa.
 
-**Antes das três, relembrem o Pacto da Mesa.** *O Enjeitado* fala de rejeição, massacre, corrupção do corpo e da **possível morte de um gato**. *Abaixo da Raiz* tem doença, podridão e corpos misturados. *A Paciente do Quarto 7* tem bicho em perigo e luto. Pergunte antes, sem contar o porquê: "tem algum destes temas que alguém prefere fora da mesa?". Se tiver, troque a descrição e mantenha a regra.
+**Antes das três, relembrem o Pacto da Mesa.** *O Enjeitado* fala de rejeição, massacre, corrupção do corpo e da **morte de um gato**. *Abaixo da Raiz* tem doença, podridão e corpos misturados. *A Paciente do Quarto 7* tem bicho em perigo e luto. Pergunte antes, sem contar o porquê: "tem algum destes temas que alguém prefere fora da mesa?". Se tiver, troque a descrição e mantenha a regra.
 
 ### O tamanho do perigo
 
@@ -514,14 +514,15 @@ Escolha uma por rodada. Se a mesa ficar em silêncio depois, você escolheu bem.
 
 - **Carinho e comida**, como diz a ficha. Funciona melhor com quem ele escolheu.
 - **O casaco.** Se alguém o guardou no ato 5, ele só sai de lá se Quebranto gritar.
-- **Derrubar.** Com 0 de Vida ele volta a ser gato e desmaia. Quebranto gasta a próxima ação inteira indo até ele, e o põe em cima da pilha de lenha, enrolado no avental. Não faz mais nada naquele turno.
 - **Pedir.** "Tira ele daqui." Quebranto considera isso justo. Os dois lados perdem uma ação, e o gato sai da luta.
 
-**Matar Cromo** é possível, e tem que ser uma decisão. Pergunte com estas palavras: *"você quer matar o gato?"* Se a resposta for sim, e Quebranto estiver vendo, vire a página da luta.
+**Matar Cromo é fácil.** Com 0 de Vida ele morre, e não vira gato de novo: fica ali a fera, comprida demais pro chão da cozinha. Não precisa ser de propósito. Um golpe em área, a chaminé caindo ou um erro de conta bastam. Não avise a regra, mas mostre o aviso: na metade da Vida dele, Quebranto erra um golpe porque estava olhando pro gato.
+
+> A fera cai de lado. As asinhas batem mais duas vezes, por hábito. O rosto fecha os olhos. O meio rosto demora um pouco mais, procura alguém na sala, acha, e ronrona até parar.
 
 ### Irado: o modo berserker
 
-> O barulho para. A chuva para. Quebranto olha pro chão, onde tem uma coisa branca e pequena. Ajoelha. Ajeita a coleira. "Cromo", ele diz. "Ei. Cromo." Espera. "Você disse que não ia."
+> O barulho para. A chuva para. Quebranto olha pro chão. Ajoelha. Põe a mão no meio rosto, que era o lado que ele coçava. Ajeita a coleira. "Cromo", ele diz. "Ei. Cromo." Espera. "Você disse que não ia."
 >
 > A máscara não cai. Ela estoura. E o que levanta não fala mais.
 
@@ -533,7 +534,7 @@ Escolha uma por rodada. Se a mesa ficar em silêncio depois, você escolheu bem.
 - **Não há segunda pele.** Quando cair desta vez, acabou.
 - **O nome quase não alcança:** CD 22, e só tenta quem não encostou em Cromo.
 
-**O que pode parar isso.** Alguém larga a arma, pega o gato no colo, com cuidado, e fecha os olhos dele. Não precisa de teste. Quebranto para na frente dessa pessoa com a espada levantada, e **perde a rodada inteira**. O nome volta pra CD 19 até o fim dela. É a última chance.
+**O que pode parar isso.** Alguém larga a arma, ajoelha do lado da fera e fecha o olho que ficou aberto, com cuidado. Não precisa de teste. Quebranto para na frente dessa pessoa com a espada levantada, e **perde a rodada inteira**. O nome volta pra CD 19 até o fim dela. É a última chance.
 
 **Se ele não viu,** ele não sabe. Vai perguntar "cadê o Cromo?" uma vez por rodada, cada vez mais baixo. Responder é uma escolha de vocês. Ele não consegue mentir, e vai acreditar no que ouvir.
 
@@ -584,6 +585,8 @@ Vira um veio de ferro com um fio de prata no meio. As duas casas vão ter que de
 Só acontece se ele receber o nome e **uma resposta** pra "por que ninguém ficou?". Não existe resposta certa. "Porque tiveram medo", "porque foram covardes" e "eu não sei, mas eu teria ficado" já funcionam.
 
 > Ele ouve. Assente várias vezes. Pega o caderno, abre na primeira página e escreve uma coisa só: o nome dele, no topo. Fecha. "Aí é por ordem de família", diz. "E eu sou o último da minha." Põe o gato no ombro e abre o tapete. "Eu fecho por dentro. Pode ficar com a panela."
+
+**Se Cromo morreu,** pule a orelha que levanta e o ombro. Antes de descer, ele enrola a fera no avental e a leva no colo. Não culpa ninguém em voz alta. Quem matou pode oferecer ajuda pra carregar: ele aceita.
 
 #### Volta pra baixo
 
