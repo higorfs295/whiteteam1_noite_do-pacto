@@ -6,7 +6,7 @@ import subprocess
 import sys
 from urllib.parse import unquote
 from pypdf import PdfReader
-from regras import ANTECEDENTES, IMPLANTES, TALENTOS, LINHAGENS, HIBRIDOS, TERRAS, tracos, linhagem, do_caminho, tipo_hibrido, RPG, UNI, OFICIOS, CLAUSULAS, EQUIP, PRONTOS, PERICIAS, POVOS, MONSTROS, REGIOES, ATR_DE, PAPEL, bonus_canon, pericia, treinos, ficha_monstro, ler
+from regras import GRIMORIO, SECRETOS, ANTECEDENTES, IMPLANTES, TALENTOS, LINHAGENS, HIBRIDOS, TERRAS, tracos, linhagem, do_caminho, tipo_hibrido, RPG, UNI, OFICIOS, CLAUSULAS, EQUIP, PRONTOS, PERICIAS, POVOS, MONSTROS, REGIOES, ATR_DE, PAPEL, bonus_canon, pericia, treinos, ficha_monstro, ler
 
 falhas = []
 
@@ -57,13 +57,42 @@ ok(all(len(v) == 6 for v in T["viagem"].values()), "viagem não tem seis eventos
 ok(all(len(v) == 12 and len(set(v)) == 12 for g in ("gerador", "lugar") for v in T[g].values()), "geradores não têm doze linhas")
 ok(all(len(v) == 3 for v in T["encontros"].values()), "encontros sem três cenas")
 # monstros
-for m in MONSTROS:
+for m in MONSTROS + SECRETOS:
     for x in [m] + m["var"]:
         ok(x["papel"] in PAPEL, x["nome"]), ok(ficha_monstro(x["nd"], x["papel"])["vida"] > 0, x["nome"])
         ok((UNI / f"Arte/grandes/{x['id']}.png").exists(), f"{x['nome']}: sem arte")
+    ok(all((UNI / f"Arte/grandes/{f['id']}.png").exists() and f["quando"] and f["muda"] for f in m.get("formas", [])), f"{m['nome']}: forma incompleta")
 # todo monstro citado com ND nos textos tem o ND certo
-norma = lambda s: " ".join(w.rstrip("s") for w in re.split(r"[ -]", re.sub(r"^(um|uma|o|a) ", "", s.lower())))
-nds = {norma(x["nome"]): x["nd"] for m in MONSTROS for x in [m] + m["var"]}
+norma = lambda s: " ".join(w.rstrip("s") for w in re.split(r"[ -]", re.sub(r"^(um|uma|o|a) ", "", s.lower().replace("ões", "ão"))))
+nds = {norma(x["nome"]): x["nd"] for m in MONSTROS + SECRETOS for x in [m] + m["var"]}
+# equipamento: nada repetido, todo especial com defeito e ícone, todo saque de receita existe
+ok(len(OFICIOS) >= 18, "ofícios")
+for k in ("armas", "armaduras", "itens", "ferramentas"):
+    ns = [x[0] for x in EQUIP[k]]
+    ok(len(ns) == len(set(ns)), f"{k}: nome repetido")
+ok(all(f[1] in ATR_DE for f in EQUIP["ferramentas"]), "ferramenta com perícia que não existe")
+from gerar_livros import arquivo_de
+for i in EQUIP["especiais"]:
+    ok(i["grau"] in (1, 2, 3) and i["defeito"] and i["faz"] and (UNI / "Arte/achados" / arquivo_de(i["nome"])).exists(), f"{i['nome']}: incompleto")
+saques = {m["saque"].lower() for m in MONSTROS}
+ok(all(any(r[0].lower() in s for s in saques) for r in EQUIP["receitas"]), "receita com saque que nenhum monstro deixa")
+ok(len(GRIMORIO) == 12 and not {g[1] for g in GRIMORIO} & {c[1] for c in CLAUSULAS}, "grimório repete cláusula")
+# os segredos não vazam nos livros e telas que jogador abre
+for f in [RPG / f"livros/{n}.md" for n in ("01_Livro_do_Jogador", "03_Livro_do_Mundo", "04_Bestiario", "10_Arsenal")] + [UNI / f"0{n}" for n in ("1_Historia_do_Mundo.md", "2_Povos.md", "3_Bestiario.md", "4_Lugares.md")]:
+    t = f.read_text(encoding="utf-8")
+    for m in SECRETOS:
+        for x in [m] + m["var"]:
+            ok(x["nome"] not in t, f"{f.name}: vazou {x['nome']}")
+# meio-morto é estéril nas duas pontas
+ok(all("estéril" in (RPG / f"livros/{n}.md").read_text(encoding="utf-8") for n in ("01_Livro_do_Jogador", "03_Livro_do_Mundo")), "meio-morto")
+# aventuras de iniciante: no mínimo seis, com luta dentro do orçamento da ficha indicada
+t = (RPG / "livros/fonte/09_Primeiros_Passos.md").read_text(encoding="utf-8")
+lutas = re.findall(r"\| Ficha nova \| Ficha pronta \|\n\|---\|---\|\n\| (.*?) \| (.*?) \|\n", t)
+QT = {"Um": 1, "Uma": 1, "um": 1, "uma": 1, "Dois": 2, "Duas": 2, "dois": 2, "Três": 3, "três": 3, "Quatro": 4}
+soma = lambda s: sum(QT[a] * int(b) for a, b in re.findall(r"(\w+) \*\*[^*]+\*\* \(ND (\d+)\)", s))
+ok(len(lutas) >= 6, "iniciantes: menos de seis aventuras")
+for i, (nova, pronta) in enumerate(lutas, 1):
+    ok(1 <= soma(nova) <= 3 and 5 <= soma(pronta) <= 9, f"iniciantes, aventura {i}: ND {soma(nova)} e {soma(pronta)}")
 for f in (RPG / "livros/fonte").glob("*.md"):
     for nome, nd in re.findall(r"\*\*([^*]+)\*\* \(ND (\d+)", f.read_text(encoding="utf-8")):
         ok(nds.get(norma(nome)) == int(nd), f"{f.name}: {nome} com ND {nd}, bestiário diz {nds.get(norma(nome))}")
@@ -77,7 +106,7 @@ for f in list(RPG.rglob("*.md")):
                 ok((f.parent / unquote(l)).exists(), f"{f.relative_to(RPG)}: link {l}")
 # PDFs abrem, têm texto e a ficha tem campos
 pdfs = list(RPG.rglob("*.pdf"))
-ok(len(pdfs) == 15, f"esperava 15 PDFs, achei {len(pdfs)}")
+ok(len(pdfs) == 19, f"esperava 19 PDFs, achei {len(pdfs)}")
 for f in pdfs:
     r = PdfReader(f)
     ok(all((pg.extract_text() or "").strip() for pg in r.pages), f"{f.name}: página vazia")
@@ -95,5 +124,5 @@ ok(all(x["falha"].replace(" ", "") in cartas for x in TERRAS.values()), "escudo 
 ok(len(PdfReader(RPG / "mesa/Escudo_do_Mestre.pdf").pages) == 5 and len(PdfReader(RPG / "mesa/Folhas_de_Apoio.pdf").pages) == 8 and len(PdfReader(RPG / "mapas/Mapas.pdf").pages) == 5, "escudo, folhas ou mapas com página sobrando")
 ok(r.returncode == 0, "testes dos dados falharam:\n" + r.stdout[-800:])
 
-print("\n".join("FALHA  " + f for f in falhas) or f"tudo certo: {len(PRONTOS)} personagens, {len(MONSTROS)} espécies, {len(CLAUSULAS)} cláusulas, {len(pdfs)} PDFs")
+print("\n".join("FALHA  " + f for f in falhas) or f"tudo certo: {len(PRONTOS)} personagens, {len(MONSTROS)} espécies e {len(SECRETOS)} secretas, {len(OFICIOS)} ofícios, {len(EQUIP['especiais'])} objetos especiais, {len(CLAUSULAS)} cláusulas, {len(pdfs)} PDFs")
 sys.exit(bool(falhas))

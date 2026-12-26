@@ -8,7 +8,7 @@ Fontes e dados vão embutidos no próprio arquivo, pra poder mandar por mensagem
 """
 import base64
 import json
-from regras import ANTECEDENTES, HIBRIDOS, IMPLANTES, LINHAGENS, TALENTOS, TERRAS, RPG, OFICIOS, CLAUSULAS, EQUIP, PERICIAS, POVOS, PRONTOS, MONSTROS, REGIOES, ficha_monstro, ler
+from regras import GRIMORIO, SECRETOS, ANTECEDENTES, HIBRIDOS, IMPLANTES, LINHAGENS, TALENTOS, TERRAS, RPG, OFICIOS, CLAUSULAS, EQUIP, PERICIAS, POVOS, PRONTOS, MONSTROS, REGIOES, ficha_monstro, ler
 
 MOD = RPG / "ferramentas/modelos"
 T = ler(RPG / "dados/tabelas.json")
@@ -50,9 +50,9 @@ REGRAS = (
 
 def mesa():
     ms = []
-    for m in MONSTROS:
+    for m in MONSTROS + SECRETOS:
         for x in [m] + m["var"]:
-            ms.append(dict(nome=x["nome"], nd=x["nd"], fraq=m["fraq"], **ficha_monstro(x["nd"], x["papel"])))
+            ms.append(dict(nome=x["nome"], nd=x["nd"], fraq=m["fraq"], **(dict(seg=1) if "evento" in m else {}), **ficha_monstro(x["nd"], x["papel"])))
     q = "Em qualquer lugar"
     tabs = [dict(grupo=q, nome="Uma aventura inteira", molde="# quer #. Porém, #. Em troca, #.", partes=list(T["gerador"].values())),
             dict(grupo=q, nome="Um lugar inteiro", molde="#, #. Dono: #. Só que #.", partes=list(T["lugar"].values()))]
@@ -76,7 +76,7 @@ def mesa():
 def ficha():
     monta("ficha.html", [fonte("Titillium", FONTES / "TitilliumWeb-Regular.ttf"), fonte("Titillium", FONTES / "TitilliumWeb-Bold.ttf", 700), fonte("Dosis", FONTES / "Dosis-Bold.ttf", 700)],
           dict(povos=[{k: p[k] for k in ("id", "singular", "traco")} | {"linhagens": [[a, c] for a, _, c in LINHAGENS[p["id"]]]} for p in POVOS.values()], tipos=[[h[1], h[2], h[3], h[5], h[6]] for h in HIBRIDOS["tipos"]],
-               antecedentes=[[a[0], a[2], a[3], a[4]] for a in ANTECEDENTES.values()], talentos=TALENTOS, implantes=IMPLANTES, oficios=list(OFICIOS.values()), pericias=PERICIAS, clausulas=CLAUSULAS, armas=EQUIP["armas"], armaduras=EQUIP["armaduras"],
+               antecedentes=[[a[0], a[2], a[3], a[4]] for a in ANTECEDENTES.values()], talentos=TALENTOS, implantes=IMPLANTES, oficios=list(OFICIOS.values()), pericias=PERICIAS, clausulas=CLAUSULAS, herbario=GRIMORIO, armas=EQUIP["armas"], armaduras=EQUIP["armaduras"],
                prontos=[{k: v for k, v in p.items() if k != "canon"} for p in PRONTOS]), RPG / "fichas/Ficha_de_Personagem.html")
 
 

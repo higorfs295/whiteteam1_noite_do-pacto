@@ -2,7 +2,7 @@
 
 Cada item diz o que foi decidido, por quê e o que ficou de fora.
 
-## 1. O material original não foi alterado
+## 1. O material original não foi alterado (com uma exceção; ver 14)
 As pastas 01 a 08 são versões finais de uma apresentação que já aconteceu, feitas por quatro pessoas. A expansão só acrescenta (pastas 09 em diante e uma seção no README). Em conflito, o texto da pasta 06 vence.
 
 ## 2. Um tema só: promessa quebrada
@@ -32,7 +32,7 @@ Os sprites originais são de frente e têm um quadro só, então não servem pra
 Os paralelos com agentes do Valorant ficaram na apresentação. O próprio repositório registra que a política da Riot não permite usar a propriedade intelectual dela em jogos e aplicativos, e os dois projetos novos são jogos.
 
 ## 10. Trocado deixou de ser povo
-A primeira versão tratava "trocado" como a raça dos meio-fada, porque Lírio é as duas coisas. Estava errado: misturava ascendência com biografia e fazia todo híbrido parecer resultado de um rapto. Agora **híbrido** é uma regra que vale pra qualquer par de povos, com 16 misturas que têm nome e arte, e **trocado** é um passado possível, que no RPG virou antecedente. A ficha do Lírio não perdeu nada: ele é meio-fada e foi trocado.
+A primeira versão tratava "trocado" como a raça dos meio-fada, porque Lírio é as duas coisas. Estava errado: misturava ascendência com biografia e fazia todo híbrido parecer resultado de um rapto. Agora **híbrido** é uma regra que vale pra qualquer par de povos, com 16 misturas que têm nome e arte, e **trocado** é um passado possível, que no RPG virou antecedente. A ficha da Lírio não perdeu nada: ela é meio-fada e foi trocada.
 
 ## 11. Onze povos novos
 Entraram onze: ferais, goblins, ciborgues, androides, enxames, bis, toupos, quitinos, pálidos, alísios e teiús. Critérios:
@@ -51,3 +51,13 @@ O arquivo `Mapa_de_Arrebol.png` passou a se chamar `Mapa_das_Cortes.png`, porque
 
 ## 13. O jogo 2D não foi alterado
 O jogo se passa nas Cortes e usa as 34 espécies que têm o campo `jogo` (comportamento e velocidade). As 28 novas não têm, então ficam de fora: `11_Jogo_2D/fonte/bestiario.js` faz esse filtro. Pra pôr uma criatura nova no jogo, falta escrever esse campo e dar a ela uma região de lá.
+
+## 14. Lírio é menina, e isso valeu pra trás
+
+Lírio Maré é uma personagem feminina, por decisão do dono da história. O texto antigo a tratava no masculino em vários pontos, embora o desenho original já fosse de menina. A correção foi feita **também nas pastas 01, 03, 04, 06 e 07**, a única mudança nelas desde a v9. Só trocaram as palavras que marcavam gênero, como "o Lírio", "ansioso" e "sozinho". Nos PDFs a troca foi feita dentro do arquivo, sem refazer a página, e as páginas foram comparadas por imagem antes e depois. Um trecho precisou de outra redação: "Ele deve um favor pra ela" virou "Lírio deve um favor a ela", porque com duas mulheres na frase o pronome ficaria ambíguo.
+
+O antecedente "Trocado no berço" continua no masculino: é nome de regra e vale pra qualquer pessoa.
+
+## 15. Criaturas secretas em arquivo separado
+
+`dados/monstros_secretos.json` e `ferramentas/feras_secretas.py` guardam as 16 criaturas e 13 variantes de três eventos do RPG. Quebranto e Cromo têm também `formas`: o mesmo personagem em outro momento da cena, com arte própria e sem ficha separada. Ficam fora de `monstros.json` porque tudo que está lá vai parar no Bestiário, no jogo e no catálogo. Na cronologia pública há só uma pista: o ano 377, com sete dias em branco.

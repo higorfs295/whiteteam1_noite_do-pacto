@@ -32,5 +32,55 @@ img{max-width:100%;image-rendering:pixelated}
 .capa .figuras{margin:auto 0;display:flex;align-items:flex-end;gap:9mm;flex-wrap:wrap}.capa .figuras img{height:44mm}
 .capa .mapa{margin:auto 0}.capa .mapa img{width:100%}
 .capa .pe{font-size:9pt;color:#c7d3dc}
-.indice{margin:0 0 12pt}.indice h2{border:0;margin-top:0}.indice ol{list-style:none;padding:0;font-size:10.5pt;column-count:2;column-gap:20pt}.indice li{margin:0 0 5pt}
+.capa .achados{gap:5mm 6mm}.capa .achados img{height:19mm}
+/* índice em dois níveis, com página */
+.indice{break-after:page}.indice .tit{font:700 24pt Dosis;color:var(--navy);margin:0 0 9pt}
+.indice section{break-inside:avoid;margin:0 0 7pt}
+.indice .cap{display:flex;justify-content:space-between;font:700 12pt Dosis;color:var(--navy);border-bottom:.6pt solid #b9c2ca;padding-bottom:1.5pt}
+.indice p{font-size:8.8pt;line-height:1.5;margin:2.5pt 0 0;color:var(--suave)}.indice p .n{color:var(--ambar2);font-weight:600}.indice p a{white-space:nowrap}
 .bloco{break-inside:avoid}
+h2.abre{break-before:page;margin-top:0}
+main>h2.abre:first-child{break-before:auto}
+/* verbete: nome em cima, figura numa coluna fixa, texto na outra. Nada escapa da caixa */
+.entrada{break-inside:avoid;border-top:.8pt solid var(--navy);padding:5pt 0 3pt;margin:0 0 7pt}
+.entrada h2,.entrada h3{border:0;padding:0;margin:0 0 4pt;font-size:17pt;break-before:auto}
+.entrada h4{font-size:15pt;color:var(--navy);margin:0 0 4pt}
+.entrada .texto h4,.entrada h5{font:700 11.5pt Dosis;color:var(--ambar2);margin:6pt 0 2pt}
+.entrada .texto h4:first-child{margin-top:0}
+.entrada.comfig{display:grid;grid-template-columns:32mm minmax(0,1fr);column-gap:6mm}
+.entrada.comfig>h2,.entrada.comfig>h3,.entrada.comfig>h4,.entrada.comfig>h5{grid-column:1/-1}
+.fig{display:flex;justify-content:center;align-items:flex-start}
+.fig img{height:auto!important;width:auto;max-width:100%;max-height:38mm;object-fit:contain}
+.texto>:last-child{margin-bottom:0}
+.dupla{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:7mm}
+.povo .fig img{max-height:46mm}
+.variante{border-top:.6pt dashed #9aa6b0;margin-left:8mm}
+.variante h4,.variante h5{font:700 12.5pt Dosis;color:var(--ambar2);margin:0 0 3pt}
+.variante.comfig{grid-template-columns:24mm minmax(0,1fr)}.variante .fig img{max-height:24mm}
+.entrada table{font-size:8.4pt}.entrada td,.entrada th{white-space:nowrap}.entrada .galeria td{white-space:normal}
+/* grade de verbetes curtos */
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8mm;margin:4pt 0 8pt}
+.item{break-inside:avoid;border-top:.6pt solid #b9c2ca;padding:5pt 0 6pt}
+.item h3,.item h4,.item h5{font-family:Dosis;font-size:12.5pt;color:var(--navy);margin:0 0 2pt}
+.item.comfig{display:grid;grid-template-columns:19mm minmax(0,1fr);column-gap:4mm}
+.item .fig img{max-height:22mm}
+.item p{margin-bottom:3pt}
+/* galeria com o nome embaixo de cada figura */
+.galeria{table-layout:fixed;margin:4pt 0 10pt}.galeria td{border:0;background:none!important;text-align:center;vertical-align:bottom;padding:5pt 2pt;font:700 9.5pt Dosis;color:var(--navy)}
+.galeria img{height:auto;max-height:21mm;max-width:20mm;width:auto}
+.entrada .galeria img{max-height:17mm}
+table.longa{font-size:8pt;line-height:1.18}table.longa td{padding:1.6pt 5pt}
+.oficio{font-size:8.7pt;line-height:1.33}.oficio .texto h4{margin:3pt 0 1pt}.oficio .texto p{margin-bottom:3pt}.oficio li{margin-bottom:1.2pt}
+.colunas table{break-inside:avoid}
+.variante{break-before:avoid}.variante + .variante + .variante{break-before:auto}   /* as sete gárgulas não cabem juntas */
+.item{font-size:9.1pt;line-height:1.35}
+.formas{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:5mm;break-inside:avoid;margin:3mm 0 5mm}
+.formas .item{display:block;text-align:left;font-size:8.8pt;border:0;padding:0;margin:0}
+.formas .item .fig{width:auto;height:43mm;display:flex;align-items:flex-end;justify-content:center;border-bottom:.6pt solid #9AA5AF;margin-bottom:2mm}
+.formas .item .fig img{max-width:100%;max-height:42mm;width:auto;height:auto}
+.formas .item h4{margin:0 0 1mm}
+.grande.comfig{grid-template-columns:52mm 1fr}
+.grande .fig img{width:52mm;max-width:52mm;max-height:none;height:auto}
+/* tabela de texto não deixa uma linha sozinha na página; a da ficha tem uma linha só e fica de fora */
+tbody tr:nth-last-child(-n+2):not(.entrada *){break-before:avoid}tbody tr:first-child:not(.entrada *){break-after:avoid}
+p:has(+ ul),p:has(+ ol){break-after:avoid}

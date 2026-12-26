@@ -336,6 +336,15 @@ def vapor(s, y, c, q):
         s.px("#e8f4f8", (x, c - h + q % 2), (x + 1, c - h - 1 + q % 2))
 
 
+def tranca_na_frente(s, y, c, q):
+    """Trança que cai pelo ombro, como no sprite de frente da história original."""
+    cor = "#a87418"
+    s.lin([(8, c + 9), (9, y + 3), (9, y + 11)], cor, 3)
+    for i in range(6):
+        s.px(tom(cor, .35), (9 - i % 2, y + 1 + i * 2)).px(tom(cor, -.45), (8 + i % 2 * 2, y + 1 + i * 2))
+    s.ret(8, y + 12, 10, y + 12, "#b040d8", False).px("#e8b4e8", (8, c + 1), (9, c), (7, c + 2))
+
+
 def dois(*fs):
     def f(s, y, c, q):
         for g in fs:
@@ -348,8 +357,8 @@ PERSONAGENS = {
                     asas="#e6c860", asas2="#8a30e0", extra=olhos_implante),
     "doc": dict(pele="#a06a48", cabelo="#9a9aa4", penteado="curto", bigode="#2a2a30", roupa="#8c2028", gola="#efe8e0",
                 calca="#282834", anel="#d8dee4", colete="#6a1820"),
-    "lirio": dict(pele="#e8b48c", cabelo="#8a5a10", penteado="tranca", roupa="#0f4a86", gola="#efe8e0", asas="#c8b060",
-                  asas2="#8a30e0", olho="#b040d8", calca="#1a2a48"),
+    "lirio": dict(pele="#e8b48c", cabelo="#8a5a10", penteado="franja", roupa="#0f4a86", manto=True, gola="#efe8e0", asas="#c8b060",
+                  asas2="#8a30e0", olho="#b040d8", calca="#1a2a48", extra=tranca_na_frente),   # a trança comprida e a túnica são do sprite original
     "ivone": dict(pele="#8a4a24", cabelo="#a4a4a8", penteado="tranca", roupa="#143a78", colete="#e0a030",
                   calca="#1c2c50", bota="#3a2a1a", extra=ferramenta),
     "ysolde": dict(pele="#f0c49c", cabelo="#e0b020", penteado="longo", roupa="#8a8494", manto=True, gola="#f4f4f8",
@@ -425,6 +434,12 @@ AVENTUREIROS = {
     "vovoescora": dict(cabeca="toupo", pele="#8a8690", capacete="#c04a3a", roupa="#3a5a7a", calca="#4a3a30", larg=2, baixo=4, colete="#f0e0a0", extra=pa),
     "miragaio": dict(cabeca="alisio", pele="#b8b0e0", cabelo="#3a3a78", roupa="#d85a4a", calca="#e8e0c8", bota="#6a4a30", extra=cachecol),
     "brasa": dict(cabeca="teiu", pele="#6a4a3a", crista="#ff9a3a", olho="#ffe060", roupa="#c8b080", calca="#5a4030", manto=True, extra=cauda("#6a4a3a", 3)),
+}
+
+
+# Quem aparece nos eventos secretos (dados/monstros_secretos.json tem as criaturas)
+COADJUVANTES = {
+    "donaceleste": dict(cabeca="eco", pele="#a8d8e8", cabelo="#e8f4fc", roupa="#7a9ac8", fantasma=True, capa="#c8b0e0", gola="#f0f0f8", baixo=2),
 }
 
 

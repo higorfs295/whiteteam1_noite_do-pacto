@@ -23,6 +23,18 @@ def grava(nome, txt):
     (R / nome).write_text(txt.rstrip() + "\n", encoding="utf-8")
 
 
+def figura(i, alt, altura):
+    return f'<img src="Arte/grandes/{i}.png" alt="{alt}" align="right" height="{altura}">'
+
+
+def galeria(figs, por_linha=7):
+    """Figuras com o nome embaixo. Tabela em HTML porque é o que o GitHub e o PDF mostram igual."""
+    s = '<table class="galeria">\n'
+    for k in range(0, len(figs), por_linha):
+        s += "<tr>" + "".join(f'<td align="center" valign="bottom"><img src="Arte/grandes/{i}.png" alt="" height="80"><br><b>{n}</b></td>' for i, n in figs[k:k + por_linha]) + "<td></td>" * (por_linha - len(figs[k:k + por_linha])) + "</tr>\n"
+    return s + "</table>\n"
+
+
 def povos():
     nl, ht = sum(map(len, D["linhagens"].values())), D["hibridos"]["tipos"]
     t = AVISO + "# Os povos de Arrebol\n\n"
@@ -33,21 +45,24 @@ def povos():
     for p in D["povos"]:
         t += f"| [{p['nome']}](#{p['nome'].lower()}) | {p['terra']} | {', '.join(l[0] for l in D['linhagens'][p['id']])} |\n"
     t += f"| [Híbridos](#híbridos) | Em toda parte | {len(ht)} tipos com nome, e o resto |\n"
+    t += "\n### Quem é quem\n\nOs povos, na ordem em que aparecem neste texto.\n\n" + galeria([(p["id"], p["nome"]) for p in D["povos"]])
     for p in D["povos"]:
-        t += (f"\n## {p['nome']}\n\n<img src=\"Arte/grandes/{p['id']}.png\" alt=\"{p['singular']} em pixel art\" height=\"170\">\n\n"
-              f"*{p['resumo']}*\n\n**Corpo.** {p['corpo']}\n\n**Costumes.** {p['cultura']}\n\n"
-              f"**Quanto vive.** {p['vive']}\n\n**Atrito.** {p['atrito']}\n\n**Linhagens.** "
-              + " ".join(f"*{n}:* {d}" for n, d, _ in D["linhagens"][p["id"]]) + "\n")
+        t += (f"\n<div class=\"entrada povo\">\n\n## {p['nome']}\n\n{figura(p['id'], p['singular'] + ' em pixel art', 170)}\n\n"
+              f"<div class=\"dupla\">\n<div>\n\n*{p['resumo']}*\n\n**Corpo.** {p['corpo']}\n\n**Costumes.** {p['cultura']}\n\n</div>\n<div>\n\n**Linhagens**\n\n"
+              + "\n".join(f"- **{n}.** {d}" for n, d, _ in D["linhagens"][p["id"]])
+              + f"\n\n**Quanto vive.** {p['vive']}\n\n**Atrito.** {p['atrito']}\n\n</div>\n</div>\n")
         figs = LINHAGEM_ARTE.get(p["id"], [])
         if figs:
-            t += "\n" + " ".join(f"<img src=\"Arte/grandes/{i}.png\" alt=\"{n}\" height=\"110\">" for i, n in figs) + "\n"
+            t += "\n" + galeria(figs)
+        t += "\n</div>\n"
     t += ("\n## Híbridos\n\n*Filhos de dois povos. É a coisa mais comum do mundo, e cada terra tem um nome bonito e um feio pra isso.*\n\n"
           "**Híbrido não é o mesmo que trocado.** Híbrido é uma ascendência: a pessoa tem dois povos no sangue. Trocado é uma história: alguém foi tirado do berço e outra criança ficou no lugar. "
           "Há trocado que é humano dos pés à cabeça e só foi criado por fada, e a maioria dos híbridos cresceu na casa em que nasceu, com os dois pais discutindo de quem ele puxou o nariz. "
-          "Lírio Maré é as duas coisas, e muita gente nas Cortes confunde por causa de casos como o dele.\n\n### De onde vem um híbrido\n\n")
-    t += "\n".join(f"- **{n}.** {x}" for n, x in D["hibridos"]["origens"]) + f"\n\n### {len(ht)} misturas que têm nome\n\nQualquer par é possível. Estas são só as que aparecem tanto que alguém batizou.\n"
+          "Lírio Maré é as duas coisas, e muita gente nas Cortes confunde por causa de casos como o dela.\n\n### De onde vem um híbrido\n\n")
+    t += "\n".join(f"- **{n}.** {x}" for n, x in D["hibridos"]["origens"]) + f"\n\n### {len(ht)} misturas que têm nome\n\nQualquer par é possível. Estas são só as que aparecem tanto que alguém batizou. Embaixo de cada nome vêm os dois povos da mistura.\n\n<div class=\"grade\">\n"
     for i, nome, x, y, desc, tn, tt in ht:
-        t += f"\n#### {nome}\n\n<img src=\"Arte/grandes/{i}.png\" alt=\"{nome}\" height=\"130\">\n\n*{SING[x]} e {SING[y].lower()}.* {desc}\n"
+        t += f"\n<div class=\"item\">\n\n#### {nome}\n\n{figura(i, nome, 110)}\n\n**{SING[x]} + {SING[y].lower()}.** {desc}\n\n</div>\n"
+    t += "\n</div>\n"
     grava("02_Povos.md", t)
 
 

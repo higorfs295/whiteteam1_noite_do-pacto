@@ -79,6 +79,13 @@ class Sprite:
                 self.img.putpixel((int(x), int(y)), rgb(cor) + (255,))
         return self
 
+    def fura(self, x0, y0, x1, y1):
+        """Abre um buraco transparente (elipse), pra anel, chave e pinça."""
+        m = Image.new("L", (self.w, self.h), 0)
+        ImageDraw.Draw(m).ellipse((x0, y0, x1, y1), fill=255)
+        self.img.putalpha(ImageChops.subtract(self.img.getchannel("A"), m))
+        return self
+
     def luz(self, cor, *pts):
         """Pixel aceso: volta a ser pintado depois do contorno."""
         self.brilho += [(rgb(cor), p) for p in pts]

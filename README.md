@@ -64,7 +64,7 @@ A parte prática é o **Campeonato da Noite do Pacto**, feito pra quem nunca est
 2. o grupo da vez conversa um minuto e levanta a placa **A** ou **B**;
 3. o painel rola um dado de 20 lados pra cada lado e soma **+3** pra jogada boa. Maior vence; empate é da defesa.
 
-Ninguém faz conta. Depois de cada round, o mestre explica em uma frase por que a jogada boa era boa. São quatro rounds no mapa (sites A e B), um bilhete secreto de acordo entre a Corvina e o Lírio e o veredito da Corte de Prata. Um pendrive faz o papel da spike: ele é só objeto de cena, ninguém pluga em nada.
+Ninguém faz conta. Depois de cada round, o mestre explica em uma frase por que a jogada boa era boa. São quatro rounds no mapa (sites A e B), um bilhete secreto de acordo entre a Corvina e a Lírio e o veredito da Corte de Prata. Um pendrive faz o papel da spike: ele é só objeto de cena, ninguém pluga em nada.
 
 Quem conduz:
 - **Higor:** mestre;
@@ -115,8 +115,13 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 
 ## Histórico de versões
 
+**RPG pra iniciantes, segredos e correção de Lírio (26/12/2026)**
+- Os três eventos secretos do mestre ganharam falas, ações e cenas, e o livro deles foi de 21 pra 33 páginas.
+- RPG de mesa: oito aventuras curtas pra quem nunca jogou, 20 ofícios (eram 12), 30 objetos especiais, 18 ferramentas, 18 receitas e três eventos secretos pro mestre. Os PDFs foram rediagramados, com índice por página e cada povo, híbrido e criatura no seu quadro.
+- **Lírio Maré é menina.** O texto foi corrigido em todo o repositório, inclusive nas pastas 01, 03, 04, 06 e 07. Só mudaram as palavras de gênero. A lista está em [`09_Universo_Expandido/DECISOES.md`](09_Universo_Expandido/DECISOES.md), item 14.
+
 **Universo expandido (24/12/2026)**
-- Pasta 09 com o mundo de Arrebol: 8 terras, 21 povos com 77 linhagens, 16 tipos de híbrido, 62 espécies de monstro e 34 variantes, 38 lugares, cinco mapas, cronologia e 154 figuras em pixel art. As pastas 01 a 08 não mudaram.
+- Pasta 09 com o mundo de Arrebol: 8 terras, 21 povos com 77 linhagens, 16 tipos de híbrido, 62 espécies de monstro e 34 variantes, 38 lugares, cinco mapas, cronologia e 154 figuras em pixel art. As pastas 01 a 08 não mudaram nesta versão.
 - Dois projetos derivados: o RPG de mesa, na pasta 10 (doze ofícios, oito aventuras, seis campanhas, ficha e mesa de dados), e o jogo 2D, na pasta 11. Os motivos estão em [`09_Universo_Expandido/DECISOES.md`](09_Universo_Expandido/DECISOES.md).
 
 **v9 (20/11/2026): campeonato pra iniciante**

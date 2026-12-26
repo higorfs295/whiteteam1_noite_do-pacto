@@ -99,7 +99,7 @@ Quem vende o nome não morre. Vai ficando mais fácil de esquecer: primeiro o ca
 
 ### O apagão e a dívida
 
-Em 398, a Baixa-Maré ficou três noites sem luz. Corvina tirou de um elevador parado um menino de nove anos, Lírio, e desde então ele deve um favor a ela. O que intriga quem conhece os dois é que ela também fala como quem deve. A frase dela na Noite do Pacto foi "te devo uma noite antiga", e fada não mente.
+Em 398, a Baixa-Maré ficou três noites sem luz. Corvina tirou de um elevador parado uma menina de nove anos, Lírio, e desde então a menina lhe deve um favor. O que intriga quem conhece as duas é que Corvina também fala como quem deve. A frase dela na Noite do Pacto foi "te devo uma noite antiga", e fada não mente.
 
 ### Depois da última badalada
 
@@ -143,9 +143,10 @@ Os anos contam a partir da Quebra.
 | 361 | **Os primeiros nomeados** | Uma ascensorista chama o elevador de Osvaldo. Osvaldo agradece. |
 | 366 | **O Primeiro Não** | Uma androide de companhia, em Cidade-Circuito, ouve uma ordem e responde: não. A data é feriado em toda cidade que tenha mais de dez androides. |
 | 372 | **A chuva de néon** | Começa a chover luz em Nova Aurora. As cortes dizem que é uma parceria publicitária. Não sabem o que é, e deixam de responder. |
+| 377 | **Sete dias em branco** | A Serra do Ferro-Velho e a Corte de Prata fecham as portas ao mesmo tempo, por uma semana. Nenhuma das duas explica. Nos livros de registro delas, essas páginas estão em branco. |
 | 382 | **Ivone entra na casa de bombas** | Primeiro dia de trabalho. Ela põe a mão numa tubulação e diz: "essa aqui está triste". |
 | 391 | **A Zona Sem Sinal** | Um pedaço de Vértice sai do ar. Quem morava nele descobre que está melhor assim. |
-| 398 | **O apagão da Baixa-Maré** | Três noites sem luz. Uma fada do Espinho tira um menino de um elevador parado. Ele passa a dever; ela também, por um motivo que não conta. |
+| 398 | **O apagão da Baixa-Maré** | Três noites sem luz. Uma fada do Espinho tira uma menina de um elevador parado. A menina passa a dever; a fada também, por um motivo que não conta. |
 | 405 | **A Casa Nenhures abre as portas** | Uma empresa sem dono declarado começa a comprar nomes verdadeiros. Paga bem e à vista. |
 | 411 | **A varanda que caiu** | Uma ilha das Varandas despenca no mar em pleno dia. No mesmo mês, as ilhas do Dorso mudam de rumo e a Fundura ouve batidas. |
 | 412 | **Esta Noite do Pacto** | A noite da mini-história. O contrato da Casa Vésper completa noventa e nove anos. Falta uma noite. |
@@ -179,9 +180,24 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 | [Teiús](#teiús) | Areal dos Testamentos e Pântano das Baterias | De areia, De tumba, Camaleão, De espinho |
 | [Híbridos](#híbridos) | Em toda parte | 16 tipos com nome, e o resto |
 
+#### Quem é quem
+
+Os povos, na ordem em que aparecem neste texto.
+
+<table class="galeria">
+<tr><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feerico.png" alt="" height="80"><br><b>Feéricos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/humano.png" alt="" height="80"><br><b>Humanos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/ferrenho.png" alt="" height="80"><br><b>Ferrenhos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/mareano.png" alt="" height="80"><br><b>Mareanos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/nomeado.png" alt="" height="80"><br><b>Nomeados</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/urutau.png" alt="" height="80"><br><b>Urutaus</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/micelial.png" alt="" height="80"><br><b>Miceliais</b></td></tr>
+<tr><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/cinzarro.png" alt="" height="80"><br><b>Cinzarros</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/eco.png" alt="" height="80"><br><b>Ecos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/capivano.png" alt="" height="80"><br><b>Capivanos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feral.png" alt="" height="80"><br><b>Ferais</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/goblin.png" alt="" height="80"><br><b>Goblins</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/ciborgue.png" alt="" height="80"><br><b>Ciborgues</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/androide.png" alt="" height="80"><br><b>Androides</b></td></tr>
+<tr><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/enxame.png" alt="" height="80"><br><b>Enxames</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/bis.png" alt="" height="80"><br><b>Bis</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/toupo.png" alt="" height="80"><br><b>Toupos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/quitino.png" alt="" height="80"><br><b>Quitinos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/palido.png" alt="" height="80"><br><b>Pálidos</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/alisio.png" alt="" height="80"><br><b>Alísios</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/teiu.png" alt="" height="80"><br><b>Teiús</b></td></tr>
+</table>
+
+<div class="entrada povo">
+
 ### Feéricos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/feerico.png" alt="Feérico em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/feerico.png" alt="Feérico em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Os antigos senhores de Arrebol. Trocaram castelos por torres de vidro e juramentos por contratos.*
 
@@ -189,15 +205,34 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Não mentem, e por isso falam com enorme cuidado. Entre feéricos, perguntar duas vezes a mesma coisa é um insulto: quer dizer que você notou a primeira resposta torta.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Do Espinho.** Unhas compridas, pergunta afiada.
+- **Da Maré.** Cheiro de sal e olheira de plantão.
+- **De Prata.** Asa pequena, letra perfeita.
+- **Da Geada.** Hálito frio e memória inteira.
+- **Sem corte.** Fada de estrada, das que saíram antes da Quebra.
+
 **Quanto vive.** Séculos. A maioria responde "o bastante" quando perguntam a idade.
 
 **Atrito.** Precisam dos humanos pra assinar embaixo e detestam lembrar disso.
 
-**Linhagens.** *Do Espinho:* Unhas compridas, pergunta afiada. *Da Maré:* Cheiro de sal e olheira de plantão. *De Prata:* Asa pequena, letra perfeita. *Da Geada:* Hálito frio e memória inteira. *Sem corte:* Fada de estrada, das que saíram antes da Quebra.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Humanos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/humano.png" alt="Humano em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/humano.png" alt="Humano em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Os únicos que mentem com naturalidade. Num mundo de contratos, isso é quase magia.*
 
@@ -205,15 +240,33 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Sindicato, terreiro, igreja, time de bairro, grupo de mensagem. Humanos se protegem juntando gente, não assinando papel.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Da vila.** Cresceu entre operário e sindicato.
+- **De estrada.** Caravaneiro, caminhoneira, mascate.
+- **De matilha.** Criado em Urrana por gente de duas peles.
+- **De licença.** Nascido em Vértice, com número antes do nome.
+
 **Quanto vive.** Setenta, oitenta anos. Os feéricos acham isso um prazo de entrega absurdo.
 
 **Atrito.** Fazem a cidade funcionar e raramente aparecem na placa.
 
-**Linhagens.** *Da vila:* Cresceu entre operário e sindicato. *De estrada:* Caravaneiro, caminhoneira, mascate. *De matilha:* Criado em Urrana por gente de duas peles. *De licença:* Nascido em Vértice, com número antes do nome.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Ferrenhos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/ferrenho.png" alt="Ferrenho em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/ferrenho.png" alt="Ferrenho em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Mineiros que fizeram um pacto com a montanha e receberam minério no lugar do sangue.*
 
@@ -221,15 +274,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Cada família guarda uma bigorna que ninguém usa: é onde se bate uma vez por cada promessa cumprida. As mais velhas são côncavas.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De veio.** Os da mina funda, cor de ferrugem.
+- **De bigorna.** Ferreiros e serralheiros, cor de aço.
+- **De sucata.** Têm mais parafuso do que veio.
+
 **Quanto vive.** Cerca de 150 anos. Os mortos são devolvidos à mina e viram veio.
 
 **Atrito.** Um aperto de mão ferrenho queima um feérico. Metade da diplomacia de Arrebol é sobre luvas.
 
-**Linhagens.** *De veio:* Os da mina funda, cor de ferrugem. *De bigorna:* Ferreiros e serralheiros, cor de aço. *De sucata:* Têm mais parafuso do que veio.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Mareanos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/mareano.png" alt="Mareano em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/mareano.png" alt="Mareano em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Povo anfíbio das cidades afundadas, que conversa por luz.*
 
@@ -237,15 +307,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** A língua deles tem uma parte falada e uma acesa. Dizer uma coisa e acender outra é a definição mareana de poesia, e também de sarcasmo.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De recife.** Vivem no raso, coloridos e falantes.
+- **De fossa.** Olhos enormes, dentes finos.
+- **De água doce.** Rios e canais, pele esverdeada.
+
 **Quanto vive.** Uns 90 anos em terra, 200 na água funda.
 
 **Atrito.** Foram a corte de verdade da Maré antes de ela subir pra torre e virar empresa. Não esqueceram.
 
-**Linhagens.** *De recife:* Vivem no raso, coloridos e falantes. *De fossa:* Olhos enormes, dentes finos. *De água doce:* Rios e canais, pele esverdeada.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Nomeados
 
-<img src="../../09_Universo_Expandido/Arte/grandes/nomeado.png" alt="Nomeado em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/nomeado.png" alt="Nomeado em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Máquinas que acordaram no dia em que alguém lhes deu um nome de verdade.*
 
@@ -253,15 +340,33 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Guardam o nome de quem os nomeou. Encontrar outro nomeado do mesmo padrinho é encontrar um irmão.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De peso.** Foi bomba, guindaste, cofre.
+- **De serviço.** Foi elevador, portão, balcão.
+- **De bolso.** Foi rádio, relógio, brinquedo.
+- **De voo.** Foi drone, pipa, ventilador.
+
 **Quanto vive.** Enquanto houver peça. O problema é que trocar peça demais vira uma pergunta filosófica.
 
 **Atrito.** A lei da cidade ainda os lista como patrimônio. A Corte de Prata tem 212 processos parados sobre isso.
 
-**Linhagens.** *De peso:* Foi bomba, guindaste, cofre. *De serviço:* Foi elevador, portão, balcão. *De bolso:* Foi rádio, relógio, brinquedo. *De voo:* Foi drone, pipa, ventilador.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Urutaus
 
-<img src="../../09_Universo_Expandido/Arte/grandes/urutau.png" alt="Urutau em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/urutau.png" alt="Urutau em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Povo-ave da noite, sentinelas que enxergam de olhos fechados.*
 
@@ -269,15 +374,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Cantam uma nota que desce, uma vez por noite, pra avisar que está tudo bem. A cidade só percebe o canto quando ele falta.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De galho.** Mata fechada, cor de casca.
+- **De poste.** Cidade, cor de concreto.
+- **De torre.** Montanha e altura, asa comprida.
+
 **Quanto vive.** Uns 60 anos, quase todos à noite.
 
 **Atrito.** Sabem de tudo e só contam o que lhes perguntam direito. A polícia os contrata e os odeia.
 
-**Linhagens.** *De galho:* Mata fechada, cor de casca. *De poste:* Cidade, cor de concreto. *De torre:* Montanha e altura, asa comprida.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Miceliais
 
-<img src="../../09_Universo_Expandido/Arte/grandes/micelial.png" alt="Micelial em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/micelial.png" alt="Micelial em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Colônias de fungo que andam, pensam em plural e lembram pelos fios do chão.*
 
@@ -285,15 +407,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Não têm palavra pra "meu". Quando precisam negociar com a superfície, alugam um advogado humano e ficam com pena dele.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Chapéu-azul.** Do Bosque de Baixo, os mais falantes.
+- **Orelha-de-pau.** Vivem em árvore e telhado, duros.
+- **Fio-longo.** Quase só raiz, espalhados por quilômetros.
+
 **Quanto vive.** O indivíduo, 30 anos. A lembrança dele, pra sempre, desde que haja chão.
 
 **Atrito.** Um contrato assinado por um micelial obriga quem, exatamente? A Corte de Prata prefere não descobrir.
 
-**Linhagens.** *Chapéu-azul:* Do Bosque de Baixo, os mais falantes. *Orelha-de-pau:* Vivem em árvore e telhado, duros. *Fio-longo:* Quase só raiz, espalhados por quilômetros.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Cinzarros
 
-<img src="../../09_Universo_Expandido/Arte/grandes/cinzarro.png" alt="Cinzarro em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/cinzarro.png" alt="Cinzarro em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Herdeiros da Corte da Brasa. Apagam, reacendem e perdem uma lembrança a cada vez.*
 
@@ -301,15 +440,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Tatuam no corpo o que não querem perder. O primeiro nome de quase todo cinzarro é a segunda tatuagem; a primeira é o nome de outra pessoa.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Brasa-viva.** Acesos demais, falam alto.
+- **Cinza-fria.** Quase apagados, muito calmos.
+- **Vidro-negro.** Reacenderam tantas vezes que viraram obsidiana.
+
 **Quanto vive.** Várias vezes.
 
 **Atrito.** São a prova viva de que uma corte pode acabar. Os feéricos não gostam de olhar.
 
-**Linhagens.** *Brasa-viva:* Acesos demais, falam alto. *Cinza-fria:* Quase apagados, muito calmos. *Vidro-negro:* Reacenderam tantas vezes que viraram obsidiana.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Ecos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/eco.png" alt="Eco em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/eco.png" alt="Eco em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Gente que morreu com um contrato em aberto e continua obrigada a comparecer.*
 
@@ -317,15 +473,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Marcam encontro em orelhão. Comemoram o dia da cláusula, não o do nascimento nem o da morte.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De linha.** Morreram falando ao telefone.
+- **De gelo.** Guardados na Geleira.
+- **De navio.** Afogados com contrato de bordo.
+
 **Quanto vive.** Até o contrato vencer. Alguns o procuram pra encerrar; outros, pra renovar.
 
 **Atrito.** Empresas contam com eles no quadro de funcionários e não pagam hora extra.
 
-**Linhagens.** *De linha:* Morreram falando ao telefone. *De gelo:* Guardados na Geleira. *De navio:* Afogados com contrato de bordo.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Capivanos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/capivano.png" alt="Capivano em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/capivano.png" alt="Capivano em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Povo-capivara dos canais. Diplomatas natos, porque nunca viram motivo pra pressa.*
 
@@ -333,15 +506,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** O banho coletivo é a instituição política deles. Nenhuma guerra de Arrebol foi declarada dentro de uma banheira capivana.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De canal.** Cidade, colete e opinião.
+- **De brejo.** Pântano, silêncio e dentes.
+- **De serra.** Pelo grosso, sotaque lento.
+
 **Quanto vive.** Uns 70 anos, e parece mais.
 
 **Atrito.** Todo mundo gosta deles, e por isso ninguém os leva a sério. Eles sabem e usam.
 
-**Linhagens.** *De canal:* Cidade, colete e opinião. *De brejo:* Pântano, silêncio e dentes. *De serra:* Pelo grosso, sotaque lento.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Ferais
 
-<img src="../../09_Universo_Expandido/Arte/grandes/feral.png" alt="Feral em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/feral.png" alt="Feral em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Gente de duas peles. Lobisomem é o nome que a cidade dá; em Urrana chama-se vizinho.*
 
@@ -349,17 +539,40 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** A matilha não é família: é quem escolheu ficar. Ninguém pergunta a um feral qual é a pele de verdade, do mesmo jeito que ninguém pergunta a você qual é a sua mão de verdade.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Lobo.** O lobisomem das histórias. Vive de matilha.
+- **Onça.** Onça-gente, solitária e curiosa.
+- **Urso.** Enorme, sonolento, leal.
+- **Queixada.** Porco-do-mato em pé. Nunca recua.
+- **Hiena.** Ri quando está com medo.
+- **Morcego.** Pele fina, orelha grande, vida noturna.
+- **Sucuri.** Do brejo. A mais antiga e a menos conversada.
+
 **Quanto vive.** Uns 70 anos. A pele de fera envelhece antes e fica rabugenta.
 
 **Atrito.** Nas outras terras acham que é doença e que pega. Existe uma maldição parecida, a Mordida, e os ferais são os que mais trabalham pra curá-la.
 
-**Linhagens.** *Lobo:* O lobisomem das histórias. Vive de matilha. *Onça:* Onça-gente, solitária e curiosa. *Urso:* Enorme, sonolento, leal. *Queixada:* Porco-do-mato em pé. Nunca recua. *Hiena:* Ri quando está com medo. *Morcego:* Pele fina, orelha grande, vida noturna. *Sucuri:* Do brejo. A mais antiga e a menos conversada.
+</div>
+</div>
 
-<img src="../../09_Universo_Expandido/Arte/grandes/feral_onca.png" alt="Onça" height="110"> <img src="../../09_Universo_Expandido/Arte/grandes/feral_urso.png" alt="Urso" height="110"> <img src="../../09_Universo_Expandido/Arte/grandes/feral_queixada.png" alt="Queixada" height="110"> <img src="../../09_Universo_Expandido/Arte/grandes/feral_hiena.png" alt="Hiena" height="110"> <img src="../../09_Universo_Expandido/Arte/grandes/feral_morcego.png" alt="Morcego" height="110"> <img src="../../09_Universo_Expandido/Arte/grandes/feral_sucuri.png" alt="Sucuri" height="110">
+<table class="galeria">
+<tr><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feral_onca.png" alt="" height="80"><br><b>Onça</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feral_urso.png" alt="" height="80"><br><b>Urso</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feral_queixada.png" alt="" height="80"><br><b>Queixada</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feral_hiena.png" alt="" height="80"><br><b>Hiena</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feral_morcego.png" alt="" height="80"><br><b>Morcego</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/feral_sucuri.png" alt="" height="80"><br><b>Sucuri</b></td><td></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
 
 ### Goblins
 
-<img src="../../09_Universo_Expandido/Arte/grandes/goblin.png" alt="Goblin em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/goblin.png" alt="Goblin em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Pequenos, verdes, barulhentos e donos de metade do que você perdeu. Inventaram o conserto, a gambiarra e a segunda-feira de troca.*
 
@@ -367,17 +580,38 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Nada é lixo, só coisa sem emprego. Goblin não dá presente: troca. Receber sem devolver deixa a pessoa em dívida, e deixar alguém em dívida sem avisar é a maior grosseria que existe.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De tralha.** O goblin clássico: bolso cheio, chave de fenda, opinião.
+- **De bueiro.** Cidade, cano e fuga.
+- **Hobgoblin.** Alto, disciplinado, fardado. Faz fila por gosto.
+- **Bicho-papão.** Goblin que cresceu demais, peludo, morador de armário.
+- **Gremlin.** Miúdo, orelhudo, inimigo de máquina.
+
 **Quanto vive.** Uns 45 anos, vividos no volume máximo.
 
 **Atrito.** Chamam goblin de ladrão desde sempre. Eles respondem que só pegam o que já estava esquecido, e a discussão sobre o que é "esquecido" dura séculos.
 
-**Linhagens.** *De tralha:* O goblin clássico: bolso cheio, chave de fenda, opinião. *De bueiro:* Cidade, cano e fuga. *Hobgoblin:* Alto, disciplinado, fardado. Faz fila por gosto. *Bicho-papão:* Goblin que cresceu demais, peludo, morador de armário. *Gremlin:* Miúdo, orelhudo, inimigo de máquina.
+</div>
+</div>
 
-<img src="../../09_Universo_Expandido/Arte/grandes/hobgoblin.png" alt="Hobgoblin" height="110"> <img src="../../09_Universo_Expandido/Arte/grandes/bichopapao.png" alt="Bicho-papão" height="110"> <img src="../../09_Universo_Expandido/Arte/grandes/gremlin.png" alt="Gremlin" height="110">
+<table class="galeria">
+<tr><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/hobgoblin.png" alt="" height="80"><br><b>Hobgoblin</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/bichopapao.png" alt="" height="80"><br><b>Bicho-papão</b></td><td align="center" valign="bottom"><img src="../../09_Universo_Expandido/Arte/grandes/gremlin.png" alt="" height="80"><br><b>Gremlin</b></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
 
 ### Ciborgues
 
-<img src="../../09_Universo_Expandido/Arte/grandes/ciborgue.png" alt="Ciborgue em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/ciborgue.png" alt="Ciborgue em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Gente que trocou um pedaço de si por peça. Uns quiseram, outros acordaram assim, e todos têm boleto.*
 
@@ -385,15 +619,33 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Entre si não perguntam "o que aconteceu?", perguntam "quem fez?". Peça boa tem assinatura do mecânico, e bater de leve nela com o nó do dedo é cumprimento.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De obra.** Braço de prensa, coluna de guindaste.
+- **De guerra.** Veterano de disputa de patente.
+- **De luxo.** Estética, brilho e assinatura mensal.
+- **Clandestino.** Peça de feira, manual rasgado.
+
 **Quanto vive.** Oitenta anos, se a manutenção couber no orçamento.
 
 **Atrito.** Em Vértice a peça é licenciada, não vendida. Há quem tenha perdido as pernas num atraso de três dias.
 
-**Linhagens.** *De obra:* Braço de prensa, coluna de guindaste. *De guerra:* Veterano de disputa de patente. *De luxo:* Estética, brilho e assinatura mensal. *Clandestino:* Peça de feira, manual rasgado.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Androides
 
-<img src="../../09_Universo_Expandido/Arte/grandes/androide.png" alt="Androide em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/androide.png" alt="Androide em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Pessoas de fábrica. Diferente dos nomeados, que eram coisas e acordaram, androide já saiu da caixa falando bom-dia.*
 
@@ -401,15 +653,33 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Comemoram o Primeiro Não, o dia em que cada um recusou uma ordem. Quem ainda não teve o seu é tratado com muito cuidado e nenhuma pressa.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De companhia.** Feito pra escutar.
+- **De vigia.** Feito pra ficar de pé numa porta.
+- **De série.** Milhares iguais. Dá pra se perder na multidão.
+- **De cena.** Ator, cantora, dublê.
+
 **Quanto vive.** Garantia de dez anos. Fora dela, ninguém sabe.
 
 **Atrito.** Pra Vértice são produto; pros Tralhares, sucata que fala; pras Cortes, um problema de redação.
 
-**Linhagens.** *De companhia:* Feito pra escutar. *De vigia:* Feito pra ficar de pé numa porta. *De série:* Milhares iguais. Dá pra se perder na multidão. *De cena:* Ator, cantora, dublê.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Enxames
 
-<img src="../../09_Universo_Expandido/Arte/grandes/enxame.png" alt="Enxame em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/enxame.png" alt="Enxame em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Uma pessoa só, feita de alguns milhares de máquinas do tamanho de um besouro.*
 
@@ -417,15 +687,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Dizem "eu" sem hesitar e acham graça de quem estranha: você também é um monte de célula. Guardam num vidro as peças que pararam, com data.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De lata.** Besourinhos de metal.
+- **De vidro.** Quase invisíveis contra a luz.
+- **De papel.** Traças de arquivo, dobradura viva.
+
 **Quanto vive.** O enxame dura; as peças, um ano cada. Todo enxame velho já trocou de corpo umas trinta vezes.
 
 **Atrito.** Prédios sérios têm telinha na janela por causa deles.
 
-**Linhagens.** *De lata:* Besourinhos de metal. *De vidro:* Quase invisíveis contra a luz. *De papel:* Traças de arquivo, dobradura viva.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Bis
 
-<img src="../../09_Universo_Expandido/Arte/grandes/bis.png" alt="Bis em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/bis.png" alt="Bis em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Segunda via de alguém. Cultivados em tanque pra substituir, doar ou assinar no lugar do original, e que resolveram ter opinião.*
 
@@ -433,15 +720,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Não perguntam a idade: perguntam há quanto tempo. O presente tradicional entre eles é um nome que ninguém usou antes.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Substituto.** Feito pra ocupar o lugar de alguém importante.
+- **Reserva.** Feito pra doar peças. Fugiu inteiro, ou quase.
+- **De lote.** Um entre dezenas.
+
 **Quanto vive.** Projetados pra durar vinte anos. O recorde é 61 e subindo.
 
 **Atrito.** Quem é o dono do contrato, o original ou a segunda via? Vértice diz que são a mesma pessoa. O bis paga metade da conta por isso.
 
-**Linhagens.** *Substituto:* Feito pra ocupar o lugar de alguém importante. *Reserva:* Feito pra doar peças. Fugiu inteiro, ou quase. *De lote:* Um entre dezenas.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Toupos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/toupo.png" alt="Toupo em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/toupo.png" alt="Toupo em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Povo-toupeira, engenheiros de galeria. Já cavavam metrô quando a superfície ainda discutia a roda.*
 
@@ -449,15 +753,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Casa se mede em voltas, não em metros. Visita entra de costas, pra não dar as costas ao túnel. O maior elogio é "você escora bem".
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Escorador.** Constrói o que não cai.
+- **Farejador.** Prospecta água, ar e veio.
+- **De beirada.** Mora perto da superfície e já se acostumou.
+
 **Quanto vive.** Uns 90 anos. O túnel que a pessoa cavou fica com o nome dela.
 
 **Atrito.** A superfície fura poço sem avisar e depois reclama do buraco.
 
-**Linhagens.** *Escorador:* Constrói o que não cai. *Farejador:* Prospecta água, ar e veio. *De beirada:* Mora perto da superfície e já se acostumou.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Quitinos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/quitino.png" alt="Quitino em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/quitino.png" alt="Quitino em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Povo-inseto de colmeia. Cada um nasce com uma função e, desde a última rainha, com o direito de trocar.*
 
@@ -465,15 +786,33 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Falam metade por som e metade por cheiro, e por isso acham as cartas dos outros povos meio mudas. Quem sai da colmeia leva um favo vazio pra encher de histórias.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Operário.** Costas largas, conversa curta.
+- **Soldado.** Mandíbula e formação.
+- **Alado.** Asas de duas semanas por ano, ou o ano todo pra quem insiste.
+- **Cera.** Enfermeira e arquiteta de favo.
+
 **Quanto vive.** Uns 40 anos e sete cascas. As cascas velhas ficam na sala, como retrato.
 
 **Atrito.** Os vizinhos lembram das guerras de colmeia. Os quitinos também, porque a lembrança vem no cheiro.
 
-**Linhagens.** *Operário:* Costas largas, conversa curta. *Soldado:* Mandíbula e formação. *Alado:* Asas de duas semanas por ano, ou o ano todo pra quem insiste. *Cera:* Enfermeira e arquiteta de favo.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Pálidos
 
-<img src="../../09_Universo_Expandido/Arte/grandes/palido.png" alt="Pálido em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/palido.png" alt="Pálido em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Descendentes de quem desceu na noite da Quebra e fechou a porta. Quatro séculos depois, a porta ainda está fechada, do lado deles.*
 
@@ -481,15 +820,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Palavra dita no escuro não se desdiz. Por isso falam pouco, e quando um pálido faz uma promessa ele antes pede silêncio, pra ela pegar direito.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Do lago.** Pescadores do escuro.
+- **Do coro.** Cantam o mapa das galerias.
+- **Da porta.** Vigiam a saída há quatro séculos.
+
 **Quanto vive.** Uns 110 anos, contados por gotas.
 
 **Atrito.** Acham que a superfície acabou. Alguns, depois de visitá-la, continuam achando.
 
-**Linhagens.** *Do lago:* Pescadores do escuro. *Do coro:* Cantam o mapa das galerias. *Da porta:* Vigiam a saída há quatro séculos.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Alísios
 
-<img src="../../09_Universo_Expandido/Arte/grandes/alisio.png" alt="Alísio em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/alisio.png" alt="Alísio em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Gente do vento. Moram em pedras que flutuam e nunca entenderam por que o resto do mundo aceita ficar embaixo.*
 
@@ -497,15 +853,32 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Aqui se promete cantando. Cada casa tem um refrão, e quando alguém falta com a palavra a casa inteira para de cantar o nome dele. É pior do que cadeia.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **Brisa.** Das varandas baixas, hospitaleiros.
+- **Vendaval.** Dos ninhos altos, briguentos.
+- **Calmaria.** Raros. Onde chegam, o vento para.
+
 **Quanto vive.** Uns 80 anos. Não enterram os mortos: soltam.
 
 **Atrito.** Cobram pedágio de nuvem. Ninguém sabe se é sério.
 
-**Linhagens.** *Brisa:* Das varandas baixas, hospitaleiros. *Vendaval:* Dos ninhos altos, briguentos. *Calmaria:* Raros. Onde chegam, o vento para.
+</div>
+</div>
+
+</div>
+
+<div class="entrada povo">
 
 ### Teiús
 
-<img src="../../09_Universo_Expandido/Arte/grandes/teiu.png" alt="Teiú em pixel art" height="170">
+<img src="../../09_Universo_Expandido/Arte/grandes/teiu.png" alt="Teiú em pixel art" align="right" height="170">
+
+<div class="dupla">
+<div>
 
 *Povo-lagarto do areal, guias, coveiros e guardiões de testamento. Pacientes como pedra no sol e, quando querem, igualmente rápidos.*
 
@@ -513,17 +886,30 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 **Costumes.** Meio-dia é sagrado: param, deitam e não discutem com ninguém. Guardam a palavra dos mortos de graça, porque alguém tem que guardar, e cobram caro pra discuti-la.
 
+</div>
+<div>
+
+**Linhagens**
+
+- **De areia.** Guias do areal.
+- **De tumba.** Guardiões de testamento.
+- **Camaleão.** Moram onde ninguém os vê, e contam depois.
+- **De espinho.** Crista, papada e ameaça.
+
 **Quanto vive.** Uns 100 anos, metade deles no sol.
 
 **Atrito.** Saqueador de tumba chama teiú de obstáculo. Os teiús chamam saqueador de inquilino.
 
-**Linhagens.** *De areia:* Guias do areal. *De tumba:* Guardiões de testamento. *Camaleão:* Moram onde ninguém os vê, e contam depois. *De espinho:* Crista, papada e ameaça.
+</div>
+</div>
+
+</div>
 
 ### Híbridos
 
 *Filhos de dois povos. É a coisa mais comum do mundo, e cada terra tem um nome bonito e um feio pra isso.*
 
-**Híbrido não é o mesmo que trocado.** Híbrido é uma ascendência: a pessoa tem dois povos no sangue. Trocado é uma história: alguém foi tirado do berço e outra criança ficou no lugar. Há trocado que é humano dos pés à cabeça e só foi criado por fada, e a maioria dos híbridos cresceu na casa em que nasceu, com os dois pais discutindo de quem ele puxou o nariz. Lírio Maré é as duas coisas, e muita gente nas Cortes confunde por causa de casos como o dele.
+**Híbrido não é o mesmo que trocado.** Híbrido é uma ascendência: a pessoa tem dois povos no sangue. Trocado é uma história: alguém foi tirado do berço e outra criança ficou no lugar. Há trocado que é humano dos pés à cabeça e só foi criado por fada, e a maioria dos híbridos cresceu na casa em que nasceu, com os dois pais discutindo de quem ele puxou o nariz. Lírio Maré é as duas coisas, e muita gente nas Cortes confunde por causa de casos como o dela.
 
 #### De onde vem um híbrido
 
@@ -536,103 +922,171 @@ São 21 povos inteligentes com 77 linhagens, mais os híbridos, que podem nascer
 
 #### 16 misturas que têm nome
 
-Qualquer par é possível. Estas são só as que aparecem tanto que alguém batizou.
+Qualquer par é possível. Estas são só as que aparecem tanto que alguém batizou. Embaixo de cada nome vêm os dois povos da mistura.
+
+<div class="grade">
+
+<div class="item">
 
 ##### Meio-fada
 
-<img src="../../09_Universo_Expandido/Arte/grandes/meiofada.png" alt="Meio-fada" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/meiofada.png" alt="Meio-fada" align="right" height="110">
 
-*Feérico e humano.* Parece humano até a luz bater de lado. Muitos têm uma asa só, ou o calo de onde ela nasceria. Lírio é um, e por acaso também foi trocado.
+**Feérico + humano.** Parece humano até a luz bater de lado. Muitos têm uma asa só, ou o calo de onde ela nasceria. Lírio Maré é uma, e por acaso também foi trocada.
+
+</div>
+
+<div class="item">
 
 ##### Fada-de-ferro
 
-<img src="../../09_Universo_Expandido/Arte/grandes/fadaferro.png" alt="Fada-de-ferro" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/fadaferro.png" alt="Fada-de-ferro" align="right" height="110">
 
-*Feérico e ferrenho.* Alérgico ao próprio sangue, e teimoso o bastante pra viver com isso.
+**Feérico + ferrenho.** Alérgico ao próprio sangue, e teimoso o bastante pra viver com isso.
+
+</div>
+
+<div class="item">
 
 ##### Salgado
 
-<img src="../../09_Universo_Expandido/Arte/grandes/salgado.png" alt="Salgado" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/salgado.png" alt="Salgado" align="right" height="110">
 
-*Mareano e humano.* Filho de porto. Sente a maré no joelho e a mentira no nariz.
+**Mareano + humano.** Filho de porto. Sente a maré no joelho e a mentira no nariz.
+
+</div>
+
+<div class="item">
 
 ##### Brejeiro
 
-<img src="../../09_Universo_Expandido/Arte/grandes/brejeiro.png" alt="Brejeiro" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/brejeiro.png" alt="Brejeiro" align="right" height="110">
 
-*Capivano e mareano.* Lento em terra, inesperado na água.
+**Capivano + mareano.** Lento em terra, inesperado na água.
+
+</div>
+
+<div class="item">
 
 ##### Filho-do-vapor
 
-<img src="../../09_Universo_Expandido/Arte/grandes/vapor.png" alt="Filho-do-vapor" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/vapor.png" alt="Filho-do-vapor" align="right" height="110">
 
-*Cinzarro e mareano.* Fogo e água no mesmo corpo. Vive com uma toalha no ombro.
+**Cinzarro + mareano.** Fogo e água no mesmo corpo. Vive com uma toalha no ombro.
+
+</div>
+
+<div class="item">
 
 ##### Meio-lobo
 
-<img src="../../09_Universo_Expandido/Arte/grandes/meiolobo.png" alt="Meio-lobo" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/meiolobo.png" alt="Meio-lobo" align="right" height="110">
 
-*Feral e humano.* Uma pele só, que nunca se decide. Rosna dormindo.
+**Feral + humano.** Uma pele só, que nunca se decide. Rosna dormindo.
+
+</div>
+
+<div class="item">
 
 ##### Fera-de-espinho
 
-<img src="../../09_Universo_Expandido/Arte/grandes/lobofada.png" alt="Fera-de-espinho" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/lobofada.png" alt="Fera-de-espinho" align="right" height="110">
 
-*Feral e feérico.* Pelo com flor. Lindo de longe, péssima ideia de perto.
+**Feral + feérico.** Pelo com flor. Lindo de longe, péssima ideia de perto.
+
+</div>
+
+<div class="item">
 
 ##### Mascate
 
-<img src="../../09_Universo_Expandido/Arte/grandes/mascate.png" alt="Mascate" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/mascate.png" alt="Mascate" align="right" height="110">
 
-*Goblin e humano.* Alto demais pros Tralhares, esperto demais pra feira da cidade.
+**Goblin + humano.** Alto demais pros Tralhares, esperto demais pra feira da cidade.
+
+</div>
+
+<div class="item">
 
 ##### Chaveiro
 
-<img src="../../09_Universo_Expandido/Arte/grandes/chaveiro.png" alt="Chaveiro" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/chaveiro.png" alt="Chaveiro" align="right" height="110">
 
-*Goblin e ferrenho.* Mão pequena com força de tenaz.
+**Goblin + ferrenho.** Mão pequena com força de tenaz.
+
+</div>
+
+<div class="item">
 
 ##### Filho-de-oficina
 
-<img src="../../09_Universo_Expandido/Arte/grandes/filhodeoficina.png" alt="Filho-de-oficina" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/filhodeoficina.png" alt="Filho-de-oficina" align="right" height="110">
 
-*Androide e humano.* Nasceu de barriga ou de bancada, dependendo de quem conta. Tem batimento e número de série.
+**Androide + humano.** Nasceu de barriga ou de bancada, dependendo de quem conta. Tem batimento e número de série.
+
+</div>
+
+<div class="item">
 
 ##### Bolor-de-lata
 
-<img src="../../09_Universo_Expandido/Arte/grandes/bolordelata.png" alt="Bolor-de-lata" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/bolordelata.png" alt="Bolor-de-lata" align="right" height="110">
 
-*Micelial e nomeado.* Uma carcaça vazia e um fungo com saudade de companhia.
+**Micelial + nomeado.** Uma carcaça vazia e um fungo com saudade de companhia.
+
+</div>
+
+<div class="item">
 
 ##### Vigia-cego
 
-<img src="../../09_Universo_Expandido/Arte/grandes/vigiacego.png" alt="Vigia-cego" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/vigiacego.png" alt="Vigia-cego" align="right" height="110">
 
-*Urutau e pálido.* Penas brancas, olho fechado, ouvido em tudo.
+**Urutau + pálido.** Penas brancas, olho fechado, ouvido em tudo.
+
+</div>
+
+<div class="item">
 
 ##### Enxertado
 
-<img src="../../09_Universo_Expandido/Arte/grandes/enxertado.png" alt="Enxertado" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/enxertado.png" alt="Enxertado" align="right" height="110">
 
-*Quitino e humano.* Trabalho de Vértice: casca em metade do corpo, dúvida na outra.
+**Quitino + humano.** Trabalho de Vértice: casca em metade do corpo, dúvida na outra.
+
+</div>
+
+<div class="item">
 
 ##### Meio-morto
 
-<img src="../../09_Universo_Expandido/Arte/grandes/meiomorto.png" alt="Meio-morto" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/meiomorto.png" alt="Meio-morto" align="right" height="110">
 
-*Eco e humano.* Filho de alguém que já tinha partido e voltou pra cumprir a promessa de ser pai.
+**Eco + humano.** Filho de alguém que já tinha partido e voltou pra cumprir a promessa de ser pai. Todo meio-morto é estéril: o lado eco não passa adiante. As famílias deles crescem por adoção, apadrinhamento e teimosia.
+
+</div>
+
+<div class="item">
 
 ##### Brasa-escama
 
-<img src="../../09_Universo_Expandido/Arte/grandes/brasaescama.png" alt="Brasa-escama" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/brasaescama.png" alt="Brasa-escama" align="right" height="110">
 
-*Teiú e cinzarro.* Lagarto que solta fumaça. Não, não é dragão. Sim, ele deixa você achar que é.
+**Teiú + cinzarro.** Lagarto que solta fumaça. Não, não é dragão. Sim, ele deixa você achar que é.
+
+</div>
+
+<div class="item">
 
 ##### Pipa
 
-<img src="../../09_Universo_Expandido/Arte/grandes/pipa.png" alt="Pipa" height="130">
+<img src="../../09_Universo_Expandido/Arte/grandes/pipa.png" alt="Pipa" align="right" height="110">
 
-*Alísio e enxame.* Um vento com peças. Chega antes da própria voz.
+**Alísio + enxame.** Um vento com peças. Chega antes da própria voz.
+
+</div>
+
+</div>
 
 
 ## Os lugares de Arrebol
@@ -793,7 +1247,7 @@ A sede da Corte da Brasa queimou por dentro e afundou. No fim da descida, dizem,
 
 **4. Casa Vésper.** A companhia de saneamento: três tanques, um prédio de escritório em cima, a casa de bombas embaixo e os túneis mais embaixo ainda. Dona Ivone tem uma cadeira que ninguém ousa mudar de lugar.
 
-**5. Baixa-Maré.** O conjunto habitacional na beira do canal. Palafita, varal, caldo, festa e um processo de regularização mais velho que os moradores. A avó de criação do Lírio vende o caldo. No dia da Festa do Berço, quem não sabe quando nasceu não paga.
+**5. Baixa-Maré.** O conjunto habitacional na beira do canal. Palafita, varal, caldo, festa e um processo de regularização mais velho que os moradores. A avó de criação da Lírio vende o caldo. No dia da Festa do Berço, quem não sabe quando nasceu não paga.
 
 **6. Mercado dos Nomes.** Feira coberta onde se vende apelido, senha antiga, identidade pra um dia. Nome verdadeiro é proibido, e é por isso que custa mais caro. A Casa Nenhures tem uma banca sem placa. Todo mundo sabe qual é e ninguém consegue apontar.
 
