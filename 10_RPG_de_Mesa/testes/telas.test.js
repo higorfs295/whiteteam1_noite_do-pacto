@@ -64,6 +64,24 @@ test('mesa: toda tabela sorteia texto inteiro', async () => {
   assert.ok(r.length > 300); for (const x of r) { assert.doesNotMatch(x, torto); assert.doesNotMatch(x, /#|\.\./, x); }
   assert.deepEqual(erros, []);
 });
+test('ficha: o Herbário só aparece pra quem escreveu o nome dele, e arma sabe o atributo', async () => {
+  const { pg, erros } = await abre('fichas/Ficha_de_Personagem.html');
+  const conta = () => pg.$$eval('#maisclau option', o => o.length - 1), antes = await conta();
+  assert.doesNotMatch(await pg.innerText('body'), /Herbário/);
+  await pg.evaluate(() => { F.conceito = 'Dona do Herbário das Coisas Vivas'; pinta(); });
+  assert.equal(await conta(), antes + 12);
+  await pg.selectOption('#maisclau', 'Conversa de raiz');
+  assert.match(await pg.textContent('#claus'), /Conversa de raiz/);
+  assert.deepEqual(await pg.evaluate(() => D.armas.filter(a => /usa (voz|vontade)/i.test(a[3])).length > 0), true);
+  assert.equal(await pg.evaluate(() => D.oficios.length), 20); assert.deepEqual(erros, []);
+});
+test('mesa: criatura secreta só entra na lista com a caixa marcada', async () => {
+  const { pg, erros } = await abre('mesa/Mesa_de_Dados.html');
+  const nomes = () => pg.$$eval('#bicho option', o => o.map(x => x.textContent).join('|'));
+  assert.doesNotMatch(await nomes(), /Quebranto/);
+  await pg.evaluate(() => { const c = document.querySelector('#seg'); c.checked = true; c.onchange(); });
+  assert.match(await nomes(), /Quebranto, o Enjeitado · ND 14/); assert.deepEqual(erros, []);
+});
 test('telas cabem no celular', async () => {
   for (const a of ['fichas/Ficha_de_Personagem.html', 'mesa/Mesa_de_Dados.html']) {
     const { pg } = await abre(a, 375);

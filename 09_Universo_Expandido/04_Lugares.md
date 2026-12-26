@@ -158,7 +158,7 @@ A sede da Corte da Brasa queimou por dentro e afundou. No fim da descida, dizem,
 
 **4. Casa Vésper.** A companhia de saneamento: três tanques, um prédio de escritório em cima, a casa de bombas embaixo e os túneis mais embaixo ainda. Dona Ivone tem uma cadeira que ninguém ousa mudar de lugar.
 
-**5. Baixa-Maré.** O conjunto habitacional na beira do canal. Palafita, varal, caldo, festa e um processo de regularização mais velho que os moradores. A avó de criação do Lírio vende o caldo. No dia da Festa do Berço, quem não sabe quando nasceu não paga.
+**5. Baixa-Maré.** O conjunto habitacional na beira do canal. Palafita, varal, caldo, festa e um processo de regularização mais velho que os moradores. A avó de criação da Lírio vende o caldo. No dia da Festa do Berço, quem não sabe quando nasceu não paga.
 
 **6. Mercado dos Nomes.** Feira coberta onde se vende apelido, senha antiga, identidade pra um dia. Nome verdadeiro é proibido, e é por isso que custa mais caro. A Casa Nenhures tem uma banca sem placa. Todo mundo sabe qual é e ninguém consegue apontar.
 

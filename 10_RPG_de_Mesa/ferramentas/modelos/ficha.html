@@ -89,7 +89,9 @@ $('#povo2').innerHTML = opt('', 'ninguém: um povo só') + D.povos.map(p => opt(
 $('#antecedente').innerHTML = opt('', 'escolha…') + D.antecedentes.map(a => opt(a[0], a[0])).join('');
 $('#maistal').innerHTML = opt('', 'escolha…') + D.talentos.map(t => opt(t[0], t[0])).join('');
 $('#maisimp').innerHTML = opt('', 'escolha…') + D.implantes.map(t => opt(t[1], `${t[0]}º · ${t[1]} · ${t[4]} g`)).join('');
-$('#maisclau').innerHTML = opt('', 'escolha…') + D.clausulas.map(c => opt(c[1], `${c[0]}º · ${c[1]}`)).join('');
+// quem escrever "Herbário das Coisas Vivas" em qualquer campo da ficha passa a ver as cláusulas dele
+const TODAS = D.clausulas.concat(D.herbario), herba = () => /herbário das coisas vivas/i.test(JSON.stringify(F));
+const listaClau = () => { const l = herba() ? TODAS : D.clausulas; if ($('#maisclau').options.length !== l.length + 1) $('#maisclau').innerHTML = opt('', 'escolha…') + l.map(c => opt(c[1], `${c[0]}º · ${c[1]}`)).join(''); };
 const lista = (id, v, xs) => { const s = $(id); s.innerHTML = xs.map(x => opt(x[0], x[1])).join(''); s.value = v; };
 function origem() {   // listas que dependem do povo e do ofício; escolha que deixou de valer volta pro começo
   const h = hib(), t = tipo(), lados = [po(), ...(h ? [h] : [])], ls = lados.flatMap(p => p.linhagens.map(l => l[0]));
@@ -122,13 +124,14 @@ function pinta() {
   $('#ctal').innerHTML = `<span class="${F.talentos.length > tetoT ? 'aviso' : ''}">${F.talentos.length} de ${tetoT}</span>`; $('#cimp').innerHTML = `<span class="${F.implantes.length > aguenta ? 'aviso' : ''}">${F.implantes.length} de ${aguenta}</span>`;
   cartoes('#tals', F.talentos, n => D.talentos.find(t => t[0] === n)?.[1]); cartoes('#imps', F.implantes, n => { const x = D.implantes.find(t => t[1] === n); return x && `${x[2]} <span style="color:var(--ambar)">Defeito: ${x[3]}</span>`; });
   $('#hab').innerHTML = `<p style="color:var(--suave)">${esc(nomePovo())}</p>` + tracos().map(t => `<p><b>${t[0]}.</b> ${t[1]}</p>`).join('') + (lin ? `<p><b>${lin[0]}</b> (linhagem). ${lin[1]}</p>` : '') + (ant ? `<p><b>${ant[1]}</b> (${ant[0].toLowerCase()}). ${ant[2]}</p>` : '') + of().hab.filter(h => h[0] <= nv()).map(h => `<p><b>${h[1]}</b> (nível ${h[0]}). ${h[2]}</p>`).join('') + (cam() ? cam()[2].filter(h => h[0] <= nv()).map(h => `<p><b>${h[1]}</b> (${F.caminho}, nível ${h[0]}). ${h[2]}</p>`).join('') : '');
-  $('#claus').innerHTML = F.clausulas.map((n, i) => { const c = D.clausulas.find(x => x[1] === n); return c ? `<p style="margin:0 0 8px"><button data-x="${i}" style="min-height:28px;padding:0 8px;margin-right:6px" aria-label="Esquecer ${c[1]}">×</button><b>${c[1]}</b> · ${c[0]} de Tinta · <i>${c[2]}</i> ${c[3]} <span style="color:var(--ambar)">Brecha: ${c[4]}</span></p>` : ''; }).join('') || '<p style="margin:0 0 8px;color:var(--suave)">Nenhuma ainda.</p>';
+  listaClau();
+  $('#claus').innerHTML = F.clausulas.map((n, i) => { const c = TODAS.find(x => x[1] === n); return c ? `<p style="margin:0 0 8px"><button data-x="${i}" style="min-height:28px;padding:0 8px;margin-right:6px" aria-label="Esquecer ${c[1]}">×</button><b>${c[1]}</b> · ${c[0]} de Tinta · <i>${c[2]}</i> ${c[3]} <span style="color:var(--ambar)">Brecha: ${c[4]}</span></p>` : ''; }).join('') || '<p style="margin:0 0 8px;color:var(--suave)">Nenhuma ainda.</p>';
   document.title = (F.nome || 'Ficha') + ' · Pacto & Brecha';
   try { localStorage.setItem('ficha-pacto', JSON.stringify(F)); } catch {}
 }
 document.addEventListener('input', e => { const t = e.target, d = t.dataset;
   if (d.c) F[d.c] = t.type === 'checkbox' ? t.checked : t.value; else if (d.a) F.atr[d.a] = t.value === '' ? 0 : +t.value; else if (d.p) { if (t.value) F.per[d.p] = t.value; else delete F.per[d.p]; }
-  else if (d.m) { const i = +d.i; F[d.m] = t.checked ? i + 1 : i; } else if (d.w) { F.armas[d.w].n = t.value; const a = D.armas.find(x => x[0] === t.value); const m = a && /Usa (Passo|Engenho|Sentidos)/.exec(a[3]); F.armas[d.w].a = m ? m[1] : 'Corpo'; } else if (d.wa) F.armas[d.wa].a = t.value;
+  else if (d.m) { const i = +d.i; F[d.m] = t.checked ? i + 1 : i; } else if (d.w) { F.armas[d.w].n = t.value; const a = D.armas.find(x => x[0] === t.value); const m = a && /Usa (Passo|Engenho|Sentidos|Voz|Vontade)/i.exec(a[3]); F.armas[d.w].a = m ? m[1] : 'Corpo'; } else if (d.wa) F.armas[d.wa].a = t.value;
   else if (t.id === 'maisclau' && t.value) { if (!F.clausulas.includes(t.value)) F.clausulas.push(t.value); t.value = ''; } else if ((t.id === 'maistal' || t.id === 'maisimp') && t.value) { const l = F[t.id === 'maistal' ? 'talentos' : 'implantes']; if (!l.includes(t.value)) l.push(t.value); t.value = ''; } else return; pinta(); });
 document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.r) rola(d.r, per(d.ra, d.r)); else if (d.wr && F.armas[d.wr].n) rola(F.armas[d.wr].n, (+F.atr[F.armas[d.wr].a] || 0) + dom()); else if (d.tira) { F[d.tira === 'tals' ? 'talentos' : 'implantes'].splice(+d.i, 1); pinta(); } else if (d.x) { F.clausulas.splice(+d.x, 1); pinta(); } });

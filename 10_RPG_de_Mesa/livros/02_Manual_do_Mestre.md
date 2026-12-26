@@ -6,6 +6,10 @@
 
 > **Contém segredos do mundo.** Se você vai jogar na mesa de outra pessoa, pare aqui.
 
+**Primeira vez mestrando?** Comece por *Primeiros Passos*: as regras de uma noite em meia página e oito aventuras curtas. Volte aqui depois.
+
+**Há um livro que os jogadores não devem saber que existe:** *Portas Fechadas*, com três acontecimentos secretos.
+
 ## 1. O seu trabalho
 
 Você é a Corte de Prata da mesa. Isso quer dizer três coisas:
@@ -234,6 +238,8 @@ Nenhum monstro sozinho deve passar do nível do grupo + 2, a não ser chefe.
 | 7 a 9 | Gente que chamam quando não há mais ninguém | Uma terra |
 | 10 | Gente que vai dar nome a rua | O jeito como o mundo segura a palavra |
 
+**Objetos especiais.** O livro *Arsenal* tem trinta, em três graus. Um Marcado por personagem até o nível 3, um Raro por volta do 5 e um Único depois do 8 é um ritmo confortável [estimativa, sem teste em mesa].
+
 ### Dez objetos com história
 
 | Objeto | O que é | O que faz |
@@ -253,6 +259,10 @@ Nenhum monstro sozinho deve passar do nível do grupo + 2, a não ser chefe.
 
 Os seis da Noite do Pacto podem ser personagens dos jogadores ou aparecer nas suas mãos. Se alguém joga com a Corvina, ela não aparece como coadjuvante.
 
+<div class="grade">
+
+<div class="item">
+
 #### Corvina Vael, "Espinho"
 
 <img src="../../09_Universo_Expandido/Arte/grandes/corvina.png" alt="Corvina Vael, Espinho" align="right" height="80">
@@ -262,6 +272,10 @@ Fale rápido, sorria antes de responder e nunca minta. Se a pergunta for perigos
 - **Quer:** Recuperar o próprio nome sem admitir que se arrependeu de vendê-lo.
 - **Deve:** Deve a verdade sobre o apagão a Lírio.
 - **Brecha:** Ela nunca disse que não foi ela.
+
+</div>
+
+<div class="item">
 
 #### Tobias Ferraz, "Doc"
 
@@ -273,15 +287,23 @@ Pausas longas. Pergunta "tem isso por escrito?" até pro garçom. Por baixo, é 
 - **Deve:** Deve a Corvina o segundo emprego que teve na vida.
 - **Brecha:** Ele assinou o laudo incompleto.
 
+</div>
+
+<div class="item">
+
 #### Lírio Maré
 
 <img src="../../09_Universo_Expandido/Arte/grandes/lirio.png" alt="Lírio Maré" align="right" height="80">
 
-Olha pra uma tela enquanto fala. Fica preciso e calmo quando o assunto é técnico e desmonta quando é pessoal.
+Olha pra uma tela enquanto fala. Fica precisa e calma quando o assunto é técnico e desmonta quando é pessoal.
 
-- **Quer:** Provar que merece estar ali. Descobrir quem o trocou.
+- **Quer:** Provar que merece estar ali. Descobrir quem a trocou.
 - **Deve:** Deve a vida a Corvina.
 - **Brecha:** Confia mais na tela do que nas pessoas ao lado.
+
+</div>
+
+<div class="item">
 
 #### Dona Ivone Arraial
 
@@ -293,6 +315,10 @@ Chama todo mundo de "meu filho". Dá a notícia grave no fim, depois do café, c
 - **Deve:** Ninguém. Metade da Vila das Bombas deve a ela.
 - **Brecha:** Só avisa quando já está grave.
 
+</div>
+
+<div class="item">
+
 #### Ysolde de Prata
 
 <img src="../../09_Universo_Expandido/Arte/grandes/ysolde.png" alt="Ysolde de Prata" align="right" height="80">
@@ -302,6 +328,10 @@ Frases completas, nenhuma sobrando. Se alguém errar uma palavra do Pacto, ela e
 - **Quer:** Que alguém faça a pergunta certa.
 - **Deve:** Deve uma explicação ao mundo inteiro.
 - **Brecha:** Jurou não assustar ninguém, e está cumprindo.
+
+</div>
+
+<div class="item">
 
 #### Benedito "Bené" Takeda
 
@@ -313,9 +343,17 @@ Pergunta "e o que você acha?" antes de explicar. Sempre chega correndo e com um
 - **Deve:** Deve a Lírio um pedido de desculpa por ter parado de dar aula.
 - **Brecha:** Ajuda quem não devia e se atrasa por isso.
 
+</div>
+
+</div>
+
 ### Quem se chamaria pra ajudar, fora das Cortes
 
 Seis pessoas prontas pra serem personagens ou aliados em qualquer terra. As fichas estão em `fichas/Personagens_Prontos.pdf`.
+
+<div class="grade">
+
+<div class="item">
 
 #### Tainara Capim-Alto
 
@@ -327,6 +365,10 @@ Fala pouco e olha pro horizonte no meio da frase. Quando gosta de alguém, senta
 - **Deve:** Deve a uma velha do Vale das Ossadas o final de uma história.
 - **Brecha:** Vai atrás de qualquer um que fique pra trás, mesmo quando é armadilha.
 
+</div>
+
+<div class="item">
+
 #### Zuca
 
 <img src="../../09_Universo_Expandido/Arte/grandes/zuca.png" alt="Zuca" align="right" height="80">
@@ -336,6 +378,10 @@ Oferece troca antes de dizer bom-dia. Conta três versões da própria infância
 - **Quer:** Achar a família de toupos que o criou até os seis anos e perguntar quem o deixou lá.
 - **Deve:** Deve um botão a quase todo mundo. Tem uma lista.
 - **Brecha:** Não consegue deixar uma caixa fechada em paz.
+
+</div>
+
+<div class="item">
 
 #### Sete-Oito
 
@@ -347,6 +393,10 @@ Piada seca, volume baixo, mão que não para de consertar alguma coisa. Nunca di
 - **Deve:** Deve a Berenice 4.1 a noite em que ninguém fez perguntas.
 - **Brecha:** Se alguém disser que uma peça dela é propriedade de outro, ela perde a cabeça.
 
+</div>
+
+<div class="item">
+
 #### Vovó Escora
 
 <img src="../../09_Universo_Expandido/Arte/grandes/vovoescora.png" alt="Vovó Escora" align="right" height="80">
@@ -356,6 +406,10 @@ Chama gente grande de "menino". Bate na parede antes de responder e às vezes pr
 - **Quer:** Escorar a única galeria que caiu com ela de plantão.
 - **Deve:** Deve silêncio à Vigília da Porta, e está cansada de pagar.
 - **Brecha:** Não sai de um lugar enquanto houver alguém lá dentro.
+
+</div>
+
+<div class="item">
 
 #### Mira Gaio
 
@@ -367,6 +421,10 @@ Pergunta demais, fica um palmo acima do chão quando se empolga e canta pra pens
 - **Deve:** Deve um refrão ao primo que caiu com a varanda.
 - **Brecha:** Se a pergunta for boa, ela larga o que está fazendo pra ouvir a resposta.
 
+</div>
+
+<div class="item">
+
 #### Brasa
 
 <img src="../../09_Universo_Expandido/Arte/grandes/brasa.png" alt="Brasa" align="right" height="80">
@@ -376,6 +434,10 @@ Voz grave, gestos lentos, cuidado enorme com coisas pequenas. Apresenta-se de no
 - **Quer:** Saber que lembrança riscou na primeira vez em que reacendeu.
 - **Deve:** Deve a própria vida a um rei morto, que cobra juros.
 - **Brecha:** Acredita em qualquer um que diga que o conheceu antes.
+
+</div>
+
+</div>
 
 ### Facções das oito terras
 
@@ -458,6 +520,10 @@ Pra cada facção em cena, escreva **o que ela faz se ninguém atrapalhar**, em 
 
 Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem uma frase, um jeito de pegar, um efeito e **uma saída que não é magia**. A cláusula *Rescisão* só a adia até a próxima lua.
 
+<div class="grade">
+
+<div class="item">
+
 ### A Mordida
 
 *"Ninguém fica pra trás."*
@@ -465,6 +531,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Pega-se:** ser ferido por quem a tem e cair a 0 de Vida.
 - **Efeito:** Toda lua cheia, ou ao cair à metade da Vida: Vontade, CD 13, ou vira fera por uma cena e ataca o mais próximo. A cada falha, a CD sobe 1. Aos 20, não volta mais sozinho.
 - **Saída:** ser aceito em voz alta por uma matilha, com três testemunhas. Vira o antecedente Mordido ou some, à escolha de quem a tem.
+
+</div>
+
+<div class="item">
 
 ### Prata na língua
 
@@ -474,6 +544,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Efeito:** Tudo que você diz sai verdadeiro, inclusive o que preferia calar. −3 em Furtividade perto de gente curiosa.
 - **Saída:** repetir a promessa negada, no mesmo lugar.
 
+</div>
+
+<div class="item">
+
 ### Pele emprestada
 
 *"Só por esta noite."*
@@ -481,6 +555,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Pega-se:** vestir uma Pele Vazia.
 - **Efeito:** Uma vez por dia, a pele decide. O mestre diz o que ela faz com a sua mão por uma rodada.
 - **Saída:** devolver a pele a quem ela pertencia, ou enterrá-la com o nome certo.
+
+</div>
+
+<div class="item">
 
 ### Dívida de tumba
 
@@ -490,6 +568,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Efeito:** A cada noite uma múmia de ND igual à metade do seu nível chega andando. Ela não tem pressa.
 - **Saída:** pôr no lugar algo de que você vá sentir falta.
 
+</div>
+
+<div class="item">
+
 ### Termos aceitos
 
 *"Li e concordo."*
@@ -497,6 +579,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Pega-se:** aceitar um contrato de Vértice sem ler, três vezes.
 - **Efeito:** Anúncio na sua sombra, música quando você se esconde (−3 em Furtividade) e uma mensalidade de 10 gotas por nível.
 - **Saída:** ler o contrato inteiro em voz alta a alguém que não durma. Rigor de evidência, CD 19.
+
+</div>
+
+<div class="item">
 
 ### Silêncio de baixo
 
@@ -506,6 +592,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Efeito:** Você não tem voz no escuro, nem pra cláusula. A luz fraca já conta.
 - **Saída:** contar tudo à pessoa traída, no mesmo escuro.
 
+</div>
+
+<div class="item">
+
 ### Refrão preso
 
 *"Eu continuo daqui."*
@@ -514,6 +604,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Efeito:** Você cantarola dormindo e ninguém descansa direito a 9 m. Coisas pequenas caem à sua volta.
 - **Saída:** terminar a música com quem a começou.
 
+</div>
+
+<div class="item">
+
 ### Segundo dono
 
 *"Era meu, eu só vendi."*
@@ -521,6 +615,10 @@ Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem 
 - **Pega-se:** trocar algo que você amava por algo de que não precisava.
 - **Efeito:** Tudo que você possui tem 1 em 6 de chance de estar com outra pessoa quando você procurar.
 - **Saída:** achar o objeto nos Tralhares e pagar de volta mais do que ele vale.
+
+</div>
+
+</div>
 
 **Sobre a Mordida.** É o que quase todo mundo chama de "virar lobisomem", e não tem nada a ver com ser feral. Feral nasce com duas peles e se entende com as duas. Quem leva a Mordida ganha uma segunda que não é sua: ela quer companhia, porque foi a primeira matilha abandonada quem a mandou. Por isso remédio não funciona e acolhimento sim. Combine com o jogador antes de morder o personagem dele. Perder o controle só é divertido pra quem topou.
 

@@ -66,10 +66,10 @@ Astúcia 11 · Furtividade 10 · Paciência 18 · Disciplina de escopo 17 · Reg
 ## Corte da Maré · Blue Team
 
 **Lírio Maré**, meio-fada trocada no berço, 23 anos.\
-Criado por humanos num conjunto habitacional à beira do canal, nunca foi aceito por inteiro em nenhum dos dois mundos. Analista do turno da madrugada. Anos atrás, Corvina o tirou de um apagão; desde então ele lhe deve um favor, e uma dívida de fada não se esquece.\
-*Em três palavras:* atento · ansioso · orgulhoso.\
+Criada por humanos num conjunto habitacional à beira do canal, nunca foi aceita por inteiro em nenhum dos dois mundos. Analista do turno da madrugada. Anos atrás, Corvina a tirou de um apagão; desde então ela lhe deve um favor, e uma dívida de fada não se esquece.\
+*Em três palavras:* atenta · ansiosa · orgulhosa.\
 Vigilância 19 · Sangue-frio 8 · Conhecer o terreno 10 · Comunicação 9 · Trabalho em equipe 7\
-**Defeito:** não pede ajuda. Quer provar sozinho que merece estar ali, e confia demais no que a tela mostra.
+**Defeito:** não pede ajuda. Quer provar sozinha que merece estar ali, e confia demais no que a tela mostra.
 
 **Dona Ivone Arraial**, humana, 61 anos.\
 Mulher negra de cabelo grisalho trançado, operadora da casa de bombas há trinta anos. Reconhece cada bomba pelo barulho e não precisa de painel para saber que algo está errado.\
@@ -113,7 +113,7 @@ A Noite do Pacto vira uma partida de campeonato:
 - "Ferro!" é a pausa técnica;
 - a Corte de Prata é a organização e os juízes.
 
-O campeonato jogado em sala está no Roteiro do Campeonato: cada grupo escolhe a jogada A ou B com uma placa, o painel rola os dados e a jogada boa ganha +3. A dívida entre a Corvina e o Lírio vira um bilhete de papel que atravessa a sala.
+O campeonato jogado em sala está no Roteiro do Campeonato: cada grupo escolhe a jogada A ou B com uma placa, o painel rola os dados e a jogada boa ganha +3. A dívida entre a Corvina e a Lírio vira um bilhete de papel que atravessa a sala.
 
 # A mini-história: a Noite do Pacto
 
@@ -123,7 +123,7 @@ O campeonato jogado em sala está no Roteiro do Campeonato: cada grupo escolhe a
 
 **A bomba que canta errado.** À meia-noite, Corvina sussurra uma ordem ao controlador das bombas. No painel de Lírio, tudo continua verde: a tela foi enfeitiçada para mostrar calma. Mas lá embaixo Dona Ivone ouve uma bomba "cantar errado", desce a escada e vê a válvula fora do lugar.
 
-**A dívida.** Encurralada, Corvina manda uma mensagem a Lírio: "Te devo uma noite antiga. Quer uma dica?" Lírio hesita, porque a dívida pesa. Bené vê a mensagem no canal oficial. Ele quer proteger o ex-aluno, mas entende que não pode avaliar o time de alguém que ensinou, e se declara impedido. Ysolde badala a **PAUSA**: o pacto proíbe combinar jogadas entre cortes. Corvina perde pontos; Lírio, por ter mostrado a mensagem em vez de usá-la, não perde.
+**A dívida.** Encurralada, Corvina manda uma mensagem a Lírio: "Te devo uma noite antiga. Quer uma dica?" Lírio hesita, porque a dívida pesa. Bené vê a mensagem no canal oficial. Ele quer proteger a ex-aluna, mas entende que não pode avaliar o time de alguém que ensinou, e se declara impedido. Ysolde badala a **PAUSA**: o pacto proíbe combinar jogadas entre cortes. Corvina perde pontos; Lírio, por ter mostrado a mensagem em vez de usá-la, não perde.
 
 **Última badalada.** Ao amanhecer, as cortes se sentam juntas. Ysolde não pode mentir, então cada nota vem com a sua evidência: o registro de Doc, o relatório de Lírio, a escada de Ivone. Ninguém ganhou tudo, e todo mundo saiu sabendo o que consertar.
 

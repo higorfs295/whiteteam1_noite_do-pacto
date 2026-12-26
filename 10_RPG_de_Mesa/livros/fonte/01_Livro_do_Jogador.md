@@ -13,6 +13,8 @@ Vocês precisam de três a cinco pessoas, papel, uma ficha por jogador e dados d
 
 **Quer jogar hoje, longe de Nova Aurora?** Pegue os outros seis prontos, os Aventureiros das Terras, e uma das sete aventuras de `pdf/07_Sete_Portas.pdf`.
 
+**Ninguém na mesa jogou antes?** `pdf/09_Primeiros_Passos.pdf` tem um treino de vinte minutos e oito aventuras curtas. Só quem vai mestrar precisa ler.
+
 O mundo se chama **Arrebol**, e a regra dele é uma só: **toda promessa tem peso**. Quando alguém quebra uma, ela levanta e vira monstro.
 
 O resto depende de onde você está. São oito terras, e a mais famosa, a das cortes de fadas e da chuva de néon, é uma das menores. Em Urrana, lobisomens fecham acordo pelo cheiro. Em Vértice, seu braço tem mensalidade. No Areal, quem governa morreu há sete séculos. Embaixo de tudo existe outra terra inteira, sem luz. Vocês podem nunca pôr os pés em Nova Aurora e jogar por anos.
@@ -141,9 +143,11 @@ Filho de dois povos não é meio de nada. É uma pessoa que herdou de dois lados
 
 {{HIBRIDOS}}
 
+**Meio-morto não tem filhos de sangue.** Todo filho de humano com eco é estéril. Eles adotam, apadrinham e fundam casas, e ninguém em Arrebol acha que isso é menos família. É um fato do mundo, sem efeito na ficha.
+
 #### Dois exemplos
 
-- **Lírio Maré, meio-fada e trocado.** Pais: feérico e humano. Atributo: +1 do humano, em Vontade. Vantagens: Jeitinho (humano) e Olho de berço (do tipo, no lugar da feérica). Peso: Alergia a ferro, que na meio-fada é mais leve. Antecedente: Trocado no berço.
+- **Lírio Maré, meio-fada e trocada.** Pais: feérico e humano. Atributo: +1 do humano, em Vontade. Vantagens: Jeitinho (humano) e Olho de berço (do tipo, no lugar da feérica). Peso: Alergia a ferro, que na meio-fada é mais leve. Antecedente: Trocado no berço.
 - **Quitino com androide, sem nome na lista.** Atributo: +1 em Voz. Vantagens: Quatro mãos e Sem pulso. Peso: Frio na junta. Ninguém sabe como aconteceu, nem os pais. A mesa vai querer perguntar.
 
 ### Antecedentes
@@ -154,7 +158,7 @@ Escolha um. Não dá perícia: dá história, uma regra pequena e uma coisa no b
 
 ## 4. Ofícios
 
-Doze jeitos de ganhar a vida. Seis nasceram dos personagens da história; os outros vieram de estrada, oficina, palco e briga.
+Vinte jeitos de ganhar a vida. Seis nasceram dos personagens da história; os outros vieram de estrada, oficina, palco, cemitério e briga. **Primeira vez?** Quebra-Muralhas, Vigia da Madrugada, Lâmina de Aluguel e Punho de Feira são os mais simples de jogar.
 
 No nível 2 você escolhe **um dos dois caminhos** do seu ofício. Ele rende habilidades nos níveis 2, 6 e 9.
 
@@ -255,6 +259,8 @@ Os preços estão em **gotas (g)**, o crédito de água das Cortes, porque é a 
 {{EQUIP}}
 
 **Ferro e fadas.** Bastão, escudo de bueiro e limalha são ferro. Feéricos perdem 1 de Vida por rodada segurando ferro sem luva grossa.
+
+**Objetos especiais.** Trinta deles, com efeito e defeito, estão no livro *Arsenal*, com as receitas pra fazer coisas do que os monstros deixam.
 
 ### Implantes
 

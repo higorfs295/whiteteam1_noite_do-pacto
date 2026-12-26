@@ -95,7 +95,7 @@ Quem vende o nome não morre. Vai ficando mais fácil de esquecer: primeiro o ca
 
 ## O apagão e a dívida
 
-Em 398, a Baixa-Maré ficou três noites sem luz. Corvina tirou de um elevador parado um menino de nove anos, Lírio, e desde então ele deve um favor a ela. O que intriga quem conhece os dois é que ela também fala como quem deve. A frase dela na Noite do Pacto foi "te devo uma noite antiga", e fada não mente.
+Em 398, a Baixa-Maré ficou três noites sem luz. Corvina tirou de um elevador parado uma menina de nove anos, Lírio, e desde então a menina lhe deve um favor. O que intriga quem conhece as duas é que Corvina também fala como quem deve. A frase dela na Noite do Pacto foi "te devo uma noite antiga", e fada não mente.
 
 ## Depois da última badalada
 
@@ -139,9 +139,10 @@ Os anos contam a partir da Quebra.
 | 361 | **Os primeiros nomeados** | Uma ascensorista chama o elevador de Osvaldo. Osvaldo agradece. |
 | 366 | **O Primeiro Não** | Uma androide de companhia, em Cidade-Circuito, ouve uma ordem e responde: não. A data é feriado em toda cidade que tenha mais de dez androides. |
 | 372 | **A chuva de néon** | Começa a chover luz em Nova Aurora. As cortes dizem que é uma parceria publicitária. Não sabem o que é, e deixam de responder. |
+| 377 | **Sete dias em branco** | A Serra do Ferro-Velho e a Corte de Prata fecham as portas ao mesmo tempo, por uma semana. Nenhuma das duas explica. Nos livros de registro delas, essas páginas estão em branco. |
 | 382 | **Ivone entra na casa de bombas** | Primeiro dia de trabalho. Ela põe a mão numa tubulação e diz: "essa aqui está triste". |
 | 391 | **A Zona Sem Sinal** | Um pedaço de Vértice sai do ar. Quem morava nele descobre que está melhor assim. |
-| 398 | **O apagão da Baixa-Maré** | Três noites sem luz. Uma fada do Espinho tira um menino de um elevador parado. Ele passa a dever; ela também, por um motivo que não conta. |
+| 398 | **O apagão da Baixa-Maré** | Três noites sem luz. Uma fada do Espinho tira uma menina de um elevador parado. A menina passa a dever; a fada também, por um motivo que não conta. |
 | 405 | **A Casa Nenhures abre as portas** | Uma empresa sem dono declarado começa a comprar nomes verdadeiros. Paga bem e à vista. |
 | 411 | **A varanda que caiu** | Uma ilha das Varandas despenca no mar em pleno dia. No mesmo mês, as ilhas do Dorso mudam de rumo e a Fundura ouve batidas. |
 | 412 | **Esta Noite do Pacto** | A noite da mini-história. O contrato da Casa Vésper completa noventa e nove anos. Falta uma noite. |

@@ -73,6 +73,7 @@ dialog{background:#240c0c;color:var(--texto);border:4px solid var(--espinho);pad
     <div class="cab"><h2>Rodada <span id="rodada" style="font:22px Silkscreen">1</span></h2><button id="prox">Próximo turno</button><button id="zera">Zerar</button></div>
     <form class="linha" id="entra"><label style="flex:3 1 150px">Quem<input id="qn" placeholder="Nome" autocomplete="off"></label><label>Bônus<input id="qb" type="number" value="0"></label><label>Vida<input id="qv" type="number"></label><button>Entrar</button></form>
     <div class="linha"><label>Ou traga do bestiário<select id="bicho"></select></label><button id="traz">Trazer</button></div>
+    <label class="linha" style="margin-top:8px"><input type="checkbox" id="seg" style="width:auto;min-height:0"> Incluir as criaturas de Portas Fechadas (só pro mestre)</label>
     <ul class="quem" id="quem"></ul>
   </div>
   <div data-aba="Relógio" hidden>
@@ -146,7 +147,8 @@ $('#limpa').onclick = () => { E.hist = []; pinta(); };
 const ordena = () => E.quem.sort((a, b) => b.ini - a.ini);
 function entra(p) { const vez = E.andou && E.quem[E.vez]; E.quem.push(p); ordena(); E.vez = Math.max(0, E.quem.indexOf(vez)); if (!vez) E.vez = 0; pinta(); }
 $('#entra').onsubmit = e => { e.preventDefault(); const n = $('#qn').value.trim(); if (!n) return $('#qn').focus(); entra({ n, ini: sorteia(20) + (+$('#qb').value || 0), v: $('#qv').value }); $('#qn').value = $('#qv').value = ''; $('#qn').focus(); };
-$('#bicho').append(...D.monstros.map((m, i) => el('option', { value: i, textContent: `${m.nome} · ND ${m.nd}` })));
+const bichos = () => $('#bicho').replaceChildren(...D.monstros.map((m, i) => m.seg && !$('#seg').checked ? null : el('option', { value: i, textContent: `${m.nome} · ND ${m.nd}` })).filter(Boolean));
+$('#seg').onchange = bichos; bichos();
 $('#traz').onclick = () => { const m = D.monstros[$('#bicho').value], n = E.quem.filter(q => q.base === m.nome).length; entra({ n: m.nome + (n ? ' ' + (n + 1) : ''), base: m.nome, ini: sorteia(20) + Math.floor(m.ataque / 2), v: m.vida, m }); };
 $('#prox').onclick = () => { if (!E.quem.length) return; E.andou = true; if (++E.vez >= E.quem.length) { E.vez = 0; E.rodada++; } pinta(); };
 $('#zera').onclick = () => { E.quem = []; E.vez = 0; E.rodada = 1; E.andou = false; pinta(); };

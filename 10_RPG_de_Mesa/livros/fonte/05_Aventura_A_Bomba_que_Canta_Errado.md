@@ -20,7 +20,7 @@ Seis badaladas, à vista da mesa. Risque uma quando o grupo descansar, falhar fe
 
 > A sala de controle cheira a café velho e plástico quente. Nove telas, nove luzes verdes. Lírio Maré não dorme há dois dias e aponta pra sétima. "Tudo normal", diz a tela. O chão, debaixo dos pés de vocês, está cantarolando.
 
-**Quem está aqui:** Lírio, tenso; Dona Ivone, com a mão na parede; Bené, com o livro de prata. Ysolde assiste da porta. Quem estiver com um jogador não aparece como coadjuvante.
+**Quem está aqui:** Lírio, tensa; Dona Ivone, com a mão na parede; Bené, com o livro de prata. Ysolde assiste da porta. Quem estiver com um jogador não aparece como coadjuvante.
 
 **O que oferecem:** 60 gotas por pessoa, e uma dívida leve da Casa Vésper a favor do grupo.
 

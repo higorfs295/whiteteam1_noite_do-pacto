@@ -19,7 +19,7 @@ Esta pasta é a **base comum** de dois projetos, desenvolvidos cada um na sua br
 | [`04_Lugares.md`](04_Lugares.md) | 8 terras, 38 lugares e os 11 bairros de Nova Aurora |
 | [`05_Segredos.md`](05_Segredos.md) | **Spoiler.** A verdade por trás de tudo e os finais. Só pro mestre |
 | [`Mapas/`](Mapas/) | Mundo, Fundura, Cortes (mesa e mestre) e Nova Aurora, em PNG 1920 × 1080 |
-| [`Arte/`](Arte/) | 154 figuras em pixel art, com folhas de animação. [Catálogo](Arte/catalogo.png) |
+| [`Arte/`](Arte/) | 154 figuras em pixel art, com folhas de animação. [Catálogo](Arte/catalogo.png). Mais 30 ícones de objetos em `Arte/achados/` e 33 figuras dos eventos secretos (**spoiler**: `catalogo_segredos.png`) |
 | [`dados/`](dados/) | Os JSON de onde sai tudo |
 | [`ferramentas/`](ferramentas/) | Os scripts que geram arte, mapas e documentos |
 | [`DECISOES.md`](DECISOES.md) | O que foi decidido e por quê |

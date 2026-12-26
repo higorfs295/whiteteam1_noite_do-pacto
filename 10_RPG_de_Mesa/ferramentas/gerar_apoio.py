@@ -5,13 +5,15 @@ Folhas de imprimir que ficam em cima da mesa. Uso: python3 gerar_apoio.py
   mesa/Folhas_de_Apoio.pdf    pacto da mesa, relógios, conflito, coadjuvantes, diário, dívidas, viagem e companhia
   mesa/Cartas.pdf             cláusulas, relíquias, implantes e itens, nove por folha
   mesa/Marcadores.pdf         figuras de dobrar em pé, com a arte do universo
+  mesa/Segredos_do_Mestre.pdf  cartas do Herbário e marcadores dos três eventos secretos
   mapas/Mapas.pdf             mundo, Fundura, Cortes, Nova Aurora e, na última, a versão do mestre
 """
 import html
 import json
 import subprocess
+from gerar_livros import arquivo_de
 from PIL import Image
-from regras import HIBRIDOS, IMPLANTES, TERRAS, RPG, UNI, CLAUSULAS, EQUIP, MONSTROS, POVOS, PRONTOS, PERICIAS, ficha_monstro, ler
+from regras import GRIMORIO, SECRETOS, HIBRIDOS, IMPLANTES, TERRAS, RPG, UNI, CLAUSULAS, EQUIP, MONSTROS, POVOS, PRONTOS, PERICIAS, ficha_monstro, ler
 
 T = ler(RPG / "dados/tabelas.json")
 CSS = (RPG / "ferramentas/estilo.css").read_text().replace("FONTES", (RPG.parent / "08_Identidade_e_Creditos/Fontes").as_uri())
@@ -73,24 +75,41 @@ def folhas():
 
 
 # ------------------------------------------------------------------ cartas
+CSS_CARTA = """.folha{display:grid;grid-template-columns:repeat(3,62mm);grid-auto-rows:87mm;break-after:page;justify-content:center;align-content:start}.folha:last-child{break-after:auto}
+    .c{border:.5pt dashed #9AA5AF;padding:4mm;display:flex;flex-direction:column;font-size:10pt;line-height:1.35;overflow:hidden}.c h3{margin:0;font-size:14.5pt}.c .t{font-size:8pt;color:var(--ambar2);font-weight:600;margin:0 0 2mm}.c i{display:block;margin:0 0 2.5mm}.c .b{margin-top:auto;border-top:.6pt solid var(--navy);padding-top:2mm;font-size:9.2pt}.c img{float:right;height:13mm;margin:0 0 1mm 2mm}"""
+
+
+def em_folhas(cs):
+    return "".join('<div class="folha">' + "".join(cs[i:i + 9]) + "</div>" for i in range(0, len(cs), 9))
+
+
+def carta_clausula(k, n, en, ef, b, de="Cláusula"):
+    return f'<div class="c"><h3>{e(n)}</h3><p class="t">{de} · {k}º círculo · {k} de Tinta</p><i>“{e(en)}”</i><p>{e(ef.replace("*", ""))}</p><p class="b"><b>Brecha.</b> {e(b)}</p></div>'
+
+
 def cartas():
-    css = """.folha{display:grid;grid-template-columns:repeat(3,62mm);grid-auto-rows:87mm;break-after:page;justify-content:center;align-content:start}.folha:last-child{break-after:auto}
-    .c{border:.5pt dashed #9AA5AF;padding:4mm;display:flex;flex-direction:column;font-size:10pt;line-height:1.35;overflow:hidden}.c h3{margin:0;font-size:14.5pt}.c .t{font-size:8pt;color:var(--ambar2);font-weight:600;margin:0 0 2mm}.c i{display:block;margin:0 0 2.5mm}.c .b{margin-top:auto;border-top:.6pt solid var(--navy);padding-top:2mm;font-size:9.2pt}"""
-    cs = [f'<div class="c"><h3>{e(n)}</h3><p class="t">Cláusula · {k}º círculo · {k} de Tinta</p><i>“{e(en)}”</i><p>{e(ef)}</p><p class="b"><b>Brecha.</b> {e(b)}</p></div>' for k, n, en, ef, b in CLAUSULAS]
+    cs = [carta_clausula(*c) for c in CLAUSULAS]
     cs += [f'<div class="c"><h3>{e(a)}</h3><p class="t">Relíquia</p><i>{e(b)}</i><p>{e(c)}</p><p class="b">Só existe uma.</p></div>' for a, b, c in T["reliquias"]]
     cs += [f'<div class="c"><h3>{e(n)}</h3><p class="t">Implante · {g}º grau · {v} g</p><p>{e(x)}</p><p class="b"><b>Defeito.</b> {e(d)}</p></div>' for g, n, x, d, v in IMPLANTES]
+    grau = {1: "Marcado", 2: "Raro", 3: "Único"}
+    cs += [f'<div class="c esp"><h3><img src="{(UNI / "Arte/achados" / arquivo_de(i["nome"])).as_uri()}" alt="">{e(i["nome"])}</h3><p class="t">{e(i["tipo"])} · {grau[i["grau"]]} · {i["g"]} g</p><p>{e(i["faz"])}</p><p class="b"><b>Defeito.</b> {e(i["defeito"])}</p></div>' for i in EQUIP["especiais"]]
+    cs += [f'<div class="c"><h3>{e(n)}</h3><p class="t">Ferramenta · {e(p)} · {g} g</p><p>{e(x)}</p></div>' for n, p, x, g in EQUIP["ferramentas"]]
     cs += [f'<div class="c"><h3>{e(a)}</h3><p class="t">Item · {g} g</p><p>{e(b)}</p><p class="b">Usos:</p></div>' for a, b, g in EQUIP["itens"]]
-    return pagina(css, "".join('<div class="folha">' + "".join(cs[i:i + 9]) + "</div>" for i in range(0, len(cs), 9)))
+    return pagina(CSS_CARTA, em_folhas(cs))
 
 
 # -------------------------------------------------------------- marcadores
-def marcadores():
-    """Cada marcador é uma tira: base, figura, dobra, figura de cabeça pra baixo, base."""
-    css = """.folha{display:flex;flex-wrap:wrap;align-items:flex-start}.m{border:.5pt dashed #9AA5AF;text-align:center;break-inside:avoid;display:flex;flex-direction:column;overflow:hidden}.m div{flex:1;display:flex;align-items:flex-end;justify-content:center;min-height:0;padding:1mm}.m div:first-child{transform:rotate(180deg)}
+CSS_MARCA = """.folha{display:flex;flex-wrap:wrap;align-items:flex-start}.m{border:.5pt dashed #9AA5AF;text-align:center;break-inside:avoid;display:flex;flex-direction:column;overflow:hidden}.m div{flex:1;display:flex;align-items:flex-end;justify-content:center;min-height:0;padding:1mm}.m div:first-child{transform:rotate(180deg)}
     .m img{max-width:100%;max-height:100%;object-fit:contain}.m div+div{border-top:.4pt solid #cfd5da}.m span{font:700 6.6pt Dosis;color:var(--navy);line-height:1;height:5mm;display:grid;place-items:center;background:var(--painel);overflow:hidden}h2{border:0;margin:0 0 1mm;padding:0}p{margin:0 0 3mm}"""
-    def m(ident, nome, w, h, n=1):
-        s = f'<div><img src="{(ART / (ident + ".png")).as_uri()}" alt=""></div>'
-        return f'<div class="m" style="width:{w}mm;height:{2 * h + 5}mm">{s}{s}<span>{e(nome)}</span></div>' * n
+
+
+def m(ident, nome, w, h, n=1):
+    """Cada marcador é uma tira: figura de cabeça pra baixo, dobra, figura, base."""
+    s = f'<div><img src="{(ART / (ident + ".png")).as_uri()}" alt=""></div>'
+    return f'<div class="m" style="width:{w}mm;height:{2 * h + 5}mm">{s}{s}<span>{e(nome)}</span></div>' * n
+
+
+def marcadores():
     curto = lambda n: n.split(",")[0].replace("Dona ", "").split(" ")[0]
     g = "".join(m(p["id"], {"bene": "Bené", "doc": "Doc", "vovoescora": "Vovó Escora", "miragaio": "Mira Gaio"}.get(p["id"], curto(p["nome"])), 25, 30) for p in PRONTOS) + "".join(m(k, p["singular"], 25, 30) for k, p in POVOS.items())
     g += "".join(m(k, n, 25, 30) for k, n in (("feral_onca", "Onça"), ("feral_urso", "Urso"), ("feral_queixada", "Queixada"), ("feral_hiena", "Hiena"), ("feral_morcego", "Morcego"), ("feral_sucuri", "Sucuri"), ("hobgoblin", "Hobgoblin"), ("bichopapao", "Bicho-papão"), ("gremlin", "Gremlin"))) + "".join(m(h[0], h[1], 25, 30) for h in HIBRIDOS["tipos"])
@@ -101,7 +120,20 @@ def marcadores():
             continue
         comuns += m(x["id"], x["nome"], 30, 26, 3 if x["nd"] <= 2 else 2 if x["nd"] == 3 else 1)
         medios += "".join(m(v["id"], v["nome"], 36, 32) for v in x["var"])
-    return pagina(css, f'<h2>Personagens e povos</h2><p>Recorte no tracejado, dobre no meio e cole as costas. A faixa de baixo dobra pra trás e faz de pé.</p><div class="folha">{g}</div><h2 style="break-before:page">Monstros</h2><div class="folha">{comuns}</div><h2 style="break-before:page">Variantes e mutantes</h2><div class="folha">{medios}</div><h2 style="break-before:page">Chefes</h2><div class="folha">{chefes}</div>')
+    return pagina(CSS_MARCA, f'<h2>Personagens e povos</h2><p>Recorte no tracejado, dobre no meio e cole as costas. A faixa de baixo dobra pra trás e faz de pé.</p><div class="folha">{g}</div><h2 style="break-before:page">Monstros</h2><div class="folha">{comuns}</div><h2 style="break-before:page">Variantes e mutantes</h2><div class="folha">{medios}</div><h2 style="break-before:page">Chefes</h2><div class="folha">{chefes}</div>')
+
+
+def segredos():
+    """Só pro mestre: as cartas do Herbário, pra entregar a quem ganhar, e as criaturas que não estão nos outros marcadores."""
+    cs = [carta_clausula(*c, de="Herbário") for c in GRIMORIO]
+    g = m("donaceleste", "Dona Celeste", 25, 30) + m("panda", "Mingau", 25, 24)
+    for x in SECRETOS:
+        w = 60 if x["nd"] > 12 else 44 if x["nd"] >= 7 else 36
+        n = {"autocobre": 2, "matilhagrudada": 3, "oquecresceu": 2, "grifodespelado": 2, "escorpiaomagma": 2, "quatrofomes": 2, "brasapenada": 2}.get(x["id"], 1)
+        if x["id"] != "iris":        # a gárgula cinza não luta; quem luta são as sete
+            g += m(x["id"], x["nome"], w, w, n)
+        g += "".join(m(v["id"], v["nome"], 36, 36) for v in x["var"])
+    return pagina(CSS_CARTA + CSS_MARCA.replace(".folha{", ".tiras{"), em_folhas(cs) + f'<h2>Só pro mestre</h2><p>Recorte no tracejado, dobre no meio e cole as costas.</p><div class="tiras">{g}</div>')
 
 
 def mapas():
@@ -114,7 +146,7 @@ def main():
     (RPG / "mapas").mkdir(exist_ok=True)
     trab, tmp = [], []
     for nome, fn, desc, op in (("mesa/Escudo_do_Mestre", escudo, 4, dict(paisagem=True, margem="10mm")), ("mesa/Folhas_de_Apoio", folhas, 6, dict(margem="14mm")), ("mesa/Cartas", cartas, 6, dict(margem="10mm")),
-                               ("mesa/Marcadores", marcadores, 0, dict(margem="10mm")), ("mapas/Mapas", mapas, 3, dict(paisagem=True, margem="10mm"))):
+                               ("mesa/Marcadores", marcadores, 0, dict(margem="10mm")), ("mesa/Segredos_do_Mestre", segredos, 0, dict(margem="10mm")), ("mapas/Mapas", mapas, 3, dict(paisagem=True, margem="10mm"))):
         h = RPG / (nome + ".tmp.html")
         h.write_text(fn(), encoding="utf-8"); tmp.append(h)
         trab.append(dict(html=str(h), pdf=str(RPG / (nome + ".pdf")), **op))

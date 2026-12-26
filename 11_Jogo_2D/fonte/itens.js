@@ -28,7 +28,7 @@ corte('sabre_gelo', 'Sabre de gelo', 27, 19, 40, 'gelo', '#9fe0ff', 'espada', 'G
 corte('espada_prata', 'Espada de prata', 37, 20, 46, 'luz', '#eef2fa', 'espada', 'Tudo o que ela corta fica registrado.');
 corte('lamina_ambar', 'Lâmina de âmbar', 54, 19, 50, 'fogo', '#f0b44c', 'espada', 'Ainda está quente do ano 3.', { luz: [.9, .55, .2] });
 const tiro = (id, nome, dano, tempo, el, cor, forma, desc, o) => I(id, nome, 'tiro', { dano, tempo, el, velo: 7, i: [forma, cor], desc, ...o });
-tiro('funda_plasma', 'Funda de plasma', 9, 26, 'luz', '#5aa9ff', 'funda', 'O brinquedo do Lírio, com ajustes.');
+tiro('funda_plasma', 'Funda de plasma', 9, 26, 'luz', '#5aa9ff', 'funda', 'O brinquedo da Lírio, com ajustes.');
 tiro('revolver_rolha', 'Revólver de rolha', 10, 28, '', '#a5702f', 'pistola', 'Barulho que acorda o quarteirão.');
 tiro('besta_bolso', 'Besta de bolso', 9, 25, '', '#8a5f3a', 'besta', 'Cabe na manga. O barulho não.');
 tiro('arco_cabo', 'Arco de cabo', 16, 26, '', '#d9813f', 'arco', 'Corda de fibra roída. Funciona.');
@@ -59,7 +59,7 @@ amu('lente', 'Lente de realidade aumentada', '#5aa9ff', 'lente', 'Minério perto
 amu('faixa_plantao', 'Faixa de plantão', '#2c74c9', 'fita', 'Vida volta mais rápido.', { regen: 2 });
 amu('lacre_prata', 'Lacre de prata', '#dfe6f2', 'selo', 'Tinta volta duas vezes mais rápido.', { tinta: 2 });
 
-I('caldo', 'Caldo da Baixa-Maré', 'usa', { cura: 50, i: ['tigela', '#e0873f'], desc: 'Cura 50. A receita é da avó do Lírio.' });
+I('caldo', 'Caldo da Baixa-Maré', 'usa', { cura: 50, i: ['tigela', '#e0873f'], desc: 'Cura 50. A receita é da avó da Lírio.' });
 I('kit', 'Kit de primeiros socorros', 'usa', { cura: 120, i: ['kit', '#e9e5dc'], desc: 'Cura 120.' });
 I('frasco_tinta', 'Frasco de tinta', 'usa', { tinta: 50, i: ['frasco', '#b28dff'], desc: 'Recupera 50 de Tinta.' });
 I('cafe', 'Café do plantão', 'usa', { pressa: 3600, i: ['xicara', '#6b4a35'], desc: 'Um minuto mais rápido em tudo.' });

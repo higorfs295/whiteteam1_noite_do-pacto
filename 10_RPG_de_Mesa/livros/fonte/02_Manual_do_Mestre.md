@@ -4,6 +4,10 @@
 
 > **Contém segredos do mundo.** Se você vai jogar na mesa de outra pessoa, pare aqui.
 
+**Primeira vez mestrando?** Comece por *Primeiros Passos*: as regras de uma noite em meia página e oito aventuras curtas. Volte aqui depois.
+
+**Há um livro que os jogadores não devem saber que existe:** *Portas Fechadas*, com três acontecimentos secretos.
+
 ## 1. O seu trabalho
 
 Você é a Corte de Prata da mesa. Isso quer dizer três coisas:
@@ -157,6 +161,8 @@ Nenhum monstro sozinho deve passar do nível do grupo + 2, a não ser chefe.
 | 4 a 6 | Gente de quem já ouviram falar | Uma cidade, uma linha de trem, uma tumba real |
 | 7 a 9 | Gente que chamam quando não há mais ninguém | Uma terra |
 | 10 | Gente que vai dar nome a rua | O jeito como o mundo segura a palavra |
+
+**Objetos especiais.** O livro *Arsenal* tem trinta, em três graus. Um Marcado por personagem até o nível 3, um Raro por volta do 5 e um Único depois do 8 é um ritmo confortável [estimativa, sem teste em mesa].
 
 ### Dez objetos com história
 

@@ -15,6 +15,8 @@ Vocês precisam de três a cinco pessoas, papel, uma ficha por jogador e dados d
 
 **Quer jogar hoje, longe de Nova Aurora?** Pegue os outros seis prontos, os Aventureiros das Terras, e uma das sete aventuras de `pdf/07_Sete_Portas.pdf`.
 
+**Ninguém na mesa jogou antes?** `pdf/09_Primeiros_Passos.pdf` tem um treino de vinte minutos e oito aventuras curtas. Só quem vai mestrar precisa ler.
+
 O mundo se chama **Arrebol**, e a regra dele é uma só: **toda promessa tem peso**. Quando alguém quebra uma, ela levanta e vira monstro.
 
 O resto depende de onde você está. São oito terras, e a mais famosa, a das cortes de fadas e da chuva de néon, é uma das menores. Em Urrana, lobisomens fecham acordo pelo cheiro. Em Vértice, seu braço tem mensalidade. No Areal, quem governa morreu há sete séculos. Embaixo de tudo existe outra terra inteira, sem luz. Vocês podem nunca pôr os pés em Nova Aurora e jogar por anos.
@@ -141,9 +143,14 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 
 **Como ler.** Todo povo tem três traços. Os dois primeiros são vantagens. O terceiro é o **peso**, aquilo que complica a sua vida, menos no humano, que tem três vantagens. Escolha também **uma linhagem**.
 
+<div class="entrada ficha-povo">
+
 ### Feéricos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/feerico.png" alt="Feérico" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Os antigos senhores de Arrebol. Trocaram castelos por torres de vidro e juramentos por contratos.*
 
@@ -153,17 +160,30 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Asas.** Uma vez por cena, você plana ou voa até 9 m. Cair nunca te causa dano.
 - **Alergia a ferro.** Arma de ferro causa +1d6 em você. Segurar ferro puro por uma rodada custa 1 de Vida. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Do Espinho.* Uma vez por cena, ao apontar uma contradição de alguém, essa pessoa fica Indeferida.
-- *Da Maré.* Você nunca fica Exausto por falta de sono.
-- *De Prata.* Você sabe na hora se um texto é falso, incompleto ou foi alterado.
-- *Da Geada.* Você ignora frio e lembra palavra por palavra do que ouviu hoje.
-- *Sem corte.* Troque Voz por Passo no bônus do povo. Seu voo chega a 18 m.
+**Linhagens** (escolha uma)
+
+- **Do Espinho.** Uma vez por cena, ao apontar uma contradição de alguém, essa pessoa fica Indeferida.
+- **Da Maré.** Você nunca fica Exausto por falta de sono.
+- **De Prata.** Você sabe na hora se um texto é falso, incompleto ou foi alterado.
+- **Da Geada.** Você ignora frio e lembra palavra por palavra do que ouviu hoje.
+- **Sem corte.** Troque Voz por Passo no bônus do povo. Seu voo chega a 18 m.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Humanos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/humano.png" alt="Humano" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Os únicos que mentem com naturalidade. Num mundo de contratos, isso é quase magia.*
 
@@ -173,16 +193,29 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Mão de ferro.** Você usa qualquer equipamento de ferro sem penalidade.
 - **Gente que conhece gente.** Em qualquer lugar habitado, você tem um conhecido. Diga o nome e por que ele está chateado com você.
 
-**Linhagens**
+</div>
+<div>
 
-- *Da vila.* Escolha mais um conhecido por sessão: ele também está chateado.
-- *De estrada.* Seu grupo nunca se perde em estrada, trilha ou rota que alguém já tenha usado.
-- *De matilha.* Você entende a linguagem corporal de feras e ferais, e eles a sua.
-- *De licença.* Você sabe operar qualquer máquina com botão.
+**Linhagens** (escolha uma)
+
+- **Da vila.** Escolha mais um conhecido por sessão: ele também está chateado.
+- **De estrada.** Seu grupo nunca se perde em estrada, trilha ou rota que alguém já tenha usado.
+- **De matilha.** Você entende a linguagem corporal de feras e ferais, e eles a sua.
+- **De licença.** Você sabe operar qualquer máquina com botão.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Ferrenhos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/ferrenho.png" alt="Ferrenho" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Mineiros que fizeram um pacto com a montanha e receberam minério no lugar do sangue.*
 
@@ -192,15 +225,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Pele de minério.** +1 de Defesa quando você não usa armadura pesada.
 - **Pesado.** Você não nada e não plana. Também não é empurrado contra a vontade. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De veio.* Você sabe onde é norte, onde é fundo e de que é feita a parede.
-- *De bigorna.* Uma arma que você passou um descanso afiando causa +1 de dano até o próximo.
-- *De sucata.* Você pode instalar um implante do 1º grau sem contar no limite.
+**Linhagens** (escolha uma)
+
+- **De veio.** Você sabe onde é norte, onde é fundo e de que é feita a parede.
+- **De bigorna.** Uma arma que você passou um descanso afiando causa +1 de dano até o próximo.
+- **De sucata.** Você pode instalar um implante do 1º grau sem contar no limite.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Mareanos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/mareano.png" alt="Mareano" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Povo anfíbio das cidades afundadas, que conversa por luz.*
 
@@ -210,15 +256,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Fala acesa.** Você se comunica em silêncio com quem enxergar seu rosto a até 30 m.
 - **Pele que seca.** Sem água por um dia inteiro, você fica Exausto. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De recife.* Sua luz ilumina 9 m e muda de cor à vontade.
-- *De fossa.* Você enxerga no escuro a 18 m e ignora pressão.
-- *De água doce.* Pele que seca só te pega depois de três dias.
+**Linhagens** (escolha uma)
+
+- **De recife.** Sua luz ilumina 9 m e muda de cor à vontade.
+- **De fossa.** Você enxerga no escuro a 18 m e ignora pressão.
+- **De água doce.** Pele que seca só te pega depois de três dias.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Nomeados
 
 <img src="../../09_Universo_Expandido/Arte/grandes/nomeado.png" alt="Nomeado" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Máquinas que acordaram no dia em que alguém lhes deu um nome de verdade.*
 
@@ -228,16 +287,29 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Porta de serviço.** Você se conecta a um sistema encostando nele: +3 no primeiro teste de Astúcia contra ele.
 - **Nome gravado.** Seu nome verdadeiro está escrito em alguma parte do seu corpo. Quem o ler ganha +3 contra você. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De peso.* Você carrega o triplo e não é derrubado por ninguém do seu tamanho.
-- *De serviço.* +3 em Leitura de sala com quem você já atendeu alguma vez.
-- *De bolso.* Você tem meio metro e pode ser carregado como objeto sem que ninguém repare.
-- *De voo.* Uma vez por cena, voe até 12 m.
+**Linhagens** (escolha uma)
+
+- **De peso.** Você carrega o triplo e não é derrubado por ninguém do seu tamanho.
+- **De serviço.** +3 em Leitura de sala com quem você já atendeu alguma vez.
+- **De bolso.** Você tem meio metro e pode ser carregado como objeto sem que ninguém repare.
+- **De voo.** Uma vez por cena, voe até 12 m.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Urutaus
 
 <img src="../../09_Universo_Expandido/Arte/grandes/urutau.png" alt="Urutau" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Povo-ave da noite, sentinelas que enxergam de olhos fechados.*
 
@@ -247,15 +319,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Virar galho.** Imóvel, você tem +3 em Furtividade, mesmo à vista.
 - **Bicho da noite.** Sob luz forte do dia, −1 em testes de Vigilância. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De galho.* Virar galho funciona também andando devagar.
-- *De poste.* Você ouve conversa normal a 30 m.
-- *De torre.* Você plana 9 m por metro que cair.
+**Linhagens** (escolha uma)
+
+- **De galho.** Virar galho funciona também andando devagar.
+- **De poste.** Você ouve conversa normal a 30 m.
+- **De torre.** Você plana 9 m por metro que cair.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Miceliais
 
 <img src="../../09_Universo_Expandido/Arte/grandes/micelial.png" alt="Micelial" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Colônias de fungo que andam, pensam em plural e lembram pelos fios do chão.*
 
@@ -265,15 +350,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Esporo calmante.** Uma vez por cena, um aliado a até 3 m se livra de Abalado ou Envenenado.
 - **Teme fogo.** Dano de fogo em você aumenta em +1d6. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Chapéu-azul.* Uma vez por cena, brilhe a 9 m: revela o que estiver invisível.
-- *Orelha-de-pau.* +1 de Defesa e meia Vida perdida por queda.
-- *Fio-longo.* Você troca recados com outro micelial em qualquer chão ligado ao seu.
+**Linhagens** (escolha uma)
+
+- **Chapéu-azul.** Uma vez por cena, brilhe a 9 m: revela o que estiver invisível.
+- **Orelha-de-pau.** +1 de Defesa e meia Vida perdida por queda.
+- **Fio-longo.** Você troca recados com outro micelial em qualquer chão ligado ao seu.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Cinzarros
 
 <img src="../../09_Universo_Expandido/Arte/grandes/cinzarro.png" alt="Cinzarro" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Herdeiros da Corte da Brasa. Apagam, reacendem e perdem uma lembrança a cada vez.*
 
@@ -283,15 +381,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Brasa na palma.** Você acende fogo com a mão e ignora calor comum.
 - **Água dói.** Mergulhado, você perde 1d4 de Vida por rodada. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Brasa-viva.* Seu toque causa 1d6 de fogo.
-- *Cinza-fria.* Você ignora Abalado.
-- *Vidro-negro.* Comece sem uma lembrança importante e com +2 de Vida por nível ímpar.
+**Linhagens** (escolha uma)
+
+- **Brasa-viva.** Seu toque causa 1d6 de fogo.
+- **Cinza-fria.** Você ignora Abalado.
+- **Vidro-negro.** Comece sem uma lembrança importante e com +2 de Vida por nível ímpar.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Ecos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/eco.png" alt="Eco" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Gente que morreu com um contrato em aberto e continua obrigada a comparecer.*
 
@@ -301,15 +412,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Linha cruzada.** Você ouve ligações e mensagens que passem a até 9 m.
 - **Cláusula âncora.** Existe um objeto que te prende ao mundo. Longe dele por um dia, você some até alguém trazê-lo. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De linha.* Você viaja por um fio até a outra ponta, uma vez por descanso longo.
-- *De gelo.* Uma vez por sessão, mostre a todos uma cena que presenciou.
-- *De navio.* Você mexe em cordas, velas e portas a até 9 m sem tocar.
+**Linhagens** (escolha uma)
+
+- **De linha.** Você viaja por um fio até a outra ponta, uma vez por descanso longo.
+- **De gelo.** Uma vez por sessão, mostre a todos uma cena que presenciou.
+- **De navio.** Você mexe em cordas, velas e portas a até 9 m sem tocar.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Capivanos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/capivano.png" alt="Capivano" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Povo-capivara dos canais. Diplomatas natos, porque nunca viram motivo pra pressa.*
 
@@ -319,15 +443,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Bom de água.** Você nada na velocidade normal e prende o fôlego por 10 minutos.
 - **Sem pressa.** Você age por último na primeira rodada, mas tem +3 no seu primeiro teste da cena. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De canal.* Todo barqueiro te dá passagem.
-- *De brejo.* +3 em Fôlego dentro da água.
-- *De serra.* Você ignora frio e carrega o dobro.
+**Linhagens** (escolha uma)
+
+- **De canal.** Todo barqueiro te dá passagem.
+- **De brejo.** +3 em Fôlego dentro da água.
+- **De serra.** Você ignora frio e carrega o dobro.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Ferais
 
 <img src="../../09_Universo_Expandido/Arte/grandes/feral.png" alt="Feral" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Gente de duas peles. Lobisomem é o nome que a cidade dá; em Urrana chama-se vizinho.*
 
@@ -337,19 +474,32 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Faro.** +3 pra seguir rastro, reconhecer alguém pelo cheiro ou notar veneno.
 - **A fera cobra.** Ao cair à metade da Vida, teste Vontade, CD 13. Falhou, você vira a fera sem querer e ataca quem estiver mais perto até alguém dizer o seu nome a até 9 m. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Lobo.* Na forma de fera, +2 de dano contra alvo que tenha um aliado seu ao lado.
-- *Onça.* Na forma de fera, você salta 9 m e o primeiro golpe de surpresa causa +1d8.
-- *Urso.* Na forma de fera, a Vida extra é 3 × nível.
-- *Queixada.* Na forma de fera, corra em linha reta e derrube quem estiver no caminho (Corpo resiste).
-- *Hiena.* Na forma de fera, sua risada deixa Abalado quem falhar em Vontade, uma vez por cena.
-- *Morcego.* Na forma de fera, você voa a sua velocidade normal, sem carregar ninguém.
-- *Sucuri.* Na forma de fera, quem você acertar fica Preso até passar em Corpo.
+**Linhagens** (escolha uma)
+
+- **Lobo.** Na forma de fera, +2 de dano contra alvo que tenha um aliado seu ao lado.
+- **Onça.** Na forma de fera, você salta 9 m e o primeiro golpe de surpresa causa +1d8.
+- **Urso.** Na forma de fera, a Vida extra é 3 × nível.
+- **Queixada.** Na forma de fera, corra em linha reta e derrube quem estiver no caminho (Corpo resiste).
+- **Hiena.** Na forma de fera, sua risada deixa Abalado quem falhar em Vontade, uma vez por cena.
+- **Morcego.** Na forma de fera, você voa a sua velocidade normal, sem carregar ninguém.
+- **Sucuri.** Na forma de fera, quem você acertar fica Preso até passar em Corpo.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Goblins
 
 <img src="../../09_Universo_Expandido/Arte/grandes/goblin.png" alt="Goblin" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Pequenos, verdes, barulhentos e donos de metade do que você perdeu. Inventaram o conserto, a gambiarra e a segunda-feira de troca.*
 
@@ -359,17 +509,30 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Tá aqui em algum lugar.** Uma vez por cena, tire do bolso um objeto comum de até 10 gotas que faria sentido alguém ter jogado fora.
 - **Dedo coçando.** Diante de coisa brilhante e sem vigia, teste Vontade, CD 13, ou pegue. Dá pra gastar 1 Brecha e só suspirar. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De tralha.* Consertar coisa quebrada leva metade do tempo e dispensa kit.
-- *De bueiro.* Você ignora doença e veneno de coisa estragada.
-- *Hobgoblin.* Troque Dedo coçando por Ordem é ordem: não consegue ignorar uma regra escrita sem passar em Vontade, CD 13.
-- *Bicho-papão.* Você é do tamanho de uma porta. Perde Cabe em qualquer canto e ganha +1d6 de dano contra alvo surpreso.
-- *Gremlin.* Uma vez por cena, uma máquina a 9 m falha por uma rodada. Pode ser a do seu amigo.
+**Linhagens** (escolha uma)
+
+- **De tralha.** Consertar coisa quebrada leva metade do tempo e dispensa kit.
+- **De bueiro.** Você ignora doença e veneno de coisa estragada.
+- **Hobgoblin.** Troque Dedo coçando por Ordem é ordem: não consegue ignorar uma regra escrita sem passar em Vontade, CD 13.
+- **Bicho-papão.** Você é do tamanho de uma porta. Perde Cabe em qualquer canto e ganha +1d6 de dano contra alvo surpreso.
+- **Gremlin.** Uma vez por cena, uma máquina a 9 m falha por uma rodada. Pode ser a do seu amigo.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Ciborgues
 
 <img src="../../09_Universo_Expandido/Arte/grandes/ciborgue.png" alt="Ciborgue" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Gente que trocou um pedaço de si por peça. Uns quiseram, outros acordaram assim, e todos têm boleto.*
 
@@ -379,16 +542,29 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Modo manual.** Uma vez por cena, ignore uma condição até o fim do seu próximo turno.
 - **Licença vencendo.** Quem tiver o número da sua licença desliga uma peça sua por uma rodada (Engenho resiste). Um dia inteiro sem recarga deixa você Exausto. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De obra.* Seu golpe desarmado causa 1d8.
-- *De guerra.* Você começa treinado em Luta ou Sangue-frio, à escolha, sem gastar treino.
-- *De luxo.* Uma vez por sessão, mude rosto e voz por uma cena.
-- *Clandestino.* Você não tem número de licença, mas um 1 natural desliga um implante até o fim da cena.
+**Linhagens** (escolha uma)
+
+- **De obra.** Seu golpe desarmado causa 1d8.
+- **De guerra.** Você começa treinado em Luta ou Sangue-frio, à escolha, sem gastar treino.
+- **De luxo.** Uma vez por sessão, mude rosto e voz por uma cena.
+- **Clandestino.** Você não tem número de licença, mas um 1 natural desliga um implante até o fim da cena.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Androides
 
 <img src="../../09_Universo_Expandido/Arte/grandes/androide.png" alt="Androide" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Pessoas de fábrica. Diferente dos nomeados, que eram coisas e acordaram, androide já saiu da caixa falando bom-dia.*
 
@@ -398,16 +574,29 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Sem pulso.** Você não come nem respira e pode se passar por desligado. Só um teste de Registro, CD 16, percebe. Cura vem de Ofício, não de remédio.
 - **Frase de fábrica.** Existe uma frase que te comanda. Quem a disser te dá uma ordem de uma palavra: Vontade, CD 16, ou você obedece no próximo turno. Escreva a frase e entregue ao mestre. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De companhia.* Uma vez por cena, quem conversar dez minutos com você se livra de Abalado.
-- *De vigia.* Você lembra de todo rosto que já viu.
-- *De série.* +3 pra passar despercebido em qualquer lugar com androides.
-- *De cena.* Você imita voz e jeito de quem observou por uma hora.
+**Linhagens** (escolha uma)
+
+- **De companhia.** Uma vez por cena, quem conversar dez minutos com você se livra de Abalado.
+- **De vigia.** Você lembra de todo rosto que já viu.
+- **De série.** +3 pra passar despercebido em qualquer lugar com androides.
+- **De cena.** Você imita voz e jeito de quem observou por uma hora.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Enxames
 
 <img src="../../09_Universo_Expandido/Arte/grandes/enxame.png" alt="Enxame" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Uma pessoa só, feita de alguns milhares de máquinas do tamanho de um besouro.*
 
@@ -417,15 +606,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Olho avulso.** Deixe uma peça sua num lugar e veja por ela a até 100 m. Uma por vez.
 - **Vento contra.** Dano em área te causa +1d6, e ventania forte te deixa Ofuscado. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De lata.* +1 de Defesa.
-- *De vidro.* +3 em Furtividade sob sol ou letreiro.
-- *De papel.* Você lê qualquer documento encostando nele, dobrado ou lacrado.
+**Linhagens** (escolha uma)
+
+- **De lata.** +1 de Defesa.
+- **De vidro.** +3 em Furtividade sob sol ou letreiro.
+- **De papel.** Você lê qualquer documento encostando nele, dobrado ou lacrado.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Bis
 
 <img src="../../09_Universo_Expandido/Arte/grandes/bis.png" alt="Bis" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Segunda via de alguém. Cultivados em tanque pra substituir, doar ou assinar no lugar do original, e que resolveram ter opinião.*
 
@@ -435,15 +637,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Lembrança emprestada.** Uma vez por sessão, faça ao mestre uma pergunta que o original saberia responder.
 - **Segunda via.** O que o original deve, você deve. Comece com uma dívida séria que não é sua; o mestre diz de quem. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Substituto.* Treino grátis em Leitura de sala ou Comunicação.
-- *Reserva.* +2 de Vida no nível 1 e +1 em cada nível par.
-- *De lote.* Você tem irmãos com a mesma cara. Uma vez por sessão, um deles está por perto.
+**Linhagens** (escolha uma)
+
+- **Substituto.** Treino grátis em Leitura de sala ou Comunicação.
+- **Reserva.** +2 de Vida no nível 1 e +1 em cada nível par.
+- **De lote.** Você tem irmãos com a mesma cara. Uma vez por sessão, um deles está por perto.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Toupos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/toupo.png" alt="Toupo" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Povo-toupeira, engenheiros de galeria. Já cavavam metrô quando a superfície ainda discutia a roda.*
 
@@ -453,15 +668,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Nariz que enxerga.** Você percebe tudo o que toca o chão a até 18 m. Escuro e Ofuscado não te atrapalham nesse alcance.
 - **Céu demais.** Na primeira vez no dia em que ficar sob céu aberto, teste Vontade, CD 13, ou fique Abalado até achar um teto. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Escorador.* Uma vez por cena, impeça um desabamento, queda ou porta de fechar por uma rodada.
-- *Farejador.* Nariz que enxerga alcança 36 m se você ficar parado.
-- *De beirada.* Você não tem Céu demais, mas o faro só alcança 9 m.
+**Linhagens** (escolha uma)
+
+- **Escorador.** Uma vez por cena, impeça um desabamento, queda ou porta de fechar por uma rodada.
+- **Farejador.** Nariz que enxerga alcança 36 m se você ficar parado.
+- **De beirada.** Você não tem Céu demais, mas o faro só alcança 9 m.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Quitinos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/quitino.png" alt="Quitino" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Povo-inseto de colmeia. Cada um nasce com uma função e, desde a última rainha, com o direito de trocar.*
 
@@ -471,16 +699,29 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Casca.** +1 de Defesa quando não usa armadura média nem pesada.
 - **Frio na junta.** No frio forte você anda metade e age por último na rodada. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Operário.* Você carrega o triplo do que uma pessoa carregaria.
-- *Soldado.* Sua mordida causa 1d8, e Casca vale +2.
-- *Alado.* Uma vez por cena, voe até 12 m.
-- *Cera.* Uma vez por descanso curto, sele a ferida de alguém: 1d8 de Vida.
+**Linhagens** (escolha uma)
+
+- **Operário.** Você carrega o triplo do que uma pessoa carregaria.
+- **Soldado.** Sua mordida causa 1d8, e Casca vale +2.
+- **Alado.** Uma vez por cena, voe até 12 m.
+- **Cera.** Uma vez por descanso curto, sele a ferida de alguém: 1d8 de Vida.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Pálidos
 
 <img src="../../09_Universo_Expandido/Arte/grandes/palido.png" alt="Pálido" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Descendentes de quem desceu na noite da Quebra e fechou a porta. Quatro séculos depois, a porta ainda está fechada, do lado deles.*
 
@@ -490,15 +731,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Pé de musgo.** +3 em Furtividade no escuro ou na penumbra.
 - **Olho fino.** Luz do dia ou clarão te deixa Ofuscado na primeira rodada de cada cena. Óculos escuros resolvem, até alguém os tirar. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Do lago.* Você prende o fôlego por dez minutos e não faz som na água.
-- *Do coro.* Uma vez por cena, seu estalo mostra ao grupo inteiro o formato do lugar a 36 m.
-- *Da porta.* +3 pra perceber quem não deveria estar ali.
+**Linhagens** (escolha uma)
+
+- **Do lago.** Você prende o fôlego por dez minutos e não faz som na água.
+- **Do coro.** Uma vez por cena, seu estalo mostra ao grupo inteiro o formato do lugar a 36 m.
+- **Da porta.** +3 pra perceber quem não deveria estar ali.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Alísios
 
 <img src="../../09_Universo_Expandido/Arte/grandes/alisio.png" alt="Alísio" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Gente do vento. Moram em pedras que flutuam e nunca entenderam por que o resto do mundo aceita ficar embaixo.*
 
@@ -508,15 +762,28 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Soprar.** Ação bônus: empurre 3 m uma criatura (Corpo resiste) ou um objeto leve a até 9 m.
 - **Leve demais.** Tudo que te empurra te leva o dobro da distância, e em lugar fechado e sem vento você tem −1 em Fôlego. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *Brisa.* Uma vez por cena, um aliado a 9 m também não sofre dano de queda.
-- *Vendaval.* Soprar empurra 6 m e derruba.
-- *Calmaria.* Projétil contra você ou quem estiver ao seu lado tem −3 pra acertar uma vez por rodada.
+**Linhagens** (escolha uma)
+
+- **Brisa.** Uma vez por cena, um aliado a 9 m também não sofre dano de queda.
+- **Vendaval.** Soprar empurra 6 m e derruba.
+- **Calmaria.** Projétil contra você ou quem estiver ao seu lado tem −3 pra acertar uma vez por rodada.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada ficha-povo">
 
 ### Teiús
 
 <img src="../../09_Universo_Expandido/Arte/grandes/teiu.png" alt="Teiú" align="right" height="96">
+
+<div class="dupla">
+<div>
 
 *Povo-lagarto do areal, guias, coveiros e guardiões de testamento. Pacientes como pedra no sol e, quando querem, igualmente rápidos.*
 
@@ -526,12 +793,20 @@ São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode da
 - **Soltar o rabo.** Uma vez por descanso longo, reação: evite por completo um golpe que ia te acertar. A cauda fica e distrai o agressor.
 - **Sangue frio.** No frio você tem −1 em testes de Passo, e a primeira ação de cada cena é sempre a última. *(peso)*
 
-**Linhagens**
+</div>
+<div>
 
-- *De areia.* Você passa três dias sem água.
-- *De tumba.* Morto-vivo de ND até o seu nível precisa passar em Vontade pra te atacar primeiro.
-- *Camaleão.* Parado, sua pele copia o fundo: +3 em Furtividade.
-- *De espinho.* Quem te agarrar ou bater desarmado sofre 1d4.
+**Linhagens** (escolha uma)
+
+- **De areia.** Você passa três dias sem água.
+- **De tumba.** Morto-vivo de ND até o seu nível precisa passar em Vontade pra te atacar primeiro.
+- **Camaleão.** Parado, sua pele copia o fundo: +3 em Furtividade.
+- **De espinho.** Quem te agarrar ou bater desarmado sofre 1d4.
+
+</div>
+</div>
+
+</div>
 
 ### Híbridos
 
@@ -555,82 +830,412 @@ Filho de dois povos não é meio de nada. É uma pessoa que herdou de dois lados
 
 #### Misturas que têm nome
 
-**Meio-fada** (feérico e humano). *Olho de berço:* Você pode mentir e enxerga através de ilusão com um teste de Vigilância, CD 13. Se o seu peso for Alergia a ferro, ela vira só −1 em testes enquanto carregar ferro.
+<div class="grade">
 
-**Fada-de-ferro** (feérico e ferrenho). *Anticorpo:* Ferro não te causa dano extra, e seus golpes desarmados causam 1d6 de ferro.
+<div class="item">
 
-**Salgado** (mareano e humano). *Meia guelra:* Você respira na água por uma hora por dia e não seca.
+#### Meio-fada
 
-**Brejeiro** (capivano e mareano). *Remanso:* Dentro da água, quem começar o turno a 3 m de você não consegue atacar se falhar em Vontade, uma vez por cena.
+<img src="../../09_Universo_Expandido/Arte/grandes/meiofada.png" alt="Meio-fada" align="right" height="64">
 
-**Filho-do-vapor** (cinzarro e mareano). *Pressão:* Uma vez por cena, solte vapor em 3 m: todos ali ficam Ofuscados por uma rodada, menos você.
+**Feérico + humano**
 
-**Meio-lobo** (feral e humano). *Fera de bolso:* Suas unhas causam 1d6 e nunca te abandonam: a fera não te domina, só te deixa de mau humor.
+*Olho de berço.* Você pode mentir e enxerga através de ilusão com um teste de Vigilância, CD 13. Se o seu peso for Alergia a ferro, ela vira só −1 em testes enquanto carregar ferro.
 
-**Fera-de-espinho** (feral e feérico). *Uivo sem mentira:* Uma vez por cena, uive um fato verdadeiro: todo mundo a 30 m ouve e sabe que é verdade.
+</div>
 
-**Mascate** (goblin e humano). *Preço dos dois lados:* Ao negociar, você sabe o mínimo que o outro aceitaria.
+<div class="item">
 
-**Chaveiro** (goblin e ferrenho). *Dedo-gazua:* Seus dedos servem de ferramenta. Fechadura comum abre sem teste.
+#### Fada-de-ferro
 
-**Filho-de-oficina** (androide e humano). *Batida própria:* A cura funciona em você de qualquer jeito: remédio, cláusula ou solda.
+<img src="../../09_Universo_Expandido/Arte/grandes/fadaferro.png" alt="Fada-de-ferro" align="right" height="64">
 
-**Bolor-de-lata** (micelial e nomeado). *Dois votos:* Quando falhar em Vontade, a outra metade tenta de novo. Uma vez por cena.
+**Feérico + ferrenho**
 
-**Vigia-cego** (urutau e pálido). *Ouvir a mentira:* Você percebe a mudança na voz: +3 em Leitura de sala com quem está falando.
+*Anticorpo.* Ferro não te causa dano extra, e seus golpes desarmados causam 1d6 de ferro.
 
-**Enxertado** (quitino e humano). *Muda:* Uma vez por descanso longo, saia da própria casca: livre-se de todas as condições e deixe uma cópia oca sua no lugar.
+</div>
 
-**Meio-morto** (eco e humano). *Pé lá, pé cá:* Você começa Por um fio com um sino a favor.
+<div class="item">
 
-**Brasa-escama** (teiú e cinzarro). *Sopro:* Uma vez por cena, cone de 6 m: 2d6 de fogo (3d6 no nível 5, 4d6 no 9), Passo pra metade.
+#### Salgado
 
-**Pipa** (alísio e enxame). *Corrente de ar:* Uma vez por cena, mova-se 18 m pelo ar por qualquer fresta, sem provocar reação.
+<img src="../../09_Universo_Expandido/Arte/grandes/salgado.png" alt="Salgado" align="right" height="64">
+
+**Mareano + humano**
+
+*Meia guelra.* Você respira na água por uma hora por dia e não seca.
+
+</div>
+
+<div class="item">
+
+#### Brejeiro
+
+<img src="../../09_Universo_Expandido/Arte/grandes/brejeiro.png" alt="Brejeiro" align="right" height="64">
+
+**Capivano + mareano**
+
+*Remanso.* Dentro da água, quem começar o turno a 3 m de você não consegue atacar se falhar em Vontade, uma vez por cena.
+
+</div>
+
+<div class="item">
+
+#### Filho-do-vapor
+
+<img src="../../09_Universo_Expandido/Arte/grandes/vapor.png" alt="Filho-do-vapor" align="right" height="64">
+
+**Cinzarro + mareano**
+
+*Pressão.* Uma vez por cena, solte vapor em 3 m: todos ali ficam Ofuscados por uma rodada, menos você.
+
+</div>
+
+<div class="item">
+
+#### Meio-lobo
+
+<img src="../../09_Universo_Expandido/Arte/grandes/meiolobo.png" alt="Meio-lobo" align="right" height="64">
+
+**Feral + humano**
+
+*Fera de bolso.* Suas unhas causam 1d6 e nunca te abandonam: a fera não te domina, só te deixa de mau humor.
+
+</div>
+
+<div class="item">
+
+#### Fera-de-espinho
+
+<img src="../../09_Universo_Expandido/Arte/grandes/lobofada.png" alt="Fera-de-espinho" align="right" height="64">
+
+**Feral + feérico**
+
+*Uivo sem mentira.* Uma vez por cena, uive um fato verdadeiro: todo mundo a 30 m ouve e sabe que é verdade.
+
+</div>
+
+<div class="item">
+
+#### Mascate
+
+<img src="../../09_Universo_Expandido/Arte/grandes/mascate.png" alt="Mascate" align="right" height="64">
+
+**Goblin + humano**
+
+*Preço dos dois lados.* Ao negociar, você sabe o mínimo que o outro aceitaria.
+
+</div>
+
+<div class="item">
+
+#### Chaveiro
+
+<img src="../../09_Universo_Expandido/Arte/grandes/chaveiro.png" alt="Chaveiro" align="right" height="64">
+
+**Goblin + ferrenho**
+
+*Dedo-gazua.* Seus dedos servem de ferramenta. Fechadura comum abre sem teste.
+
+</div>
+
+<div class="item">
+
+#### Filho-de-oficina
+
+<img src="../../09_Universo_Expandido/Arte/grandes/filhodeoficina.png" alt="Filho-de-oficina" align="right" height="64">
+
+**Androide + humano**
+
+*Batida própria.* A cura funciona em você de qualquer jeito: remédio, cláusula ou solda.
+
+</div>
+
+<div class="item">
+
+#### Bolor-de-lata
+
+<img src="../../09_Universo_Expandido/Arte/grandes/bolordelata.png" alt="Bolor-de-lata" align="right" height="64">
+
+**Micelial + nomeado**
+
+*Dois votos.* Quando falhar em Vontade, a outra metade tenta de novo. Uma vez por cena.
+
+</div>
+
+<div class="item">
+
+#### Vigia-cego
+
+<img src="../../09_Universo_Expandido/Arte/grandes/vigiacego.png" alt="Vigia-cego" align="right" height="64">
+
+**Urutau + pálido**
+
+*Ouvir a mentira.* Você percebe a mudança na voz: +3 em Leitura de sala com quem está falando.
+
+</div>
+
+<div class="item">
+
+#### Enxertado
+
+<img src="../../09_Universo_Expandido/Arte/grandes/enxertado.png" alt="Enxertado" align="right" height="64">
+
+**Quitino + humano**
+
+*Muda.* Uma vez por descanso longo, saia da própria casca: livre-se de todas as condições e deixe uma cópia oca sua no lugar.
+
+</div>
+
+<div class="item">
+
+#### Meio-morto
+
+<img src="../../09_Universo_Expandido/Arte/grandes/meiomorto.png" alt="Meio-morto" align="right" height="64">
+
+**Eco + humano**
+
+*Pé lá, pé cá.* Você começa Por um fio com um sino a favor. É estéril.
+
+</div>
+
+<div class="item">
+
+#### Brasa-escama
+
+<img src="../../09_Universo_Expandido/Arte/grandes/brasaescama.png" alt="Brasa-escama" align="right" height="64">
+
+**Teiú + cinzarro**
+
+*Sopro.* Uma vez por cena, cone de 6 m: 2d6 de fogo (3d6 no nível 5, 4d6 no 9), Passo pra metade.
+
+</div>
+
+<div class="item">
+
+#### Pipa
+
+<img src="../../09_Universo_Expandido/Arte/grandes/pipa.png" alt="Pipa" align="right" height="64">
+
+**Alísio + enxame**
+
+*Corrente de ar.* Uma vez por cena, mova-se 18 m pelo ar por qualquer fresta, sem provocar reação.
+
+</div>
+
+</div>
+
+**Meio-morto não tem filhos de sangue.** Todo filho de humano com eco é estéril. Eles adotam, apadrinham e fundam casas, e ninguém em Arrebol acha que isso é menos família. É um fato do mundo, sem efeito na ficha.
 
 #### Dois exemplos
 
-- **Lírio Maré, meio-fada e trocado.** Pais: feérico e humano. Atributo: +1 do humano, em Vontade. Vantagens: Jeitinho (humano) e Olho de berço (do tipo, no lugar da feérica). Peso: Alergia a ferro, que na meio-fada é mais leve. Antecedente: Trocado no berço.
+- **Lírio Maré, meio-fada e trocada.** Pais: feérico e humano. Atributo: +1 do humano, em Vontade. Vantagens: Jeitinho (humano) e Olho de berço (do tipo, no lugar da feérica). Peso: Alergia a ferro, que na meio-fada é mais leve. Antecedente: Trocado no berço.
 - **Quitino com androide, sem nome na lista.** Atributo: +1 em Voz. Vantagens: Quatro mãos e Sem pulso. Peso: Frio na junta. Ninguém sabe como aconteceu, nem os pais. A mesa vai querer perguntar.
 
 ### Antecedentes
 
 Escolha um. Não dá perícia: dá história, uma regra pequena e uma coisa no bolso.
 
-**Trocado no berço.** *Você foi tirado de uma família e criado por outra, com ou sem ninguém saber. Vale pra qualquer povo.* **Dois mundos:** Ao confessar algo embaraçoso e verdadeiro diante de alguém que importa, recupere 1 Brecha. Uma vez por sessão. Começa com um objeto de berço que não é da casa onde você cresceu.
+<div class="grade">
 
-**Nome vendido.** *Você precisava de alguma coisa mais do que precisava do seu nome.* **Assinatura em branco:** Quem descobrir seu nome verdadeiro não ganha bônus nenhum contra você. Em troca, você não consegue assinar contrato sozinho. Começa com um recibo da compra, com o valor riscado.
+<div class="item">
 
-**Sobrevivente.** *Todo mundo que estava lá morreu, menos você, e ninguém te explicou por quê.* **Ainda não:** Uma vez por sessão, quando fosse cair a 0 de Vida, fique com 1. Começa com uma coisa que pertencia a alguém que não saiu.
+#### Trocado no berço
 
-**Cria da vila.** *Você cresceu onde todo mundo trabalha e todo mundo se conhece.* **Porta da cozinha:** Em bairro, aldeia ou andar de gente que trabalha, o grupo tem comida, abrigo e uma notícia sem pagar nada. Começa com uma marmita e o apelido que você odeia.
+*Você foi tirado de uma família e criado por outra, com ou sem ninguém saber. Vale pra qualquer povo.*
 
-**Antigo demais.** *Você viu coisa que hoje é capítulo de livro.* **Eu estava lá:** Uma vez por sessão, conte um fato antigo que ajude agora. O mestre confirma e acrescenta o que você tinha esquecido. Começa com uma moeda que não circula mais.
+**Dois mundos.** Ao confessar algo embaraçoso e verdadeiro diante de alguém que importa, recupere 1 Brecha. Uma vez por sessão.
 
-**Largou a sala de aula.** *Você ensinava. Parou. As pessoas ainda te chamam de professor.* **Vem cá que eu explico:** Ajudar alguém numa perícia em que você é treinado não gasta a sua ação. Começa com um caderno com o nome de um aluno na capa.
+**Começa com** um objeto de berço que não é da casa onde você cresceu.
 
-**Desertor.** *Você usou uniforme e foi embora com ele.* **Conheço o manual:** Uma vez por cena, pergunte o que um guarda, soldado ou segurança vai fazer agora. O mestre responde o que manda o regulamento. Começa com metade de uma insígnia.
+</div>
 
-**Fugitivo de licença.** *Vértice diz que você é propriedade de alguém. Você discorda, de longe.* **Fora do cadastro:** Máquina, câmera ou porta automática não te reconhece na primeira vez que te vê. Começa com um crachá raspado e um cartaz com a sua cara.
+<div class="item">
 
-**Órfão de matilha.** *Sua gente acabou, foi embora ou te mandou embora.* **Matilha nova:** Escolha um personagem do grupo. Uma vez por cena, quando ele for ferido, mova-se até 9 m na direção dele, fora do turno. Começa com um colar com espaço pra mais um dente.
+#### Nome vendido
 
-**Herdeiro de encrenca.** *Alguém te deixou uma coisa boa e uma conta.* **Estava no testamento:** Comece com um item ou arma de até 150 g e uma dívida séria com quem achava que ia herdar. Começa com o testamento, com uma página faltando.
+*Você precisava de alguma coisa mais do que precisava do seu nome.*
 
-**Mordido.** *Você levou a Mordida e aprendeu a conversar com ela.* **Ela e eu temos um acordo:** Uma vez por descanso longo, por uma cena, garras de 1d6 e Vida extra igual ao seu nível. Depois, você fica Exausto até comer. Começa com uma corda grossa, com nó de quem já precisou.
+**Assinatura em branco.** Quem descobrir seu nome verdadeiro não ganha bônus nenhum contra você. Em troca, você não consegue assinar contrato sozinho.
 
-**Desenterrado.** *Você passou tempo demais debaixo da terra e voltou diferente.* **O escuro me conhece:** Você não fica Abalado por medo e nunca se perde em lugar fechado. Começa com uma pedra que esquenta quando chove.
+**Começa com** um recibo da compra, com o valor riscado.
 
-**Náufrago.** *O mar te cuspiu. Você ainda não sabe se foi favor.* **O que a maré traz:** Uma vez por sessão, procure entre destroços, lixo ou ruína e ache uma coisa útil de até 30 g. Começa com uma garrafa com um bilhete que não é pra você.
+</div>
 
-**Funcionário do mês.** *Treze meses seguidos. No décimo quarto você leu o contrato.* **Bom dia, tudo bem?:** +3 pra se passar por alguém que trabalha no lugar. Uma vez por sessão, alguém do setor te reconhece. Começa com uma caneca com a sua foto.
+<div class="item">
 
-**Golpista aposentado.** *Aposentado é modo de dizer.* **Outra pessoa:** Você tem uma segunda identidade completa, com papel, passado e gente que confirma. Uma nova custa uma semana. Começa com três cartões de visita, três profissões.
+#### Sobrevivente
 
-**Sonhou com isso.** *Você sonha com lugares e depois chega neles.* **Já vi essa porta:** Uma vez por sessão, ao entrar num lugar, diga "eu sonhei com isso". O mestre conta um detalhe verdadeiro, fora de ordem. Começa com um desenho seu, de quando criança, de um lugar que existe.
+*Todo mundo que estava lá morreu, menos você, e ninguém te explicou por quê.*
+
+**Ainda não.** Uma vez por sessão, quando fosse cair a 0 de Vida, fique com 1.
+
+**Começa com** uma coisa que pertencia a alguém que não saiu.
+
+</div>
+
+<div class="item">
+
+#### Cria da vila
+
+*Você cresceu onde todo mundo trabalha e todo mundo se conhece.*
+
+**Porta da cozinha.** Em bairro, aldeia ou andar de gente que trabalha, o grupo tem comida, abrigo e uma notícia sem pagar nada.
+
+**Começa com** uma marmita e o apelido que você odeia.
+
+</div>
+
+<div class="item">
+
+#### Antigo demais
+
+*Você viu coisa que hoje é capítulo de livro.*
+
+**Eu estava lá.** Uma vez por sessão, conte um fato antigo que ajude agora. O mestre confirma e acrescenta o que você tinha esquecido.
+
+**Começa com** uma moeda que não circula mais.
+
+</div>
+
+<div class="item">
+
+#### Largou a sala de aula
+
+*Você ensinava. Parou. As pessoas ainda te chamam de professor.*
+
+**Vem cá que eu explico.** Ajudar alguém numa perícia em que você é treinado não gasta a sua ação.
+
+**Começa com** um caderno com o nome de um aluno na capa.
+
+</div>
+
+<div class="item">
+
+#### Desertor
+
+*Você usou uniforme e foi embora com ele.*
+
+**Conheço o manual.** Uma vez por cena, pergunte o que um guarda, soldado ou segurança vai fazer agora. O mestre responde o que manda o regulamento.
+
+**Começa com** metade de uma insígnia.
+
+</div>
+
+<div class="item">
+
+#### Fugitivo de licença
+
+*Vértice diz que você é propriedade de alguém. Você discorda, de longe.*
+
+**Fora do cadastro.** Máquina, câmera ou porta automática não te reconhece na primeira vez que te vê.
+
+**Começa com** um crachá raspado e um cartaz com a sua cara.
+
+</div>
+
+<div class="item">
+
+#### Órfão de matilha
+
+*Sua gente acabou, foi embora ou te mandou embora.*
+
+**Matilha nova.** Escolha um personagem do grupo. Uma vez por cena, quando ele for ferido, mova-se até 9 m na direção dele, fora do turno.
+
+**Começa com** um colar com espaço pra mais um dente.
+
+</div>
+
+<div class="item">
+
+#### Herdeiro de encrenca
+
+*Alguém te deixou uma coisa boa e uma conta.*
+
+**Estava no testamento.** Comece com um item ou arma de até 150 g e uma dívida séria com quem achava que ia herdar.
+
+**Começa com** o testamento, com uma página faltando.
+
+</div>
+
+<div class="item">
+
+#### Mordido
+
+*Você levou a Mordida e aprendeu a conversar com ela.*
+
+**Ela e eu temos um acordo.** Uma vez por descanso longo, por uma cena, garras de 1d6 e Vida extra igual ao seu nível. Depois, você fica Exausto até comer.
+
+**Começa com** uma corda grossa, com nó de quem já precisou.
+
+</div>
+
+<div class="item">
+
+#### Desenterrado
+
+*Você passou tempo demais debaixo da terra e voltou diferente.*
+
+**O escuro me conhece.** Você não fica Abalado por medo e nunca se perde em lugar fechado.
+
+**Começa com** uma pedra que esquenta quando chove.
+
+</div>
+
+<div class="item">
+
+#### Náufrago
+
+*O mar te cuspiu. Você ainda não sabe se foi favor.*
+
+**O que a maré traz.** Uma vez por sessão, procure entre destroços, lixo ou ruína e ache uma coisa útil de até 30 g.
+
+**Começa com** uma garrafa com um bilhete que não é pra você.
+
+</div>
+
+<div class="item">
+
+#### Funcionário do mês
+
+*Treze meses seguidos. No décimo quarto você leu o contrato.*
+
+**Bom dia, tudo bem?.** +3 pra se passar por alguém que trabalha no lugar. Uma vez por sessão, alguém do setor te reconhece.
+
+**Começa com** uma caneca com a sua foto.
+
+</div>
+
+<div class="item">
+
+#### Golpista aposentado
+
+*Aposentado é modo de dizer.*
+
+**Outra pessoa.** Você tem uma segunda identidade completa, com papel, passado e gente que confirma. Uma nova custa uma semana.
+
+**Começa com** três cartões de visita, três profissões.
+
+</div>
+
+<div class="item">
+
+#### Sonhou com isso
+
+*Você sonha com lugares e depois chega neles.*
+
+**Já vi essa porta.** Uma vez por sessão, ao entrar num lugar, diga "eu sonhei com isso". O mestre conta um detalhe verdadeiro, fora de ordem.
+
+**Começa com** um desenho seu, de quando criança, de um lugar que existe.
+
+</div>
+
+</div>
 
 ## 4. Ofícios
 
-Doze jeitos de ganhar a vida. Seis nasceram dos personagens da história; os outros vieram de estrada, oficina, palco e briga.
+Vinte jeitos de ganhar a vida. Seis nasceram dos personagens da história; os outros vieram de estrada, oficina, palco, cemitério e briga. **Primeira vez?** Quebra-Muralhas, Vigia da Madrugada, Lâmina de Aluguel e Punho de Feira são os mais simples de jogar.
 
 No nível 2 você escolhe **um dos dois caminhos** do seu ofício. Ele rende habilidades nos níveis 2, 6 e 9.
 
@@ -648,8 +1253,21 @@ No nível 2 você escolhe **um dos dois caminhos** do seu ofício. Ele rende hab
 | **Fera de Roda** | Corpo | 14 | +7 | Corpo e Vontade | média | 1 + metade do nível |
 | **Enxertador** | Engenho | 9 | +4 | Engenho e Sentidos | leve | 3 + metade do nível |
 | **Cantador de Varanda** | Voz | 8 | +4 | Voz e Passo | leve | 4 + nível |
+| **Raizeiro** | Sentidos | 9 | +4 | Sentidos e Vontade | leve | 3 + metade do nível |
+| **Apostador de Esquina** | Passo | 9 | +4 | Passo e Voz | leve | 2 + metade do nível |
+| **Coveiro** | Vontade | 11 | +5 | Vontade e Corpo | média | 2 + metade do nível |
+| **Mascarado** | Voz | 8 | +4 | Voz e Passo | leve | 3 + metade do nível |
+| **Mensageiro de Telhado** | Passo | 9 | +4 | Passo e Corpo | leve | 2 + metade do nível |
+| **Punho de Feira** | Corpo | 12 | +6 | Corpo e Passo | leve | 1 + metade do nível |
+| **Fogueteiro** | Engenho | 9 | +4 | Engenho e Corpo | média | 2 + metade do nível |
+| **Jurado** | Vontade | 11 | +5 | Vontade e Voz | pesada | 2 + metade do nível |
+
+<div class="entrada oficio">
 
 ### Quebra-Muralhas
+
+<div class="dupla">
+<div>
 
 *"Toda parede é uma porta que ninguém terminou."*
 
@@ -663,6 +1281,9 @@ Invasor de sistemas, cofres e festas. Você acha o caminho que ninguém viu e qu
 - **Nível 5 · Sair de cena.** Depois de acertar um ataque, mova-se 6 m sem provocar reação e tente se esconder.
 - **Nível 7 · Fechadura é opinião.** Você é treinado em Astúcia; se já era, vira mestre. Falha sua em Astúcia nunca dispara alarme.
 - **Nível 10 · A brecha perfeita.** Uma vez por sessão, declare uma brecha num contrato, plano ou lugar. Ela existe e sempre existiu.
+
+</div>
+<div>
 
 #### Caminho: Arrombador
 
@@ -680,7 +1301,17 @@ Invasor de sistemas, cofres e festas. Você acha o caminho que ninguém viu e qu
 - **Nível 6 · Olho emprestado.** 1 Tinta: veja e fale por câmera, alto-falante ou drone por uma cena.
 - **Nível 9 · Desliga e liga.** Uma vez por cena, 2 Tinta: uma máquina ou construto a 18 m perde o próximo turno. Chefe resiste com Vontade.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Perito de Cinzas
+
+<div class="dupla">
+<div>
 
 *"O estrago sempre deixa assinatura."*
 
@@ -694,6 +1325,9 @@ Investigador que chega depois e entende antes. Ensina enquanto trabalha, queira 
 - **Nível 5 · Eu avisei.** Como reação, quando um aliado a 9 m falhar num teste, ele rola de novo e você explica o erro em voz alta.
 - **Nível 7 · Caso encerrado.** Contra um alvo do seu Laudo, você acerta crítico com 18, 19 ou 20.
 - **Nível 10 · Prova irrefutável.** Uma vez por sessão, apresente um fato que registrou nesta campanha. Ninguém na cena consegue negá-lo, nem quem devia poder.
+
+</div>
+<div>
 
 #### Caminho: Legista de Contratos
 
@@ -711,7 +1345,17 @@ Investigador que chega depois e entende antes. Ensina enquanto trabalha, queira 
 - **Nível 6 · Isca.** Diga em voz alta a frase que gerou um monstro: até o fim da rodada, ele só ataca você, e com −3.
 - **Nível 9 · Ponto final.** Contra o alvo do Laudo com menos de um quarto da Vida, seu acerto encerra a luta: você escolhe se ele cai, foge ou descansa.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Vigia da Madrugada
+
+<div class="dupla">
+<div>
 
 *"Alguém precisa estar acordado."*
 
@@ -725,6 +1369,9 @@ Atirador e analista. Percebe o que mudou de lugar, mesmo quando o painel jura qu
 - **Nível 5 · Tiro de contenção.** Ao acertar, em vez de dano extra, deixe o alvo Preso até o fim do próximo turno dele.
 - **Nível 7 · Falso positivo.** Uma vez por cena, transforme um crítico contra um aliado que você enxergue em acerto comum.
 - **Nível 10 · Não no meu turno.** Uma vez por sessão, quando alguém fosse cair a 0 de Vida, fica com 1 e você age imediatamente.
+
+</div>
+<div>
 
 #### Caminho: Olho de Torre
 
@@ -742,7 +1389,17 @@ Atirador e analista. Percebe o que mudou de lugar, mesmo quando o painel jura qu
 - **Nível 6 · Coordenar.** Uma vez por rodada, um aliado que ataque o alvo Marcado pode se mover 3 m antes.
 - **Nível 9 · Alarme geral.** Uma vez por sessão, ninguém do grupo é surpreendido e todos agem antes do primeiro turno.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Mestre de Bombas
+
+<div class="dupla">
+<div>
 
 *"Máquina fala. Eu só escuto."*
 
@@ -756,6 +1413,9 @@ Operário, mecânica, encanador, maquinista. Aguenta a pressão, literal e figur
 - **Nível 5 · Golpe de aríete.** Gaste 1 Tinta ao acertar: o alvo é empurrado 6 m e cai (Corpo resiste).
 - **Nível 7 · Já vi isso antes.** Uma vez por cena, você tem sucesso automático num teste de Conhecer o terreno, Ofício ou Sangue-frio.
 - **Nível 10 · Trinta anos de casa.** Uma vez por sessão, qualquer lugar vira seu: diga três coisas sobre ele (uma saída, um risco, uma ferramenta) e elas estão lá.
+
+</div>
+<div>
 
 #### Caminho: Escora
 
@@ -773,7 +1433,17 @@ Operário, mecânica, encanador, maquinista. Aguenta a pressão, literal e figur
 - **Nível 6 · Pé na tábua.** Veículo com você ao volante tem +3 na Defesa e não quebra com 1 no dado.
 - **Nível 9 · Oficina ambulante.** Gambiarra passa a custar uma ação, e o aparelho dura até alguém desligar.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Tabelião de Prata
+
+<div class="dupla">
+<div>
 
 *"Está escrito."*
 
@@ -787,6 +1457,9 @@ Conjurador de contratos. A magia dele é redação: cada palavra no lugar certo 
 - **Nível 5 · Pausa.** Uma vez por descanso longo, badale: por uma rodada ninguém ataca. Quem tentar perde a ação.
 - **Nível 7 · Letra da lei.** Seus aliados não podem ser enganados, encantados ou Abalados a até 9 m de você.
 - **Nível 10 · Cláusula pétrea.** Uma vez por sessão, escreva uma frase. Até o fim da cena ela é verdade pra todo mundo, inclusive pra você.
+
+</div>
+<div>
 
 #### Caminho: Juiz de Campo
 
@@ -804,7 +1477,17 @@ Conjurador de contratos. A magia dele é redação: cada palavra no lugar certo 
 - **Nível 6 · Procurador.** Uma vez por descanso longo, um eco de ND até metade do seu nível te serve por uma cena, se o assunto interessar a ele.
 - **Nível 9 · Inventário aberto.** Uma vez por sessão, chame alguém que morreu devendo ao grupo. Ele paga.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Escriba de Campo
+
+<div class="dupla">
+<div>
 
 *"Deixa eu anotar isso. Você está bem?"*
 
@@ -818,6 +1501,9 @@ Quem cuida do grupo, da história e dos detalhes. Suporte, diplomata e a única 
 - **Nível 5 · Ler a sala.** Ao entrar numa cena social, saiba quem manda, quem tem medo e quem está mentindo por omissão.
 - **Nível 7 · Roque.** Uma vez por cena, troque instantaneamente dois aliados de lugar.
 - **Nível 10 · A história vai lembrar.** Uma vez por sessão, conte o que um aliado fez de melhor. O grupo inteiro recupera toda a Tinta e 1 Brecha.
+
+</div>
+<div>
 
 #### Caminho: Mestre de Ensino
 
@@ -835,7 +1521,17 @@ Quem cuida do grupo, da história e dos detalhes. Suporte, diplomata e a única 
 - **Nível 6 · Citar a fonte.** Uma vez por cena, uma informação anotada em sessão anterior vale como sucesso em Registro ou Rigor de evidência.
 - **Nível 9 · Contada de outro jeito.** Uma vez por sessão, reconte uma cena que acabou de acontecer. Um detalhe muda, se ninguém tiver visto de perto.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Lâmina de Aluguel
+
+<div class="dupla">
+<div>
 
 *"Metade agora, metade quando eu voltar."*
 
@@ -849,6 +1545,9 @@ Guarda-costas, duelista, segurança de festa. Luta por contrato e cumpre, o que 
 - **Nível 5 · Dois golpes.** Quando atacar no seu turno, ataque duas vezes. Substitui o dado extra dos níveis 5 e 9.
 - **Nível 7 · Cláusula de não rendição.** Quando cair a 0 de Vida, você continua lutando até o fim do próximo turno.
 - **Nível 10 · Preço final.** Uma vez por sessão, um ataque seu acerta, é crítico e ninguém pode reagir.
+
+</div>
+<div>
 
 #### Caminho: Duelista
 
@@ -866,7 +1565,17 @@ Guarda-costas, duelista, segurança de festa. Luta por contrato e cumpre, o que 
 - **Nível 6 · Formação.** Aliados ao seu lado têm +1 na Defesa e não ficam Abalados.
 - **Nível 9 · Agora!.** Uma vez por sessão, todo aliado que te ouve faz um ataque imediatamente.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Tecelão de Néon
+
+<div class="dupla">
+<div>
 
 *"A chuva é tinta. Então eu escrevo."*
 
@@ -880,6 +1589,9 @@ Artista de rua que descobriu que a chuva obedece. Cláusula sem papel, escrita n
 - **Nível 5 · Curto-circuito.** Ao causar dano com cláusula, gaste +1 Tinta pra atingir um segundo alvo a até 6 m do primeiro.
 - **Nível 7 · Mutação controlada.** Uma vez por descanso longo, escolha por uma cena: asas (voo 12 m), escamas (+3 Defesa) ou três olhos (Vigilância sempre 20).
 - **Nível 10 · Tempestade.** Uma vez por sessão, chova. Toda cláusula sua custa 0 até o fim da cena, e o mestre ganha 2 Brechas.
+
+</div>
+<div>
 
 #### Caminho: Prisma
 
@@ -897,7 +1609,17 @@ Artista de rua que descobriu que a chuva obedece. Cláusula sem papel, escrita n
 - **Nível 6 · Aprender a pele.** Você escolhe o resultado do Traço instável.
 - **Nível 9 · Não era só tinta.** Mutação controlada pode ser usada uma vez por cena, e você escolhe duas formas de uma vez.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Batedor de Trilha
+
+<div class="dupla">
+<div>
 
 *"O caminho fala. O difícil é ele parar."*
 
@@ -911,6 +1633,9 @@ Guia de savana, túnel, duna ou tempestade. Você vai na frente, volta com notí
 - **Nível 5 · Os dois ao mesmo tempo.** Quando você ataca, o companheiro também age: causa 1d8 + Sentidos, derruba ou traz um objeto.
 - **Nível 7 · Passagem.** Uma vez por cena, você e quem te seguir atravessam terreno difícil, armadilha ou linha inimiga sem sofrer nada no caminho.
 - **Nível 10 · Eu já estive aqui.** Uma vez por sessão, declare que o grupo já chegou. A viagem ou travessia termina agora, e vocês escolhem por onde entram.
+
+</div>
+<div>
 
 #### Caminho: Voz da Matilha
 
@@ -928,7 +1653,17 @@ Guia de savana, túnel, duna ou tempestade. Você vai na frente, volta com notí
 - **Nível 6 · Atalho.** Uma vez por viagem, corte um dia do caminho.
 - **Nível 9 · O mapa manda.** Uma vez por sessão, desenhe uma passagem num mapa. Ela está lá, e alguém a usa.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Fera de Roda
+
+<div class="dupla">
+<div>
 
 *"Primeiro a gente uiva. Depois a gente conversa."*
 
@@ -942,6 +1677,9 @@ Quem luta no meio da roda pra que ninguém precise lutar em volta dela. Não é 
 - **Nível 5 · Derrubar o maior.** Ao acertar alguém maior que você, escolha: ele cai ou solta o que está segurando.
 - **Nível 7 · Ninguém fica pra trás.** Uma vez por cena, quando um aliado cair, mova-se até ele e ataque quem o derrubou, fora do seu turno.
 - **Nível 10 · A roda inteira.** Uma vez por sessão, uive. Até o fim da cena, todo aliado que ouvir tem Sangue quente, e ninguém cai enquanto você estiver de pé.
+
+</div>
+<div>
 
 #### Caminho: Dente
 
@@ -959,7 +1697,17 @@ Quem luta no meio da roda pra que ninguém precise lutar em volta dela. Não é 
 - **Nível 6 · Couro grosso.** O Sangue quente reduz o dano em 4 e vale também contra fogo, frio e choque.
 - **Nível 9 · Dívida de sangue.** Uma vez por cena, sofra você o dano que um aliado ia sofrer, a qualquer distância que você enxergue.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Enxertador
+
+<div class="dupla">
+<div>
 
 *"Carne é só o modelo de entrada."*
 
@@ -973,6 +1721,9 @@ Médico, mecânico ou os dois, dependendo de quem está na mesa. Você conserta 
 - **Nível 5 · Sobrecarga.** Ação bônus, 1 Tinta: a arma ou o implante de um aliado causa +2d6 no próximo acerto. Depois, um 1 no dado o desliga até o fim da cena.
 - **Nível 7 · Peça de reposição.** Uma vez por cena, cancele uma condição ou um crítico sofrido por alguém que você já remendou hoje.
 - **Nível 10 · Obra-prima.** Construa uma coisa que não deveria funcionar. Uma vez por sessão, ela funciona. O mestre diz o que ela pede em troca.
+
+</div>
+<div>
 
 #### Caminho: Cirurgião de Beco
 
@@ -990,7 +1741,17 @@ Médico, mecânico ou os dois, dependendo de quem está na mesa. Você conserta 
 - **Nível 6 · Parede de hélice.** Reação: perca um drone pra anular um ataque contra alguém a 9 m dele.
 - **Nível 9 · Nuvem.** Uma vez por sessão, por uma cena, os drones são um enxame: 3d6 por turno num raio de 3 m, e a área é cobertura pra quem você quiser.
 
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
 ### Cantador de Varanda
+
+<div class="dupla">
+<div>
 
 *"Enquanto eu cantar, isto aqui não cai."*
 
@@ -1004,6 +1765,9 @@ Nas Varandas, cantar é engenharia. Fora delas, continua sendo: você segura pon
 - **Nível 5 · Segunda voz.** Outro personagem pode cantar com você gastando a ação bônus dele. Enquanto os dois cantarem, valem dois refrões.
 - **Nível 7 · Todo mundo sabe essa.** Uma vez por cena, uma multidão, tripulação ou plateia faz junto uma coisa simples que você pedir cantando.
 - **Nível 10 · Sustentar.** Uma vez por sessão, escolha uma coisa que está caindo, acabando ou morrendo. Enquanto você cantar, não cai. Quando parar, cai.
+
+</div>
+<div>
 
 #### Caminho: Voz de Tempestade
 
@@ -1020,6 +1784,363 @@ Nas Varandas, cantar é engenharia. Fora delas, continua sendo: você segura pon
 - **Nível 2 · Colo.** Quem descansar ouvindo você recupera toda a Vida no descanso curto.
 - **Nível 6 · Desarmar.** Uma vez por cena, um inimigo que não esteja ferido ouve em vez de atacar, por uma rodada (Vontade resiste).
 - **Nível 9 · Lembrar o nome.** Uma vez por sessão, cante o nome de alguém dominado, transformado ou esquecido. Ele volta a si.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Raizeiro
+
+<div class="dupla">
+<div>
+
+*"Não é magia. É planta. Agora bebe."*
+
+Quem conhece folha, casca e fungo, e sabe a diferença entre o chá que cura e o que resolve. Anda com uma bolsa que tilinta e um cheiro de mato molhado.
+
+**Perícias:** Ofício, Conhecer o terreno, Paciência, Leitura de sala, Fôlego. **Arma inicial:** foice de jardim ou agulheiro.
+
+- **Nível 1 · Garrafada.** Você carrega 3 garrafadas (4 no nível 5, 5 no 9), refeitas no descanso longo. Beber ou dar uma a alguém ao seu lado é ação bônus: recupera 1d8 + Sentidos de Vida (2d8 no nível 5, 3d8 no 9) e tira Envenenado.
+- **Nível 1 · Provar e cuspir.** Com uma gota na língua, você identifica veneno, remédio, bebida, sangue ou tinta, e sabe de que terra veio.
+- **Nível 3 · Unguento.** Um minuto e 1 Tinta. Passado numa arma, o próximo acerto dela causa +2d6 de veneno. Passado na pele, a pessoa ignora o próximo Preso, Envenenado ou Exausto que sofreria hoje.
+- **Nível 5 · Canteiro de bolso.** Uma vez por cena, jogue uma semente a até 9 m. Escolha: espinhos num raio de 3 m (1d8 em quem começar o turno ali), trepadeira de 9 m que aguenta gente, ou moita que dá cobertura.
+- **Nível 7 · Dose certa.** Quem estiver com 0 de Vida e receber uma garrafada sua recupera o máximo do dado, e pode agir no mesmo turno.
+- **Nível 10 · Flor que abre uma vez.** Uma vez por sessão, você sabe o remédio de uma coisa que não tem remédio: uma maldição, uma praga, um coração parado. O mestre diz o que falta colher, e é possível colher.
+
+</div>
+<div>
+
+#### Caminho: Curandeiro de Feira
+
+*Barraca pequena, fila grande.*
+
+- **Nível 2 · Chá pra todos.** No descanso curto, quem beber do seu chá recupera mais Sentidos + nível de Vida.
+- **Nível 6 · Sangue bom.** Suas garrafadas também tiram uma condição, à escolha de quem bebe.
+- **Nível 9 · Fila do milagre.** Uma vez por sessão, uma ação: todo aliado a 9 m recebe o efeito de uma garrafada, sem gastar nenhuma.
+
+#### Caminho: Mão Amarga
+
+*A mesma planta, outra dose.*
+
+- **Nível 2 · Sopro de pó.** Uma ação, 1 Tinta: cone de 4,5 m, 1d8 de dano (2d8 no nível 5, 3d8 no 9). Corpo, ou Envenenado até o fim da cena.
+- **Nível 6 · Antídoto comigo.** Você é imune a veneno e escolhe quem os seus não afetam.
+- **Nível 9 · Só a dose.** Uma vez por sessão, um alvo que você já envenenou nesta cena sofre 8d6. Corpo pra metade.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Apostador de Esquina
+
+<div class="dupla">
+<div>
+
+*"Não é sorte. É insistência."*
+
+Joga com o que tem e com o que ainda vai ter. Deve a três pessoas em cada porto, e as três torcem por ele.
+
+**Perícias:** Astúcia, Leitura de sala, Furtividade, Comunicação, Gestão do tempo. **Arma inicial:** baralho de lâminas ou besta de bolso.
+
+- **Nível 1 · Par ou ímpar.** Uma vez por turno, antes de rolar um d20 seu, diga par ou ímpar. Acertou o número do dado, +3 no resultado. Errou, −1.
+- **Nível 1 · Dado guardado.** No começo da sessão, role 1d20 e deixe à vista de todos. Uma vez na sessão, troque o resultado de qualquer d20 que alguém tenha acabado de rolar por esse.
+- **Nível 3 · Dobro ou nada.** Uma vez por cena, ao acertar um ataque, role 1d6. Com 4 ou mais, o dano dobra. Com 3 ou menos, cai pela metade.
+- **Nível 5 · Carta na manga.** Uma vez por cena, um objeto comum de até 30 g que caiba na manga estava lá o tempo todo.
+- **Nível 7 · A casa nunca ganha.** Quando o mestre gastar uma Brecha contra o seu grupo, role 1d6. Com 5 ou 6, ela não funciona e volta pra ele.
+- **Nível 10 · Tudo na mesa.** Uma vez por sessão, aposte algo que te faria falta de verdade contra alguém que possa ouvir, até uma tempestade. Os dois rolam 1d20 sem somar nada. Quem ganhar leva, e o mestre cumpre.
+
+</div>
+<div>
+
+#### Caminho: Mão Leve
+
+*O truque está na outra mão.*
+
+- **Nível 2 · Troca.** Ação bônus: troque de lugar dois objetos pequenos a até 3 m. Se um deles estiver na mão de alguém, Passo resiste.
+- **Nível 6 · Eu deixei você ganhar.** Uma vez por cena, quando alguém errar um ataque contra você, essa pessoa fica Ofuscada.
+- **Nível 9 · Baralho marcado.** Uma vez por sessão, role 3d20 e guarde. Durante a cena, use cada um no lugar de um d20 de qualquer pessoa, antes de ela rolar.
+
+#### Caminho: Pé-Quente
+
+*A sorte gosta de companhia.*
+
+- **Nível 2 · Sorte emprestada.** Suas Brechas também servem pros aliados que você enxerga.
+- **Nível 6 · Ferradura.** Uma vez por cena, um 1 no seu dado ou no de um aliado vale 10.
+- **Nível 9 · Maré boa.** Uma vez por sessão, por uma cena: cada inimigo derrubado devolve 1 Brecha ao grupo, até o máximo de três.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Coveiro
+
+<div class="dupla">
+<div>
+
+*"Todo mundo volta pra casa. Eu mostro o caminho."*
+
+Alguém precisa ficar até o fim do enterro. O coveiro conhece os mortos pelo primeiro nome, não tem medo do escuro e nunca pula uma despedida.
+
+**Perícias:** Imparcialidade, Paciência, Fôlego, Registro, Sangue-frio. **Arma inicial:** pá de escora ou machadinha.
+
+- **Nível 1 · Terra por cima.** Quem você enterra não levanta. Contra morto-vivo, eco hostil e carne podre que anda, seus ataques causam +1d6 (+2d6 no nível 9).
+- **Nível 1 · Última palavra.** Uma vez por morto, faça uma pergunta. Ele responde com a frase mais curta que seja verdade.
+- **Nível 3 · Sete palmos.** Uma ação, 1 Tinta: o chão se abre sob um alvo a 9 m. 2d8 de dano, e Passo ou Preso. Sair pede uma ação e Corpo.
+- **Nível 5 · Ainda não.** Uma vez por cena, como reação, quando alguém a 9 m rolar um dos três sinos, o resultado é um sino a favor.
+- **Nível 7 · Cheiro de terra.** Você não fica Abalado nem pode ser possuído. Morto sem vontade própria te ignora até você atacar.
+- **Nível 10 · Cova com nome.** Uma vez por sessão, escreva o nome de um inimigo numa lápide. Até o fim da cena ele não recupera Vida nem foge. Se cair, não volta nunca, por nenhum meio.
+
+</div>
+<div>
+
+#### Caminho: Guarda-Portão
+
+*Do lado de lá fica quem é de lá.*
+
+- **Nível 2 · Linha de sal.** Uma ação, 1 Tinta: uma linha de 6 m que morto-vivo, eco hostil e espírito não cruzam por uma cena. Se o ND passar do seu nível, Vontade resiste.
+- **Nível 6 · Lanterna de vigília.** Sua luz alcança 9 m e mostra o que é invisível. Nela, aliados somam +2 pra resistir a qualquer coisa.
+- **Nível 9 · Fecha o portão.** Uma vez por sessão: todo morto-vivo ou espírito de ND até o seu nível a 18 m descansa. Os maiores sofrem 6d6.
+
+#### Caminho: Fala-com-Ossos
+
+*Com licença. Posso pedir um favor?*
+
+- **Nível 2 · Ajudante emprestado.** Uma ação, 1 Tinta: um morto do lugar aceita ajudar por uma cena. Vida 4 × nível, Defesa 12; no seu turno ele ataca, 1d6 + Vontade. Um por vez.
+- **Nível 6 · Osso empresta osso.** Você pode ter dois ajudantes. Quando um cair, recupere Vida igual ao seu nível.
+- **Nível 9 · Assembleia.** Uma vez por sessão, os mortos do lugar respondem a três perguntas e fazem uma coisa juntos, como segurar uma porta ou carregar vocês.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Mascarado
+
+<div class="dupla">
+<div>
+
+*"Quem eu sou? Pra quem você está perguntando?"*
+
+Ator, espião, golpista, padre substituto. Já foi vinte pessoas e gostou de umas sete.
+
+**Perícias:** Comunicação, Furtividade, Leitura de sala, Astúcia, Sangue-frio. **Arma inicial:** leque de lâminas ou besta de bolso.
+
+- **Nível 1 · Outra cara.** Dez minutos e uma muda de roupa: você passa por outra pessoa do seu tamanho. Só desconfia quem a conhece bem, com Vigilância contra a sua CD.
+- **Nível 1 · Deixa.** Uma vez por turno, se um aliado já atacou o alvo nesta rodada, seu acerto nele causa +1d6 (+2d6 no nível 5, +3d6 no 9).
+- **Nível 3 · Três máscaras.** No descanso, escolha a do dia. *Riso:* quem errar você fica Abalado por uma rodada. *Choro:* no começo da cena, inimigos escolhem outro alvo se puderem, até você atacar. *Fera:* +6 m de deslocamento, e você não provoca reação.
+- **Nível 5 · Troca de cena.** Uma vez por cena, 1 Tinta, como reação: você aparece a até 9 m, e no lugar fica só a sua roupa de cima. O ataque erra.
+- **Nível 7 · Decorei o papel.** Uma vez por descanso longo, use uma habilidade de monstro ou de ofício que você viu nesta sessão, de ND ou nível até a metade do seu.
+- **Nível 10 · O espetáculo continua.** Uma vez por sessão, quando você cairia a 0 de Vida, era encenação. Você aparece em outro canto da cena com metade da Vida, e todos os inimigos acreditam que você morreu.
+
+</div>
+<div>
+
+#### Caminho: Mil Caras
+
+*A melhor mentira tem recibo.*
+
+- **Nível 2 · Identidade pronta.** Você tem três identidades com história, documento e um amigo que confirma. Quando uma for queimada, crie outra numa semana.
+- **Nível 6 · A voz dele.** Você imita qualquer voz que tenha ouvido por um minuto. Quem confia nela obedece a uma ordem simples.
+- **Nível 9 · Eu sou você.** Uma vez por sessão, por uma cena, tudo te trata como uma pessoa que você estudou: gente, porta, contrato e cachorro.
+
+#### Caminho: Assombração
+
+*O público veio pra levar susto.*
+
+- **Nível 2 · Entrada.** Uma vez por cena, ao sair de onde estava escondido, um inimigo a 9 m faz Vontade ou fica Abalado.
+- **Nível 6 · Careta.** Contra quem estiver Abalado, seu primeiro ataque do turno é uma Jogada Boa.
+- **Nível 9 · Pesadelo com hora marcada.** Uma vez por sessão, todo inimigo a 18 m vê o que mais teme: Vontade, ou perde o próximo turno e fica Abalado.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Mensageiro de Telhado
+
+<div class="dupla">
+<div>
+
+*"Chega hoje. Eu não disse inteiro."*
+
+Corre por beiral, varal e lombada de trem. Não lê o que carrega, não pergunta pra quem é e só falhou uma entrega, da qual não fala.
+
+**Perícias:** Gestão do tempo, Fôlego, Conhecer o terreno, Furtividade, Trabalho em equipe. **Arma inicial:** lâmina de caco ou bumerangue de lata.
+
+- **Nível 1 · Rota de telhado.** +3 m de deslocamento (+6 no nível 5, +9 no 9). Enquanto estiver correndo, parede, corrimão e beiral são chão.
+- **Nível 1 · Passou, acertou.** Se você se moveu 6 m ou mais neste turno, o primeiro acerto causa +1d6 (+2d6 no nível 5, +3d6 no 9).
+- **Nível 3 · Entrega na mão.** Uma vez por rodada, sem gastar ação, passe um objeto a um aliado a até 18 m. Uma vez por cena, ele pode usá-lo na mesma hora.
+- **Nível 5 · Desvio.** Uma vez por rodada, reação contra um ataque que você viu: +3 na Defesa. Se ele errar, mova-se 3 m.
+- **Nível 7 · Endereço completo.** Sabendo o nome de uma pessoa ou lugar, você sente a direção e se está na mesma terra que você.
+- **Nível 10 · Já cheguei.** Uma vez por sessão, em qualquer momento da cena e de onde quer que esteja, você entra e tem dois turnos seguidos.
+
+</div>
+<div>
+
+#### Caminho: Corisco
+
+*O mais curto entre dois pontos sou eu.*
+
+- **Nível 2 · Embalo.** Depois de correr 9 m em linha reta, seu acerto também derruba (Corpo resiste).
+- **Nível 6 · Dois lugares.** Uma vez por cena, ataque duas pessoas diferentes no mesmo turno, a até 9 m uma da outra.
+- **Nível 9 · Rastro.** Uma vez por sessão, por uma cena, cada inimigo por quem você passar sofre 2d6, uma vez por turno, e ninguém reage à sua passagem.
+
+#### Caminho: Entrega Especial
+
+*Frágil. Este lado pra cima.*
+
+- **Nível 2 · Sobe aí.** Você carrega uma pessoa sem perder velocidade. Enquanto isso, ataques contra ela têm −3.
+- **Nível 6 · Frágil.** O que você carrega, gente ou coisa, sofre metade de todo dano.
+- **Nível 9 · Assinou, recebeu.** Uma vez por sessão, entregue algo que caiba na mochila a uma pessoa cujo nome você saiba, atravessando qualquer porta no caminho.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Punho de Feira
+
+<div class="dupla">
+<div>
+
+*"Tira o anel, moço. Pra não machucar você."*
+
+Aprendeu a bater em barraca de luta, convés ou academia de fundo de oficina. Cumprimenta antes e ajuda a levantar depois.
+
+**Perícias:** Luta, Fôlego, Sangue-frio, Paciência, Disciplina de escopo. **Arma inicial:** as próprias mãos e uma faixa.
+
+- **Nível 1 · Mão pesada.** Desarmado, você causa 1d8, com Corpo ou Passo. Sem armadura média ou pesada, +1 na Defesa (+2 no nível 7).
+- **Nível 1 · Sequência.** Acertou um golpe desarmado? Ação bônus: outro no mesmo alvo, com um dado de dano só e sem somar o atributo.
+- **Nível 3 · Agarrão.** Ao acertar, você pode segurar o alvo (Corpo resiste): ele fica Preso enquanto você segurar. Soltar é de graça, e pode ser a 4,5 m dali, caído.
+- **Nível 5 · Contagem.** Cada acerto seguido no mesmo alvo soma +1 ao dano, até +5. Errar ou trocar de alvo zera.
+- **Nível 7 · Levanta!.** Uma vez por cena, ao cair a 0 de Vida, role 1d20. Com 10 ou mais, você se levanta com Vida igual ao dobro do seu nível.
+- **Nível 10 · Último assalto.** Uma vez por sessão, por três rodadas: você não cai, e seus golpes são críticos com 17 ou mais. Depois, fica Exausto.
+
+</div>
+<div>
+
+#### Caminho: Roda de Convés
+
+*O chão balança. Balance junto.*
+
+- **Nível 2 · Ginga.** Quando alguém errar você de perto, mova-se 3 m, e seu próximo ataque nessa pessoa é uma Jogada Boa.
+- **Nível 6 · Rasteira.** O golpe da Sequência também derruba (Passo resiste).
+- **Nível 9 · Abre a roda.** Uma vez por sessão, ataque uma vez cada inimigo a 3 m de você, e quem for acertado recua 3 m.
+
+#### Caminho: Mão de Ferro
+
+*Tijolo não revida.*
+
+- **Nível 2 · Quebra-guarda.** Seus golpes contam como ferro e ignoram escudo e cobertura.
+- **Nível 6 · Quebra-coisa.** Dano dobrado contra objeto, porta, construto e casca.
+- **Nível 9 · Um soco só.** Uma vez por sessão, em vez do dano normal, um acerto seu causa 8d8 + Corpo e joga o alvo a 9 m.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Fogueteiro
+
+<div class="dupla">
+<div>
+
+*"Três, dois... corre."*
+
+Fez os fogos da festa da cidade e a parede do banco, na mesma semana. Tem as duas sobrancelhas, e se orgulha disso.
+
+**Perícias:** Ofício, Astúcia, Sangue-frio, Gestão do tempo, Vigilância. **Arma inicial:** pistola de pregos ou revólver de rolha.
+
+- **Nível 1 · Rojão.** Você tem 3 rojões por descanso curto (4 no nível 5, 5 no 9). Uma ação: a até 18 m, raio de 3 m, 2d6 de dano (3d6 no nível 5, 5d6 no 9). Passo pra metade.
+- **Nível 1 · Pavio.** Um rojão pode ser colado em algo e estourar quando você quiser, em até um minuto. Achá-lo antes pede Vigilância contra a sua CD.
+- **Nível 3 · Cor da festa.** Escolha a cor de cada rojão. *Vermelho:* deixa o chão em chamas, 1d6 por turno. *Branco:* quem falhar fica Ofuscado. *Azul:* frio, metade do deslocamento por uma rodada. *Verde:* sem dano, uma nuvem que dá cobertura.
+- **Nível 5 · Longe de mim.** Escolha até três pessoas que as suas explosões não machucam.
+- **Nível 7 · Carga oca.** Contra parede, porta, casco ou construto, o rojão causa o dobro e abre passagem.
+- **Nível 10 · Virada do ano.** Uma vez por sessão, o céu inteiro: a até 100 m, raio de 12 m, 10d6, Passo pra metade. A região toda vê, e alguém vem perguntar.
+
+</div>
+<div>
+
+#### Caminho: Dono da Festa
+
+*As pessoas olham pra cima. Aproveite.*
+
+- **Nível 2 · Olha lá!.** Depois de um rojão, você e os aliados podem se mover 3 m sem provocar reação.
+- **Nível 6 · Chuva de prata.** Uma vez por cena, um rojão alcança 6 m de raio e deixa Marcado quem falhar. Cada aliado na área, em vez de dano, ganha Vida extra igual ao seu nível.
+- **Nível 9 · Grande final.** Uma vez por sessão, solte num turno só todos os rojões que restam, cada um num lugar.
+
+#### Caminho: Canhoneiro
+
+*Maior. Agora um pouco maior.*
+
+- **Nível 2 · Canhão de ombro.** Você monta o seu: 1d10, 24 m, duas mãos, usa Engenho. Recarregar é ação bônus.
+- **Nível 6 · Ricochete.** Uma vez por turno, ao acertar com o canhão, um segundo inimigo a 6 m do primeiro sofre metade do dano.
+- **Nível 9 · Tiro do século.** Uma vez por sessão, uma linha de 36 m: 10d8, Passo pra metade. Você cai pra trás.
+
+</div>
+</div>
+
+</div>
+
+<div class="entrada oficio">
+
+### Jurado
+
+<div class="dupla">
+<div>
+
+*"Eu disse que vinha."*
+
+Fez uma promessa só, e apoiou a vida em cima dela. Num mundo em que a palavra tem peso, aprendeu a bater com ela.
+
+**Perícias:** Disciplina de escopo, Luta, Imparcialidade, Fôlego, Comunicação. **Arma inicial:** espada de vidro-néon ou bastão de ferro.
+
+- **Nível 1 · O voto.** Escreva o seu voto em uma frase. Enquanto o cumprir, +1 na Defesa. Quebrou, perde as habilidades de Jurado até reparar o que fez. Uma vez por sessão, cumpri-lo quando custar caro rende 1 Brecha.
+- **Nível 1 · Peso da jura.** Uma vez por turno, ao acertar, gaste 1 Tinta: +2d6 de dano (+3d6 no nível 5, +4d6 no 9). Contra monstro nascido de promessa quebrada, os dados são d8.
+- **Nível 3 · Mão firme.** Você tem uma reserva de 4 × nível de Vida por descanso longo. Uma ação: passe quanto quiser a quem tocar. Cinco pontos tiram uma condição.
+- **Nível 5 · Palavra dada.** Aliados a 3 m de você somam +2 pra resistir a qualquer coisa.
+- **Nível 7 · Daqui não sai.** Reação, quando um inimigo ao seu lado se afastar: ataque. Se acertar, ele não anda neste turno.
+- **Nível 10 · Promessa maior que eu.** Uma vez por sessão, diga o que vai fazer antes do amanhecer. Até lá, você não cai, não dorme e não pode ser convencido do contrário. Se não cumprir, perca o voto e escreva outro.
+
+</div>
+<div>
+
+#### Caminho: Voto de Escudo
+
+*Ninguém se machuca atrás de mim.*
+
+- **Nível 2 · Fica atrás.** Reação: metade do dano que um aliado a 3 m ia sofrer vem pra você.
+- **Nível 6 · Testemunha.** Uma vez por cena, um aliado que te enxergue refaz uma resistência que falhou.
+- **Nível 9 · Muralha.** Uma vez por sessão, por uma rodada, nenhum ataque acerta quem estiver a 3 m de você.
+
+#### Caminho: Voto de Cobrança
+
+*Eu vim receber.*
+
+- **Nível 2 · Devedor.** Ação bônus: aponte um inimigo. Ele fica Marcado, e uma vez por turno seu acerto nele soma Vontade ao dano outra vez.
+- **Nível 6 · Juros.** Cada vez que o devedor te ferir, seu próximo acerto nele causa +1d8. Acumula até 3d8.
+- **Nível 9 · Dia do vencimento.** Uma vez por sessão, você e quem estiver de mãos dadas com você aparecem ao lado do devedor, em qualquer ponto da mesma terra.
+
+</div>
+</div>
+
+</div>
 
 ### Talentos
 
@@ -1210,6 +2331,27 @@ Os preços estão em **gotas (g)**, o crédito de água das Cortes, porque é a 
 | Sino de mão | 1d6 | corpo a corpo | Usa Voz. Quem erra você ouve o sino a noite toda. | 40 |
 | Bumerangue de lata | 1d6 | distância 18 m, leve | Usa Passo. Volta, exceto com 1 no dado. | 30 |
 | Rifle licenciado | 1d10 | distância 60 m, duas mãos | Usa Sentidos. Pede aceite a cada dez tiros. | 180 |
+| Machadinha | 1d6 | corpo a corpo, leve | Pode ser arremessada a 9 m. Racha lenha e fechadura. | 20 |
+| Foice de jardim | 1d6 | corpo a corpo, leve | Usa Sentidos. Corta corda, mato e Preso. | 18 |
+| Baralho de lâminas | 1d6 | distância 12 m, leve | Usa Passo. São 52. Passa em qualquer revista. | 55 |
+| Leque de lâminas | 1d6 | corpo a corpo, leve | Usa Voz. Fechado, é só um leque. | 50 |
+| Faixa e soqueira | 1d8 | corpo a corpo, par | Conta como desarmado. Precisa das duas mãos livres. | 20 |
+| Guarda-chuva de estoque | 1d6 | corpo a corpo, leve | Usa Passo. Aberto, protege da chuva de néon. | 45 |
+| Remo de peroba | 1d8 | corpo a corpo, duas mãos | Quem for acertado perto da água cai nela (Corpo resiste). | 15 |
+| Tridente de pesca | 1d8 | corpo a corpo, alcança 3 m | Na água, o alvo acertado fica Preso (Passo resiste). | 40 |
+| Chicote de cabo | 1d6 | corpo a corpo, alcança 4,5 m | Usa Passo. Pode desarmar em vez de causar dano (Corpo resiste). | 45 |
+| Martelo de juiz | 1d8 | corpo a corpo | Usa Vontade. Bata na mesa: a sala fica em silêncio por um instante. | 70 |
+| Espadão de vigamento | 1d12 | corpo a corpo, duas mãos | Pede Corpo +2. Com 1 no dado, fica presa em alguma coisa. | 130 |
+| Alabarda de portaria | 1d10 | corpo a corpo, alcança 3 m, duas mãos | Quem entrar no seu alcance leva um ataque, uma vez por rodada. | 110 |
+| Serra de fita | 1d10 | corpo a corpo, duas mãos | Usa Engenho. Dano dobrado em madeira. Todo mundo ouve. | 140 |
+| Zarabatana de cana | 1d4 | distância 18 m | Usa Sentidos. Silenciosa. Leva 1 dose de algo. | 15 |
+| Pistola de pregos | 1d8 | distância 18 m | Usa Engenho. Prende roupa e placa na parede. | 85 |
+| Arpão de corda | 1d10 | distância 18 m, duas mãos | Usa Corpo. Puxa o alvo 6 m, ou você até ele. | 120 |
+| Lançador de rede | sem dano | distância 9 m, duas mãos | Usa Passo. O alvo fica Preso (Corpo escapa). Leva um turno pra dobrar de novo. | 60 |
+| Rifle de ferrolho | 1d12 | distância 45 m, duas mãos | Usa Sentidos. Recarregar custa o movimento do turno. | 160 |
+| Espingarda de sal | 1d8 | distância 9 m, duas mãos | Usa Passo. Morto e eco sofrem o dobro. Gente só passa raiva. | 95 |
+| Bobina de costas | 1d8 | distância 12 m, duas mãos | Usa Engenho. Salta pra um segundo alvo a 3 m, com metade do dano. | 190 |
+| Alaúde reforçado | 1d6 | corpo a corpo, duas mãos | Usa Voz. Continua afinado depois. Quase sempre. | 65 |
 
 Armas de corpo a corpo usam Corpo, a menos que a nota diga outra coisa ou que o seu ofício lute com o próprio atributo.
 
@@ -1225,6 +2367,12 @@ Armas de corpo a corpo usam Corpo, a menos que a nota diga outra coisa ou que o 
 | Couro de matilha | +2 | leve | De Urrana. Cheira a quem fez. | 80 |
 | Placa de Vértice | +4 | média | −3 em Furtividade. Mostra anúncio. | 220 |
 | Casca trocada de quitino | +2 | leve | Usar sem autorização do antigo dono é grosseria. | 90 |
+| Avental de ferreiro | +1 | leve | Ignora 2 de todo dano de fogo. | 45 |
+| Jaqueta de entregador | +1 | leve | Oito bolsos. Quatro ninguém acha. | 50 |
+| Manto de penas de urutau | +1 | leve | +3 em Furtividade parado. | 110 |
+| Cota de tampinhas | +3 | média | Faz barulho de festa. −3 em Furtividade. | 70 |
+| Couraça de casco | +4 | pesada | Boia. Deslocamento de 6 m em terra. | 180 |
+| Armadura de elevador | +6 | pesada | Pede Corpo +2. −3 em Furtividade, 6 m de deslocamento. A porta fecha sozinha. | 420 |
 
 ### Coisas úteis
 
@@ -1258,6 +2406,55 @@ Armas de corpo a corpo usam Corpo, a menos que a nota diga outra coisa ou que o 
 | Selo de herança | Vale 100 g no Areal e curiosidade no resto | 100 |
 | Sinalizador | Vermelho, 5 km, uma vez | 10 |
 | Barraca de quatro | Descanso longo em clima ruim | 35 |
+| Pederneira molhada | Acende até na chuva de néon | 5 |
+| Saco de dormir | Descanso longo no chão conta como noite segura, se alguém vigiar | 12 |
+| Ração de estrada, 5 dias | Sem gosto e sem culpa | 10 |
+| Filtro de caneca | Água de qualquer lugar vira água de beber | 25 |
+| Espelho de bolso | Olhar esquina, mandar sinal, conferir o dente | 6 |
+| Sal grosso, saquinho | Uma linha de 1,5 m que eco não cruza por uma cena | 12 |
+| Vela de sete horas | Queima exatamente sete horas. Serve de relógio | 4 |
+| Tampão de cera | +3 pra resistir a canto, grito e discurso | 5 |
+| Antídoto comum | Tira Envenenado | 30 |
+| Pomada de queimadura | 1d6 de Vida, só contra dano de fogo ou choque | 15 |
+| Estimulante de plantão | Tira Exausto por uma cena. Depois, volta dobrado: um descanso longo a mais | 40 |
+| Bomba de fumaça | Raio de 3 m, cobertura por três rodadas | 25 |
+| Granada de oficina | Ação, 12 m, raio de 3 m, 3d6, Passo pra metade | 60 |
+| Cola de contato | Junta duas coisas por uma hora. Inclusive bota e chão | 18 |
+| Garrafa de óleo | 3 m de chão: Passo ou Caído. Pega fogo | 10 |
+| Arame farpado, 10 m | Quem atravessar sofre 1d6 e perde metade do movimento | 15 |
+| Estrepes, um punhado | Quem pisar para e sofre 1d4 | 8 |
+| Lacre de cera falso | Passa por original se ninguém comparar | 35 |
+| Tinta que some | A frase dura um dia. A dívida, não | 20 |
+| Papel de duas vias | O que se escreve numa aparece na outra, até 1 km | 55 |
+| Apito de cachorro nomeado | Um animal ou máquina pequena que te conheça volta pra você | 20 |
+| Mapa de linhas mortas | +3 pra achar caminho em túnel, metrô ou esgoto | 40 |
+| Balão de sinalização | Sobe 100 m e fica lá um dia inteiro | 30 |
+| Kit de disfarce | 5 usos. +3 pra não ser reconhecido, por uma cena | 40 |
+
+### Ferramentas
+
+Com a ferramenta certa você pode tentar o que sem ela não daria, ou tem Jogada Boa no que já dava.
+
+| Ferramenta | Perícia | O que permite | g |
+|---|---|---|---|
+| **Gazuas de relojoeiro** | Astúcia | Abrir fechadura sem estragar. Sem elas, dá pra abrir, mas fica a marca. | 35 |
+| **Escuta de copo** | Vigilância | Ouvir através de parede, porta ou casco de até 30 cm. | 20 |
+| **Prumo e trena** | Conhecer o terreno | Achar cômodo escondido, parede falsa e chão que vai ceder. | 15 |
+| **Fogareiro e panela** | Ofício | Cozinhar pra seis. Refeição quente faz o descanso curto recuperar mais 2 por nível. | 25 |
+| **Kit de herborista** | Ofício | Colher, secar e preparar. Uma hora no mato rende um Antídoto comum, CD 13. | 45 |
+| **Estojo de cirurgião** | Ofício | Uma vez por pessoa por dia, cura 2d6 num descanso curto, CD 13. Falhou, dói e cura 1d6. | 80 |
+| **Maçarico de bancada** | Ofício | Corta metal de até 2 cm em um minuto. Na mão, 1d6 de fogo. | 70 |
+| **Multímetro falante** | Rigor de evidência | Diz se o fio está vivo, e se está mentindo. | 60 |
+| **Medidor de sereno** | Vigilância | Mostra néon na água, na roupa e em gente, a até 6 m. | 75 |
+| **Lupa de letra miúda** | Clareza | Achar a brecha de um contrato escrito leva um minuto, não uma hora. | 50 |
+| **Prensa de viagem** | Ofício | Imprime 40 folhas por hora: jornal, cartaz, documento quase verdadeiro. | 150 |
+| **Câmera de chapa** | Registro | Seis chapas. A foto vale como prova até pra Corte de Prata. | 110 |
+| **Guincho de mão** | Conhecer o terreno | Levanta 400 kg, um metro por turno. Quem roda a manivela não faz mais nada. | 55 |
+| **Pé de cabra** | Luta | Abrir na força é Jogada Boa. Conta como bastão de ferro. | 18 |
+| **Laço e coleira larga** | Paciência | Acalmar ou conduzir bicho assustado, sem machucar. | 12 |
+| **Diapasão de trinca** | Conhecer o terreno | Bateu, encostou: a nota muda se houver oco, rachadura ou gente atrás. | 40 |
+| **Rádio de galena** | Comunicação | Só escuta, mas escuta tudo, de qualquer terra, à noite. | 30 |
+| **Mochila de escalada** | Fôlego | Com ela, cair de uma parede significa ficar pendurado, não chegar ao chão. | 65 |
 
 ### Veículos e montarias
 
@@ -1289,6 +2486,8 @@ Armas de corpo a corpo usam Corpo, a menos que a nota diga outra coisa ou que o 
 | Silêncio de testemunha | por pessoa, por semana | 50 |
 
 **Ferro e fadas.** Bastão, escudo de bueiro e limalha são ferro. Feéricos perdem 1 de Vida por rodada segurando ferro sem luva grossa.
+
+**Objetos especiais.** Trinta deles, com efeito e defeito, estão no livro *Arsenal*, com as receitas pra fazer coisas do que os monstros deixam.
 
 ### Implantes
 

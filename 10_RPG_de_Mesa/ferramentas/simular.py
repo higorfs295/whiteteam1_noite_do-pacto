@@ -1,5 +1,5 @@
 """
-Simula combates pra calibrar o orçamento de encontro. Uso: python3 simular.py
+Simula combates pra calibrar o orçamento de encontro. Uso: python3 simular.py [--secreto]
 
 É um modelo simples: ninguém usa cláusula, posição ou plano; o grupo concentra
 os golpes e os monstros batem em alguém ao acaso. Serve pra comparar encontros
@@ -18,7 +18,8 @@ def rola(d, rnd):
     return sum(rnd.randint(1, int(f)) for _ in range(int(n))) + int(b or 0)
 
 
-def combate(nivel, nds, rnd, papel="agil"):
+def combate(nivel, nds, rnd, ritmo=0):
+    """ritmo > 0: os monstros entram um a um, a cada `ritmo` rodadas ou quando um cai (as gárgulas do Arco)."""
     g = []
     for of, corpo, passo, arm, dado in GRUPO:
         o = OFICIOS[of]
@@ -26,7 +27,12 @@ def combate(nivel, nds, rnd, papel="agil"):
         g.append(dict(v=vida(o, corpo, nivel), m=vida(o, corpo, nivel), d=10 + passo + arm, a=atr + dominio(nivel), dado=dado, b=atr,
                       n=1 + (nivel >= 5) + (nivel >= 9), cura=tinta(o, nivel) if of == "escriba" else 0, of=of, fresta=(1 + (nivel >= 5) + (nivel >= 9)) if of == "quebra" else 0))
     ms = [dict(ficha_monstro(nd, p), nd=nd, p=p) for nd, p in nds]
-    for r in range(1, 40):
+    fila = []
+    if ritmo:
+        ms, fila = ms[:1], ms[1:]
+    for r in range(1, 60):
+        if fila and (r > 1 and (r - 1) % ritmo == 0 or not any(m["vida"] > 0 for m in ms)):
+            ms.append(fila.pop(0))
         for p in g:
             vivos = [m for m in ms if m["vida"] > 0]
             if not vivos:
@@ -47,7 +53,7 @@ def combate(nivel, nds, rnd, papel="agil"):
                     dano += sum(rnd.randint(1, 6) for _ in range(p["fresta"]))
                 alvo["vida"] -= dano
         vivos = [m for m in ms if m["vida"] > 0]
-        if not vivos:
+        if not vivos and not fila:
             return True, r, sum(max(0, p["v"]) for p in g) / sum(p["m"] for p in g), sum(p["v"] <= 0 for p in g)
         for m in vivos:
             for _ in range(2 if m["p"] == "chefe" else 1):
@@ -80,5 +86,32 @@ def relatorio(n=2000):
         print(f"| {nv} | {nome} | {sum(x for x, _ in nds)} ({len(nds)}) | {md(0):.0%} | {md(1):.1f} | {md(2):.0%} | {md(3):.1f} |")
 
 
+# Os três eventos do livro Portas Fechadas, na ordem em que aparecem
+SECRETO = [
+    ("Panda: corredor", 5, [(4, "agil")] * 2, 0), ("Panda: ala de ouro", 5, [(6, "guardiao"), (4, "agil")], 0),
+    ("Panda: Cirurgião e Residente", 5, [(6, "bruto"), (5, "conjurador")], 0), ("Panda: o Diretor Clínico", 5, [(7, "chefe")], 0),
+    ("Sete gárgulas, uma por rodada", 10, [(7, "bruto"), (7, "guardiao"), (7, "conjurador"), (7, "bruto"), (7, "atirador"), (7, "conjurador"), (8, "agil")], 1),
+    ("Sete gárgulas, todas de uma vez", 10, [(7, "guardiao")] * 7, 0),
+    ("Viveiro: primeira onda", 10, [(5, "enxame")] * 3 + [(6, "conjurador"), (6, "agil")], 0),
+    ("Viveiro: segunda onda", 10, [(7, "guardiao"), (6, "bruto"), (6, "agil"), (6, "agil")], 0),
+    ("Viveiro: terceira onda", 10, [(8, "bruto"), (8, "bruto"), (6, "conjurador"), (5, "enxame")], 0),
+    ("O Forno", 10, [(8, "bruto")] * 2 + [(9, "guardiao"), (5, "enxame")], 0),
+    ("A Garganta", 10, [(9, "agil")] * 2 + [(8, "bruto"), (6, "enxame")], 0),
+    ("O Cemitério Aceso", 10, [(9, "conjurador")] * 2 + [(11, "guardiao"), (9, "agil"), (8, "bruto")], 0),
+    ("Quebranto, só no braço", 10, [(14, "chefe")], 0), ("Quebranto depois de ganhar um nome (como ND 12)", 10, [(12, "chefe")], 0),
+]
+
+
+def secreto(n=2000):
+    rnd = random.Random(413)
+    print("| Combate | Nível | Soma de ND | Vitória | Rodadas | Vida que sobra | Caídos |\n|---|---|---|---|---|---|---|")
+    for nome, nv, nds, ritmo in SECRETO:
+        rs = [combate(nv, nds, rnd, ritmo) for _ in range(n)]
+        md = lambda i: sum(r[i] for r in rs) / n
+        print(f"| {nome} | {nv} | {sum(x for x, _ in nds)} | {md(0):.0%} | {md(1):.1f} | {md(2):.0%} | {md(3):.1f} |")
+
+
 if __name__ == "__main__":
+    if "--secreto" in sys.argv:
+        sys.exit(secreto())
     relatorio(int(sys.argv[1]) if len(sys.argv) > 1 else 2000)

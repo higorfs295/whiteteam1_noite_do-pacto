@@ -30,6 +30,8 @@ HIBRIDOS = ler(UNI / "dados/hibridos.json")
 TERRAS = {t["id"]: t for t in ler(UNI / "dados/terras.json")}
 POVOS = {p["id"]: p for p in ler(UNI / "dados/povos.json")}
 MONSTROS = ler(UNI / "dados/monstros.json")
+SECRETOS = ler(UNI / "dados/monstros_secretos.json")   # só no livro Portas Fechadas
+GRIMORIO = ler(RPG / "dados/grimorio.json")
 REGIOES = {r["id"]: r for r in ler(UNI / "dados/regioes.json")}
 ATRIBUTOS = list(PERICIAS)
 ATR_DE = {p[0]: a for a, ps in PERICIAS.items() for p in ps}
@@ -99,7 +101,8 @@ def do_caminho(p, nivel):
 
 
 # ------------------------------------------------------------------- monstros
-DANO = {1: "1d6+1", 2: "1d8+2", 3: "2d6+1", 4: "2d6+3", 5: "2d8+3", 6: "3d6+3", 7: "3d6+5", 8: "3d8+4", 9: "4d6+5", 10: "4d8+3", 11: "4d8+5", 12: "5d8+4"}
+DANO = {1: "1d6+1", 2: "1d8+2", 3: "2d6+1", 4: "2d6+3", 5: "2d8+3", 6: "3d6+3", 7: "3d6+5", 8: "3d8+4", 9: "4d6+5", 10: "4d8+3", 11: "4d8+5", 12: "5d8+4",
+        13: "6d8+4", 14: "6d8+7"}   # 13 e 14 só existem nos eventos secretos
 PAPEL = {  # vida x, defesa +, ataque +, degrau de dano, deslocamento, resumo
     "bruto": (1.25, -1, 0, 1, 9, "Aguenta muito e bate forte. Fácil de acertar."),
     "agil": (.8, 2, 1, 0, 15, "Difícil de acertar, cai rápido."),
@@ -120,4 +123,4 @@ def media(d):
 def ficha_monstro(nd, papel):
     mv, md, ma, mg, desl, _ = PAPEL[papel]
     return dict(vida=round((6 + 8 * nd) * mv), defesa=11 + math.ceil(nd / 2) + md, ataque=2 + math.ceil(nd / 2) + ma,
-                dano=DANO[min(12, max(1, nd + mg))], desl=desl, cd=12 + nd // 2)
+                dano=DANO[min(14 if nd > 12 else 12, max(1, nd + mg))], desl=desl, cd=12 + nd // 2)

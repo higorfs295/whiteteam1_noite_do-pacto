@@ -27,7 +27,9 @@
 
 Em itálico, variantes e mutantes.
 
-## Criaturas
+## Nível de desafio 1
+
+<div class="entrada fera">
 
 ### Drone Órfão
 
@@ -46,15 +48,23 @@ A empresa dele fechou e ninguém avisou. Continua entregando pacotes a endereço
 - **Fraqueza.** Assinar o recebimento.
 - **Deixa:** Hélice e um pacote fechado. **Onde:** Cidade-Circuito, Zona Sem Sinal, Cinturão das Fábricas, Escada da Tormenta.
 
+</div>
+
+<div class="entrada variante">
+
 #### Drone-Isca
 
 <img src="../../09_Universo_Expandido/Arte/grandes/drone_isca.png" alt="Drone-Isca" align="right" height="72">
 
-Projeta a imagem de alguém pedindo socorro. Quem se aproximar encontra doze Drones Órfãos esperando assinatura. No resto, igual a Drone Órfão.
+**Variante de Drone Órfão.** Projeta a imagem de alguém pedindo socorro. Quem se aproximar encontra doze Drones Órfãos esperando assinatura. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 3 | conjurador | 22 | 13 | +5 | 2d6+1 (8) | 13 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Gaivota-Gatuna
 
@@ -71,6 +81,10 @@ Usa coisas como bico: alicate, tesoura, concha. Leva o objeto, avalia, e às vez
 - **Bote.** Ao acertar, em vez de dano, leva um objeto pequeno que esteja à vista (Passo resiste).
 - **Fraqueza.** Oferecer troca. Ela aceita quase qualquer coisa que brilhe mais.
 - **Deixa:** O que ela roubou de outra pessoa. **Onde:** Feira Andante, O Funil, Porto-Nenhum, Ilhas do Dorso, Arquipélago das Âncoras.
+
+</div>
+
+<div class="entrada fera">
 
 ### Goteira
 
@@ -89,6 +103,10 @@ Espírito do teto que pinga. Faz ploc num ritmo irregular, de propósito.
 - **Fraqueza.** Um balde. É sério: presa num recipiente, não age.
 - **Deixa:** Gota persistente. **Onde:** Os Túneis de Vésper, Lago Cego.
 
+</div>
+
+<div class="entrada fera">
+
 ### Lodo de Néon
 
 <img src="../../09_Universo_Expandido/Arte/grandes/lodo.png" alt="Lodo de Néon" align="right" height="90">
@@ -106,25 +124,37 @@ Poça de chuva com tinta demais. Dentro dela boiam letras, e às vezes uma palav
 - **Fraqueza.** Sal e frio: dano dobrado.
 - **Deixa:** Gosma de néon. **Onde:** Nova Aurora, Baixa-Maré, O Espinhal, Pântano das Baterias.
 
+</div>
+
+<div class="entrada variante">
+
 #### Lodo Rosa-Choque
 
 <img src="../../09_Universo_Expandido/Arte/grandes/lodo_rosa.png" alt="Lodo Rosa-Choque" align="right" height="72">
 
-Mutante instável. Ao morrer explode: 2d6 em quem estiver a 3 m, Passo CD 12 pra metade. No resto, igual a Lodo de Néon.
+**Variante de Lodo de Néon.** Mutante instável. Ao morrer explode: 2d6 em quem estiver a 3 m, Passo CD 12 pra metade. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 2 | ágil | 18 | 14 | +4 | 1d8+2 (6,5) | 13 | 15 m |
 
+</div>
+
+<div class="entrada variante">
+
 #### Lodo de Tinta
 
 <img src="../../09_Universo_Expandido/Arte/grandes/lodo_tinta.png" alt="Lodo de Tinta" align="right" height="72">
 
-Mutante. Engoliu um contrato inteiro. Quem ele agarra precisa cumprir uma cláusula ao acaso até o fim da cena. No resto, igual a Lodo de Néon.
+**Variante de Lodo de Néon.** Mutante. Engoliu um contrato inteiro. Quem ele agarra precisa cumprir uma cláusula ao acaso até o fim da cena. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 3 | bruto | 38 | 12 | +4 | 2d6+3 (10) | 13 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Pixel Morto
 
@@ -142,15 +172,23 @@ Pontinho preto que escapou de um letreiro. Onde ele pousa, a imagem some, e no c
 - **Fraqueza.** Luz branca contínua.
 - **Deixa:** Caco de tela. **Onde:** Nova Aurora, Cidade-Circuito, só à noite.
 
+</div>
+
+<div class="entrada variante">
+
 #### Pixel Preso
 
 <img src="../../09_Universo_Expandido/Arte/grandes/pixel_preso.png" alt="Pixel Preso" align="right" height="72">
 
-Vermelho, verde ou azul, e furioso por ser uma cor só. Dispara um fio de luz a até 18 m. No resto, igual a Pixel Morto.
+**Variante de Pixel Morto.** Vermelho, verde ou azul, e furioso por ser uma cor só. Dispara um fio de luz a até 18 m. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 2 | atirador | 18 | 12 | +4 | 1d8+2 (6,5) | 13 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Rato de Fibra
 
@@ -169,15 +207,25 @@ Rói cabo pelo gosto da conversa que passa dentro. De barriga cheia, guincha ped
 - **Fraqueza.** Barulho agudo: perde a próxima ação.
 - **Deixa:** Fibra roída. **Onde:** Os Túneis de Vésper, Baixa-Maré, Cidade-Circuito, Teto-Baixo, Feira Andante.
 
+</div>
+
+<div class="entrada variante">
+
 #### Rato-Rei
 
 <img src="../../09_Universo_Expandido/Arte/grandes/rato_rei.png" alt="Rato-Rei" align="right" height="72">
 
-Doze ratos presos pelo mesmo nó de cabo, e o nó está no comando. Cada 10 de dano solta um Rato de Fibra comum. No resto, igual a Rato de Fibra.
+**Variante de Rato de Fibra.** Doze ratos presos pelo mesmo nó de cabo, e o nó está no comando. Cada 10 de dano solta um Rato de Fibra comum. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 3 | bruto | 38 | 12 | +4 | 2d6+3 (10) | 13 | 9 m |
+
+</div>
+
+## Nível de desafio 2
+
+<div class="entrada fera">
 
 ### Abutre-Contador
 
@@ -196,6 +244,10 @@ Usa óculos. Ninguém sabe de onde tirou. Pousa perto de quem está mal e começ
 - **Fraqueza.** Dividir alguma coisa em partes iguais na frente dele. Fica confuso e vai embora.
 - **Deixa:** Pena com números. **Onde:** Vale das Ossadas, A Mortalha, Cidade dos Herdeiros.
 
+</div>
+
+<div class="entrada fera">
+
 ### Cogumelo Carpideiro
 
 <img src="../../09_Universo_Expandido/Arte/grandes/cogumelo.png" alt="Cogumelo Carpideiro" align="right" height="90">
@@ -213,15 +265,23 @@ Chora por encomenda. Os miceliais o respeitam; ele chora de verdade pelo menos u
 - **Fraqueza.** Uma piada boa. O mestre julga.
 - **Deixa:** Esporo salgado. **Onde:** Bosque de Baixo, Colmeia-Mãe, Lago Cego.
 
+</div>
+
+<div class="entrada variante">
+
 #### Carpideira-Mor
 
 <img src="../../09_Universo_Expandido/Arte/grandes/cogumelo_mor.png" alt="Carpideira-Mor" align="right" height="72">
 
-Mutante de três metros. O choro dela traz de volta, por uma cena, o eco de quem morreu ali. No resto, igual a Cogumelo Carpideiro.
+**Variante de Cogumelo Carpideiro.** Mutante de três metros. O choro dela traz de volta, por uma cena, o eco de quem morreu ali. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | conjurador | 34 | 14 | +6 | 2d8+3 (12) | 14 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Escaravelho de Herança
 
@@ -240,6 +300,10 @@ Nuvem de besouros dourados, cada um com um pedacinho de alguma coisa que já foi
 - **Fraqueza.** Uma lista em voz alta de quem fica com o quê.
 - **Deixa:** Fração de joia. **Onde:** A Mortalha, Cidade dos Herdeiros, Oásis do Inventário.
 
+</div>
+
+<div class="entrada fera">
+
 ### Espinheiro Andante
 
 <img src="../../09_Universo_Expandido/Arte/grandes/espinheiro.png" alt="Espinheiro Andante" align="right" height="90">
@@ -257,15 +321,23 @@ Arbusto que arrancou as próprias raízes pra ir atrás de alguém. Já esqueceu
 - **Fraqueza.** Fogo, e pedidos de desculpa sinceros.
 - **Deixa:** Espinho longo. **Onde:** O Espinhal, Mata Velha, Ilhas do Dorso.
 
+</div>
+
+<div class="entrada variante">
+
 #### Espinheiro em Flor
 
 <img src="../../09_Universo_Expandido/Arte/grandes/espinheiro_flor.png" alt="Espinheiro em Flor" align="right" height="72">
 
-Mutante perfumado. O pólen deixa Envenenado quem começar o turno a até 3 m (Corpo, CD 14). No resto, igual a Espinheiro Andante.
+**Variante de Espinheiro Andante.** Mutante perfumado. O pólen deixa Envenenado quem começar o turno a até 3 m (Corpo, CD 14). No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 4 | conjurador | 28 | 13 | +5 | 2d6+3 (10) | 14 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Marujo de Corda
 
@@ -284,15 +356,23 @@ Trança de cabo náutico em formato de gente, com um nó no lugar do coração. 
 - **Fraqueza.** Desatar o nó do peito: Ofício, CD 15.
 - **Deixa:** Nó que nunca desfaz. **Onde:** A Calmaria, Porto-Nenhum, O Funil, Arquipélago das Âncoras.
 
+</div>
+
+<div class="entrada variante">
+
 #### Contramestre de Corda
 
 <img src="../../09_Universo_Expandido/Arte/grandes/marujo_mestre.png" alt="Contramestre de Corda" align="right" height="72">
 
-Tem um apito e uma opinião. No começo do turno, dois Marujos de Corda (ND 2) se refazem. No resto, igual a Marujo de Corda.
+**Variante de Marujo de Corda.** Tem um apito e uma opinião. No começo do turno, dois Marujos de Corda (ND 2) se refazem. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | guardião | 51 | 16 | +5 | 2d6+3 (10) | 14 | 6 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Morcego de Eco
 
@@ -309,6 +389,10 @@ Orienta-se por segredos. Solta um no escuro e escuta onde ele bate.
 - **Repetir.** Diz em voz alta algo que um dos personagens pensou nesta cena. O jogador escolhe o quê.
 - **Fraqueza.** Silêncio total o derruba.
 - **Deixa:** Membrana de eco. **Onde:** Os Túneis de Vésper, Serra do Ferro-Velho, Bosque de Baixo, Teto-Baixo, Lago Cego.
+
+</div>
+
+<div class="entrada fera">
 
 ### Recibo-Fátuo
 
@@ -327,6 +411,10 @@ Chama azul que consome um papelzinho que nunca termina. Flutua à frente do viaj
 - **Fraqueza.** Pagar 1 gota. Ele imprime o troco e apaga.
 - **Deixa:** Recibo em chamas. **Onde:** O Espinhal, Campos Sem Nome, só à noite.
 
+</div>
+
+<div class="entrada fera">
+
 ### Riso-Alheio
 
 <img src="../../09_Universo_Expandido/Arte/grandes/hiena.png" alt="Riso-Alheio" align="right" height="90">
@@ -344,15 +432,23 @@ Parece hiena e ri com a risada de outra pessoa, geralmente a sua. Anda atrás de
 - **Fraqueza.** Um pedido de desculpas sincero, dito em voz alta. Ele para e escuta.
 - **Deixa:** Risada engarrafada. **Onde:** Savana dos Uivos, Vale das Ossadas.
 
+</div>
+
+<div class="entrada variante">
+
 #### Matriarca do Riso
 
 <img src="../../09_Universo_Expandido/Arte/grandes/hiena_matriarca.png" alt="Matriarca do Riso" align="right" height="72">
 
-Mutante. Tem três risadas ao mesmo tempo. Uma vez por cena, todos a 9 m resistem com Vontade ou perdem a ação rindo. No resto, igual a Riso-Alheio.
+**Variante de Riso-Alheio.** Mutante. Tem três risadas ao mesmo tempo. Uma vez por cena, todos a 9 m resistem com Vontade ou perdem a ação rindo. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 4 | bruto | 48 | 12 | +4 | 2d8+3 (12) | 14 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Sapo-Bateria
 
@@ -370,15 +466,23 @@ Engoliu uma pilha quando era girino. A língua dá choque e o coaxar derruba o s
 - **Fraqueza.** Borracha. Um par de botas resolve.
 - **Deixa:** Pilha quase cheia. **Onde:** Pântano das Baterias, Montes de Tralha.
 
+</div>
+
+<div class="entrada variante">
+
 #### Sapo-Acumulador
 
 <img src="../../09_Universo_Expandido/Arte/grandes/sapo_acumulador.png" alt="Sapo-Acumulador" align="right" height="72">
 
-Mutante. Do tamanho de um carro, com bobinas nas costas. A cada rodada sem agir acumula +1d6, e solta tudo de uma vez em 6 m. No resto, igual a Sapo-Bateria.
+**Variante de Sapo-Bateria.** Mutante. Do tamanho de um carro, com bobinas nas costas. A cada rodada sem agir acumula +1d6, e solta tudo de uma vez em 6 m. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | bruto | 58 | 13 | +5 | 3d6+3 (13,5) | 14 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Sapo-Cartório
 
@@ -397,6 +501,10 @@ Do tamanho de uma escrivaninha, com uma almofada de carimbo na língua. Só deix
 - **Fraqueza.** Entregar um papel com cara de oficial: Voz, CD 13, e ele deixa passar.
 - **Deixa:** Almofada de carimbo. **Onde:** Baixa-Maré, Fossa das Marés, Mata Velha, Pântano das Baterias.
 
+</div>
+
+<div class="entrada fera">
+
 ### Vira-Lata de Cobre
 
 <img src="../../09_Universo_Expandido/Arte/grandes/viralata.png" alt="Vira-Lata de Cobre" align="right" height="90">
@@ -414,15 +522,25 @@ Cachorro de sucata ainda esperando na porta certa da casa errada. Late em códig
 - **Fraqueza.** Alguém que diga "voltei".
 - **Deixa:** Placa de cobre. **Onde:** Nova Aurora, Serra do Ferro-Velho, Feira Andante, Cidade-Circuito.
 
+</div>
+
+<div class="entrada variante">
+
 #### Vira-Lata de Três Faróis
 
 <img src="../../09_Universo_Expandido/Arte/grandes/viralata_tres.png" alt="Vira-Lata de Três Faróis" align="right" height="72">
 
-Mutante de três cabeças soldadas. Ataca até três alvos e nunca é surpreendido. No resto, igual a Vira-Lata de Cobre.
+**Variante de Vira-Lata de Cobre.** Mutante de três cabeças soldadas. Ataca até três alvos e nunca é surpreendido. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | bruto | 58 | 13 | +5 | 3d6+3 (13,5) | 14 | 9 m |
+
+</div>
+
+## Nível de desafio 3
+
+<div class="entrada fera">
 
 ### Aranha de Cláusula
 
@@ -441,15 +559,23 @@ Tece com letra miúda. A teia é legível, e ler é justamente o que prende.
 - **Fraqueza.** Fogo na teia. Analfabetos passam direto.
 - **Deixa:** Seda de letra miúda. **Onde:** Os Túneis de Vésper, O Espinhal, Teto-Baixo, Colmeia-Mãe.
 
+</div>
+
+<div class="entrada variante">
+
 #### Viúva da Cláusula
 
 <img src="../../09_Universo_Expandido/Arte/grandes/aranha_viuva.png" alt="Viúva da Cláusula" align="right" height="72">
 
-Mutante de abdômen vermelho-lacre. Prende todos em 6 m de uma vez e assina com o nome da vítima. No resto, igual a Aranha de Cláusula.
+**Variante de Aranha de Cláusula.** Mutante de abdômen vermelho-lacre. Prende todos em 6 m de uma vez e assina com o nome da vítima. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | conjurador | 40 | 14 | +6 | 3d6+3 (13,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Cabo-Cobra
 
@@ -468,15 +594,23 @@ Cabo de força com presas no conector. Dorme enrolada em quadros de energia, ond
 - **Fraqueza.** Borracha. Luvas isolantes dão resistência ao choque.
 - **Deixa:** Conector dentado. **Onde:** Os Túneis de Vésper, Nova Aurora, Cinturão das Fábricas, Pântano das Baterias, Zona Sem Sinal.
 
+</div>
+
+<div class="entrada variante">
+
 #### Coral Desencapada
 
 <img src="../../09_Universo_Expandido/Arte/grandes/cabocobra_coral.png" alt="Coral Desencapada" align="right" height="72">
 
-Mutante sem isolamento. Qualquer contato, até o golpe que a acerta, dá 1d8 de choque. No resto, igual a Cabo-Cobra.
+**Variante de Cabo-Cobra.** Mutante sem isolamento. Qualquer contato, até o golpe que a acerta, dá 1d8 de choque. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | ágil | 37 | 16 | +6 | 2d8+3 (12) | 14 | 15 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Caranguejo-Cofre
 
@@ -495,15 +629,23 @@ Mora num cofre arrombado e cresce até caber. A combinação muda quando ele mud
 - **Fraqueza.** Ouvidos bons abrem o cofre: Vigilância, CD 16, e ele sai pelado e ofendido.
 - **Deixa:** Engrenagem de cofre. **Onde:** Mar de Vidro, Arquipélago das Âncoras, Porto-Nenhum, Ilhas do Dorso, O Funil.
 
+</div>
+
+<div class="entrada variante">
+
 #### Caranguejo-Forte
 
 <img src="../../09_Universo_Expandido/Arte/grandes/caranguejo_ouro.png" alt="Caranguejo-Forte" align="right" height="72">
 
-Mutante de porta dourada. Guarda dentro de si algo que a mesa perdeu em outra sessão. No resto, igual a Caranguejo-Cofre.
+**Variante de Caranguejo-Cofre.** Mutante de porta dourada. Guarda dentro de si algo que a mesa perdeu em outra sessão. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | bruto | 68 | 13 | +5 | 3d6+5 (15,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Cobrador
 
@@ -522,15 +664,23 @@ Terno impecável, maleta e nenhum rosto acima da gravata. Bate três vezes. Sabe
 - **Fraqueza.** Quem não deve nada a ninguém é invisível pra ele.
 - **Deixa:** Boleto vencido. **Onde:** Nova Aurora, Campos Sem Nome, Cidade dos Herdeiros, Porto-Nenhum, só à noite.
 
+</div>
+
+<div class="entrada variante">
+
 #### Cobrador de Juros
 
 <img src="../../09_Universo_Expandido/Arte/grandes/cobrador_juros.png" alt="Cobrador de Juros" align="right" height="72">
 
-Mutante composto. A cada rodada, o dano dele aumenta em +2 até alguém quitar, fugir ou derrubá-lo. No resto, igual a Cobrador.
+**Variante de Cobrador.** Mutante composto. A cada rodada, o dano dele aumenta em +2 até alguém quitar, fugir ou derrubá-lo. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | atirador | 37 | 14 | +6 | 2d8+3 (12) | 14 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Cupim de Memória
 
@@ -547,6 +697,10 @@ Nuvem que rói lembrança. O enxame inteiro zumbe a música que a vítima não c
 - **Roer lembrança.** Quem perde metade da Vida pra ele esquece uma perícia treinada até o próximo descanso longo.
 - **Fraqueza.** Fumaça.
 - **Deixa:** Asa de cupim. **Onde:** Bosque de Baixo, Geleira da Memória, Planalto de Prata, Montes de Tralha, Colmeia-Mãe.
+
+</div>
+
+<div class="entrada fera">
 
 ### Estalactídeo
 
@@ -565,6 +719,10 @@ Polvo de pedra pendurado no teto. É idêntico a uma estalactite até você pass
 - **Fraqueza.** Barulho grave. Bata no chão antes de passar e ele se encolhe.
 - **Deixa:** Ventosa de quartzo. **Onde:** Teto-Baixo, Lago Cego, Raiz do Mundo, O Núcleo e as Crateras da Brasa.
 
+</div>
+
+<div class="entrada fera">
+
 ### Medusa de Lâmpada
 
 <img src="../../09_Universo_Expandido/Arte/grandes/medusa.png" alt="Medusa de Lâmpada" align="right" height="90">
@@ -582,15 +740,23 @@ Polvo de pedra pendurado no teto. É idêntico a uma estalactite até você pass
 - **Fraqueza.** Fora da água, desmancha em 3 rodadas.
 - **Deixa:** Filamento vivo. **Onde:** Fossa das Marés, Mar de Vidro, Lago Cego.
 
+</div>
+
+<div class="entrada variante">
+
 #### Medusa Ultravioleta
 
 <img src="../../09_Universo_Expandido/Arte/grandes/medusa_uv.png" alt="Medusa Ultravioleta" align="right" height="72">
 
-Mutante. Mostra o que foi apagado: escrita invisível, sangue lavado e a verdadeira forma de quem ela toca. No resto, igual a Medusa de Lâmpada.
+**Variante de Medusa de Lâmpada.** Mutante. Mostra o que foi apagado: escrita invisível, sangue lavado e a verdadeira forma de quem ela toca. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | conjurador | 34 | 14 | +6 | 2d8+3 (12) | 14 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Mímico de Feira
 
@@ -609,15 +775,23 @@ Finge ser produto. Geladeira, baú, cadeira de dentista. A etiqueta diz "como no
 - **Fraqueza.** Perguntar o preço. Ele nunca soube responder.
 - **Deixa:** Um objeto de verdade, que estava lá dentro. **Onde:** Feira Andante, Montes de Tralha, Porto-Nenhum.
 
+</div>
+
+<div class="entrada variante">
+
 #### Mímico-Loja
 
 <img src="../../09_Universo_Expandido/Arte/grandes/mimico_loja.png" alt="Mímico-Loja" align="right" height="72">
 
-Uma barraca inteira. O vendedor é a língua. Quem entrar está Preso; quem estiver dentro sofre o ataque dele todo turno, sem rolagem. No resto, igual a Mímico de Feira.
+**Variante de Mímico de Feira.** Uma barraca inteira. O vendedor é a língua. Quem entrar está Preso; quem estiver dentro sofre o ataque dele todo turno, sem rolagem. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | guardião | 59 | 16 | +5 | 2d8+3 (12) | 15 | 6 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Nuvem Carpideira
 
@@ -636,6 +810,10 @@ Nuvem baixa com rosto de senhora. Chove em cima de quem está segurando o choro,
 - **Fraqueza.** Chorar. De verdade ou muito bem.
 - **Deixa:** Lágrima de chuva. **Onde:** Varandas de Dentro, Escada da Tormenta, Vale das Ossadas.
 
+</div>
+
+<div class="entrada fera">
+
 ### Revogado
 
 <img src="../../09_Universo_Expandido/Arte/grandes/revogado.png" alt="Revogado" align="right" height="90">
@@ -653,15 +831,23 @@ Um braço, duas pernas e uma coluna, licenciados e retomados. O dono ficou sem a
 - **Fraqueza.** Mostrar um comprovante de quitação, mesmo de outra coisa.
 - **Deixa:** Peça sem número. **Onde:** Cidade-Circuito, Cinturão das Fábricas, Zona Sem Sinal.
 
+</div>
+
+<div class="entrada variante">
+
 #### Revogado de Guerra
 
 <img src="../../09_Universo_Expandido/Arte/grandes/revogado_guerra.png" alt="Revogado de Guerra" align="right" height="72">
 
-Peças de um pelotão inteiro num corpo só. Tem um canhão no ombro: linha de 18 m, Passo pra metade, recarrega em uma rodada. No resto, igual a Revogado.
+**Variante de Revogado.** Peças de um pelotão inteiro num corpo só. Tem um canhão no ombro: linha de 18 m, Passo pra metade, recarrega em uma rodada. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | bruto | 68 | 13 | +5 | 3d6+5 (15,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Soldado sem Rainha
 
@@ -680,15 +866,25 @@ Casca de um soldado quitino que caiu numa guerra e nunca foi chamado de volta. O
 - **Fraqueza.** Dizer "descansar". Se alguém souber o número dele, funciona sempre.
 - **Deixa:** Favo de ferro. **Onde:** Colmeia-Mãe, Raiz do Mundo, Teto-Baixo.
 
+</div>
+
+<div class="entrada variante">
+
 #### Zangão de Cerco
 
 <img src="../../09_Universo_Expandido/Arte/grandes/semrainha_cerco.png" alt="Zangão de Cerco" align="right" height="72">
 
-Do tamanho de uma porta de garagem, e com a mesma função. Quem estiver atrás dele tem +3 na Defesa. No resto, igual a Soldado sem Rainha.
+**Variante de Soldado sem Rainha.** Do tamanho de uma porta de garagem, e com a mesma função. Quem estiver atrás dele tem +3 na Defesa. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | guardião | 51 | 16 | +5 | 2d6+3 (10) | 14 | 6 m |
+
+</div>
+
+## Nível de desafio 4
+
+<div class="entrada fera">
 
 ### Afogado de Contrato
 
@@ -707,15 +903,23 @@ Assinou antes de perguntar a profundidade. Anda no fundo com a pasta debaixo do 
 - **Fraqueza.** Ver acima. Quase ninguém tenta.
 - **Deixa:** Contrato encharcado. **Onde:** Fossa das Marés, Mar de Vidro, Baixa-Maré, A Calmaria, Porto-Nenhum.
 
+</div>
+
+<div class="entrada variante">
+
 #### Capitão Afogado
 
 <img src="../../09_Universo_Expandido/Arte/grandes/afogado_capitao.png" alt="Capitão Afogado" align="right" height="72">
 
-Afundou com a tripulação inteira na folha. Comanda 1d4 Afogados. No resto, igual a Afogado de Contrato.
+**Variante de Afogado de Contrato.** Afundou com a tripulação inteira na folha. Comanda 1d4 Afogados. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 7 | bruto | 78 | 14 | +6 | 3d8+4 (17,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Enguia de Alta Tensão
 
@@ -732,6 +936,10 @@ Quatro metros de músculo e volts. Os apagões da Baixa-Maré costumam ter escam
 - **Descarga.** Uma vez por combate, 3d8 em linha de 9 m; na água, em todos. Corpo, CD 14, pra metade.
 - **Fraqueza.** Depois da descarga, fica Exausta por duas rodadas.
 - **Deixa:** Célula de enguia. **Onde:** Fossa das Marés, Baixa-Maré.
+
+</div>
+
+<div class="entrada fera">
 
 ### Escorpião de Sal
 
@@ -750,15 +958,23 @@ Cristal branco com ferrão. Anda sobre os dados caídos e se alimenta de número
 - **Fraqueza.** Água: 2d6 por balde.
 - **Deixa:** Ferrão cristalino. **Onde:** Deserto de Sal-Estático, A Mortalha, Oásis do Inventário.
 
+</div>
+
+<div class="entrada variante">
+
 #### Escorpião Estático
 
 <img src="../../09_Universo_Expandido/Arte/grandes/escorpiao_estatico.png" alt="Escorpião Estático" align="right" height="72">
 
-Mutante de relâmpago. Dispara o ferrão a 24 m e se teleporta pra onde ele cravar. No resto, igual a Escorpião de Sal.
+**Variante de Escorpião de Sal.** Mutante de relâmpago. Dispara o ferrão a 24 m e se teleporta pra onde ele cravar. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | atirador | 43 | 14 | +6 | 3d6+3 (13,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Fiscal de Licença
 
@@ -777,6 +993,10 @@ Terno, prancheta e um scanner no lugar da cabeça. Aparece onde alguém usa uma 
 - **Fraqueza.** Pedir pra falar com o supervisor. Ele procura um e não existe.
 - **Deixa:** Bloco de multas em branco. **Onde:** Cidade-Circuito, Cinturão das Fábricas, O Funil.
 
+</div>
+
+<div class="entrada fera">
+
 ### Gárgula de Antena
 
 <img src="../../09_Universo_Expandido/Arte/grandes/gargula.png" alt="Gárgula de Antena" align="right" height="90">
@@ -793,6 +1013,10 @@ Vigia de cobertura. A pedra é concreto, a língua é um cabo coaxial, e o que e
 - **Transmitir.** No fim do combate, se ela fugir, o dono dela sabe tudo o que ouviu.
 - **Fraqueza.** Chuva forte embaralha o sinal: −3 em tudo.
 - **Deixa:** Antena torta. **Onde:** Nova Aurora, Planalto de Prata.
+
+</div>
+
+<div class="entrada fera">
 
 ### Lacraia-Trilho
 
@@ -811,15 +1035,23 @@ Centopeia comprida como um vagão, dormentes no lugar das patas. Corre pelos tú
 - **Fraqueza.** Uma bandeira vermelha. Ela para, porque foi treinada.
 - **Deixa:** Placa de destino. **Onde:** Teto-Baixo, Raiz do Mundo.
 
+</div>
+
+<div class="entrada variante">
+
 #### Lacraia-Expressa
 
 <img src="../../09_Universo_Expandido/Arte/grandes/lacraia_expressa.png" alt="Lacraia-Expressa" align="right" height="72">
 
-Não para em estação nenhuma. Tem o dobro do deslocamento, e quem ela acertar vai junto até o fim do movimento. No resto, igual a Lacraia-Trilho.
+**Variante de Lacraia-Trilho.** Não para em estação nenhuma. Tem o dobro do deslocamento, e quem ela acertar vai junto até o fim do movimento. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | ágil | 43 | 16 | +6 | 3d6+3 (13,5) | 15 | 15 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Lobo de Geada
 
@@ -838,15 +1070,23 @@ Caça em alcateia e em silêncio. O uivo sai como chiado de ventoinha.
 - **Fraqueza.** Fogo. E ele é, no fundo, um cachorro.
 - **Deixa:** Pelo de geada. **Onde:** Geleira da Memória, Planalto da Lua Baixa, Savana dos Uivos.
 
+</div>
+
+<div class="entrada variante">
+
 #### Alfa de Backup
 
 <img src="../../09_Universo_Expandido/Arte/grandes/lobo_alfa.png" alt="Alfa de Backup" align="right" height="72">
 
-Mutante redundante. Se morrer com outro lobo vivo à vista, esse lobo vira o Alfa, com metade da Vida. No resto, igual a Lobo de Geada.
+**Variante de Lobo de Geada.** Mutante redundante. Se morrer com outro lobo vivo à vista, esse lobo vira o Alfa, com metade da Vida. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 7 | bruto | 78 | 14 | +6 | 3d8+4 (17,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Mariposa do Véu
 
@@ -865,15 +1105,23 @@ Come o Véu que separa treino de verdade. Bonita, silenciosa e responsável pelo
 - **Fraqueza.** Uma lâmpada qualquer. É uma mariposa.
 - **Deixa:** Pó de véu. **Onde:** O Espinhal, Planalto de Prata, Planalto da Lua Baixa, Varandas de Dentro, Ninhos Altos, só à noite.
 
+</div>
+
+<div class="entrada variante">
+
 #### Mariposa Rasgada
 
 <img src="../../09_Universo_Expandido/Arte/grandes/mariposa_rasgada.png" alt="Mariposa Rasgada" align="right" height="72">
 
-Mutante de asas furadas. Atravessa paredes pelo rasgo que ela mesma abre. No resto, igual a Mariposa do Véu.
+**Variante de Mariposa do Véu.** Mutante de asas furadas. Atravessa paredes pelo rasgo que ela mesma abre. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | ágil | 43 | 16 | +6 | 3d6+3 (13,5) | 15 | 15 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Mineiro Oco
 
@@ -892,15 +1140,23 @@ Roupa, capacete e lanterna, sem ninguém dentro. Continua cavando na direção e
 - **Fraqueza.** Apagar a lanterna: ele para e espera resgate.
 - **Deixa:** Lanterna de mina. **Onde:** Serra do Ferro-Velho, Os Túneis de Vésper.
 
+</div>
+
+<div class="entrada variante">
+
 #### Capataz Oco
 
 <img src="../../09_Universo_Expandido/Arte/grandes/mineiro_capataz.png" alt="Capataz Oco" align="right" height="72">
 
-Mutante com três lanternas e um apito. Quando apita, todo Mineiro Oco à vista age de novo. No resto, igual a Mineiro Oco.
+**Variante de Mineiro Oco.** Mutante com três lanternas e um apito. Quando apita, todo Mineiro Oco à vista age de novo. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | guardião | 59 | 16 | +5 | 2d8+3 (12) | 15 | 6 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Múmia Inventariante
 
@@ -920,15 +1176,23 @@ Faixas de papel escrito dos dois lados. Quer saber onde foram parar as coisas de
 - **Fraqueza.** Devolver um objeto dela, ou jurar cuidar de um.
 - **Deixa:** Cláusula embalsamada. **Onde:** Cidade dos Herdeiros, Oásis do Inventário, A Mortalha.
 
+</div>
+
+<div class="entrada variante">
+
 #### Múmia Deserdada
 
 <img src="../../09_Universo_Expandido/Arte/grandes/mumia_deserdada.png" alt="Múmia Deserdada" align="right" height="72">
 
-Cortada do testamento e ainda furiosa. Contra quem tem família ou grupo por perto, causa +1d8. No resto, igual a Múmia Inventariante.
+**Variante de Múmia Inventariante.** Cortada do testamento e ainda furiosa. Contra quem tem família ou grupo por perto, causa +1d8. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 5 | bruto | 58 | 13 | +5 | 3d6+3 (13,5) | 14 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Pele Vazia
 
@@ -947,15 +1211,23 @@ Uma segunda pele sem ninguém dentro. O dono não voltou, e ela procura alguém 
 - **Fraqueza.** Fogo, ou o nome de quem a usava.
 - **Deixa:** Couro que não esfria. **Onde:** Planalto da Lua Baixa, Mata Velha, Savana dos Uivos, só à noite.
 
+</div>
+
+<div class="entrada variante">
+
 #### Pele Dupla
 
 <img src="../../09_Universo_Expandido/Arte/grandes/pele_dupla.png" alt="Pele Dupla" align="right" height="72">
 
-Duas peles costuradas uma na outra, onça e urso. Ataca duas vezes por turno e nunca concorda consigo mesma: quem a provocar pode fazê-la errar o segundo golpe (Voz, CD 15). No resto, igual a Pele Vazia.
+**Variante de Pele Vazia.** Duas peles costuradas uma na outra, onça e urso. Ataca duas vezes por turno e nunca concorda consigo mesma: quem a provocar pode fazê-la errar o segundo golpe (Voz, CD 15). No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 6 | bruto | 68 | 13 | +5 | 3d6+5 (15,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Raia de Tormenta
 
@@ -974,15 +1246,23 @@ Plana sem bater asa, com um raio no lugar do ferrão. Bonita o bastante pra que 
 - **Fraqueza.** Um para-raios. Qualquer vara de metal fincada no chão serve.
 - **Deixa:** Ferrão que estala. **Onde:** Escada da Tormenta, Varandas de Dentro, Ninhos Altos, A Calmaria.
 
+</div>
+
+<div class="entrada variante">
+
 #### Raia-Trovão
 
 <img src="../../09_Universo_Expandido/Arte/grandes/raia_trovao.png" alt="Raia-Trovão" align="right" height="72">
 
-Mutante. O som chega depois: uma rodada após o ataque, o alvo e quem estiver a 3 m testam Corpo ou ficam Ofuscados e surdos. No resto, igual a Raia de Tormenta.
+**Variante de Raia de Tormenta.** Mutante. O som chega depois: uma rodada após o ataque, o alvo e quem estiver a 3 m testam Corpo ou ficam Ofuscados e surdos. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 7 | ágil | 50 | 17 | +7 | 3d6+5 (15,5) | 15 | 15 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Sereia de Rádio
 
@@ -1000,6 +1280,12 @@ Voz no rádio, no fone, no interfone. Diz exatamente o que você queria que algu
 - **Estática.** Num raio de 9 m, ninguém se comunica à distância, e cláusulas custam +1 Tinta.
 - **Fraqueza.** Responder. Ninguém nunca respondeu.
 - **Deixa:** Fita com sua voz. **Onde:** A Calmaria, O Funil, Fossa das Marés.
+
+</div>
+
+## Nível de desafio 5
+
+<div class="entrada fera">
 
 ### Boitatá
 
@@ -1019,15 +1305,23 @@ Serpente de fogo cheia de olhos, um pra cada bicho que perdeu a casa. Não ataca
 - **Fraqueza.** Plantar alguma coisa na frente dele. Fechar os olhos e ficar parado também funciona, se alguém aguentar.
 - **Deixa:** Escama morna. **Onde:** Mata Velha, Pântano das Baterias.
 
+</div>
+
+<div class="entrada variante">
+
 #### Boitatá Azul
 
 <img src="../../09_Universo_Expandido/Arte/grandes/boitata_azul.png" alt="Boitatá Azul" align="right" height="72">
 
-Mutante. Bebeu bateria e agora é elétrico. O fogo dele salta de quem usa metal pra quem usa metal, até três alvos. No resto, igual a Boitatá.
+**Variante de Boitatá.** Mutante. Bebeu bateria e agora é elétrico. O fogo dele salta de quem usa metal pra quem usa metal, até três alvos. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 7 | conjurador | 46 | 15 | +7 | 3d6+5 (15,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Coro Cego
 
@@ -1046,6 +1340,10 @@ Sete rostos sem olhos numa coluna de carne branca. Cantam baixo, em harmonia, tu
 - **Fraqueza.** Alguém contar o próprio segredo antes que ele conte.
 - **Deixa:** Uma confissão alheia. **Onde:** Lago Cego, Raiz do Mundo.
 
+</div>
+
+<div class="entrada fera">
+
 ### Golem de Sucata
 
 <img src="../../09_Universo_Expandido/Arte/grandes/golem.png" alt="Golem de Sucata" align="right" height="90">
@@ -1063,15 +1361,23 @@ Pilha de peças que cansou de esperar utilidade. Cada um tem, em algum canto, um
 - **Fraqueza.** Ofício, CD 16, no lugar certo: desmonta um braço.
 - **Deixa:** Núcleo de sucata. **Onde:** Serra do Ferro-Velho, Montes de Tralha, Cinturão das Fábricas.
 
+</div>
+
+<div class="entrada variante">
+
 #### Golem Magnetizado
 
 <img src="../../09_Universo_Expandido/Arte/grandes/golem_ima.png" alt="Golem Magnetizado" align="right" height="72">
 
-Mutante polarizado. Puxa 6 m pra perto todo mundo que carregue metal; quem usa ferro faz o teste com −3. No resto, igual a Golem de Sucata.
+**Variante de Golem de Sucata.** Mutante polarizado. Puxa 6 m pra perto todo mundo que carregue metal; quem usa ferro faz o teste com −3. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 7 | bruto | 78 | 14 | +6 | 3d8+4 (17,5) | 15 | 9 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Grifo de Varanda
 
@@ -1090,15 +1396,23 @@ Mutante polarizado. Puxa 6 m pra perto todo mundo que carregue metal; quem usa f
 - **Fraqueza.** Sentar no ninho e ajeitar os gravetos.
 - **Deixa:** Pena-leme. **Onde:** Ninhos Altos, Varandas de Dentro, Planalto da Lua Baixa.
 
+</div>
+
+<div class="entrada variante">
+
 #### Grifo de Ferro
 
 <img src="../../09_Universo_Expandido/Arte/grandes/grifo_ferro.png" alt="Grifo de Ferro" align="right" height="72">
 
-De um telhado de catedral. Não voa: despenca. A queda atinge todos a 6 m, e ele é imune a corte. No resto, igual a Grifo de Varanda.
+**Variante de Grifo de Varanda.** De um telhado de catedral. Não voa: despenca. A queda atinge todos a 6 m, e ele é imune a corte. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 7 | guardião | 68 | 17 | +6 | 3d6+3 (13,5) | 15 | 6 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Miragem
 
@@ -1117,6 +1431,10 @@ Copia o que você mais quer ver e fica cinquenta passos à frente.
 - **Fraqueza.** Quem fecha os olhos fica imune.
 - **Deixa:** Vidro de miragem. **Onde:** Deserto de Sal-Estático, A Mortalha, Oásis do Inventário.
 
+</div>
+
+<div class="entrada fera">
+
 ### Salamandra de Brasa
 
 <img src="../../09_Universo_Expandido/Arte/grandes/salamandra.png" alt="Salamandra de Brasa" align="right" height="90">
@@ -1134,15 +1452,23 @@ Mascote da Corte da Brasa. Ainda faz a ronda dos salões queimados, abanando o r
 - **Fraqueza.** Água e vácuo. Reconhece cinzarros e não os ataca.
 - **Deixa:** Escama acesa. **Onde:** O Núcleo e as Crateras da Brasa.
 
+</div>
+
+<div class="entrada variante">
+
 #### Salamandra Azul
 
 <img src="../../09_Universo_Expandido/Arte/grandes/salamandra_azul.png" alt="Salamandra Azul" align="right" height="72">
 
-Mutante de chama azul. Queima mais quente que ferro derretido e mais triste que as outras. No resto, igual a Salamandra de Brasa.
+**Variante de Salamandra de Brasa.** Mutante de chama azul. Queima mais quente que ferro derretido e mais triste que as outras. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 8 | ágil | 56 | 17 | +7 | 3d8+4 (17,5) | 16 | 15 m |
+
+</div>
+
+<div class="entrada fera">
 
 ### Sem-Rosto
 
@@ -1161,6 +1487,12 @@ O que sobra de alguém que vendeu o nome e depois o resto. Usa o rosto do últim
 - **Fraqueza.** Ser chamado pelo nome antigo. Está escrito em algum papel, em algum lugar.
 - **Deixa:** Máscara lisa. **Onde:** Campos Sem Nome, Nova Aurora, Cidade-Circuito, Zona Sem Sinal, só à noite.
 
+</div>
+
+## Nível de desafio 6
+
+<div class="entrada fera">
+
 ### Arquivista Congelado
 
 <img src="../../09_Universo_Expandido/Arte/grandes/arquivista.png" alt="Arquivista Congelado" align="right" height="90">
@@ -1177,6 +1509,10 @@ Funcionário da Geada que nunca recebeu ordem de parar. Pede silêncio. É a úl
 - **Arquivar.** Alvo com 10 ou menos de Vida é congelado, vivo e catalogado.
 - **Fraqueza.** Devolver um livro atrasado.
 - **Deixa:** Ficha de gelo. **Onde:** Geleira da Memória, Planalto de Prata.
+
+</div>
+
+<div class="entrada fera">
 
 ### Esfinge de Portaria
 
@@ -1196,6 +1532,10 @@ Corpo de leão, rosto de recepcionista. Guarda uma porta e faz uma pergunta. Já
 - **Fraqueza.** Devolver uma pergunta que ela não saiba. Adora e deixa passar.
 - **Deixa:** Um segredo dito pela metade. **Onde:** Cidade dos Herdeiros, A Mortalha.
 
+</div>
+
+<div class="entrada fera">
+
 ### Mapinguari
 
 <img src="../../09_Universo_Expandido/Arte/grandes/mapinguari.png" alt="Mapinguari" align="right" height="90">
@@ -1214,6 +1554,10 @@ Enorme, peludo, um olho só e uma boca no meio da barriga. Aparece no toco da ú
 - **Fraqueza.** Devolver o que foi tirado da mata. Uma semente serve pra começar a conversa.
 - **Deixa:** Pelo de musgo. **Onde:** Mata Velha, Vale das Ossadas.
 
+</div>
+
+<div class="entrada fera">
+
 ### Verme de Dados
 
 <img src="../../09_Universo_Expandido/Arte/grandes/verme.png" alt="Verme de Dados" align="right" height="90">
@@ -1231,15 +1575,25 @@ Come arquivo e excreta estatística. Dez metros de segmentos numerados, com um n
 - **Fraqueza.** O segmento que falta: atacado ali (Vigilância, CD 16), sofre crítico com 17+.
 - **Deixa:** Segmento de verme. **Onde:** Deserto de Sal-Estático, Os Túneis de Vésper, A Mortalha, Raiz do Mundo.
 
+</div>
+
+<div class="entrada variante">
+
 #### Verme Fragmentado
 
 <img src="../../09_Universo_Expandido/Arte/grandes/verme_frag.png" alt="Verme Fragmentado" align="right" height="72">
 
-Mutante corrompido. Partes surgem em lugares diferentes ao mesmo tempo: ataca três alvos distantes por rodada. No resto, igual a Verme de Dados.
+**Variante de Verme de Dados.** Mutante corrompido. Partes surgem em lugares diferentes ao mesmo tempo: ataca três alvos distantes por rodada. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 7 | enxame | 50 | 16 | +6 | 3d6+5 (15,5) | 15 | 9 m |
+
+</div>
+
+## Nível de desafio 7
+
+<div class="entrada fera">
 
 ### Quebra-Jura
 
@@ -1258,17 +1612,25 @@ Cavaleiro que jurou proteger alguém e escolheu a si mesmo. A armadura está rac
 - **Fraqueza.** Alguém cumprir, diante dele, uma promessa difícil.
 - **Deixa:** Lasca de juramento. **Onde:** O Núcleo e as Crateras da Brasa, Campos Sem Nome, Vale das Ossadas.
 
+</div>
+
+<div class="entrada variante">
+
 #### Quebra-Jura Real
 
 <img src="../../09_Universo_Expandido/Arte/grandes/quebrajura_real.png" alt="Quebra-Jura Real" align="right" height="72">
 
-Foi da guarda da Corte da Brasa. A espada ainda arde de vergonha: +2d6 de fogo. No resto, igual a Quebra-Jura.
+**Variante de Quebra-Jura.** Foi da guarda da Corte da Brasa. A espada ainda arde de vergonha: +2d6 de fogo. No resto, igual.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
 | 9 | guardião | 86 | 18 | +7 | 3d8+4 (17,5) | 16 | 6 m |
 
+</div>
+
 ## Chefes
+
+<div class="entrada fera">
 
 ### A Bomba que Canta Errado
 
@@ -1288,6 +1650,10 @@ Na Noite do Pacto alguém sussurrou uma ordem à bomba sete. O exercício acabou
 - **Fraqueza.** Afinar: três sucessos em Ofício ou Conhecer o terreno, CD 15, a desligam sem luta.
 - **Deixa:** Válvula-mestra. **Onde:** Os Túneis de Vésper.
 
+</div>
+
+<div class="entrada fera">
+
 ### A Mãe-Espinho
 
 <img src="../../09_Universo_Expandido/Arte/grandes/rainha.png" alt="A Mãe-Espinho" align="right" height="90">
@@ -1306,6 +1672,54 @@ Roseira do tamanho de um prédio com um trono dentro. Já foi fundadora da Corte
 - **Fraqueza.** Ela não mente. Pergunte certo e ela mesma conta como passar.
 - **Deixa:** Rosa de vidro. **Onde:** O Espinhal.
 
+</div>
+
+<div class="entrada fera">
+
+### A Primeira Loba
+
+<img src="../../09_Universo_Expandido/Arte/grandes/primeira.png" alt="A Primeira Loba" align="right" height="90">
+
+*"A matilha não deixa ninguém pra trás."*
+
+A mãe da décima terceira matilha. Voltou pra buscar os filhotes e eles não estavam. Desde então, recruta. É dela que vem a Mordida.
+
+| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
+|---|---|---|---|---|---|---|---|
+| 8 | chefe | 189 | 16 | +7 | 3d8+4 (17,5) | 16 | 9 m |
+
+- **Mordida.** Quem perder mais da metade da Vida num golpe dela resiste com Corpo ou começa a virar (Manual do Mestre, Maldições).
+- **Chamar.** No fim da rodada, um Lobo de Dados ou uma Pele Vazia responde, no máximo dois por cena.
+- **Cheiro de culpa.** Sabe onde está todo mundo que já abandonou alguém.
+- **Fraqueza.** Alguém sentar no lugar vazio da roda, de livre vontade, e chamá-la de mãe.
+- **Deixa:** O nome da décima terceira matilha. **Onde:** Planalto da Lua Baixa, só à noite.
+
+</div>
+
+<div class="entrada fera">
+
+### Fábrica Faminta
+
+<img src="../../09_Universo_Expandido/Arte/grandes/fabrica.png" alt="Fábrica Faminta" align="right" height="90">
+
+*"Batendo a meta, todo mundo folga."*
+
+A meta foi batida em 377. Ninguém folgou. A fábrica continuou sozinha, e quando a matéria-prima acabou ela aprendeu a sair pra buscar.
+
+| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
+|---|---|---|---|---|---|---|---|
+| 8 | chefe | 189 | 16 | +7 | 3d8+4 (17,5) | 16 | 9 m |
+
+- **Esteira.** O chão se move: no começo do turno, todos são puxados 6 m pra boca dela (Corpo resiste).
+- **Linha de produção.** No fim da rodada monta um Revogado (ND 3). No máximo três ao mesmo tempo.
+- **Apito.** Uma vez por cena, quem ouvir trabalha: perde a ação organizando peças (Vontade resiste).
+- **Fraqueza.** Um apito de fim de turno, tocado por alguém que tenha trabalhado de verdade num.
+- **Deixa:** Cartão de ponto de 1.200 pessoas. **Onde:** Cinturão das Fábricas.
+
+</div>
+
+<div class="entrada fera">
+
 ### O Leviatã de Âncoras
 
 <img src="../../09_Universo_Expandido/Arte/grandes/leviata.png" alt="O Leviatã de Âncoras" align="right" height="90">
@@ -1323,6 +1737,76 @@ Serpente feita das correntes do Arquipélago. Prende o fundo do mundo no lugar e
 - **Correntes.** Ataca três alvos diferentes por turno.
 - **Fraqueza.** Alguém dividir o peso: assumir parte da corrente encerra a luta e cria uma dívida enorme.
 - **Deixa:** Elo do fundo. **Onde:** Mar de Vidro, Fossa das Marés.
+
+</div>
+
+<div class="entrada fera">
+
+### Rei Testado
+
+<img src="../../09_Universo_Expandido/Arte/grandes/rei.png" alt="Rei Testado" align="right" height="90">
+
+*"Nada muda depois de mim."*
+
+Um dos dezenove. Trono nas costas, coroa nos olhos, testamento de quarenta metros arrastando atrás. Se um item não for cumprido, ele vem cumprir.
+
+| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
+|---|---|---|---|---|---|---|---|
+| 9 | chefe | 211 | 17 | +8 | 4d6+5 (19) | 16 | 9 m |
+
+- **Item primeiro.** No começo da rodada lê uma ordem de até quatro palavras. Quem desobedecer sofre 2d8 (Vontade pra metade).
+- **Guarda póstuma.** Uma vez por cena, duas Múmias Inventariantes atendem.
+- **Codicilo.** Uma vez por cena, muda uma regra da sala: o chão é parede, ferro não corta, ninguém corre.
+- **Fraqueza.** Um herdeiro legítimo que diga "obrigado, mas não".
+- **Deixa:** Sinete de rei. **Onde:** Cidade dos Herdeiros.
+
+</div>
+
+<div class="entrada fera">
+
+### A Ilha que Acorda
+
+<img src="../../09_Universo_Expandido/Arte/grandes/ilha.png" alt="A Ilha que Acorda" align="right" height="90">
+
+*"Aqui é terra firme."*
+
+Uma das ilhas do Dorso, depois que alguém acendeu fogueira no lado errado. O combate é em cima dela.
+
+| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
+|---|---|---|---|---|---|---|---|
+| 10 | chefe | 232 | 17 | +8 | 4d8+3 (21) | 17 | 9 m |
+
+- **Mergulho lento.** A cada rodada a ilha afunda. Na quinta, todos estão no mar.
+- **Sacudir.** Todos: Passo ou Caídos e arrastados 9 m pra borda.
+- **Parasitas.** No fim da rodada, 2 Gaivotas-Gatunas ou um Marujo de Corda saem do mato.
+- **Fraqueza.** Cantar pra ela dormir. As aldeias conhecem três versos; o quarto se perdeu.
+- **Deixa:** Um dente do tamanho de um barco. **Onde:** Ilhas do Dorso.
+
+</div>
+
+<div class="entrada fera">
+
+### O que Cava
+
+<img src="../../09_Universo_Expandido/Arte/grandes/quecava.png" alt="O que Cava" align="right" height="90">
+
+*"Falta só mais um pouquinho."*
+
+Ninguém o viu inteiro. Mãos, dentes de broca, e uma paciência geológica. Cava pra cima desde antes de existir em cima.
+
+| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
+|---|---|---|---|---|---|---|---|
+| 11 | chefe | 254 | 18 | +9 | 4d8+5 (23) | 17 | 9 m |
+
+- **Tremor.** Todos no chão: Passo ou Caídos. O teto perde um pedaço: 3d6 em quem falhar.
+- **Engolir a sala.** Uma vez por cena, metade do lugar desaba e deixa de existir.
+- **Boca de obra.** Contra alvo Caído, crítico com 18 ou mais.
+- **Fraqueza.** Mostrar a ele o outro lado. Só quer saber se valeu a pena.
+- **Deixa:** Um punhado de terra que não é deste mundo. **Onde:** Raiz do Mundo.
+
+</div>
+
+<div class="entrada fera">
 
 ### O Tabelião Oco
 
@@ -1343,92 +1827,4 @@ Por trás da Casa Nenhures não há um dono: há um cargo vago que aprendeu a tr
 - **Fraqueza.** Receber um nome de presente, sem cobrança.
 - **Deixa:** A Primeira Cláusula. **Onde:** O Núcleo e as Crateras da Brasa.
 
-### A Primeira Loba
-
-<img src="../../09_Universo_Expandido/Arte/grandes/primeira.png" alt="A Primeira Loba" align="right" height="90">
-
-*"A matilha não deixa ninguém pra trás."*
-
-A mãe da décima terceira matilha. Voltou pra buscar os filhotes e eles não estavam. Desde então, recruta. É dela que vem a Mordida.
-
-| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
-|---|---|---|---|---|---|---|---|
-| 8 | chefe | 189 | 16 | +7 | 3d8+4 (17,5) | 16 | 9 m |
-
-- **Mordida.** Quem perder mais da metade da Vida num golpe dela resiste com Corpo ou começa a virar (Manual do Mestre, Maldições).
-- **Chamar.** No fim da rodada, um Lobo de Dados ou uma Pele Vazia responde, no máximo dois por cena.
-- **Cheiro de culpa.** Sabe onde está todo mundo que já abandonou alguém.
-- **Fraqueza.** Alguém sentar no lugar vazio da roda, de livre vontade, e chamá-la de mãe.
-- **Deixa:** O nome da décima terceira matilha. **Onde:** Planalto da Lua Baixa, só à noite.
-
-### Fábrica Faminta
-
-<img src="../../09_Universo_Expandido/Arte/grandes/fabrica.png" alt="Fábrica Faminta" align="right" height="90">
-
-*"Batendo a meta, todo mundo folga."*
-
-A meta foi batida em 377. Ninguém folgou. A fábrica continuou sozinha, e quando a matéria-prima acabou ela aprendeu a sair pra buscar.
-
-| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
-|---|---|---|---|---|---|---|---|
-| 8 | chefe | 189 | 16 | +7 | 3d8+4 (17,5) | 16 | 9 m |
-
-- **Esteira.** O chão se move: no começo do turno, todos são puxados 6 m pra boca dela (Corpo resiste).
-- **Linha de produção.** No fim da rodada monta um Revogado (ND 3). No máximo três ao mesmo tempo.
-- **Apito.** Uma vez por cena, quem ouvir trabalha: perde a ação organizando peças (Vontade resiste).
-- **Fraqueza.** Um apito de fim de turno, tocado por alguém que tenha trabalhado de verdade num.
-- **Deixa:** Cartão de ponto de 1.200 pessoas. **Onde:** Cinturão das Fábricas.
-
-### Rei Testado
-
-<img src="../../09_Universo_Expandido/Arte/grandes/rei.png" alt="Rei Testado" align="right" height="90">
-
-*"Nada muda depois de mim."*
-
-Um dos dezenove. Trono nas costas, coroa nos olhos, testamento de quarenta metros arrastando atrás. Se um item não for cumprido, ele vem cumprir.
-
-| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
-|---|---|---|---|---|---|---|---|
-| 9 | chefe | 211 | 17 | +8 | 4d6+5 (19) | 16 | 9 m |
-
-- **Item primeiro.** No começo da rodada lê uma ordem de até quatro palavras. Quem desobedecer sofre 2d8 (Vontade pra metade).
-- **Guarda póstuma.** Uma vez por cena, duas Múmias Inventariantes atendem.
-- **Codicilo.** Uma vez por cena, muda uma regra da sala: o chão é parede, ferro não corta, ninguém corre.
-- **Fraqueza.** Um herdeiro legítimo que diga "obrigado, mas não".
-- **Deixa:** Sinete de rei. **Onde:** Cidade dos Herdeiros.
-
-### O que Cava
-
-<img src="../../09_Universo_Expandido/Arte/grandes/quecava.png" alt="O que Cava" align="right" height="90">
-
-*"Falta só mais um pouquinho."*
-
-Ninguém o viu inteiro. Mãos, dentes de broca, e uma paciência geológica. Cava pra cima desde antes de existir em cima.
-
-| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
-|---|---|---|---|---|---|---|---|
-| 11 | chefe | 254 | 18 | +9 | 4d8+5 (23) | 17 | 9 m |
-
-- **Tremor.** Todos no chão: Passo ou Caídos. O teto perde um pedaço: 3d6 em quem falhar.
-- **Engolir a sala.** Uma vez por cena, metade do lugar desaba e deixa de existir.
-- **Boca de obra.** Contra alvo Caído, crítico com 18 ou mais.
-- **Fraqueza.** Mostrar a ele o outro lado. Só quer saber se valeu a pena.
-- **Deixa:** Um punhado de terra que não é deste mundo. **Onde:** Raiz do Mundo.
-
-### A Ilha que Acorda
-
-<img src="../../09_Universo_Expandido/Arte/grandes/ilha.png" alt="A Ilha que Acorda" align="right" height="90">
-
-*"Aqui é terra firme."*
-
-Uma das ilhas do Dorso, depois que alguém acendeu fogueira no lado errado. O combate é em cima dela.
-
-| ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
-|---|---|---|---|---|---|---|---|
-| 10 | chefe | 232 | 17 | +8 | 4d8+3 (21) | 17 | 9 m |
-
-- **Mergulho lento.** A cada rodada a ilha afunda. Na quinta, todos estão no mar.
-- **Sacudir.** Todos: Passo ou Caídos e arrastados 9 m pra borda.
-- **Parasitas.** No fim da rodada, 2 Gaivotas-Gatunas ou um Marujo de Corda saem do mato.
-- **Fraqueza.** Cantar pra ela dormir. As aldeias conhecem três versos; o quarto se perdeu.
-- **Deixa:** Um dente do tamanho de um barco. **Onde:** Ilhas do Dorso.
+</div>

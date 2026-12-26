@@ -1,0 +1,14 @@
+[
+ [1, "Conversa de raiz", "Que o chão me conte.", "Toque a terra: saiba quem passou por ali no último dia, quantos eram e se algum estava ferido.", "As plantas fofocam. Contam também que você perguntou."],
+ [1, "Abelha emprestada", "Que uma veja por mim.", "Por uma cena, você vê, ouve e cheira por um inseto ou pássaro pequeno, a até 1 km.", "Você sente o que ele sentir, inclusive medo de galinha."],
+ [1, "Casca", "Que me cubra o que cobre a árvore.", "+3 na Defesa por uma cena. Não soma com armadura média ou pesada.", "A casca queima: dano de fogo em você é dobrado."],
+ [1, "Broto", "Que venha antes da hora.", "Uma semente vira planta adulta em seis segundos: fruta pra quatro, ponte de 6 m ou parede de 3 m.", "Ela morre ao amanhecer, e alguém precisa agradecer."],
+ [2, "Matilha de um", "Que me aceitem.", "Até o amanhecer, os bichos da região te tratam como um deles. Uma vez, pedem um favor de volta.", "Os bichos que caçam esses também."],
+ [2, "Espinheiro", "Que ninguém passe sem licença.", "Uma muralha viva de 12 m por 3 m, por uma cena. Atravessar causa 4d6, e quem falhar em Corpo fica Preso.", "Abre pra quem pedir com educação."],
+ [2, "Seiva", "Que corra em nós.", "Até quatro aliados a 9 m recuperam 3d8 divididos como você quiser, e param de sangrar, queimar e apodrecer.", "A planta mais próxima do tamanho de uma pessoa seca."],
+ [2, "Corpo de bicho", "Que eu caiba em outra pele.", "Vire um animal que você já viu, de besouro a urso, por uma cena. Mantém a cabeça; ganha o corpo: Vida extra igual a 3 × nível, e o movimento, os sentidos e as armas dele (1d10 no máximo).", "No fim, sobra uma mania do bicho por um dia."],
+ [2, "Praga", "Que cobre quem tomou demais.", "Nuvem de gafanhotos de 6 m, por uma cena, que anda com você: 3d6 por turno em quem você escolher. Come papel, corda e colheita.", "Eles não devolvem o que comerem."],
+ [3, "Floresta de pé", "Que se levantem comigo.", "Duas árvores lutam por vocês por uma cena: Vida 60, Defesa 13, +8, 3d8. Obedecem a ordens simples e andam 6 m.", "Depois, ficam onde pararam. Pense na sala de alguém."],
+ [3, "Estação", "Que seja a hora.", "Num raio de 100 m, escolha a estação até o amanhecer. *Verão* seca e abre o céu; *outono* esconde e faz cair; *inverno* congela a água; *primavera* cura 1d8 por turno todo mundo, amigo ou não.", "A estação de verdade fica atrasada em outro lugar."],
+ [3, "Volta pro ninho", "Que o que foi arrancado se plante.", "Alguém morto há menos de um dia, enterrado por você com uma semente, volta na manhã seguinte, com folhas em algum lugar.", "Uma vez por pessoa. E a árvore que nasceu ali é parente dela agora."]
+]
