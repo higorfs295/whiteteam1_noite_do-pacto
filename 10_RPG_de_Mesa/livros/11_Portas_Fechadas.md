@@ -241,7 +241,7 @@ Um ônibus que não circula há vinte e um anos vira a esquina com os faróis ac
 
 **Os Sete Dias de Prata, ano 377.** Aos vinte e seis anos ele tomou o palácio e a mina na mesma noite. Tinha uma lista com os dois povos inteiros, e começou a segui-la. Durou sete dias. Quem o deteve foi gente das duas casas, lutando lado a lado pela primeira vez. Não quiseram matá-lo, por vergonha. Abriram o chão da Raiz do Mundo e o empurraram pra além dela. Depois fizeram o que sabiam fazer: decidiram não falar no assunto.
 
-**O que aconteceu lá embaixo.** Trinta e cinco anos. Tudo o que nele doía aprendeu a morder.
+**O que aconteceu lá embaixo.** Trinta e cinco anos. Tudo o que nele doía aprendeu a morder. Com um pedaço da bigorna do pai e um da coroa da mãe, ele fez uma **máscara de duas caras**. É o único retrato em que os dois estão juntos.
 
 > **Pra jogar bem este vilão.** O corpo dele nunca foi o problema, nem a mistura: há milhares de fadas-de-ferro vivendo bem. O abandono explica Quebranto. **Não o desculpa.** Ele teve uma escolha e uma lista. Os seus jogadores podem ter pena e lutar assim mesmo.
 
@@ -272,6 +272,7 @@ Quebranto é educado, cansado e curioso. Serve sopa, que é de verdade e está b
 | O que faz aqui? | "Descanso. Faltam onze dias a pé até o palácio." |
 | O que vai fazer lá? | "Terminar uma lista." |
 | E a gente? | "Depende. Alguém aqui já foi deixado pra trás?" |
+| E essa máscara? | "São os meus pais. Eu fiquei no meio, como sempre." |
 | Como voltou? | "Tem uma escada. Ninguém fechou, porque ninguém quis admitir que ela existia." |
 
 **A oferta.** A quem responder que sim, ele oferece um lugar ao lado dele e **a força pra nunca mais precisar de ninguém**: um poder que o mestre escolhe da ficha, uma vez por cena. O preço é um nome pra lista. Aceitar é uma cena grande. Combinem com a pessoa.
@@ -288,7 +289,7 @@ A luta começa se alguém atacar, se mentirem pra ele ou quando a sopa acabar.
 
 *"Este também é seu filho."*
 
-Metade ferro, metade prata, e nenhuma das metades o quis. É alto demais pro casebre. Um lado do corpo é ferrugem viva, o outro é pálido e perfeito, e a emenda entre os dois não fechou nunca. As asas, que na infância não abriam, agora são costelas com lâminas. Fala baixo e com muita educação.
+Uma fada-de-ferro alta demais pro casebre: pele malva, barba roxa em tranças, o aro rebitado dos ferrenhos crescido até virar coroa. No rosto, uma máscara de duas caras, metade ferrugem, metade prata, com uma emenda que desce pelo peito e não fechou nunca. Um braço termina em garra, o outro em prata lisa. As asas, que na infância não abriam, agora são costelas com lâminas e um resto de lilás rasgado entre elas. Fala baixo e com muita educação.
 
 | ND | Papel | Vida | Defesa | Ataque | Dano | CD | Anda |
 |---|---|---|---|---|---|---|---|
@@ -304,7 +305,7 @@ Metade ferro, metade prata, e nenhuma das metades o quis. É alto demais pro cas
 - **Tomar emprestado.** Uma ação: um alvo a 18 m faz Corpo, ou perde 6d6 e envelhece um ano. Quebranto, ou o casebre, fica com o que ele perdeu.
 - **Putrefação.** Uma vez por cena, raio de 9 m: madeira, comida, corda, poção e ferida aberta apodrecem. 4d8, Corpo pra metade. A área continua podre.
 - **Corromper.** Quem cair a 0 de Vida perto dele se levanta no turno seguinte com 1 de Vida, lutando ao lado dele. Cura, um dos três sinos a favor ou ouvir o próprio nome de alguém querido desfaz.
-- **Segunda pele.** Na primeira vez que chegar a 0 de Vida, a emenda se abre. Ele volta com metade da Vida, perde a educação, e a cada rodada usa dois destes poderes sem gastar ação.
+- **Segunda pele.** Na primeira vez que chegar a 0 de Vida, a emenda se abre e a máscara cai em duas. Ele volta com metade da Vida, perde a educação, e a cada rodada usa dois destes poderes sem gastar ação.
 - **Fraqueza.** Um nome, dado de presente, sem medo e sem pedir nada em troca. Ele não deixa de ser quem é, nem se arrepende. Mas perde Ninguém me chamou e O que eu digo, porque passa a existir alguém pra ser contrariado
 - **Deixa:** Berço-de-Garras, a espada. **Onde:** Um casebre no meio de um bosque.
 
@@ -321,7 +322,7 @@ Metade ferro, metade prata, e nenhuma das metades o quis. É alto demais pro cas
 | 5 | Uma parede cai pra fora: há saída |
 | 6 | Silêncio. Por um segundo ele parece ter vinte e seis anos. Quem falar com ele agora tem Jogada Boa |
 
-**A segunda pele.** Quando a emenda se abre, ele para de pedir licença. Descreva a mudança, dê uma rodada de aviso e só então solte os dois poderes de graça.
+**A segunda pele.** Quando a emenda se abre, a máscara cai no chão em duas metades. Por baixo não há monstro nenhum: há o rosto comum de uma fada-de-ferro, igual a tantos que vocês já viram em feira. É aí que ele para de pedir licença. Descreva a mudança, dê uma rodada de aviso e só então solte os dois poderes de graça.
 
 **Se estiver indo mal,** ele não mata quem caiu: corrompe. Um grupo derrotado acorda ao amanhecer, no bosque vazio, com um prato a menos na mesa da próxima vez. Ele andou mais um dia.
 
@@ -329,7 +330,7 @@ Metade ferro, metade prata, e nenhuma das metades o quis. É alto demais pro cas
 
 É a fraqueza, e é a melhor cena do livro. Alguém precisa **dar** um nome a Quebranto: escolhido pra ele, dito olhando pra ele, sem pedir nada.
 
-- **Pistas:** os pratos com o nome de cada um, menos o dele. "Ninguém chegou a decidir." O livro de registro das duas casas, com a mesma linha em branco.
+- **Pistas:** os pratos com o nome de cada um, menos o dele. A máscara, que tem o rosto dos pais e não o dele. "Ninguém chegou a decidir." O livro de registro das duas casas, com a mesma linha em branco.
 - **Regra:** uma ação e Voz ou Vontade, CD 19. Jogada Boa se a mesa achar o nome bonito. Cada pessoa só pode tentar uma vez.
 - **Funcionou:** ele perde *Ninguém me chamou* e *O que eu digo*, e perde a próxima rodada inteira. Depois continua lutando, agora com alguém pra ser.
 
