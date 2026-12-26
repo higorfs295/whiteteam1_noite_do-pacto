@@ -1,4 +1,4 @@
-// node --test testes/
+// node --test testes/*.test.js
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { sorteia, lerExpressao, rolar } = require('../ferramentas/modelos/dados.js');

@@ -1,17 +1,17 @@
 """
 Folhas de imprimir que ficam em cima da mesa. Uso: python3 gerar_apoio.py
 
-  mesa/Escudo_do_Mestre.pdf   quatro painéis A4 deitados
-  mesa/Folhas_de_Apoio.pdf    pacto da mesa, relógios, conflito, coadjuvantes, diário e dívidas
-  mesa/Cartas.pdf             cláusulas, itens e relíquias, nove por folha
+  mesa/Escudo_do_Mestre.pdf   cinco painéis A4 deitados
+  mesa/Folhas_de_Apoio.pdf    pacto da mesa, relógios, conflito, coadjuvantes, diário, dívidas, viagem e companhia
+  mesa/Cartas.pdf             cláusulas, relíquias, implantes e itens, nove por folha
   mesa/Marcadores.pdf         figuras de dobrar em pé, com a arte do universo
-  mapas/Mapas.pdf             jogador e mestre
+  mapas/Mapas.pdf             mundo, Fundura, Cortes, Nova Aurora e, na última, a versão do mestre
 """
 import html
 import json
 import subprocess
 from PIL import Image
-from regras import RPG, UNI, CLAUSULAS, EQUIP, MONSTROS, POVOS, PRONTOS, PERICIAS, ficha_monstro, ler
+from regras import HIBRIDOS, IMPLANTES, TERRAS, RPG, UNI, CLAUSULAS, EQUIP, MONSTROS, POVOS, PRONTOS, PERICIAS, ficha_monstro, ler
 
 T = ler(RPG / "dados/tabelas.json")
 CSS = (RPG / "ferramentas/estilo.css").read_text().replace("FONTES", (RPG.parent / "08_Identidade_e_Creditos/Fontes").as_uri())
@@ -45,7 +45,9 @@ def escudo():
     c = f"""<section class="p"><h1>Monstros na hora</h1><div>{tab(["ND", "Vida", "Def", "Atq", "Dano", "CD"], nd)}</div><div><h2>Papel</h2>{tab(["", "Muda"], [("Bruto", "Vida ×1,25, Def −1, dano +1 degrau"), ("Ágil", "Vida ×0,8, Def +2, Atq +1, anda 15 m"), ("Atirador", "Vida ×0,8, Atq +1, 18 m"), ("Conjurador", "Vida ×0,75, Atq +1"), ("Enxame", "Vida ×0,8, Def +1, meia vida meio dano"), ("Guardião", "Vida ×1,1, Def +2, dano −1 degrau, 6 m"), ("Chefe", "Vida ×2,7, Def +1, Atq +1, age duas vezes")])}<h2>Receita</h2><p>Frase quebrada → corpo → ND e papel → uma habilidade que muda o plano → uma fraqueza ligada à frase.</p></div>
     <div><h2>Nomes</h2>{tab(["Feérico", "Humano", "Nomeado", "Mareano"], [l[:4] for l in T["nomes"]])}</div></section>"""
     d = f"""<section class="p"><h1>Quando faltar ideia</h1><div><h2>Na rua (1d20)</h2>{tab(["", ""], [(i + 1, x) for i, x in enumerate(T["rua"])])}</div><div><h2>Chamado (1d12)</h2>{tab(["", ""], [(i + 1, x) for i, x in enumerate(T["ganchos"])])}</div><div><h2>Complicação (1d10)</h2>{tab(["", ""], [(i + 1, x) for i, x in enumerate(T["complicacoes"])])}<h2>Letra miúda (1d8)</h2>{tab(["", ""], [(i + 1, x) for i, x in enumerate(T["clausulas"])])}</div></section>"""
-    return pagina(css + "td:first-child{white-space:nowrap}thead:has(th:empty+th:empty){display:none}.p:last-child td{font-size:9pt;padding:1.6pt 4pt;line-height:1.18}.p:last-child h2{font-size:14pt;margin:4pt 0 1pt}.p:nth-child(3) td{font-size:10pt}.p:nth-child(2) td{font-size:10pt;white-space:normal}", a + b + c + d)
+    d += f"""<section class="p larga"><h1>Fora das Cortes</h1><div style="grid-column:span 2"><h2>A lei de cada terra</h2>{tab(["Terra", "Lei"], [(x["nome"], f"<b>{x['lei']}.</b> {x['falha']}") for x in TERRAS.values()])}</div>
+    <div><h2>Viagem, por etapa</h2><p>Guia (terreno), Vigia, Provisão (Fôlego ou Ofício) e Moral (Voz) contra CD 13, ou 16. Depois, 1d6 na tabela da terra.</p><h2>Perseguição</h2><p>Casas de 0 a 6, fuga começa na 3. Venceu, anda 1; por 5 ou mais, 2. Sem repetir perícia.</p><h2>Disputa</h2><p>Firmeza 3 + Vontade. Perdeu, −1; tocou no que a pessoa quer, −2. Em 0 cede, menos no que disse que não abria mão.</p><h2>Grupo</h2><p>Todos rolam. Metade passou, o grupo passou.</p><h2>Implantes</h2><p>Aguenta 1 + Corpo (mín. 1). Passou disso, Exausto.</p></div></section>"""
+    return pagina(css + ".larga td{font-size:10pt!important;padding:2.4pt 5pt!important;line-height:1.22!important}.larga p{font-size:10.5pt;margin:0 0 3pt}td:first-child{white-space:nowrap}thead:has(th:empty+th:empty){display:none}.p:nth-child(4) td{font-size:9pt;padding:1.6pt 4pt;line-height:1.18}.p:nth-child(4) h2{font-size:14pt;margin:4pt 0 1pt}.p:nth-child(3) td{font-size:10pt}.p:nth-child(2) td{font-size:10pt;white-space:normal}", a + b + c + d)
 
 
 # ------------------------------------------------------------------ folhas
@@ -65,7 +67,9 @@ def folhas():
     diario = '<section class="f"><h1>Livro de registros</h1><p>Uma pessoa por sessão escreve. O que está aqui vale como prova dentro do jogo.</p><div class="g c3"><div>Sessão<div class="l"></div></div><div>Data<div class="l"></div></div><div>Quem escreveu<div class="l"></div></div></div><h2>O que aconteceu, com a hora do jogo quando der</h2><div class="enche" style="flex:2.4"></div><div class="g c2"><div><h2>Descobrimos</h2><div class="l"></div><div class="l"></div><div class="l"></div><div class="l"></div></div><div><h2>Ainda não sabemos</h2><div class="l"></div><div class="l"></div><div class="l"></div><div class="l"></div></div></div><h2>Prometemos</h2><div class="l"></div><div class="l"></div><div class="l"></div></section>'
     dividas = '<section class="f"><h1>Contratos e dívidas do grupo</h1>' + tab(["Quem deve", "A quem", "Tamanho", "Por quê", "Paga?"], [("", "", "", "", "")] * 13, 'class="v"') + '<h2>Um contrato inteiro</h2><p>Faltou uma das três partes, há uma brecha.</p><div class="g c3">' + "".join(f'<div class="q" style="height:46mm"><b>{x}</b></div>' for x in ("O que cada um faz", "Até quando", "E se não fizer")) + '</div><h2>Testemunhas</h2><div class="g c3"><div class="l"></div><div class="l"></div><div class="l"></div></div><h2>Notas</h2><div class="enche"></div></section>'
     sessao = '<section class="f"><h1>Preparar a sessão</h1><h2>A promessa quebrada no centro de tudo</h2><div class="l"></div><div class="l"></div><h2>Abertura, já em movimento</h2><div class="l"></div><div class="l"></div><div class="l"></div><h2>Três lugares, com alguém que quer algo em cada um</h2><div class="g c3">' + '<div class="q" style="height:62mm"><b>Lugar</b><div class="l"></div>Quem está<div class="l"></div>O que quer<div class="l"></div>O que sabe<div class="l"></div></div>' * 3 + '</div><h2>O que chega sozinho se ninguém fizer nada</h2><div class="l"></div><div class="l"></div><div class="g c2"><div><h2>Segredo que vão poder achar hoje</h2><div class="l"></div><div class="l"></div></div><div><h2>Monstros: nome, ND, Vida, Defesa</h2><div class="l"></div><div class="l"></div></div></div><h2>Depois da sessão: o que mudou no mundo</h2><div class="enche"></div></section>'
-    return pagina(css, pacto + sessao + conflito + npc + diario + dividas)
+    viagem = '<section class="f"><h1>Diário de viagem</h1><div class="g c3"><div>De<div class="l"></div></div><div>Para<div class="l"></div></div><div>Por que agora<div class="l"></div></div></div><h2>Quem faz o quê</h2>' + tab(["Papel", "Perícia", "Quem", "Se falhar"], [("Guia", "Conhecer o terreno", "", "Uma etapa a mais"), ("Vigia", "Vigilância", "", "O evento começa mal"), ("Provisão", "Fôlego ou Ofício", "", "Sem descanso curto antes da próxima cena"), ("Moral", "Comunicação ou Leitura de sala", "", "Discussão. Sobre o quê?")], 'class="v"') + "<h2>Etapas</h2>" + tab(["", "Onde passamos", "O que aconteceu", "O que perdemos ou ganhamos"], [(i, "", "", "") for i in range(1, 11)], 'class="v"') + '<h2>Conversas que tivemos na estrada</h2><div class="enche"></div></section>'
+    companhia = '<section class="f"><h1>A companhia</h1><div class="g c2"><div>Nome<div class="l"></div></div><div>O que somos: agência, matilha, tripulação, família de mentira<div class="l"></div></div></div><h2>O que prometemos uns aos outros</h2><div class="l"></div><div class="l"></div><h2>A casa</h2><div class="g c2"><div>Onde e o que é<div class="l"></div>Quem mora com a gente<div class="l"></div><p style="margin-top:3mm">Melhorias: 100 g vezes o número na lista e uma semana.</p>' + "".join(f"<label>{x}</label>" for x in ("Enfermaria", "Oficina", "Arquivo", "Cozinha", "Porta escondida", "Transporte", "Quarto de hóspede", "Quintal")) + '</div><div class="q" style="min-height:86mm"><b>Planta</b></div></div><h2>Reputação</h2>' + tab(["Facção", *[f"{n:+d}".replace("-", "−") if n else "0" for n in range(-3, 4)], "Por quê"], [("", *[""] * 7, "")] * 7, 'class="v"') + '<h2>Caixa e coisas em comum</h2><div class="enche"></div></section>'
+    return pagina(css, pacto + sessao + conflito + npc + diario + dividas + viagem + companhia)
 
 
 # ------------------------------------------------------------------ cartas
@@ -74,6 +78,7 @@ def cartas():
     .c{border:.5pt dashed #9AA5AF;padding:4mm;display:flex;flex-direction:column;font-size:10pt;line-height:1.35;overflow:hidden}.c h3{margin:0;font-size:14.5pt}.c .t{font-size:8pt;color:var(--ambar2);font-weight:600;margin:0 0 2mm}.c i{display:block;margin:0 0 2.5mm}.c .b{margin-top:auto;border-top:.6pt solid var(--navy);padding-top:2mm;font-size:9.2pt}"""
     cs = [f'<div class="c"><h3>{e(n)}</h3><p class="t">Cláusula · {k}º círculo · {k} de Tinta</p><i>“{e(en)}”</i><p>{e(ef)}</p><p class="b"><b>Brecha.</b> {e(b)}</p></div>' for k, n, en, ef, b in CLAUSULAS]
     cs += [f'<div class="c"><h3>{e(a)}</h3><p class="t">Relíquia</p><i>{e(b)}</i><p>{e(c)}</p><p class="b">Só existe uma.</p></div>' for a, b, c in T["reliquias"]]
+    cs += [f'<div class="c"><h3>{e(n)}</h3><p class="t">Implante · {g}º grau · {v} g</p><p>{e(x)}</p><p class="b"><b>Defeito.</b> {e(d)}</p></div>' for g, n, x, d, v in IMPLANTES]
     cs += [f'<div class="c"><h3>{e(a)}</h3><p class="t">Item · {g} g</p><p>{e(b)}</p><p class="b">Usos:</p></div>' for a, b, g in EQUIP["itens"]]
     return pagina(css, "".join('<div class="folha">' + "".join(cs[i:i + 9]) + "</div>" for i in range(0, len(cs), 9)))
 
@@ -87,7 +92,8 @@ def marcadores():
         s = f'<div><img src="{(ART / (ident + ".png")).as_uri()}" alt=""></div>'
         return f'<div class="m" style="width:{w}mm;height:{2 * h + 5}mm">{s}{s}<span>{e(nome)}</span></div>' * n
     curto = lambda n: n.split(",")[0].replace("Dona ", "").split(" ")[0]
-    g = "".join(m(p["id"], {"bene": "Bené", "doc": "Doc"}.get(p["id"], curto(p["nome"])), 25, 30) for p in PRONTOS) + "".join(m(k, p["singular"], 25, 30) for k, p in POVOS.items())
+    g = "".join(m(p["id"], {"bene": "Bené", "doc": "Doc", "vovoescora": "Vovó Escora", "miragaio": "Mira Gaio"}.get(p["id"], curto(p["nome"])), 25, 30) for p in PRONTOS) + "".join(m(k, p["singular"], 25, 30) for k, p in POVOS.items())
+    g += "".join(m(k, n, 25, 30) for k, n in (("feral_onca", "Onça"), ("feral_urso", "Urso"), ("feral_queixada", "Queixada"), ("feral_hiena", "Hiena"), ("feral_morcego", "Morcego"), ("feral_sucuri", "Sucuri"), ("hobgoblin", "Hobgoblin"), ("bichopapao", "Bicho-papão"), ("gremlin", "Gremlin"))) + "".join(m(h[0], h[1], 25, 30) for h in HIBRIDOS["tipos"])
     comuns, medios, chefes = "", "", ""
     for x in MONSTROS:
         if x.get("chefe"):
@@ -100,7 +106,7 @@ def marcadores():
 
 def mapas():
     css = ".x{height:187mm;break-after:page;display:flex;flex-direction:column}.x:last-child{break-after:auto}.x img{width:100%;object-fit:contain;min-height:0;flex:1}h1{font-size:18pt;margin:0 0 3mm}"
-    it = [("Arrebol", "Mapa_de_Arrebol"), ("Nova Aurora", "Mapa_de_Nova_Aurora"), ("Arrebol · só pro mestre", "Mapa_de_Arrebol_Mestre")]
+    it = [("Arrebol, o mundo", "Mapa_do_Mundo"), ("A Fundura, em corte", "Mapa_da_Fundura"), ("As Cortes", "Mapa_das_Cortes"), ("Nova Aurora", "Mapa_de_Nova_Aurora"), ("As Cortes · só pro mestre", "Mapa_das_Cortes_Mestre")]
     return pagina(css, "".join(f'<section class="x"><h1>{t}</h1><img src="{(UNI / "Mapas" / (f + ".png")).as_uri()}" alt="{t}"></section>' for t, f in it))
 
 

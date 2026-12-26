@@ -13,7 +13,7 @@ import json
 import re
 import subprocess
 import sys
-from regras import (RPG, UNI, OFICIOS, CLAUSULAS, EQUIP, PRONTOS, PERICIAS, POVOS, MONSTROS, REGIOES, PAPEL,
+from regras import (ANTECEDENTES, HIBRIDOS, IMPLANTES, LINHAGENS, TALENTOS, TERRAS, RPG, UNI, OFICIOS, CLAUSULAS, EQUIP, PRONTOS, PERICIAS, POVOS, MONSTROS, REGIOES, PAPEL,
                     ficha_monstro, media, ler)
 
 T = ler(RPG / "dados/tabelas.json")
@@ -47,7 +47,8 @@ def povos():
     s = []
     for p in POVOS.values():
         s.append(f"### {p['nome']}\n\n<img src=\"{ARTE}/grandes/{p['id']}.png\" alt=\"{p['singular']}\" align=\"right\" height=\"96\">\n\n*{p['resumo']}*\n\n"
-                 f"**Atributo:** {bon(p['bonus'])}.\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in p["traco"]))
+                 f"**Atributo:** {bon(p['bonus'])}.\n\n" + "\n".join(f"- **{n}.** {t}" + (" *(peso)*" if i == 2 and p["id"] != "humano" else "") for i, (n, t) in enumerate(p["traco"]))
+                 + "\n\n**Linhagens**\n\n" + "\n".join(f"- *{n}.* {x}" for n, _, x in LINHAGENS[p["id"]]))
     return "\n\n".join(s)
 
 
@@ -57,7 +58,8 @@ def oficios():
     for o in OFICIOS.values():
         ex = f" *Exemplo: {o['exemplo']}.*" if o.get("exemplo") else ""
         s.append(f"### {o['nome']}\n\n*\"{o['lema']}\"*\n\n{o['desc']}{ex}\n\n**Perícias:** {', '.join(o['pericias'])}. **Arma inicial:** {o['arma'].lower()}.\n\n"
-                 + "\n".join(f"- **Nível {n} · {nome}.** {t}" for n, nome, t in o["hab"]))
+                 + "\n".join(f"- **Nível {n} · {nome}.** {t}" for n, nome, t in o["hab"])
+                 + "".join(f"\n\n#### Caminho: {n}\n\n*{d}*\n\n" + "\n".join(f"- **Nível {k} · {a}.** {b}" for k, a, b in hs) for n, d, hs in o["caminhos"]))
     return "\n\n".join(s)
 
 
@@ -68,10 +70,49 @@ def clausulas():
     return "\n\n".join(s)
 
 
+def origens():
+    return "\n".join(f"- **{n}.** {t}" for n, t in HIBRIDOS["origens"])
+
+
+def hibridos():
+    return "\n\n".join(f"**{n}** ({POVOS[a]['singular'].lower()} e {POVOS[b]['singular'].lower()}). *{tn}:* {tt}" for _, n, a, b, _, tn, tt in HIBRIDOS["tipos"])
+
+
+def antecedentes():
+    return "\n\n".join(f"**{n}.** *{d}* **{r}:** {x} Começa com {i[0].lower() + i[1:]}." for n, d, r, x, i in ANTECEDENTES.values())
+
+
+def leis():
+    return tab(["Terra", "O que segura a palavra", "Lei"], [(f"**{t['nome']}**", t["segura"], f"**{t['lei']}.** {t['falha']}") for t in TERRAS.values()])
+
+
+def terras_mestre():
+    return "\n\n".join(f"#### {t['nome']}\n\n- **Boa pra:** {t['historias'][0].lower() + t['historias'][1:]}\n- **Briga do momento:** {t['conflito']}\n- **O segredo:** {t['segredo']}\n"
+                       + "\n".join(f"- **{r['nome']}.** {r['segredo']}" for r in REGIOES.values() if r.get("terra", "cortes") == t["id"]) for t in TERRAS.values())
+
+
+def faccoes():
+    return "\n\n".join(f"#### {TERRAS[k]['nome']}\n\n" + tab(["Facção", "Quer", "Oferece", "Teme"], v) for k, v in T["faccoes"].items())
+
+
+def maldicoes():
+    return "\n\n".join(f"### {n}\n\n*{f}*\n\n- **Pega-se:** {c[0].lower() + c[1:]}.\n- **Efeito:** {x}\n- **Saída:** {s[0].lower() + s[1:]}." for n, f, c, x, s in T["maldicoes"])
+
+
+def colunas(d, nomes):
+    n = len(next(iter(d.values())))
+    return tab([f"1d{n}", *nomes], [(i + 1, *(v[i] for v in d.values())) for i in range(n)])
+
+
+def viagem():
+    return tab(["Terra", *"123456"], [(f"**{TERRAS[k]['nome']}**", *v) for k, v in T["viagem"].items()])
+
+
 def equip():
     return ("### Armas\n\n" + tab(["Arma", "Dano", "Uso", "Nota", "g"], EQUIP["armas"]) +
             "\n\nArmas de corpo a corpo usam Corpo, a menos que a nota diga outra coisa ou que o seu ofício lute com o próprio atributo.\n\n### Armaduras\n\n" +
-            tab(["Armadura", "Defesa", "Tipo", "Nota", "g"], EQUIP["armaduras"]) + "\n\n### Coisas úteis\n\n" + tab(["Item", "Pra que serve", "g"], EQUIP["itens"]))
+            tab(["Armadura", "Defesa", "Tipo", "Nota", "g"], EQUIP["armaduras"]) + "\n\n### Coisas úteis\n\n" + tab(["Item", "Pra que serve", "g"], EQUIP["itens"]) +
+            "\n\n### Veículos e montarias\n\n" + tab(["O quê", "Lugares", "Por turno", "Vida", "Nota", "g"], EQUIP["veiculos"]) + "\n\n### Serviços\n\n" + tab(["O quê", "Medida", "g"], EQUIP["servicos"]))
 
 
 def tabela_monstros():
@@ -85,9 +126,11 @@ def tabela_monstros():
     return "**Números por ND**\n\n" + tab(["ND", "Vida", "Defesa", "Ataque", "Dano (média)", "CD"], l) + "\n\n**Ajuste pelo papel**\n\n" + tab(["Papel", "Vida", "Defesa", "Ataque", "Dano", "Anda", "Como joga"], p)
 
 
-def elenco():
+def elenco(grupo="cortes"):
     s = []
     for p in PRONTOS:
+        if p["elenco"] != grupo:
+            continue
         s.append(f"#### {p['nome']}\n\n<img src=\"{ARTE}/grandes/{p['id']}.png\" alt=\"{p['nome'].replace(chr(34), '')}\" align=\"right\" height=\"80\">\n\n{T['elenco'][p['id']]}\n\n"
                  f"- **Quer:** {p['querer']}\n- **Deve:** {p['divida']}\n- **Brecha:** {p['brecha']}")
     return "\n\n".join(s)
@@ -110,7 +153,14 @@ MARCAS = {
     "SIMULACAO": lambda: (RPG / "dados/simulacao.md").read_text(encoding="utf-8").strip(), "TABELA_MONSTROS": tabela_monstros, "ELENCO": elenco,
     "RELIQUIAS": lambda: tab(["Objeto", "O que é", "O que faz"], [(f"**{a}**", b, c) for a, b, c in T["reliquias"]]),
     "T_GANCHOS": lambda: num(T["ganchos"], "Gancho", "1d12"), "T_RUA": lambda: num(T["rua"], "Na rua", "1d20"), "T_ENCONTROS": encontros,
-    "T_NOMES": lambda: tab(["1d10", "Feéricos", "Humanos e trocados", "Ferrenhos e nomeados", "Mareanos e capivanos", "Lugares"], [(i + 1, *l) for i, l in enumerate(T["nomes"])]),
+    "T_NOMES": lambda: tab(["1d10", "Feéricos", "Humanos", "Ferrenhos e nomeados", "Mareanos e capivanos", "Lugares"], [(i + 1, *l) for i, l in enumerate(T["nomes"])]) + "\n\n" + tab(["1d10", "Ferais e urranenses", "Goblins", "Gente de Vértice", "Gente da Fundura", "Alísios", "Areal e mar"], [(i + 1, *l) for i, l in enumerate(T["nomes2"])]),
+    "ORIGENS": origens, "HIBRIDOS": hibridos, "ANTECEDENTES": antecedentes, "LEIS": leis, "TERRAS": terras_mestre, "FACCOES": faccoes, "MALDICOES": maldicoes, "T_VIAGEM": viagem,
+    "TALENTOS": lambda: "\n".join(f"- **{n}.** " + (f"*Pede: {q[0].lower() + q[1:]}.* " if q else "") + x for n, x, q in TALENTOS),
+    "IMPLANTES": lambda: tab(["Grau", "Implante", "O que faz", "Defeito", "g"], [(g, f"**{n}**", x, d, v) for g, n, x, d, v in IMPLANTES]),
+    "LIVRE": lambda: tab(["Atividade", "Teste", "O que rende"], [(f"**{k}**", *v) for k, v in T["livre"].items()]),
+    "PERIGOS": lambda: tab(["Perigo", "Onde", "Como funciona"], [(f"**{a}**", b, c) for a, b, c in T["perigos"]]),
+    "GERADOR": lambda: colunas(T["gerador"], ["Quem", "Quer", "Porém", "Prêmio"]), "LUGAR": lambda: colunas(T["lugar"], ["Forma", "Feito", "De quem é", "O que está errado"]),
+    "ELENCO2": lambda: elenco("terras"),
     "T_COMPLICACOES": lambda: num(T["complicacoes"], "Complicação", "1d10"), "T_CLAUSULAS": lambda: num(T["clausulas"], "Letra miúda", "1d8"),
 }
 
@@ -155,12 +205,14 @@ def bestiario():
 
 
 LIVROS = [  # arquivo, título, subtítulo, figuras da capa, colunas
-    ("01_Livro_do_Jogador", "Livro do Jogador", "Regras, povos, ofícios, cláusulas e equipamento", ["corvina", "doc", "lirio", "ivone", "ysolde", "bene"], True),
+    ("01_Livro_do_Jogador", "Livro do Jogador", "Regras, povos, ofícios, cláusulas, equipamento e viagem", ["tainara", "corvina", "zuca", "ivone", "seteoito", "brasa"], True),
     ("02_Manual_do_Mestre", "Manual do Mestre", "Como preparar, decidir na hora, montar combates e criar monstros", ["ysolde", "cobrador", "sapo", "quebrajura"], True),
     ("03_Livro_do_Mundo", "Livro do Mundo", "A história, os povos e os lugares de Arrebol", "mapa", True),
-    ("04_Bestiario", "Bestiário", "34 espécies e 21 variantes, com fichas de jogo", ["viralata_tres", "golem", "rainha", "lobo", "mariposa"], True),
+    ("04_Bestiario", "Bestiário", f"{len(MONSTROS)} espécies e {sum(len(m['var']) for m in MONSTROS)} variantes, com fichas de jogo", ["viralata_tres", "golem", "rainha", "lobo", "mariposa"], True),
     ("05_Aventura_A_Bomba_que_Canta_Errado", "A Bomba que Canta Errado", "Aventura pronta de nível 3", ["bomba", "cabocobra", "rato"], False),
     ("06_Campanha_Falta_uma_Noite", "Falta uma Noite", "Campanha em nove capítulos, do nível 4 ao 10", ["tabeliao", "leviata", "arquivista"], False),
+    ("07_Sete_Portas", "Sete Portas", "Uma aventura pronta pra cada terra fora das Cortes, do nível 1 ao 7", ["mimico", "pelevazia", "estalactideo", "grifo", "sereia"], False),
+    ("08_Cinco_Mundos", "Cinco Mundos", "Cinco campanhas em esqueleto, nenhuma em Nova Aurora", ["primeira", "fabrica", "rei"], False),
 ]
 
 
@@ -177,7 +229,7 @@ def monta(nome):
 
 def capa(titulo, sub, figs):
     if figs == "mapa":
-        meio = '<div class="mapa"><img src="../../09_Universo_Expandido/Mapas/Mapa_de_Arrebol.png" alt="Mapa de Arrebol"></div>'
+        meio = '<div class="mapa"><img src="../../09_Universo_Expandido/Mapas/Mapa_do_Mundo.png" alt="Mapa-múndi de Arrebol"></div>'
     else:
         meio = '<div class="figuras">' + "".join(f'<img src="{ARTE}/{"grandes"}/{f}.png" alt="">' for f in figs) + "</div>"
     return f'<section class="capa"><div class="sub">Pacto & Brecha · RPG de mesa no mundo de Arrebol</div><h1>{html.escape(titulo)}</h1><div class="sub">{html.escape(sub)}</div>{meio}<div class="pe">White Team 1 · Noite do Pacto · material de fã da própria história, sem teste em mesa ainda</div></section>'
@@ -195,7 +247,7 @@ def diagrama(corpo):
     def fecha_bloco():
         if bloco:
             t = "".join(bloco)
-            col.append(f'<section class="bloco">{t}</section>' if len(re.sub("<[^>]+>", "", t)) < 1500 else t)
+            col.append(f'<section class="bloco">{t}</section>' if len(re.sub("<[^>]+>", "", t)) < 1000 else t)
             bloco.clear()
 
     def fecha_col():

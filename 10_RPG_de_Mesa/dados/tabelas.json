@@ -1,7 +1,7 @@
 {
  "ganchos": [
   "Um elevador da Baixa-Maré pede socorro em código. Ele não sabe que é nomeado.",
-  "A avó do Lírio paga em caldo por alguém que descubra quem anda deixando berços vazios na palafita 9.",
+  "Uma avó de palafita paga em caldo por alguém que descubra quem anda deixando berços vazios na margem.",
   "O sindicato da Vila das Bombas perdeu contato com o turno das três. O relógio do bairro atrasou.",
   "Uma fada quer contratar gente pra dizer uma mentira no lugar dela.",
   "Seu Tião precisa levar uma caixa ao Planalto de Prata e não gosta do jeito como a caixa respira.",
@@ -49,7 +49,31 @@
   "semnome": ["Mulher gentil que oferece a casa e não sabe se é dela", "Escola onde a chamada é feita em silêncio", "Placa em branco com alguém tentando lembrar"],
   "prata": ["Capivano com livros no lombo e nenhum atraso", "Bibliotecária procurando a página 0", "Poça de néon onde nunca choveu"],
   "subsolo": ["Turma da manutenção jogando truco numa bomba desligada", "Desenho infantil na parede, com data de 313", "Uma porta quente"],
-  "nucleo": ["Cinzarro guardião que não vê visita há séculos", "Mesa de banquete posta pra cinco cortes", "Eco da Brasa pagando uma dívida que já foi perdoada"]
+  "nucleo": ["Cinzarro guardião que não vê visita há séculos", "Mesa de banquete posta pra cinco cortes", "Eco da Brasa pagando uma dívida que já foi perdoada"],
+  "uivos": ["Duas matilhas disputam no uivo quem viu a caça primeiro", "Agrimensor de Vértice perdido, com uma cerca enrolada no ombro", "Velha feral ensina a ler capim e cobra uma história"],
+  "matavelha": ["Onça-gente numa forquilha: \"pedágio. História nova.\"", "Lenhador que jura ter plantado dez pra cada uma", "Fogo parado no ar, esperando alguém passar"],
+  "ossadas": ["Contadora de 90 anos que não chegou nem na metade", "Neto procurando o avô certo entre quarenta avôs", "Um crânio enorme com uma cama arrumada dentro"],
+  "luabaixa": ["Menina na primeira transformação, com vergonha", "Homem acorrentado por vontade própria pede que confiram o nó", "A lua diz meia palavra e todos param pra anotar"],
+  "circuito": ["Elevador pergunta a finalidade da viagem e julga a resposta", "Vendedora de crachás de ontem, com desconto", "Festa de despedida de alguém promovido pro andar 0"],
+  "cinturao": ["Greve de três robôs e um humano, com cartaz", "Linha de montagem fazendo sapatos só do pé esquerdo", "Vigia que não sabe o que vigia e faz perguntas"],
+  "baterias": ["Sapo com telefone no lombo: a ligação é pra vocês", "Ex-diretora que hoje cria enguia e não volta nem amarrada", "Árvore que dá choque e fruta, nessa ordem"],
+  "zona": ["Enxame em forma de pessoa ensaiando dar bom-dia", "Escola de peças livres, na aula de escolher sobrenome", "Drone do Conselho filmando e fingindo que não vê"],
+  "feira": ["Juiz de troca sorteia vocês como testemunhas", "Dois goblins vendem a mesma cadeira, um ao outro", "Barraca que troca lembrança por lembrança, sem devolução"],
+  "montes": ["Mineira de tralha achou uma porta que toca campainha", "Deslizamento de geladeiras, com pinguim dentro de uma", "Goblin velho catalogando botões por tristeza"],
+  "funil": ["Guincho puxa algo pesado demais e pede mais braços", "Náufrago que não quer ser salvo antes de terminar o livro", "Um objeto que alguém do grupo jogou fora aos nove anos"],
+  "mortalha": ["Caravana parada: a estrada do testamento muda na terça", "Miragem oferece água em troca de assinatura", "Exército de doze pessoas a caminho de uma guerra marcada"],
+  "herdeiros": ["Intérprete de vírgula em pânico: achou um ponto e vírgula", "Liteira vazia dá sinal de que quer virar à esquerda", "Protesto silencioso de netos, com senha"],
+  "inventario": ["Inventariante conta o grupo e chega a um número a mais", "Peixe número 14 fugiu", "Palmeira com etiqueta \"a confirmar\""],
+  "tetobaixo": ["Turma de escora canta pra pedra não dormir", "Trem vazio para, abre a porta e espera", "Avó toupo oferece chá e quer saber quem escorou vocês"],
+  "colmeia": ["Votação em andamento: o cheiro está empatado", "Operária que descobriu a palavra \"eu\" e a usa em tudo", "Cozinheira muito respeitada, que ninguém explica por quê"],
+  "lagocego": ["Fiscal de luz apreende uma vela com carinho", "Remador guia pelo eco e pede silêncio de nove em nove segundos", "Contrato boiando, em branco de um lado"],
+  "raiz": ["Escavadeira abandonada, ligada, com café quente", "Três mapas pregados na parede, um por cima do outro", "Batidas: três, pausa, três"],
+  "jardins": ["Varal comunitário atravessa cem metros de abismo", "Criança desafia alguém a pular corda na beira", "Coral ensaia e olha feio pra quem respira fora de hora"],
+  "tormenta": ["Contrabandista conta degraus em voz alta e não pode parar", "Um piano passa girando, afinado", "Raio cai no mesmo lugar, pontualmente, e alguém cozinha ali"],
+  "ninhos": ["Diplomata expulsa pela terceira vez, rindo", "Filhote de grifo segue quem tiver botão brilhante", "Vendaval adolescente quer brigar por ar"],
+  "capitania": ["O cozinheiro aponta uma mesa e ninguém discute", "Leilão de mapas, metade do mesmo tesouro", "Motim marcado pra depois do almoço"],
+  "calmaria": ["Rádio chama pelo nome de vocês, com a data errada", "Navio de velas novas e tripulação de ossos, muito educada", "Mulher remando há cinquenta anos, que saiu ontem"],
+  "dorso": ["Aldeia inteira prende a respiração junto", "Sacerdote mede a respiração da ilha e franze a testa", "Festa do lado sul, sem fogueira"]
  },
  "nomes": [
   ["Aurélio Sarça", "Neide Prates", "Parafusina", "Maré-Alta", "Bar do Meio-Fio"],
@@ -82,7 +106,7 @@
   "O prazo conta em marés, e a maré está atrasando.",
   "Rescisão só com a assinatura de alguém que vendeu o nome.",
   "Quem recusar água durante a vigência perde a causa.",
-  "\"Boa-fé\" está escrito em letra que só trocado enxerga.",
+  "\"Boa-fé\" está escrito em letra que só híbrido de fada enxerga.",
   "A última cláusula repete a primeira, com uma vírgula a menos."
  ],
  "reliquias": [
@@ -103,6 +127,231 @@
   "lirio": "Olha pra uma tela enquanto fala. Fica preciso e calmo quando o assunto é técnico e desmonta quando é pessoal.",
   "ivone": "Chama todo mundo de \"meu filho\". Dá a notícia grave no fim, depois do café, como se fosse detalhe.",
   "ysolde": "Frases completas, nenhuma sobrando. Se alguém errar uma palavra do Pacto, ela espera a correção em silêncio.",
-  "bene": "Pergunta \"e o que você acha?\" antes de explicar. Sempre chega correndo e com um caderno a mais."
+  "bene": "Pergunta \"e o que você acha?\" antes de explicar. Sempre chega correndo e com um caderno a mais.",
+  "tainara": "Fala pouco e olha pro horizonte no meio da frase. Quando gosta de alguém, senta de costas pra pessoa: é confiança.",
+  "zuca": "Oferece troca antes de dizer bom-dia. Conta três versões da própria infância, e a mais absurda é a certa.",
+  "seteoito": "Piada seca, volume baixo, mão que não para de consertar alguma coisa. Nunca diz \"meu braço\": diz \"este aqui\".",
+  "vovoescora": "Chama gente grande de \"menino\". Bate na parede antes de responder e às vezes prefere a opinião da parede.",
+  "miragaio": "Pergunta demais, fica um palmo acima do chão quando se empolga e canta pra pensar.",
+  "brasa": "Voz grave, gestos lentos, cuidado enorme com coisas pequenas. Apresenta-se de novo de vez em quando, por garantia."
+ },
+ "nomes2": [
+  ["Tainara Capim-Alto", "Zuca", "Sete-Oito", "Vovó Escora", "Mira Gaio", "Nefer de Areia"],
+  ["Ubirajá Uivo", "Pinico", "Berenice 4.1", "Cascalho", "Zé Sopro", "Osíris Pontes"],
+  ["Iara Dente", "Troca-Troca", "Lote Nove", "Seu Barranco", "Lufada", "Tutancâmbio"],
+  ["Bento Queixada", "Maricota Botão", "Hélio Versão Dois", "Prumo", "Assobio", "Salomé Duna"],
+  ["Rudá", "Nó-Cego", "Alma-em-Rede", "Pálida do Terceiro Fio", "Rosa dos Ventos", "Capitã Nenhuma"],
+  ["Mãe Onça", "Rebarba", "Doutor Backup", "Cera", "Pipa Dourada", "João Naufrágio"],
+  ["Caolho da Lua", "Dona Sobra", "Mil Pedaços", "Zumbido Manso", "Vendaval Júnior", "Ramisés Terceiro e Meio"],
+  ["Suçuarana Alves", "Fiapo", "Unidade Clarice", "Eco-de-Pedra", "Cumulus", "Maria Âncora"],
+  ["Joca Urso", "Leva-Dois", "O Outro Marcelo", "Galeria", "Tramontana", "Iracema Vela"],
+  ["Potira Riso", "Prefeito Lata", "Zero", "Avó Pá Neta", "Refrão", "Inventariante Silva"]
+ ],
+ "viagem": {
+  "cortes": ["A ponte pede o contrato de travessia. Ele venceu", "Chuva de néon forte: todo mundo brilha até amanhã", "Pousada com três donos, em processo", "Fada caroneira que não diz pra onde vai, só pra onde não vai", "Atalho pelo Espinhal, se ninguém afirmar nada", "Carta atrasada, endereçada a alguém do grupo"],
+  "urrana": ["Capim pega fogo na linha do horizonte", "Um uivo pergunta quem são. Silêncio também é resposta", "Rebanho leva meio dia pra passar", "Cerca nova, sem porteira, onde ontem era caminho", "Caça farta demais: algo a está empurrando", "Noite de lua cheia. Alguém no acampamento se coça"],
+  "vertice": ["Atualização obrigatória: tudo para por uma hora", "Pedágio aceita só crédito-hora", "Trem muda de rota por decisão dos acionistas", "Bairro inteiro com a mesma cara", "Alguém paga a conta de vocês e desaparece", "Fiscal sorteia o grupo pra auditoria surpresa"],
+  "tralhares": ["A ilha de ontem mudou de lugar", "Presente deixado na porta, sem remetente. Corram", "Chuva de parafuso", "Balsa cobra em segredos, mas aceita fofoca", "Vendem de volta algo que é seu", "O chão range. É geladeira, até onde dá pra ver"],
+  "areal": ["Tempestade de areia com parágrafos", "Poço lacrado por herança, com quatro herdeiros", "A estrada acaba onde o testamento foi rasgado", "Imposto sobre sombra", "Múmia pede carona até a própria tumba", "Noite tão clara que dá pra ler o chão. Está escrito"],
+  "fundura": ["Ar ruim: a vela muda de cor", "Batidas de volta: quatro", "Túnel recém-escorado por ninguém", "Rio subterrâneo onde o mapa jura que é rocha", "Gente apagando a luz com pressa", "Bolor que repete a última frase dita aqui"],
+  "varandas": ["Vento some. Tudo desce um palmo", "Bando de cartas migra pro sul", "A corda da ponte está cantando fora do tom", "Raio amigo, segundo os moradores", "Nuvem alfândega: ela quer ver as bagagens", "Uma pedra do tamanho de uma casa passa subindo"],
+  "marsemdono": ["Vela no horizonte, bandeira de ninguém", "Água doce acaba um dia antes da conta", "Ilha nova. Ontem não havia", "O nó do mastro amanheceu desfeito", "Peixe demais seguindo o barco", "Canto bonito no rádio, com a voz de alguém querido"]
+ },
+ "faccoes": {
+  "cortes": [
+   ["Corte do Espinho", "Provar que qualquer muro cai", "Acesso, equipamento, mau exemplo", "Ter causado algo que não pode desfazer"],
+   ["Corte da Maré", "Que ninguém perceba o esforço", "Proteção, água, plantão", "Uma noite sem ninguém na tela"],
+   ["Corte de Prata", "Que a palavra valha", "Contratos, julgamento, arquivo", "A pergunta certa"],
+   ["Casa Vésper", "Passar na próxima auditoria", "Trabalho, mapas dos túneis", "Os relatórios da Dona Ivone"],
+   ["Casa Nenhures", "Nomes", "Qualquer coisa, à vista", "Um presente"],
+   ["Sindicato da Vila das Bombas", "Que parem de morrer lá embaixo", "Gente, memória, caldo", "Automação sem conversa"],
+   ["Povo de Baixo (miceliais)", "Silêncio e umidade", "Lembranças do lugar onde você pisa", "Que perguntem sobre o dia da Quebra"],
+   ["Resto da Brasa", "Um lugar pra ficar aceso", "Coragem que beira a imprudência", "Chuva"]
+  ],
+  "urrana": [
+   ["As Doze Matilhas", "Que o capim continue de todos", "Abrigo, caçadores, a lua cheia", "Lembrar quem falta na roda"],
+   ["Corta-Cerca", "Derrubar toda cerca até a próxima lua", "Sabotagem, trilhas, entusiasmo", "Que Vértice ofereça um preço justo"],
+   ["Casa da Corda", "Cuidar de quem levou a Mordida", "Esconderijo, nós, paciência", "Que achem a cura e percam a escolha"]
+  ],
+  "vertice": [
+   ["O Conselho de Acionistas", "Previsibilidade", "Dinheiro, crachá de qualquer andar", "Que as 212 vias discordem em público"],
+   ["Peça Livre", "Que ninguém tenha dono", "Cirurgia sem número, rotas pra Zona", "Virar uma empresa"],
+   ["Manutenção Noturna", "Que o elevador funcione", "As chaves de tudo", "Ser notada"]
+  ],
+  "tralhares": [
+   ["O Balanço", "A balança grande em pé", "Juiz de troca, crédito de botões", "Quem vem buscar a ilha do meio"],
+   ["Irmãos Leva-Dois", "Vender o arquipélago. Várias vezes", "Tudo, sem garantia", "O comprador aparecer"],
+   ["Guincheiros do Funil", "O que o mar devolver", "Resgate, barco, histórias de naufrágio", "Pescar o que jogaram fora"]
+  ],
+  "areal": [
+   ["Os Dezenove", "Que nada mude", "Autoridade, tesouro, eternidade", "Um herdeiro com bom advogado"],
+   ["Netos Cansados", "Encerrar os inventários", "Plantas de tumba, túneis, ironia", "Descobrir que também querem mandar"],
+   ["Ordem da Vírgula", "Ler direito", "Traduções, enigmas resolvidos", "O nome raspado"]
+  ],
+  "fundura": [
+   ["Conselho da Escora", "Que o teto fique em cima", "Túnel seguro, comida, trem no horário", "A linha que ninguém cavou"],
+   ["Colmeia-Mãe", "Consenso", "Dois milhões de mãos", "Alguém querer ser rainha"],
+   ["Vigília da Porta", "Que ninguém abra", "Guias no escuro, silêncio", "Estar do lado errado"]
+  ],
+  "varandas": [
+   ["A Roda", "Que ninguém pare de cantar", "Voo, abrigo, aviso de tempestade", "Contar as ilhas"],
+   ["Escadeiros", "Passar carga pela tormenta", "Contrabando, rota, coragem", "Que a escada mude de ordem"],
+   ["Corda Cortada", "Descer as ilhas pro chão, devagar, antes que caiam", "Engenheiros, planos, más notícias", "Ter razão"]
+  ],
+  "marsemdono": [
+   ["Mesa do Cozinheiro", "Paz na hora da comida", "Trégua, tripulação, boatos", "Faltar sal"],
+   ["Corsários com Recibo", "Lucro com licença", "Canhão, perdão assinado", "Auditoria"],
+   ["Parteiras do Dorso", "Que as ilhas cheguem", "Rotas vivas, remédio", "Os donos do que vai nascer"]
+  ]
+ },
+ "maldicoes": [
+  ["A Mordida", "\"Ninguém fica pra trás.\"", "Ser ferido por quem a tem e cair a 0 de Vida", "Toda lua cheia, ou ao cair à metade da Vida: Vontade, CD 13, ou vira fera por uma cena e ataca o mais próximo. A cada falha, a CD sobe 1. Aos 20, não volta mais sozinho.", "Ser aceito em voz alta por uma matilha, com três testemunhas. Vira o antecedente Mordido ou some, à escolha de quem a tem"],
+  ["Prata na língua", "\"Eu nunca disse isso.\"", "Negar uma promessa diante de quem a ouviu", "Tudo que você diz sai verdadeiro, inclusive o que preferia calar. −3 em Furtividade perto de gente curiosa.", "Repetir a promessa negada, no mesmo lugar"],
+  ["Pele emprestada", "\"Só por esta noite.\"", "Vestir uma Pele Vazia", "Uma vez por dia, a pele decide. O mestre diz o que ela faz com a sua mão por uma rodada.", "Devolver a pele a quem ela pertencia, ou enterrá-la com o nome certo"],
+  ["Dívida de tumba", "\"Pode pegar, ninguém vai notar.\"", "Levar algo de uma sepultura do Areal", "A cada noite uma múmia de ND igual à metade do seu nível chega andando. Ela não tem pressa.", "Pôr no lugar algo de que você vá sentir falta"],
+  ["Termos aceitos", "\"Li e concordo.\"", "Aceitar um contrato de Vértice sem ler, três vezes", "Anúncio na sua sombra, música quando você se esconde (−3 em Furtividade) e uma mensalidade de 10 gotas por nível.", "Ler o contrato inteiro em voz alta a alguém que não durma. Rigor de evidência, CD 19"],
+  ["Silêncio de baixo", "\"Juro que não conto.\"", "Quebrar uma palavra dita na escuridão total", "Você não tem voz no escuro, nem pra cláusula. A luz fraca já conta.", "Contar tudo à pessoa traída, no mesmo escuro"],
+  ["Refrão preso", "\"Eu continuo daqui.\"", "Parar de cantar algo que estava segurando uma coisa", "Você cantarola dormindo e ninguém descansa direito a 9 m. Coisas pequenas caem à sua volta.", "Terminar a música com quem a começou"],
+  ["Segundo dono", "\"Era meu, eu só vendi.\"", "Trocar algo que você amava por algo de que não precisava", "Tudo que você possui tem 1 em 6 de chance de estar com outra pessoa quando você procurar.", "Achar o objeto nos Tralhares e pagar de volta mais do que ele vale"]
+ ],
+ "perigos": [
+  ["Chuva de néon forte", "Cortes", "A cada hora exposto, Fôlego, CD 13, ou brilhar (Marcado) até o descanso"],
+  ["Sol da Mortalha", "Areal", "A cada meio dia, Fôlego, CD 13 (16 sem água), ou Exausto"],
+  ["Frio de rachar", "Geleira, Ninhos Altos", "A cada hora sem abrigo, Fôlego, CD 13, ou 1d6 de dano. Quitino e teiú falham por padrão"],
+  ["Queda", "Varandas, Espinho", "1d6 por 3 m, até 10d6"],
+  ["Afogamento", "Qualquer água", "Prende o fôlego 1 min + 1 por ponto de Corpo. Depois, 2d6 por rodada"],
+  ["Ar ruim", "Fundura, tumbas", "A cada dez minutos, Fôlego, CD 13, ou Envenenado. Duas falhas: desmaia"],
+  ["Escuridão total", "Fundura", "Sem luz nem outro sentido: Ofuscado, e quem mentir perde a voz"],
+  ["Desabamento", "Fundura, Tralhares", "Passo, CD 16: 4d6 e Preso, ou metade e livre"],
+  ["Fogo", "Mata Velha, Brasa", "1d6 por rodada, até apagar com uma ação"],
+  ["Choque", "Pântano das Baterias", "Corpo, CD 13: 2d6 e perde a reação, ou metade. Máquinas sofrem em dobro"],
+  ["Tempestade", "Varandas, mar aberto", "Teste de grupo a cada cena, CD 16. Falhou: perdem carga, rumo ou alguém"],
+  ["Multidão em pânico", "Feira, Circuito", "Passo, CD 13, ou Caído e levado 9 m pra onde ela for"]
+ ],
+ "gerador": {
+  "quem": [
+   "Uma criança que fala como contrato",
+   "O último de um povo que ninguém contou",
+   "Alguém com a sua cara",
+   "Uma viúva de três maridos vivos",
+   "Um rei sem reino e com pressa",
+   "A máquina que cuida do prédio",
+   "Uma matilha inteira, falando por um só",
+   "O credor de alguém do grupo",
+   "Um fantasma envergonhado",
+   "Uma ilha",
+   "Quem jurou nunca mais pedir ajuda",
+   "O monstro da aventura passada"
+  ],
+  "quer": [
+   "Levar uma coisa que respira",
+   "Achar quem prometeu e sumiu",
+   "Roubar de volta o que era seu",
+   "Chegar antes do amanhecer",
+   "Que ninguém descubra",
+   "Ser cobrado, enfim",
+   "Um enterro decente",
+   "Uma testemunha que não minta",
+   "Desfazer uma troca",
+   "Impedir um casamento, ou garantir um",
+   "Aprender a ser gente",
+   "Que parem de cavar"
+  ],
+  "porem": [
+   "Outra equipe já aceitou o serviço",
+   "O objeto não quer ir",
+   "Quem paga é quem causou",
+   "A promessa está escrita na pele de alguém",
+   "Só dá pra entrar mentindo",
+   "A lei daqui proíbe ajudar",
+   "O monstro tem razão",
+   "O prazo já passou, e ninguém avisou o prazo",
+   "O caminho só existe na ida",
+   "A pessoa procurada está no grupo",
+   "Todo mundo sabe, menos vocês",
+   "Dá pra resolver em cinco minutos, e isso é suspeito"
+  ],
+  "premio": [
+   "Uma dívida de vida a favor",
+   "Um barco com defeito",
+   "O nome verdadeiro de alguém importante",
+   "Uma casa, com morador",
+   "Uma relíquia que escolhe o dono",
+   "Perdão por escrito",
+   "Um mapa que muda",
+   "Uma vaga numa matilha",
+   "O direito a uma pergunta",
+   "Dinheiro. Muito. De procedência clara",
+   "Uma lembrança que não é sua",
+   "Um favor de quem governa a terra"
+  ]
+ },
+ "lugar": {
+  "forma": [
+   "Torre",
+   "Ponte habitada",
+   "Poço",
+   "Mercado",
+   "Navio encalhado",
+   "Templo",
+   "Estação",
+   "Escola",
+   "Tumba",
+   "Fábrica",
+   "Árvore oca",
+   "Condomínio"
+  ],
+  "feito": [
+   "de osso",
+   "de papel molhado",
+   "de peça solta",
+   "de vidro",
+   "de corda",
+   "de sal",
+   "dentro de um bicho",
+   "virado de cabeça pra baixo",
+   "maior por dentro",
+   "de uma coisa só, sem emenda",
+   "de portas",
+   "de algo que ainda está crescendo"
+  ],
+  "dono": [
+   "Ninguém, e isso é motivo de briga",
+   "Um condomínio de ecos",
+   "A primeira pessoa a acordar no dia",
+   "Uma empresa que fechou",
+   "Uma avó",
+   "O prédio é dono de si",
+   "Três irmãos que não se falam",
+   "Um rei morto",
+   "Quem ganhar no truco",
+   "Um contrato com cláusula de gato",
+   "Uma rainha que se demitiu",
+   "Vocês, segundo este papel"
+  ],
+  "errado": [
+   "Todo som chega atrasado",
+   "Falta um andar",
+   "Os moradores repetem o dia",
+   "As sombras são de outras pessoas",
+   "Alguém está escondido há anos, e bem alimentado",
+   "Tudo está à venda, menos a saída",
+   "A água sobe",
+   "As fotos envelhecem no lugar das pessoas",
+   "Bate alguém na parede de dentro",
+   "Ninguém dorme",
+   "Há comida quente e ninguém",
+   "O lugar está fugindo"
+  ]
+ },
+ "livre": {
+  "Trabalhar": ["Um teste de perícia, CD 13", "Ganhe 15 gotas × nível, o dobro se passar por 5 ou mais. Um 1 no dado traz um chefe que não paga"],
+  "Pesquisar": ["Registro ou Rigor de evidência, CD 13", "Uma resposta verdadeira sobre um lugar, pessoa ou monstro. Passou por 5: uma segunda, que você não perguntou"],
+  "Fazer ou consertar": ["Ofício, CD 13 (16 se for raro)", "Crie um item pela metade do preço, 50 g de valor por semana"],
+  "Fazer amigos": ["Comunicação ou Leitura de sala, CD 13", "+1 de reputação com uma facção, ou um contato novo com nome e problema"],
+  "Pagar o que deve": ["Nenhum", "Reduza uma dívida em um tamanho. Diga o que custou"],
+  "Aprender": ["Três semanas", "Troque um talento, uma cláusula ou um treino por outro"],
+  "Se tratar": ["Fôlego ou Sangue-frio, CD 13", "Tire uma maldição do caminho por um mês ou descubra o que a cura"],
+  "Farrear": ["Nenhum", "Recupere todas as Brechas. O mestre conta o que você fez, em três frases, e uma é mentira"]
  }
 }

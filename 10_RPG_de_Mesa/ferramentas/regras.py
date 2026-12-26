@@ -22,6 +22,12 @@ CLAUSULAS = ler(RPG / "dados/clausulas.json")
 EQUIP = ler(RPG / "dados/equipamento.json")
 PRONTOS = ler(RPG / "dados/personagens.json")
 PERICIAS = ler(RPG / "dados/pericias.json")
+ANTECEDENTES = {a[0]: a for a in ler(RPG / "dados/antecedentes.json")}
+TALENTOS = ler(RPG / "dados/talentos.json")
+IMPLANTES = ler(RPG / "dados/implantes.json")
+LINHAGENS = ler(UNI / "dados/linhagens.json")
+HIBRIDOS = ler(UNI / "dados/hibridos.json")
+TERRAS = {t["id"]: t for t in ler(UNI / "dados/terras.json")}
 POVOS = {p["id"]: p for p in ler(UNI / "dados/povos.json")}
 MONSTROS = ler(UNI / "dados/monstros.json")
 REGIOES = {r["id"]: r for r in ler(UNI / "dados/regioes.json")}
@@ -57,6 +63,39 @@ def pericia(p, nome):
 def bonus_canon(valor):
     """Nota de 1 a 20 da história original -> bônus do RPG (mesma conta do D&D)."""
     return math.floor((valor - 10) / 2)
+
+
+def tipo_hibrido(a, b):
+    """A mistura que tem nome, em qualquer ordem dos pais, ou None."""
+    return next((h for h in HIBRIDOS["tipos"] if {h[2], h[3]} == {a, b}), None)
+
+
+def nome_povo(p):
+    h = p.get("hibrido")
+    if not h:
+        return POVOS[p["povo"]]["singular"]
+    t = tipo_hibrido(p["povo"], h["com"])
+    return t[1] if t else f"{POVOS[p['povo']]['singular']} e {POVOS[h['com']]['singular'].lower()}"
+
+
+def tracos(p):
+    """Traços na ficha. Híbrido: uma vantagem de cada lado (ou a do tipo) e o peso de um dos dois."""
+    h = p.get("hibrido")
+    if not h:
+        return POVOS[p["povo"]]["traco"]
+    t = tipo_hibrido(p["povo"], h["com"])
+    um = lambda k, povo: [t[5], t[6]] if k == "t" else POVOS[povo]["traco"][k]
+    return [um(h["a"], p["povo"]), um(h["b"], h["com"]), POVOS[h["peso"]]["traco"][2]]
+
+
+def linhagem(p):
+    ids = [p["povo"]] + ([p["hibrido"]["com"]] if p.get("hibrido") else [])
+    return next(l for i in ids for l in LINHAGENS[i] if l[0] == p["linhagem"])
+
+
+def do_caminho(p, nivel):
+    c = next(c for c in OFICIOS[p["oficio"]]["caminhos"] if c[0] == p["caminho"])
+    return [h for h in c[2] if h[0] <= nivel]
 
 
 # ------------------------------------------------------------------- monstros

@@ -26,6 +26,23 @@ Depois façam as fichas e respondam em grupo:
 - Quem aqui deve a quem?
 - Qual promessa quebrada cada um viu de perto?
 
+### Onde fica a mesa de vocês?
+
+Pergunte antes de abrir o mapa. A resposta muda o tom, os povos mais comuns e os monstros.
+
+| Se a mesa quer... | Comece em | Porque lá |
+|---|---|---|
+| Investigação e intriga | As Cortes | Tudo está escrito, e a resposta está na letra miúda |
+| Sobrevivência, caçada, lealdade | Urrana | Ninguém sobrevive sozinho e todo mundo sente cheiro de mentira |
+| Assalto, fuga, rebelião | Vértice | O sistema tem dono e o dono tem falha |
+| Comédia, golpe, corrida | Os Tralhares | Nada é de graça e tudo está à venda |
+| Tumba, enigma, política antiga | O Areal | Os mortos deixaram instruções |
+| Terror, resgate, claustrofobia | A Fundura | O escuro escuta |
+| Voo, família, corrida contra a queda | As Varandas | Alguém parou de cantar |
+| Pirataria, naufrágio, coisa gigante | O Mar-sem-Dono | Cada navio é um país |
+
+**Nova Aurora não é obrigatória.** A aventura *A Bomba que Canta Errado* e a campanha *Falta uma Noite* se passam nas Cortes porque continuam a história original. São uma opção entre várias. Em `07_Sete_Portas` há uma aventura pronta pra cada uma das outras terras, e em `08_Cinco_Mundos` há cinco campanhas que não dependem da Casa Vésper pra nada.
+
 ## 3. Como preparar uma sessão
 
 Prepare **situações**, não roteiros. Uma sessão de três horas pede:
@@ -36,6 +53,15 @@ Prepare **situações**, não roteiros. Uma sessão de três horas pede:
 - **uma promessa quebrada** no centro de tudo.
 
 Escreva a promessa primeiro. "Amanhã eu conserto" já dá uma vizinhança sem luz, um eletricista culpado e um ninho de Ratos de Fibra.
+
+### Um método de quinze minutos
+
+1. Role **quem**, **quer**, **porém** e **prêmio** no capítulo 10.
+2. Escreva a frase da promessa quebrada que liga os quatro.
+3. Escolha a terra e pergunte: *como a lei daqui piora isso?*
+4. Role **um lugar** e ponha nele o monstro que nasceu da frase.
+5. Dê a dois coadjuvantes desejos que não cabem juntos.
+6. Pare. O resto os jogadores trazem.
 
 ### O relógio
 
@@ -56,6 +82,20 @@ Desenhe seis badaladas. Cada vez que o grupo demora, falha feio ou faz barulho, 
 ### Suas Brechas
 
 Você começa a sessão com 1 por jogador e ganha 1 a cada 1 natural da mesa. Gaste pra um inimigo rolar de novo, pra um reforço aparecer ou pra uma brecha de contrato surgir. **Toda Brecha sua usada contra um jogador vira dele.**
+
+### Viagem
+
+As regras estão no capítulo 9 do Livro do Jogador. Do seu lado, três cuidados:
+
+- **Viagem curta se narra.** Só abra etapas quando o caminho for interessante ou perigoso.
+- **Evento não é emboscada.** Metade deve ser estranha, bonita ou útil. Quando for perigo, deixe o Vigia escolher como a cena começa.
+- **A terra se apresenta pelos detalhes.** Antes de explicar a lei do lugar, mostre alguém cumprindo e alguém sofrendo por não ter cumprido.
+
+{{T_VIAGEM}}
+
+### Perigos do caminho
+
+{{PERIGOS}}
 
 ## 5. Montar combates
 
@@ -81,6 +121,16 @@ Nenhum monstro sozinho deve passar do nível do grupo + 2, a não ser chefe.
 - Metade da Vida é hora de mudar a cena: o chão cede, a luz cai, ele oferece um trato.
 - Cumprir a promessa que o monstro representa sempre funciona. É o jeito mais difícil e o melhor.
 
+### Cinco cenas de luta que não são "eles atacam"
+
+| Cena | O que muda a cada rodada |
+|---|---|
+| **Em cima de um trem** | Um túnel, uma curva ou um vagão que se solta. Quem não se segurar anda 6 m pra trás |
+| **Na varanda que cai** | O chão inclina. Cada pessoa cantando atrasa a queda em uma rodada |
+| **No escuro da Fundura** | Ninguém sabe onde o outro está. Falar revela a posição, e mentir tira a voz |
+| **No meio da feira** | Tudo que quebrar tem dono. No fim, some o prejuízo |
+| **Durante um julgamento** | A juíza não para a sessão. Quem estiver lutando também precisa responder |
+
 ## 6. Criar monstros
 
 1. Escreva **a frase** que alguém disse e não cumpriu.
@@ -99,6 +149,15 @@ Nenhum monstro sozinho deve passar do nível do grupo + 2, a não ser chefe.
 - **Respostas:** entregue um pedaço de um segredo por sessão. O mundo tem de sobra.
 - **Nível:** a cada duas ou três sessões, no fim de um capítulo.
 
+### Níveis e o tamanho do problema
+
+| Nível | Quem são | Problema do tamanho de |
+|---|---|---|
+| 1 a 3 | Gente que se mete | Uma rua, um navio, uma matilha |
+| 4 a 6 | Gente de quem já ouviram falar | Uma cidade, uma linha de trem, uma tumba real |
+| 7 a 9 | Gente que chamam quando não há mais ninguém | Uma terra |
+| 10 | Gente que vai dar nome a rua | O jeito como o mundo segura a palavra |
+
 ### Dez objetos com história
 
 {{RELIQUIAS}}
@@ -109,22 +168,43 @@ Os seis da Noite do Pacto podem ser personagens dos jogadores ou aparecer nas su
 
 {{ELENCO}}
 
-### Facções
+### Quem se chamaria pra ajudar, fora das Cortes
 
-| Facção | Quer | Oferece | Teme |
-|---|---|---|---|
-| Corte do Espinho | Provar que qualquer muro cai | Acesso, equipamento, mau exemplo | Ter causado algo que não pode desfazer |
-| Corte da Maré | Que ninguém perceba o esforço | Proteção, água, plantão | Uma noite sem ninguém na tela |
-| Corte de Prata | Que a palavra valha | Contratos, julgamento, arquivo | A pergunta certa |
-| Casa Vésper | Passar na próxima auditoria | Trabalho, mapas dos túneis | Os relatórios da Dona Ivone |
-| Casa Nenhures | Nomes | Qualquer coisa, à vista | Um presente |
-| Sindicato da Vila das Bombas | Que parem de morrer lá embaixo | Gente, memória, caldo | Automação sem conversa |
-| Povo de Baixo (miceliais) | Silêncio e umidade | Lembranças do lugar onde você pisa | Que perguntem sobre o dia da Quebra |
-| Resto da Brasa | Um lugar pra ficar aceso | Coragem que beira a imprudência | Chuva |
+Seis pessoas prontas pra serem personagens ou aliados em qualquer terra. As fichas estão em `fichas/Personagens_Prontos.pdf`.
 
-## 9. Tabelas pra quando faltar ideia
+{{ELENCO2}}
 
-### Por que alguém chama vocês (1d12)
+### Facções das oito terras
+
+Escolha **duas** da terra onde vocês jogam e uma de outro lugar. Mais que isso ninguém lembra.
+
+{{FACCOES}}
+
+### Mover o mundo entre as sessões
+
+Pra cada facção em cena, escreva **o que ela faz se ninguém atrapalhar**, em quatro passos. A cada aventura que o grupo não mexer com ela, avance um. No quarto, acontece, e vira notícia na mesa seguinte. É o suficiente pra que o mundo pareça vivo sem dar trabalho.
+
+## 9. Maldições
+
+Maldição é uma promessa quebrada que não achou corpo e ficou com o seu. Tem uma frase, um jeito de pegar, um efeito e **uma saída que não é magia**. A cláusula *Rescisão* só a adia até a próxima lua.
+
+{{MALDICOES}}
+
+**Sobre a Mordida.** É o que quase todo mundo chama de "virar lobisomem", e não tem nada a ver com ser feral. Feral nasce com duas peles e se entende com as duas. Quem leva a Mordida ganha uma segunda que não é sua: ela quer companhia, porque foi a primeira matilha abandonada quem a mandou. Por isso remédio não funciona e acolhimento sim. Combine com o jogador antes de morder o personagem dele. Perder o controle só é divertido pra quem topou.
+
+## 10. Tabelas pra quando faltar ideia
+
+### Uma aventura em quatro dados (1d12 cada)
+
+*"[Quem] quer [quer]. Porém, [porém]. Em troca, [prêmio]."*
+
+{{GERADOR}}
+
+### Um lugar em quatro dados (1d12 cada)
+
+{{LUGAR}}
+
+### Por que alguém chama vocês, nas Cortes (1d12)
 
 {{T_GANCHOS}}
 
@@ -133,6 +213,8 @@ Os seis da Noite do Pacto podem ser personagens dos jogadores ou aparecer nas su
 {{T_RUA}}
 
 ### Encontros por lugar (1d6)
+
+De 1 a 3, criatura. De 4 a 6, gente ou coisa estranha.
 
 {{T_ENCONTROS}}
 
@@ -148,7 +230,17 @@ Os seis da Noite do Pacto podem ser personagens dos jogadores ou aparecer nas su
 
 {{T_CLAUSULAS}}
 
-## 10. Usar em aula ou no grupo de estudos
+## 11. As oito terras por dentro
+
+O que os jogadores podem saber está no Livro do Mundo. Isto é o que está por trás.
+
+{{TERRAS}}
+
+### Tudo ligado ou cada um por si?
+
+**Separado é o padrão.** Cada terra tem o próprio problema e pode ter o próprio fim. Se vocês quiserem uma campanha de anos, ligue: a Quebra rachou as oito promessas na mesma noite, e consertar uma puxa ou afrouxa as outras. Nesse caso, o Tabelião Oco, a Primeira Loba, o Rei Testado, O que Cava e a Ilha que Acorda são cinco pedaços da mesma pergunta: *quem responde pelo que foi prometido antes de nós?*
+
+## 12. Usar em aula ou no grupo de estudos
 
 A história nasceu pra explicar exercícios de segurança, e a mesa pode voltar a esse uso. Os papéis continuam valendo: quem ataca é Red, quem defende é Blue, quem lê o Pacto e julga é White.
 

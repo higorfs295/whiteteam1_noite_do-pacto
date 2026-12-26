@@ -8,7 +8,7 @@ Fontes e dados vão embutidos no próprio arquivo, pra poder mandar por mensagem
 """
 import base64
 import json
-from regras import RPG, OFICIOS, CLAUSULAS, EQUIP, PERICIAS, POVOS, PRONTOS, MONSTROS, REGIOES, ficha_monstro, ler
+from regras import ANTECEDENTES, HIBRIDOS, IMPLANTES, LINHAGENS, TALENTOS, TERRAS, RPG, OFICIOS, CLAUSULAS, EQUIP, PERICIAS, POVOS, PRONTOS, MONSTROS, REGIOES, ficha_monstro, ler
 
 MOD = RPG / "ferramentas/modelos"
 T = ler(RPG / "dados/tabelas.json")
@@ -41,6 +41,10 @@ REGRAS = (
                                                          ("Exausto", "Sem reações, metade do deslocamento"), ("Marcado", "Não se esconde"), ("Ofuscado", "−3 em ataques; enxerga 3 m"), ("Preso", "Parado, −3 em Passo"), ("Indeferido", "−3 na próxima ação")]) +
     "<h2>Encontros, quatro personagens</h2>" + tabela(["Tipo", "Soma de ND"], [("Leve", "nível × 2"), ("Justo", "nível × 3"), ("Duro", "nível × 4"), ("Cruel", "nível × 5")]) +
     "<h2>Por um fio</h2><p>Com 0 de Vida, 1d20 sem bônus por turno. 10 ou mais é um sino a favor, 9 ou menos um contra. Três decidem. No terceiro contra, alguém pode oferecer um acordo.</p>"
+    "<h2>A lei de cada terra</h2>" + tabela(["Terra", "Lei"], [(t["nome"], f"<b>{t['lei']}.</b> {t['falha']}") for t in TERRAS.values()]) +
+    "<h2>Perseguição</h2><p>Sete casas, de 0 a 6; quem foge começa na 3. Cada lado diz o que faz e rola. Venceu, anda uma casa; por 5 ou mais, duas. Na 6 escapou, na 0 foi pego.</p>"
+    "<h2>Disputa</h2><p>Firmeza: 3 + Vontade. Perdeu a rolagem, perde 1; se tocaram no que a pessoa quer de verdade, 2. Em 0 ela cede, menos no que disse que não abria mão.</p>"
+    "<h2>Viagem</h2><p>Por etapa: Guia, Vigia, Provisão e Moral rolam contra CD 13 (16 se for hostil). Depois, 1d6 na tabela da terra.</p>"
     "<h2>Uma Brecha paga</h2><p>Rolar de novo, criar um detalhe plausível ou cortar pela metade o dano que acabou de sofrer.</p>")
 
 
@@ -49,10 +53,20 @@ def mesa():
     for m in MONSTROS:
         for x in [m] + m["var"]:
             ms.append(dict(nome=x["nome"], nd=x["nd"], fraq=m["fraq"], **ficha_monstro(x["nd"], x["papel"])))
-    tabs = [dict(nome="Por que chamam vocês", itens=T["ganchos"]), dict(nome="Na rua de Nova Aurora", itens=T["rua"]), dict(nome="Complicação", itens=T["complicacoes"]), dict(nome="Letra miúda no contrato", itens=T["clausulas"]),
-            dict(nome="Relíquia", itens=[f"{a}: {c}" for a, b, c in T["reliquias"]])]
-    tabs += [dict(nome=f"Nome: {n}", itens=[l[i] for l in T["nomes"]]) for i, n in enumerate(("feérico", "humano ou trocado", "ferrenho ou nomeado", "mareano ou capivano", "lugar"))]
-    tabs += [dict(nome=f"Encontro: {REGIOES[r]['nome']}", itens=[m["nome"] for m in MONSTROS if r in m["bioma"] and not m.get("chefe")] + e) for r, e in T["encontros"].items()]
+    q = "Em qualquer lugar"
+    tabs = [dict(grupo=q, nome="Uma aventura inteira", molde="# quer #. Porém, #. Em troca, #.", partes=list(T["gerador"].values())),
+            dict(grupo=q, nome="Um lugar inteiro", molde="#, #. Dono: #. Só que #.", partes=list(T["lugar"].values()))]
+    tabs += [dict(grupo=q, nome=n, itens=i) for n, i in (("Complicação", T["complicacoes"]), ("Letra miúda no contrato", T["clausulas"]), ("Relíquia", [f"{a}: {c}" for a, b, c in T["reliquias"]]),
+             ("Maldição", [f"{m[0]} ({m[1]}). {m[3]} Saída: {m[4]}." for m in T["maldicoes"]]), ("Perigo do caminho", [f"{a} ({b}): {c}." for a, b, c in T["perigos"]]))]
+    tabs += [dict(grupo="Nomes", nome=n, itens=[l[i] for l in T["nomes"]]) for i, n in enumerate(("Feérico", "Humano", "Ferrenho ou nomeado", "Mareano ou capivano", "Lugar das Cortes"))]
+    tabs += [dict(grupo="Nomes", nome=n, itens=[l[i] for l in T["nomes2"]]) for i, n in enumerate(("Feral ou urranense", "Goblin", "Gente de Vértice", "Gente da Fundura", "Alísio", "Areal e mar"))]
+    for k, terra in TERRAS.items():
+        g = terra["nome"]
+        tabs.append(dict(grupo=g, nome="Na viagem", itens=T["viagem"][k]))
+        if k == "cortes":
+            tabs += [dict(grupo=g, nome="Por que chamam vocês", itens=T["ganchos"]), dict(grupo=g, nome="Na rua de Nova Aurora", itens=T["rua"])]
+        tabs += [dict(grupo=g, nome=f"Encontro: {REGIOES[r]['nome']}", itens=[f"{m['nome']} (ND {m['nd']})" for m in MONSTROS if r in m["bioma"] and not m.get("chefe")] + e) for r, e in T["encontros"].items() if REGIOES[r].get("terra", "cortes") == k]
+        tabs.append(dict(grupo=g, nome="Facção que aparece", itens=[f"{a}. Quer: {b}. Oferece: {c}. Teme: {d}." for a, b, c, d in T["faccoes"][k]]))
     f = MOD / "fontes"
     monta("mesa.html", [fonte("Pixelify", f / "pixelify-sans-latin-400-normal.woff2"), fonte("Silkscreen", f / "silkscreen-latin-400-normal.woff2"),
                         fonte("Atkinson", f / "atkinson-hyperlegible-latin-400-normal.woff2"), fonte("Atkinson", f / "atkinson-hyperlegible-latin-700-normal.woff2", 700)],
@@ -61,7 +75,8 @@ def mesa():
 
 def ficha():
     monta("ficha.html", [fonte("Titillium", FONTES / "TitilliumWeb-Regular.ttf"), fonte("Titillium", FONTES / "TitilliumWeb-Bold.ttf", 700), fonte("Dosis", FONTES / "Dosis-Bold.ttf", 700)],
-          dict(povos=[{k: p[k] for k in ("id", "singular", "traco")} for p in POVOS.values()], oficios=list(OFICIOS.values()), pericias=PERICIAS, clausulas=CLAUSULAS, armas=EQUIP["armas"], armaduras=EQUIP["armaduras"],
+          dict(povos=[{k: p[k] for k in ("id", "singular", "traco")} | {"linhagens": [[a, c] for a, _, c in LINHAGENS[p["id"]]]} for p in POVOS.values()], tipos=[[h[1], h[2], h[3], h[5], h[6]] for h in HIBRIDOS["tipos"]],
+               antecedentes=[[a[0], a[2], a[3], a[4]] for a in ANTECEDENTES.values()], talentos=TALENTOS, implantes=IMPLANTES, oficios=list(OFICIOS.values()), pericias=PERICIAS, clausulas=CLAUSULAS, armas=EQUIP["armas"], armaduras=EQUIP["armaduras"],
                prontos=[{k: v for k, v in p.items() if k != "canon"} for p in PRONTOS]), RPG / "fichas/Ficha_de_Personagem.html")
 
 

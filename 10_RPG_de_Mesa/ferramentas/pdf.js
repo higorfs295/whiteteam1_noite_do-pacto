@@ -3,7 +3,7 @@ const { chromium } = require('playwright');
 (async () => {
   const trabalhos = JSON.parse(process.argv[2]);
   const nav = await chromium.launch();
-  for (const t of trabalhos) {
+  const fila = [...trabalhos], imprime = async t => {
     const pg = await nav.newPage();
     pg.on('requestfailed', r => { console.error('FALHOU', r.url()); process.exitCode = 1; });
     await pg.goto('file://' + t.html, { waitUntil: 'load' });
@@ -17,6 +17,7 @@ const { chromium } = require('playwright');
     });
     await pg.close();
     console.log('ok', t.pdf.split('/').pop());
-  }
+  };
+  await Promise.all(Array.from({ length: 4 }, async () => { while (fila.length) await imprime(fila.shift()); }));   // quatro por vez
   await nav.close();
 })();

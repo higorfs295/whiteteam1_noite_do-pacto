@@ -2,7 +2,7 @@
 Desenha a ficha de personagem em PDF com campos preenchíveis. Uso: python3 gerar_fichas.py
 
   fichas/Ficha_de_Personagem.pdf   em branco, pra digitar ou imprimir
-  fichas/Personagens_Prontos.pdf   os seis da Noite do Pacto no nível 3 (os campos continuam editáveis)
+  fichas/Personagens_Prontos.pdf   doze no nível 3: os seis da Noite do Pacto e seis de outras terras (os campos continuam editáveis)
 
 Os rótulos usam as fontes do repositório. O que se digita usa Helvetica, porque
 é a fonte que todo leitor de PDF tem e aceita acentos do português.
@@ -17,7 +17,7 @@ from reportlab.pdfgen import canvas
 from PIL import Image
 from reportlab.lib.utils import ImageReader
 from reportlab.lib.utils import simpleSplit
-from regras import RPG, UNI, OFICIOS, CLAUSULAS, PERICIAS, POVOS, PRONTOS, dominio, vida, tinta, pericia
+from regras import RPG, UNI, OFICIOS, CLAUSULAS, PERICIAS, PRONTOS, ANTECEDENTES, IMPLANTES, dominio, vida, tinta, pericia, nome_povo, tracos, linhagem, do_caminho
 
 F = RPG.parent / "08_Identidade_e_Creditos/Fontes"
 for n, a in (("Ti", "TitilliumWeb-Regular"), ("TiB", "TitilliumWeb-SemiBold"), ("Do", "Dosis-Bold")):
@@ -57,6 +57,13 @@ class Ficha:
         if rot:
             s.txt(x + (w / 2 if centro else 0), y + h + 3, rot, "Ti", 6.8, SUAVE, "c" if centro else "e")
 
+    def cabe(s, nome, w, h):
+        """Maior letra, de meio em meio décimo, em que o texto cabe no campo."""
+        tam = 9
+        while tam > 4.5 and sum(len(simpleSplit(l, "Helvetica", tam, (w - 3.5) * mm) or [""]) for l in str(s.d.get(nome, "")).split("\n")) * tam * 1.17 > (h - 2) * mm:
+            tam -= .05
+        return round(tam, 2)
+
     def caixa(s, nome, x, y, t=3.4, dica=""):
         s.c.acroForm.checkbox(name=s.p + nome, tooltip=dica or nome, checked=bool(s.d.get(nome)), x=x * mm, y=s.y(y, t), size=t * mm, buttonStyle="cross", borderWidth=.6,
                               borderColor=NAVY, fillColor=white, textColor=NAVY, forceBorder=True)
@@ -68,13 +75,12 @@ class Ficha:
         s.txt(12, 11, "Pacto & Brecha", "Do", 20, white)
         s.txt(198, 7.5, "Ficha de personagem · mundo de Arrebol", "Ti", 8.5, white, "d")
         s.txt(198, 12.5, "\"O que não for dito aqui está proibido.\"", "Ti", 8.5, HexColor("#FBE3B0"), "d")
-        s.campo("nome", 12, 21, 72, 7, "Nome que todo mundo usa", 11)
-        s.campo("jogador", 87, 21, 45, 7, "Jogador")
-        s.campo("povo", 135, 21, 38, 7, "Povo")
-        s.campo("nivel", 176, 21, 22, 7, "Nível", 11)
-        s.campo("oficio", 12, 33, 55, 7, "Ofício")
-        s.campo("corte", 70, 33, 38, 7, "Corte ou patrão")
-        s.campo("conceito", 111, 33, 87, 7, "Conceito em uma frase")
+        x = 12
+        for n, w, r, tam in (("nome", 54, "Nome que todo mundo usa", 10), ("jogador", 30, "Jogador", 9), ("povo", 41, "Povo ou mistura", 9), ("linhagem", 36, "Linhagem", 9), ("nivel", 13, "Nível", 11)):
+            s.campo(n, x, 21, w, 7, r, tam); x += w + 3
+        x = 12
+        for n, w, r, tam in (("oficio", 41, "Ofício", 9), ("caminho", 41, "Caminho (nível 2)", 9), ("antecedente", 44, "Antecedente", 9), ("conceito", 51, "Conceito em uma frase", 7.5)):
+            s.campo(n, x, 33, w, 7, r, tam); x += w + 3
         # atributos
         s.titulo(12, 46, 96, "Atributos e perícias")
         s.txt(108, 50.6, "T treino +2 · M mestre +4 · D defeito −2", "Ti", 6.8, SUAVE, "d")
@@ -116,7 +122,7 @@ class Ficha:
             y = 117 + i * 7.2
             s.campo(f"arma{i}", 112, y, 44, 6.2, "", 8.5, dica="Arma"), s.campo(f"atq{i}", 158, y, 15, 6.2, "", 9.5, dica="Bônus de ataque"), s.campo(f"dano{i}", 175, y, 23, 6.2, "", 9.5, dica="Dano")
         s.titulo(112, 149, 86, "Traços e habilidades")
-        s.campo("hab", 112, 156, 86, 24.5, "", 0 or 7.5, True, dica="Traços do povo e habilidades do ofício")
+        s.campo("hab", 112, 156, 86, 24.5, "", 0 or 7.5, True, dica="Traços, linhagem, antecedente, habilidades e caminho")
         # pé
         s.titulo(12, 185, 186, "O que move você")
         for i, (n, r) in enumerate((("quer", "O que você quer"), ("deve", "A quem você deve"), ("brechap", "Sua brecha: como alguém te dobraria"))):
@@ -152,16 +158,19 @@ class Ficha:
         s.titulo(12, 82, 186, "Cláusulas e truques")
         for t, x in (("Nome", 12), ("Tinta", 54), ("O que faz", 66), ("Brecha dela", 146)):
             s.txt(x, 91, t, "Ti", 6.8)
-        for i in range(9):
+        for i in range(6):
             y = 92 + i * 9
             s.campo(f"cn{i}", 12, y, 40, 8, "", 8.5, dica="Cláusula"), s.campo(f"ct{i}", 54, y, 10, 8, "", 9, dica="Custo em Tinta")
             s.campo(f"ce{i}", 66, y, 78, 8, "", 6.6, True, dica="Efeito"), s.campo(f"cb{i}", 146, y, 52, 8, "", 6.6, True, dica="Brecha da cláusula")
-        s.titulo(12, 177, 91, "Quem você conhece")
-        s.campo("contatos", 12, 184, 91, 38, "", 8.5, True, dica="Contatos")
+        s.titulo(12, 151, 91, "Talentos (níveis 4 e 8)"), s.campo("talentos", 12, 158, 91, 14, "", 7.5, True, dica="Talentos")
+        s.titulo(107, 151, 91, "Implantes, e o defeito de cada um"), s.campo("implantes", 107, 158, 91, 14, "", 7.5, True, dica="Implantes")
+        s.titulo(12, 177, 91, "Sua gente")
+        s.campo("corte", 12, 184, 91, 7, "Corte, matilha, navio ou patrão")
+        s.campo("contatos", 12, 196, 91, 26, "", 8.5, True, dica="Contatos")
         s.titulo(107, 177, 91, "Promessas que você fez")
         s.campo("promessas", 107, 184, 91, 38, "", 8.5, True, dica="Promessas em aberto")
         s.titulo(12, 227, 186, "Anotações")
-        s.campo("notas", 12, 234, 130, 48, "", 6.6 if s.d else 8.5, True, dica="Anotações")
+        s.campo("notas", 12, 234, 130, 48, "", min(6.6, s.cabe("notas", 130, 48)) if s.d else 8.5, True, dica="Anotações")
         c.setDash(3, 2), c.setStrokeColor(AMBAR), c.rect(146 * mm, s.y(234, 48), 52 * mm, 48 * mm), c.setDash()
         s.txt(172, 240, "Nome verdadeiro", "Do", 11, AMBAR, "c")
         for i, t in enumerate(("Escreva, recorte, dobre", "e entregue ao mestre.", "Quem souber tem +3", "contra você.")):
@@ -170,15 +179,19 @@ class Ficha:
 
 def dados(p):
     """Preenche a ficha de um personagem pronto a partir de personagens.json + regras.py."""
-    n, of, po = 3, OFICIOS[p["oficio"]], POVOS[p["povo"]]
+    n, of = 3, OFICIOS[p["oficio"]]
     sg = lambda v: f"{v:+d}".replace("-", "−") if v else "0"
     sgp = lambda v: f"{v:+d}"
     a, dom = p["atr"], dominio(n)
-    d = dict(nome=p["nome"], notas="\n".join(f"{t[0]}: {t[1]}" for t in po["traco"]) + "\n" + "\n".join(f"{h[1]}: {h[2]}" for h in of["hab"] if h[0] <= n), povo=po["singular"], nivel=n, oficio=of["nome"], corte=f"Corte d{'o' if p['corte'] == 'Espinho' else 'a' if p['corte'] == 'Maré' else 'e'} {p['corte']}", conceito=of["lema"],
+    li, an, ca = linhagem(p), ANTECEDENTES[p["antecedente"]], do_caminho(p, n)
+    d = dict(nome=p["nome"], povo=nome_povo(p), linhagem=li[0], antecedente=an[0], caminho=p["caminho"], nivel=n, oficio=of["nome"], conceito=of["lema"],
+             corte=f"Corte d{'o' if p['corte'] == 'Espinho' else 'a' if p['corte'] == 'Maré' else 'e'} {p['corte']}" if p["elenco"] == "cortes" else p["corte"],
+             notas="\n".join(f"{a}: {b}" for a, b in [*tracos(p), (li[0], li[2]), (an[2], an[3])] + [(h[1], h[2]) for h in of["hab"] if h[0] <= n] + [(h[1], h[2]) for h in ca]),
+             implantes="\n".join(f"{x[1]}: {x[2]} Defeito: {x[3]}" for x in IMPLANTES if x[1] in p.get("implantes", [])),
              defesa=10 + a["Passo"] + p["def"], dominio=sgp(dom), iniciativa=sgp(a["Passo"]) if a["Passo"] else "0", desl=9, vida=vida(of, a["Corpo"], n), vidamax=vida(of, a["Corpo"], n),
              tinta=tinta(of, n), tintamax=tinta(of, n), resist=" e ".join(of["resist"]), cd=10 + a[of["atr"]] + dom, quer=p["querer"], deve=p["divida"], brechap=p["brecha"],
              equip=" · ".join(p["equip"]), gotas=50)
-    d["hab"] = ("Povo: " + ", ".join(t[0] for t in po["traco"]) + ".\nOfício: " + ", ".join(h[1] for h in of["hab"] if h[0] <= n) + ".\nOs textos estão nas anotações, no verso.")
+    d["hab"] = ("Povo: " + ", ".join(t[0] for t in tracos(p)) + ".\nLinhagem e antecedente: " + li[0] + ", " + an[2] + ".\nOfício: " + ", ".join(h[1] for h in [*of["hab"], *ca] if h[0] <= n) + ".\nOs textos estão nas anotações, no verso.")
     for k, v in a.items():
         d["a_" + k] = sgp(v) if v else "0"
         for q in PERICIAS[k]:

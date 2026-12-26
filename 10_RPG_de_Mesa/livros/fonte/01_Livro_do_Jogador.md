@@ -9,9 +9,13 @@ Este é um jogo de contar história em grupo. Uma pessoa é o **mestre**: descre
 
 Vocês precisam de três a cinco pessoas, papel, uma ficha por jogador e dados de 4, 6, 8, 10, 12 e 20 lados. Sem dados? Abra [`mesa/Mesa_de_Dados.html`](../mesa/Mesa_de_Dados.html) num celular ou notebook. Funciona sem internet.
 
-**Quer jogar hoje?** Pegue um dos seis personagens prontos em `fichas/Personagens_Prontos.pdf`, leia só o capítulo 1 e comece.
+**Quer jogar hoje?** Pegue um dos doze personagens prontos em `fichas/Personagens_Prontos.pdf`, leia só o capítulo 1 e comece.
 
-O mundo se chama **Arrebol**. Chove néon há quarenta anos na capital, as antigas cortes de fadas viraram empresas e toda promessa tem peso. Quando alguém quebra uma, ela levanta e vira monstro.
+**Quer jogar hoje, longe de Nova Aurora?** Pegue os outros seis prontos, os Aventureiros das Terras, e uma das sete aventuras de `pdf/07_Sete_Portas.pdf`.
+
+O mundo se chama **Arrebol**, e a regra dele é uma só: **toda promessa tem peso**. Quando alguém quebra uma, ela levanta e vira monstro.
+
+O resto depende de onde você está. São oito terras, e a mais famosa, a das cortes de fadas e da chuva de néon, é uma das menores. Em Urrana, lobisomens fecham acordo pelo cheiro. Em Vértice, seu braço tem mensalidade. No Areal, quem governa morreu há sete séculos. Embaixo de tudo existe outra terra inteira, sem luz. Vocês podem nunca pôr os pés em Nova Aurora e jogar por anos.
 
 ## 1. A regra em uma página
 
@@ -50,22 +54,24 @@ Todo contrato tem uma, e a sorte também. Você começa cada sessão com **3 Bre
 
 Ganhe 1 quando o seu **defeito** atrapalhar você de verdade, quando cumprir uma promessa que custou caro ou quando o mestre usar uma Brecha dele contra você.
 
-### As cinco leis do mundo
+### As cinco leis
+
+Vêm das Cortes, mas servem em qualquer mesa. Cada terra acrescenta a sua: estão no capítulo 9.
 
 | Lei | No jogo |
 |---|---|
 | **Fada não mente** | Feéricos não podem dizer frase falsa, nem na mão dos jogadores. Podem calar, desviar e escolher palavras |
 | **Fada adora brecha** | Todo acordo mal escrito pode ser torcido por qualquer um dos lados. Leiam antes de assinar |
-| **Dívida de fada não se esquece** | Dívida é regra, com efeito em jogo. Veja o capítulo 6 |
+| **Dívida não se esquece** | Dívida é regra, com efeito em jogo. Veja o capítulo 6 |
 | **Ferro para tudo** | "Ferro!" é também a palavra da mesa. Qualquer pessoa diz, a cena para, ninguém pede explicação |
 | **O livro de prata não se apaga** | O que o grupo registrou por escrito vale como prova dentro do jogo. Tomar notas é uma vantagem de verdade |
 
 ## 2. Criar um personagem
 
 1. **Conceito.** Uma frase: "ascensorista aposentada que ouve elevador chorar".
-2. **Povo.** Dá +1 num atributo e três traços (capítulo 3).
+2. **Povo e linhagem.** Dão +1 num atributo, três traços e uma especialidade. Pode ser **híbrido** de dois povos (capítulo 3).
 3. **Atributos.** Distribua **+2, +1, 0, 0, 0, −1** entre os seis e some o +1 do povo. Se preferir montar à mão, use números de −1 a +2 que somem +2 antes do povo. Nada passa de +3 no começo.
-4. **Ofício.** O que você faz da vida (capítulo 4).
+4. **Antecedente.** O que te aconteceu antes (capítulo 3) **e ofício**, o que você faz da vida (capítulo 4).
 5. **Perícias.** Escolha **4 pra treinar** (+2 cada), pelo menos duas da lista do ofício.
 6. **Defeito.** Obrigatório: escolha **uma perícia em que você é ruim** (−2) e diga por quê. Ninguém é perfeito. Pode pegar até três; cada defeito além do primeiro dá mais um treino.
 7. **Contas.** Defesa, Vida e Tinta, logo abaixo.
@@ -96,29 +102,69 @@ O grupo sobe junto, quando fecha um capítulo da história. Vai do 1 ao 10.
 
 | Nível | O que muda |
 |---|---|
-| 2 | Vida. +1 no máximo de Brechas (6) |
+| 2 | **Caminho** do ofício: escolha um dos dois. +1 no máximo de Brechas (6) |
 | 3 | Habilidade do ofício. +1 treino |
-| 4 | +1 num atributo. Domínio +3 |
+| 4 | +1 num atributo. **Um talento.** Domínio +3 |
 | 5 | Habilidade do ofício. Suas armas causam +1 dado de dano |
-| 6 | +1 treino. Troque ou supere um defeito, se a história permitir |
+| 6 | Segunda habilidade do caminho. +1 treino. Troque ou supere um defeito, se a história permitir |
 | 7 | Habilidade do ofício. Domínio +4 |
-| 8 | +1 num atributo (o máximo agora é +4) |
-| 9 | +1 treino. Mais +1 dado de dano nas armas |
+| 8 | +1 num atributo (o máximo agora é +4). **Um talento** |
+| 9 | Terceira habilidade do caminho. +1 treino. Mais +1 dado de dano nas armas |
 | 10 | Habilidade final do ofício. Domínio +5 |
 
 Um treino pode virar **mestre** (+4 no lugar de +2) numa perícia já treinada, a partir do nível 3.
 
-## 3. Povos
+## 3. Quem você é
 
-Onze povos dividem Arrebol. O texto completo de cada um está no Livro do Mundo; aqui vai o que muda na ficha.
+São vinte e um povos com setenta e sete linhagens, e qualquer par deles pode dar um híbrido. O texto completo de cada um está no Livro do Mundo; aqui vai o que muda na ficha.
+
+**Como ler.** Todo povo tem três traços. Os dois primeiros são vantagens. O terceiro é o **peso**, aquilo que complica a sua vida, menos no humano, que tem três vantagens. Escolha também **uma linhagem**.
 
 {{POVOS}}
 
+### Híbridos
+
+Filho de dois povos não é meio de nada. É uma pessoa que herdou de dois lados e não pôde escolher tudo.
+
+1. Escolha **dois povos**.
+2. Fique com o **bônus de atributo** de um deles.
+3. Pegue **uma vantagem de cada lado**: o primeiro ou o segundo traço. Do humano, vale qualquer um dos três.
+4. Carregue **o peso de um dos dois**. Com humano, o peso é o do outro lado.
+5. Escolha **uma linhagem** de qualquer um dos povos, desde que ela não dependa de um traço que você não tem.
+6. Se a mistura tem nome na lista abaixo, você pode trocar **uma das vantagens** pelo traço do tipo.
+
+**Híbrido não é trocado.** Híbrido fala de quem são seus pais. Trocado fala de alguém ter mexido no berço, acontece com qualquer povo e está nos antecedentes. Dá pra ser um, outro, os dois ou nenhum.
+
+{{ORIGENS}}
+
+#### Misturas que têm nome
+
+{{HIBRIDOS}}
+
+#### Dois exemplos
+
+- **Lírio Maré, meio-fada e trocado.** Pais: feérico e humano. Atributo: +1 do humano, em Vontade. Vantagens: Jeitinho (humano) e Olho de berço (do tipo, no lugar da feérica). Peso: Alergia a ferro, que na meio-fada é mais leve. Antecedente: Trocado no berço.
+- **Quitino com androide, sem nome na lista.** Atributo: +1 em Voz. Vantagens: Quatro mãos e Sem pulso. Peso: Frio na junta. Ninguém sabe como aconteceu, nem os pais. A mesa vai querer perguntar.
+
+### Antecedentes
+
+Escolha um. Não dá perícia: dá história, uma regra pequena e uma coisa no bolso.
+
+{{ANTECEDENTES}}
+
 ## 4. Ofícios
 
-Oito jeitos de ganhar a vida. Seis nasceram dos personagens da história; dois são novos.
+Doze jeitos de ganhar a vida. Seis nasceram dos personagens da história; os outros vieram de estrada, oficina, palco e briga.
+
+No nível 2 você escolhe **um dos dois caminhos** do seu ofício. Ele rende habilidades nos níveis 2, 6 e 9.
 
 {{OFICIOS}}
+
+### Talentos
+
+Um no nível 4 e outro no 8.
+
+{{TALENTOS}}
 
 ## 5. Conflito
 
@@ -151,6 +197,12 @@ Role 1d20 + atributo da arma + Domínio contra a **Defesa**. Acertou, role o dan
 | **Indeferido** | −3 na próxima ação | Depois dela |
 
 O −3 não acumula: três condições ruins continuam sendo −3.
+
+### Vida extra e forma de fera
+
+**Vida extra** é gasta antes da sua, não se cura e não se soma: se ganhar de duas fontes, vale a maior. Some no fim da cena.
+
+**Virar fera** é ação bônus. Sua roupa aguenta se você avisou o alfaiate. Na forma de fera você corre 12 m por turno, ataca com garras e dentes (1d8 + Corpo ou Passo, com Domínio) e entende bichos. Não fala direito, não escreve, não usa cláusula nem arma. Habilidades do ofício que dependam só do corpo continuam valendo. Você volta quando quiser, ao cair a 0 de Vida ou no fim da cena.
 
 ### Vida, queda e os três sinos
 
@@ -198,13 +250,123 @@ Magia em Arrebol é redação. Você diz o **enunciado**, gasta **Tinta** e o mu
 
 ## 8. Equipamento
 
-O dinheiro é a **gota (g)**, um crédito de água da Casa Vésper. Um caldo custa 12 g; uma diária de trabalho na Vila das Bombas rende umas 30 g.
+Os preços estão em **gotas (g)**, o crédito de água das Cortes, porque é a moeda que os cambistas mais aceitam. Um caldo custa 12 g; uma diária de trabalho braçal, umas 30 g. Nas outras terras o valor é parecido e a forma muda: hora de trabalho em Vértice, troca direta nos Tralhares, fio na Fundura.
 
 {{EQUIP}}
 
 **Ferro e fadas.** Bastão, escudo de bueiro e limalha são ferro. Feéricos perdem 1 de Vida por rodada segurando ferro sem luva grossa.
 
-## 9. Um exemplo de jogo
+### Implantes
+
+Qualquer povo de carne pode ter um. Nomeado, androide e enxame encaixam peça do mesmo jeito.
+
+- **Quantos você aguenta:** 1 + Corpo, no mínimo 1. Ciborgue aguenta um a mais.
+- **Quais:** 1º grau em qualquer nível, 2º a partir do nível 4, 3º a partir do 7.
+- **Instalar:** uma clínica, 60 g fora a peça e um descanso longo. Num beco sai de graça, com teste de Ofício, CD 16, de quem opera. Falhou, funciona do mesmo jeito e o defeito piora.
+- **Passou do limite?** Você fica Exausto enquanto não tirar um.
+- **Todo implante tem um defeito**, e a mesa tem obrigação de se lembrar dele.
+
+{{IMPLANTES}}
+
+## 9. Viajar
+
+Arrebol é grande. O mapa das Cortes inteiro cabe cem vezes no mapa-múndi, e entre uma terra e outra são dias, às vezes semanas. Viagem é parte da história, não uma linha entre duas cenas.
+
+### Como funciona
+
+1. O mestre divide o caminho em **etapas**: uma pra um dia de estrada, duas ou três pra atravessar uma região, quatro ou mais pra mudar de terra.
+2. Cada pessoa assume **um papel**. Pode repetir papel, mas o que ninguém fizer dá problema.
+3. A cada etapa, todos os papéis rolam contra CD 13, ou 16 em lugar hostil. Depois, o mestre rola **1d6 na tabela da terra**.
+
+| Papel | Perícia | Passou | Falhou, ou ninguém fez |
+|---|---|---|---|
+| **Guia** | Conhecer o terreno | No rumo | Uma etapa a mais |
+| **Vigia** | Vigilância | O evento é visto antes: vocês escolhem como começar | O evento começa mal pra vocês |
+| **Provisão** | Fôlego ou Ofício | Todo mundo come | Todos começam a próxima cena sem descanso curto |
+| **Moral** | Comunicação ou Leitura de sala | Alguém conta uma história. Um do grupo recupera 1 Brecha | Discussão. O mestre pergunta por quê |
+
+Quem não tem papel pode **conversar**: escolha outro personagem e respondam juntos a uma pergunta que ainda não foi feita entre vocês.
+
+### A lei de cada terra
+
+Atravessou a fronteira, a palavra passa a valer de outro jeito.
+
+{{LEIS}}
+
+## 10. Entre uma aventura e outra
+
+### Tempo livre
+
+Uma semana parada dá direito a **uma atividade** por pessoa.
+
+{{LIVRE}}
+
+### A companhia de vocês
+
+Um grupo que fica junto vira alguma coisa: agência, matilha, tripulação, oficina, família de mentira. Deem um **nome**, digam **o que prometeram uns aos outros** e escolham uma **casa**. Casa pode ser barco, vagão, andar abandonado ou a barriga de um golem aposentado.
+
+- **A promessa da companhia** é a mais importante da ficha. Quem a cumprir com sacrifício dá 1 Brecha a **todo mundo**.
+- **A casa** começa com um cômodo. Cada melhoria custa 100 g vezes o número que ela vai ocupar na lista (a primeira 100, a segunda 200) e uma semana de alguém.
+
+| Melhoria | O que dá |
+|---|---|
+| **Enfermaria** | Descanso longo em casa tira também uma maldição do caminho por uma semana |
+| **Oficina** | Fazer ou consertar vira CD 10, e dá pra trabalhar com itens raros |
+| **Arquivo** | Pesquisar rende sempre a segunda resposta |
+| **Cozinha** | Quem sai de casa alimentado começa a aventura com 1 Brecha a mais |
+| **Porta escondida** | Uma vez por aventura, o grupo aparece em casa |
+| **Transporte** | A casa anda. Um dia por região, com barulho |
+| **Quarto de hóspede** | Um coadjuvante mora aí. Ele ajuda, atrapalha e come |
+| **Quintal** | Bichos, horta ou canhão. Alguém cuida quando vocês não estão |
+
+### Reputação
+
+Com cada facção que importa, a companhia tem um número de −3 a +3. Começa em 0 e muda no máximo 1 por aventura.
+
+| Número | Como tratam vocês |
+|---|---|
+| **+3** | Família. Pedem favor sem marcar hora e escondem vocês sem perguntar |
+| **+2** | Portas abertas. Uma ajuda por aventura, sem dívida |
+| **+1** | Lembram dos nomes |
+| **0** | Fregueses |
+| **−1** | O preço subiu |
+| **−2** | Não entram pela porta da frente |
+| **−3** | Mandaram alguém |
+
+## 11. Cenas que não são briga
+
+### Teste de grupo
+
+Quando todos fazem a mesma coisa, como atravessar uma ponte ou fingir que são garçons, cada um rola. **Se metade passar, o grupo passa.** Quem falhou diz como quase estragou tudo.
+
+### Perseguição
+
+Desenhe uma linha de **sete casas, de 0 a 6**. Quem foge começa na 3.
+
+1. A cada rodada, cada lado diz **o que faz** e rola a perícia que combina: Fôlego pra correr, Furtividade pra sumir, Astúcia pra cortar caminho, Ofício pra convencer o motor.
+2. Se quem foge vencer, anda uma casa pra frente. Se perder, uma pra trás. Diferença de 5 ou mais vale duas.
+3. **Na 6, escapou. Na 0, foi pego.** Não vale repetir a mesma perícia duas rodadas seguidas.
+4. A cada rodada o mestre põe uma coisa no caminho: uma feira, um trem, um casamento. Usar essa coisa é Jogada Boa.
+
+### Disputa
+
+Serve pra julgamento, negociação, debate, leilão e discussão com a mãe.
+
+1. Cada lado tem **Firmeza** igual a 3 + Vontade (mínimo 2). Diga em uma frase **o que você quer** e **do que não abre mão**.
+2. A cada rodada, um lado argumenta e os dois rolam. Vale qualquer perícia que o argumento justifique. Quem perder perde 1 de Firmeza.
+3. Tocar no que a pessoa realmente quer, com prova, promessa ou lembrança, tira **2**.
+4. **Chegou a 0, cedeu.** Mas ninguém cede no que disse que não abria mão: arranja um meio-termo.
+5. Dá pra parar antes e oferecer um acordo. Quem para primeiro escolhe uma das condições.
+
+Não existe disputa pra controlar outro jogador. Se dois personagens discordam, joguem a cena e perguntem aos jogadores.
+
+### Serviço com plano
+
+Assalto, resgate, casamento de fachada. Não planejem por uma hora: digam o **objetivo**, a **entrada** e **quem faz o quê**, e a cena começa já na porta. Cada pessoa tem **uma lembrança**: uma vez no serviço, pare e conte o que já tinha preparado antes. Se for plausível, custa 1 Brecha e já está feito.
+
+## 12. Dois exemplos de jogo
+
+### Dentro de uma casa de bombas
 
 **Mestre:** A porta da sala de controle está trancada e o painel do lado pisca verde.
 **Rui (Corvina):** Verde demais. Uso Ver a fresta no painel.
@@ -215,3 +377,15 @@ O dinheiro é a **gota (g)**, um crédito de água da Casa Vésper. Um caldo cus
 **Mestre:** Clique. Do outro lado, no escuro, alguma coisa grande está cantarolando.
 **Bia (Dona Ivone):** Eu conheço essa música.
 **Mestre:** Conhece. Rola Conhecer o terreno e me diz de onde.
+
+### No meio da savana
+
+**Mestre:** O acampamento fica em silêncio. A caçadora mais velha cheira o ar perto de você. "Tem uma promessa aí que não foi cumprida."
+**Caio (Zuca, goblin):** Eu? Eu devolvi tudo! Quase tudo.
+**Mestre:** Lei daqui: quem tem faro sabe. Ela está certa?
+**Caio:** ...Está. Eu disse pra Tainara que não ia mexer na mochila dela.
+**Bia (Tainara, feral):** Você *o quê?*
+**Caio:** Tiro do bolso a faca de osso dela e devolvo. Na frente de todo mundo.
+**Mestre:** Você é Trocado no berço, não é? Isso foi embaraçoso e verdadeiro.
+**Caio:** Recupero uma Brecha!
+**Mestre:** E a velha ri. "Senta. Ladrão que devolve come primeiro."

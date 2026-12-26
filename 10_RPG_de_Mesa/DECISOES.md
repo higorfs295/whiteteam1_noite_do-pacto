@@ -42,4 +42,46 @@ A mesa de dados e a ficha abrem com dois cliques, em qualquer computador, sem in
 
 ## 10. Segredos separados
 
-O Livro do Mundo pode ir pra mão de qualquer jogador. Spoiler só existe no Manual do Mestre, no Bestiário, na aventura, na campanha e na terceira página dos mapas.
+O Livro do Mundo pode ir pra mão de qualquer jogador. Spoiler só existe no Manual do Mestre, no Bestiário, nas aventuras, nas campanhas e na última página dos mapas.
+
+## 11. O mundo primeiro, Nova Aurora depois
+
+A primeira versão tinha uma aventura e uma campanha, as duas na mesma cidade. Agora cada uma das oito terras tem lei própria, conflito, facções, encontros, eventos de viagem e uma aventura pronta. A pergunta "onde fica a mesa de vocês?" abre a preparação do mestre. O que já existia continua, como uma entrada entre várias.
+
+Cada terra muda **uma regra**, e não só o cenário: nas Cortes vale o escrito, em Urrana vale o cheiro, na Fundura vale o que se diz no escuro. É o que faz viajar parecer viajar.
+
+## 12. Híbrido é família, trocado é história de vida
+
+As duas coisas estavam misturadas num povo só, "trocado". Foram separadas:
+
+- **Híbrido** é ter dois povos na origem. Pode nascer de casamento, mordida, implante, enxerto, pacto ou acidente. Vale pra qualquer par.
+- **Trocado** virou antecedente: alguém deixado no lugar de outra pessoa. Vale pra qualquer povo, híbrido ou não. Zuca, goblin puro, é trocado; Brasa, híbrido, não é.
+
+A regra é uma só pra todos os pares: uma vantagem de cada lado e um peso. Dezesseis misturas têm nome e um traço próprio. Escrever regra pra cada um dos 210 pares possíveis seria muito texto e pouco jogo.
+
+**Lírio** passou de "trocado" a meio-fada com antecedente Trocado no berço. As notas originais não mudaram. Ficha salva na versão antiga abre já convertida.
+
+## 13. Profundidade por escolha, não por conta
+
+"Raso" podia ser resolvido com mais números. Preferimos mais decisões, com a mesma conta de sempre:
+
+| Antes | Agora |
+|---|---|
+| Povo e ofício | Povo ou mistura, linhagem, antecedente, ofício, caminho e talentos |
+| 8 ofícios | 12, cada um com dois caminhos |
+| 24 cláusulas | 36 |
+| Só combate tinha regra própria | Viagem, perseguição, disputa, serviço com plano, tempo livre, companhia, casa e reputação |
+
+O caminho só chega no nível 2. Quem joga pela primeira vez não encontra tudo de uma vez.
+
+## 14. Implante sempre tem defeito
+
+Implante só com vantagem viraria compra obrigatória. Todo implante traz um defeito, o corpo aguenta poucos e o ciborgue aguenta um a mais. Também combina com o tema: a peça tem contrato.
+
+## 15. A mordida é maldição; feral é povo
+
+Lobisomem aparece de dois jeitos. **Feral** é gente que nasceu com duas peles e vive bem assim. **A Mordida** é uma maldição que qualquer um pega, com saída. Misturar os dois faria de um povo inteiro uma doença.
+
+## 16. Campanhas em esqueleto
+
+*Cinco Mundos* traz pergunta, verdade, capítulos, elenco, relógio e finais, sem roteiro cena a cena. Cinco campanhas inteiras seriam centenas de páginas que ninguém testou. O esqueleto dá direção e deixa a mesa preencher.
