@@ -2,7 +2,7 @@
 
 A história da Noite do Pacto ganhou um mundo em volta: oito terras, 21 povos e os híbridos deles, um bestiário, cinco mapas, quatro séculos de cronologia e um motivo pra bomba continuar cantando depois que o exercício acabou.
 
-Esta pasta é a **base comum** de dois projetos, cada um na sua branch:
+Esta pasta é a **base comum** de dois projetos, desenvolvidos cada um na sua branch:
 
 | Branch | O que é | Pasta |
 |---|---|---|

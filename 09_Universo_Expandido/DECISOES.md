@@ -50,4 +50,4 @@ O enredo da Primeira Cláusula agora ameaça as Cortes, e não o planeta. Quem q
 O arquivo `Mapa_de_Arrebol.png` passou a se chamar `Mapa_das_Cortes.png`, porque o nome antigo ficou falso.
 
 ## 13. O jogo 2D não foi alterado
-A branch `jogo-pixel-2d` tem a própria cópia desta pasta, na versão de onze povos. Os dados novos não têm o campo `jogo` (comportamento e velocidade), então trazer a expansão pra lá pede esse trabalho antes.
+O jogo se passa nas Cortes e usa as 34 espécies que têm o campo `jogo` (comportamento e velocidade). As 28 novas não têm, então ficam de fora: `11_Jogo_2D/fonte/bestiario.js` faz esse filtro. Pra pôr uma criatura nova no jogo, falta escrever esse campo e dar a ela uma região de lá.

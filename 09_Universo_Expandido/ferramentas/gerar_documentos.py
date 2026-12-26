@@ -57,7 +57,7 @@ def bestiario():
     t = AVISO + "# Bestiário de Arrebol\n\n"
     t += (f"{len(ms)} espécies e {nv} variantes e mutantes. Cada espécie nasceu de um tipo de promessa quebrada, e a frase vem "
           "em itálico no começo da ficha. Os mutantes são espécies que beberam néon demais.\n\n"
-          "**ND** é o nível de desafio, de 1 a 12. As fichas de jogo com números ficam na branch `rpg-de-mesa`.\n\n"
+          "**ND** é o nível de desafio, de 1 a 12. As fichas de jogo com números ficam em [`10_RPG_de_Mesa`](../10_RPG_de_Mesa/).\n\n"
           "![Todas as figuras do universo](Arte/catalogo.png)\n\n| Espécie | ND | Onde aparece | Variantes |\n|---|---|---|---|\n")
     for m in ms:
         t += f"| {'**' + m['nome'] + '** (chefe)' if m.get('chefe') else m['nome']} | {m['nd']} | {', '.join(LUGAR[b] for b in m['bioma'])} | {', '.join(v['nome'] for v in m['var']) or '·'} |\n"

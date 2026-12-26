@@ -27,6 +27,7 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 | Conhecer a história | [`06_Historia_Noite_do_Pacto/Pagina_interativa/index.html`](06_Historia_Noite_do_Pacto/Pagina_interativa/index.html) |
 | Conhecer o mundo expandido | [`09_Universo_Expandido/`](09_Universo_Expandido/) |
 | Jogar o RPG de mesa | [`10_RPG_de_Mesa/`](10_RPG_de_Mesa/) |
+| Jogar o jogo 2D | [`11_Jogo_2D/`](11_Jogo_2D/) |
 
 ## Estrutura
 
@@ -42,7 +43,8 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 ├── 07_Para_o_Publico/           folha de uma página pra quem assistiu e o PDF do público
 ├── 08_Identidade_e_Creditos/    guia do visual, logos, fontes e licenças das artes e dos ícones
 ├── 09_Universo_Expandido/       o mundo além da Noite do Pacto: povos, bestiário, mapas e arte
-└── 10_RPG_de_Mesa/              livros, fichas, mesa de dados, escudo, cartas e marcadores
+├── 10_RPG_de_Mesa/              livros, fichas, mesa de dados, escudo, cartas e marcadores
+└── 11_Jogo_2D/                  jogo de explorar, minerar e construir, em pixel art, num HTML só
 ```
 
 ## Antes de apresentar
@@ -115,7 +117,7 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 
 **Universo expandido (24/12/2026)**
 - Pasta 09 com o mundo de Arrebol: 8 terras, 21 povos com 77 linhagens, 16 tipos de híbrido, 62 espécies de monstro e 34 variantes, 38 lugares, cinco mapas, cronologia e 154 figuras em pixel art. As pastas 01 a 08 não mudaram.
-- Dois projetos derivados, cada um na sua branch: `rpg-de-mesa` e `jogo-pixel-2d`. Os motivos estão em [`09_Universo_Expandido/DECISOES.md`](09_Universo_Expandido/DECISOES.md).
+- Dois projetos derivados: o RPG de mesa, na pasta 10 (doze ofícios, oito aventuras, seis campanhas, ficha e mesa de dados), e o jogo 2D, na pasta 11. Os motivos estão em [`09_Universo_Expandido/DECISOES.md`](09_Universo_Expandido/DECISOES.md).
 
 **v9 (20/11/2026): campeonato pra iniciante**
 - O paralelo com o Valorant passou pro João, que é de quem são as referências do jogo: ele apresenta os slides 7 a 9 e narra o Vava no campeonato.

@@ -4,7 +4,7 @@
 
 62 espécies e 34 variantes e mutantes. Cada espécie nasceu de um tipo de promessa quebrada, e a frase vem em itálico no começo da ficha. Os mutantes são espécies que beberam néon demais.
 
-**ND** é o nível de desafio, de 1 a 12. As fichas de jogo com números ficam na branch `rpg-de-mesa`.
+**ND** é o nível de desafio, de 1 a 12. As fichas de jogo com números ficam em [`10_RPG_de_Mesa`](../10_RPG_de_Mesa/).
 
 ![Todas as figuras do universo](Arte/catalogo.png)
 
