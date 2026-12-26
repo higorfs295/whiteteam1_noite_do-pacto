@@ -26,7 +26,12 @@ def combate(nivel, nds, rnd, ritmo=0):
         atr = 2 + (nivel >= 4) + (nivel >= 8)
         g.append(dict(v=vida(o, corpo, nivel), m=vida(o, corpo, nivel), d=10 + passo + arm, a=atr + dominio(nivel), dado=dado, b=atr,
                       n=1 + (nivel >= 5) + (nivel >= 9), cura=tinta(o, nivel) if of == "escriba" else 0, of=of, fresta=(1 + (nivel >= 5) + (nivel >= 9)) if of == "quebra" else 0))
-    ms = [dict(ficha_monstro(nd, p), nd=nd, p=p) for nd, p in nds]
+    ms = [dict(ficha_monstro(nd, "chefe" if p.startswith("irado") else p), nd=nd, p=p) for nd, p in nds]
+    for m in ms:
+        if m["p"] == "irado ferido":                         # estava com um quarto; a vida do Cromo devolve metade
+            m["p"], m["vida"] = "irado", m["vida"] * 3 // 4
+        if m["p"] == "irado":                                # Quebranto depois da morte do Cromo
+            m["defesa"] -= 2
     fila = []
     if ritmo:
         ms, fila = ms[:1], ms[1:]
@@ -56,7 +61,7 @@ def combate(nivel, nds, rnd, ritmo=0):
         if not vivos and not fila:
             return True, r, sum(max(0, p["v"]) for p in g) / sum(p["m"] for p in g), sum(p["v"] <= 0 for p in g)
         for m in vivos:
-            for _ in range(2 if m["p"] == "chefe" else 1):
+            for _ in range({"chefe": 2, "irado": 3}.get(m["p"], 1)):
                 de_pe = [p for p in g if p["v"] > 0]
                 if not de_pe:
                     return False, r, 0, 4
@@ -64,6 +69,8 @@ def combate(nivel, nds, rnd, ritmo=0):
                 d = rnd.randint(1, 20)
                 if d == 20 or (d > 1 and d + m["ataque"] >= p["d"]):
                     p["v"] -= rola(m["dano"], rnd)
+            if m["p"] == "irado":
+                m["vida"] -= 15                                 # o sangue dele ferve
     return False, 40, 0, 4
 
 
@@ -98,7 +105,8 @@ SECRETO = [
     ("O Forno", 10, [(8, "bruto")] * 2 + [(9, "guardiao"), (5, "enxame")], 0),
     ("A Garganta", 10, [(9, "agil")] * 2 + [(8, "bruto"), (6, "enxame")], 0),
     ("O Cemitério Aceso", 10, [(9, "conjurador")] * 2 + [(11, "guardiao"), (9, "agil"), (8, "bruto")], 0),
-    ("Quebranto, só no braço", 10, [(14, "chefe")], 0), ("Quebranto depois de ganhar um nome (como ND 12)", 10, [(12, "chefe")], 0),
+    ("Quebranto e Cromo, só no braço", 10, [(14, "chefe"), (8, "agil")], 0), ("Quebranto sozinho, com o Cromo fora da luta", 10, [(14, "chefe")], 0),
+    ("Quebranto irado, com a Vida cheia", 10, [(14, "irado")], 0), ("Quebranto irado, se estava com um quarto da Vida", 10, [(14, "irado ferido")], 0), ("Quebranto com nome e sem Cromo (como ND 12)", 10, [(12, "chefe")], 0),
 ]
 
 

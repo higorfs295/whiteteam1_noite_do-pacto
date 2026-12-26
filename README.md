@@ -116,6 +116,7 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 ## Histórico de versões
 
 **RPG pra iniciantes, segredos e correção de Lírio (26/12/2026)**
+- Os três eventos secretos do mestre ganharam falas, ações e cenas, e o livro deles foi de 21 pra 33 páginas.
 - RPG de mesa: oito aventuras curtas pra quem nunca jogou, 20 ofícios (eram 12), 30 objetos especiais, 18 ferramentas, 18 receitas e três eventos secretos pro mestre. Os PDFs foram rediagramados, com índice por página e cada povo, híbrido e criatura no seu quadro.
 - **Lírio Maré é menina.** O texto foi corrigido em todo o repositório, inclusive nas pastas 01, 03, 04, 06 e 07. Só mudaram as palavras de gênero. A lista está em [`09_Universo_Expandido/DECISOES.md`](09_Universo_Expandido/DECISOES.md), item 14.
 

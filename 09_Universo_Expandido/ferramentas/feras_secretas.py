@@ -218,8 +218,113 @@ def brasapenada(q, v):
     return s.fim()
 
 
+def _poe(s, outra, dx, dy):
+    """Cola um sprite dentro de outro, com o brilho junto. Quem recebe ainda precisa de fim()."""
+    s.img.alpha_composite(outra.img, (dx, dy))
+    s.brilho += [(c, (x + dx, y + dy)) for c, (x, y) in outra.brilho]
+    return s
+
+
+def _anfitriao(q):
+    """Antes da luta: uma fada-de-ferro comum, de avental, servindo sopa. Tudo o que assusta está escondido, nada está apagado."""
+    s = Sprite(78, 88)
+    pele, barba, la, asa = "#a86a80", "#4a2a5a", "#6e5c44", "#c8a8d0"
+    s.pol([(20, 44), (9, 50), (12, 60), (20, 58)], asa).pol([(56, 44), (67, 50), (64, 60), (56, 58)], asa).px("#e0a030", (13, 53), (15, 56), (62, 53), (60, 56))
+    s.ret(26, 74, 35, 83, "#3a2c40").ret(41, 74, 50, 83, "#3a2c40").ret(23, 80, 36, 85, "#4a3624").ret(41, 80, 54, 85, "#4a3624")
+    s.pol([(24, 36), (52, 36), (60, 50), (58, 78), (18, 78), (16, 50)], la).lin([(20, 77), (56, 77)], tom(la, -.4))
+    s.pol([(29, 40), (47, 40), (50, 74), (26, 74)], "#e4dac4").lin([(29, 40), (33, 34)], "#c8bca0").lin([(47, 40), (43, 34)], "#c8bca0")
+    s.pol([(31, 62), (38, 61), (38, 70), (31, 70)], "#9a5230", False).pol([(38, 61), (45, 62), (45, 70), (38, 70)], "#c8ccd8", False).lin([(38, 61), (38, 70)], "#c0182a")   # o remendo do avental
+    s.lin([(18, 44), (17, 55), (28, 56)], tom(la, .1), 8, True).lin([(58, 44), (59, 55), (48, 56)], tom(la, .1), 8, True)
+    s.el(25, 51, 34, 60, "#5a3a2a").el(42, 51, 51, 60, "#5a3a2a")                                # luvas: ninguém vê as mãos
+    s.el(27, 47, 49, 53, "#a87848").el(29, 48, 47, 52, "#d8883a", False).pol([(27, 50), (49, 50), (45, 59), (31, 59)], "#8a5a30").px("#7ac85a", (33, 49), (41, 50), (37, 51)).px("#f0e0b0", (36, 49), (44, 49))
+    for x, y in ((33, 43 - q), (32, 41 - q), (33, 39 - q), (39, 44 + q), (40, 42 + q), (39, 40 + q), (44, 42 - q), (45, 40 - q)):
+        s.px("#f4f0e8", (x, y))
+    s.pol([(23, 20), (13, 15), (22, 27)], pele).pol([(53, 20), (63, 15), (54, 27)], pele)
+    s.ret(23, 12, 53, 31, pele).pol([(23, 25), (30, 24), (38, 27), (46, 24), (53, 25), (52, 33), (45, 38), (38, 41), (31, 38), (24, 33)], barba)
+    s.pol([(31, 26), (45, 26), (42, 31), (34, 31)], "#5a1a2a", False).lin([(32, 26), (44, 26)], "#f8f4e8")      # sorriso de verdade
+    s.lin([(28, 17), (32, 16)], barba).lin([(44, 16), (48, 17)], barba)
+    s.px("#ffd98a", (29, 20), (30, 19), (31, 19), (32, 20), (44, 20), (45, 19), (46, 19), (47, 20)).px("#1a1008", (30, 20), (31, 20), (45, 20), (46, 20)).px("#d08aa0", (27, 23), (28, 23), (48, 23), (49, 23))
+    s.pol([(21, 14), (23, 5), (32, 0), (45, 0), (53, 5), (55, 14)], "#8a3e34").ret(20, 11, 56, 15, "#a85a44").ret(24, 15, 52, 15, "#8d969e", False).px("#e4ecf0", (28, 15), (38, 15), (48, 15))
+    for x in range(22, 55, 4):
+        s.px("#c87a5a", (x, 12), (x + 1, 13))
+    s.el(35, 0, 41, 4, "#e4dac4")
+    s.pol([(52, 15), (56, 18), (55, 30), (52, 27)], "#f0f0f8")                                  # a mecha branca escapou da touca
+    return _poe(s, _gato(q), 49, 64)
+
+
+def _gato(q):
+    s = Sprite(29, 24)
+    c = "#f4f2ee"
+    s.lin([(8, 19), (3, 18), (1, 12 - q), (4, 8 - q)], c, 3, True)
+    s.el(6, 9, 20, 23, c).el(14, 3, 27, 15, c).pol([(15, 6), (15, 0), (20, 4)], c).pol([(22, 4), (26, 0), (27, 7)], c).px("#f0a8b0", (16, 3), (25, 3))
+    s.ret(14, 17, 16, 21, c).ret(20, 17, 22, 21, c).px("#c8c4c0", (17, 21), (23, 21))
+    s.px("#c8542a", (18, 8), (18, 9), (24, 8), (24, 9)).px("#1a1010", (19, 9), (23, 9)).px("#e88a98", (21, 11)).px("#b8b4b0", (20, 12), (22, 12), (14, 11), (27, 11))
+    s.lin([(15, 15), (23, 15)], "#9a5230", 1).px("#c8ccd8", (19, 15), (20, 15), (21, 15), (22, 15), (23, 15)).luz("#fff4c0", (19, 16))
+    return s
+
+
+def cromo(q, v):
+    """O gato branco. v == "cromo_fera": três caudas de escorpião, dragão-serpente, corpo de salsicha, meio rosto a mais."""
+    if v != "cromo_fera":
+        return _gato(q).fim()
+    s = Sprite(112, 74)
+    pelo, esc, casc = "#eceae8", "#8fa0ac", "#3a2c40"
+    # três caudas de escorpião, abertas em leque por cima do lombo
+    for k, pts in enumerate((((16, 46), (6, 38), (3, 26), (6, 14), (15, 8)), ((18, 44), (13, 32), (15, 19), (23, 9), (33, 7)), ((20, 44), (23, 34), (29, 24), (39, 19), (49, 21)))):
+        g = q * (1 if k % 2 else -1)
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            for i in range(3):
+                x, y = ax + (bx - ax) * i / 3, ay + (by - ay) * i / 3 + g
+                s.el(x - 3, y - 3, x + 3, y + 3, tom(casc, .12 * (i % 2)))
+        x, y = pts[-1][0], pts[-1][1] + g
+        s.el(x - 4, y - 4, x + 4, y + 4, ("#9a5230", "#c8ccd8", "#a02a3a")[k]).pol([(x + 2, y - 3), (x + 11, y + 4), (x + 3, y + 3)], "#f0e4c8").luz("#ff4a5a", (x + 9, y + 3))
+    # corpo comprido e baixo, ondulado, com escama de serpente na barriga
+    for x in (20, 31, 63, 73):
+        g = q if x in (20, 63) else 0
+        s.lin([(x + 3, 56), (x + 2, 62), (x + 4, 68 + g)], tom(pelo, -.14), 7, True).el(x - 1, 65 + g, x + 11, 72 + g, pelo).px("#2a2230", (x + 7, 71 + g), (x + 9, 71 + g), (x + 11, 70 + g))
+    s.el(11, 40, 34, 62, pelo).pol([(20, 41), (36, 44), (52, 46), (66, 43), (76, 38), (84, 46), (82, 58), (70, 62), (50, 60), (32, 63), (20, 62)], pelo)
+    s.pol([(18, 58), (32, 56), (50, 54), (68, 56), (84, 48), (81, 60), (68, 65), (50, 62), (32, 66), (22, 64)], esc)
+    for x, y in ((24, 58), (30, 58), (36, 57), (42, 56), (48, 56), (54, 56), (60, 57), (66, 57), (72, 56), (77, 53)):
+        s.lin([(x, y), (x + 3, y + 3), (x, y + 6)], tom(esc, -.4)).px(tom(esc, .5), (x + 2, y + 1))
+    for x, y in ((24, 42), (30, 44), (36, 45), (42, 46), (64, 44), (69, 41)):
+        s.pol([(x, y + 1), (x + 1, y - 6), (x + 6, y + 1)], tom(esc, -.15))
+    s.px("#c0182a", *[(26 + i * 4, 49 + (i % 4 in (1, 2))) for i in range(11)])
+    # asinhas de morcego: pequenas demais pra servir
+    k = q * 4
+    s.pol([(50, 43), (43, 28 + k), (49, 32 + k), (53, 25 + k), (57, 32 + k), (63, 30 + k), (58, 43)], "#5a2a48").lin([(53, 42), (53, 26 + k)], "#8a4a6a").lin([(53, 42), (44, 29 + k)], "#8a4a6a").lin([(54, 42), (62, 31 + k)], "#8a4a6a")
+    # pescoço de dragão-serpente, em S
+    curva = [(76, 50), (82, 47), (87, 43), (89, 38), (88, 33), (86, 28)]
+    for x, y in curva:
+        s.el(x - 7, y - 6, x + 6, y + 6, esc)
+    for x, y in curva:
+        s.el(x - 8, y - 6, x + 1, y + 5, pelo, False)
+    for x, y in curva[1:]:
+        s.lin([(x + 1, y - 2), (x + 4, y), (x + 6, y - 3)], tom(esc, -.4))
+    s.lin([(70, 45), (76, 41), (80, 36), (80, 30)], tom(pelo, -.25))
+    # o meio rosto a mais, saindo pela esquerda do rosto certo
+    s.pol([(72, 16), (68, 5), (77, 11)], tom(pelo, -.1)).el(68, 11, 86, 31, tom(pelo, -.1))
+    s.el(71, 16, 77, 22, "#2a0c14", False).luz("#ff2a3a", (73, 18), (74, 18), (73, 19), (74, 19), (74, 20)).pol([(69, 24), (80, 26), (78, 31), (71, 29)], "#5a1420", False).px("#f8f4e8", (70, 25), (72, 25), (74, 26), (76, 26), (72, 28), (75, 29))
+    s.el(78, 8, 102, 32, pelo).pol([(80, 13), (79, 0), (88, 9)], pelo).pol([(93, 9), (102, 0), (101, 13)], pelo).pol([(82, 10), (81, 4), (85, 9)], "#c06a7a", False).pol([(96, 9), (100, 4), (99, 11)], "#c06a7a", False)
+    s.pol([(88, 9), (87, 1), (91, 8)], "#c8b898").pol([(91, 8), (95, 1), (94, 9)], "#c8b898")
+    s.el(83, 14, 89, 20, "#2a0c14", False).el(93, 14, 99, 20, "#2a0c14", False).luz("#ff2a3a", (85, 16), (86, 16), (85, 17), (86, 17), (86, 18), (95, 16), (96, 16), (95, 17), (96, 17), (96, 18))
+    s.lin([(79, 10), (81, 20), (79, 30)], "#c0182a").px("#e88a98", (90, 21), (91, 21), (92, 21))
+    s.pol([(83, 23), (101, 23), (98, 33), (92, 31), (86, 33)], "#5a1420", False)
+    for x in (84, 88, 94, 98):
+        s.pol([(x, 23), (x + 2, 23), (x + 1, 28)], "#f8f4e8", False)
+    s.lin([(92, 28), (96, 37), (94, 40)], "#e0506a", 1).lin([(96, 37), (99, 39)], "#e0506a", 1)
+    s.lin([(101, 20), (109, 17)], "#b8b4b0").lin([(101, 22), (110, 23)], "#b8b4b0")
+    s.lin([(81, 36), (87, 38)], "#9a5230", 2).lin([(88, 38), (94, 37)], "#c8ccd8", 2).luz("#fff4c0", (87, 40), (88, 40), (87, 41))   # a mesma coleira do gato
+    return s.fim()
+
+
 def quebranto(q, v):
-    """Fada-de-ferro (mesma paleta de "fadaferro" em gente.py) no porte de um tirano; o rosto de duas caras é uma máscara."""
+    """Fada-de-ferro (mesma paleta de "fadaferro" em gente.py) no porte de um tirano; o rosto de duas caras é uma máscara.
+
+    v: "" mascarado, "quebranto_anfitriao" antes da luta, "quebranto_semmascara" na segunda fase, "quebranto_irado" sem o Cromo.
+    """
+    if v == "quebranto_anfitriao":
+        return _anfitriao(q).fim()
+    nu, irado = v == "quebranto_semmascara", v == "quebranto_irado"
     s = Sprite(116, 106)
     pele, barba, casaco, asa, ambar = "#a86a80", "#4a2a5a", "#5a4a6a", "#c8a8d0", "#e0a030"
     fe, pr, osso, rubro = "#9a5230", "#dce0ec", "#e8e0cc", "#c0182a"
@@ -261,16 +366,21 @@ def quebranto(q, v):
     s.lin([(45, 33), (50, 50)], tom(barba, .22)).lin([(71, 33), (66, 50)], tom(barba, -.35)).ret(49, 49, 51, 50, ambar, False).ret(65, 49, 67, 50, ambar, False)
     s.pol([(72, 14), (77, 15), (79, 30), (77, 44), (80, 56), (73, 47), (71, 32)], "#f0f0f8").lin([(75, 18), (75, 44)], "#c4ccdc")
     s.lin([(42, 24), (48, 23)], "#2a1c22", 2).lin([(68, 23), (73, 24)], "#2a1c22", 2)      # a correia que prende a máscara
+    if nu:
+        _rosto(s, pele, rubro)
+    if irado:
+        _furia(s, pele, barba, rubro)
     # a máscara de duas caras, um pouco solta do rosto
-    s.pol([(45, 15), (71, 15), (71, 31), (65, 38), (58, 42), (51, 38), (45, 31)], tom(pele, -.6), False)
-    s.pol([(47, 14), (58, 12), (58, 41), (52, 37), (47, 31)], fe).pol([(58, 12), (69, 14), (69, 31), (64, 37), (58, 41)], pr)
-    s.pol([(49, 20), (55, 22), (55, 26), (49, 24)], "#1a0c0c", False).pol([(67, 20), (61, 22), (61, 26), (67, 24)], "#10141f", False)
-    s.luz("#ff3a3a", (52, 23), (53, 23), (52, 24), (53, 24)).luz("#8af0ff", (63, 23), (64, 23), (63, 24), (64, 24))
-    s.lin([(52, 34), (58, 32)], "#2a0e10", 2).lin([(58, 32), (64, 30)], "#2a3044", 2)
-    s.px("#e08a3a", (49, 28), (51, 30), (50, 17), (54, 29), (55, 17)).px("#9aa4bc", (66, 28), (65, 17), (62, 28))
-    s.lin([(58, 12), (59, 18), (57, 24), (59, 30), (58, 41)], rubro).luz("#ff4a5a", (59, 18), (58, 28), (58, 37)).px(osso, (56, 16), (60, 16), (56, 36), (60, 36))
+    if not (nu or irado):
+        s.pol([(45, 15), (71, 15), (71, 31), (65, 38), (58, 42), (51, 38), (45, 31)], tom(pele, -.6), False)
+        s.pol([(47, 14), (58, 12), (58, 41), (52, 37), (47, 31)], fe).pol([(58, 12), (69, 14), (69, 31), (64, 37), (58, 41)], pr)
+        s.pol([(49, 20), (55, 22), (55, 26), (49, 24)], "#1a0c0c", False).pol([(67, 20), (61, 22), (61, 26), (67, 24)], "#10141f", False)
+        s.luz("#ff3a3a", (52, 23), (53, 23), (52, 24), (53, 24)).luz("#8af0ff", (63, 23), (64, 23), (63, 24), (64, 24))
+        s.lin([(52, 34), (58, 32)], "#2a0e10", 2).lin([(58, 32), (64, 30)], "#2a3044", 2)
+        s.px("#e08a3a", (49, 28), (51, 30), (50, 17), (54, 29), (55, 17)).px("#9aa4bc", (66, 28), (65, 17), (62, 28))
+        s.lin([(58, 12), (59, 18), (57, 24), (59, 30), (58, 41)], rubro).luz("#ff4a5a", (59, 18), (58, 28), (58, 37)).px(osso, (56, 16), (60, 16), (56, 36), (60, 36))
     # aro rebitado do povo ferrenho, que nele virou coroa
-    s.pol([(41, 11), (37, 2), (46, 7), (49, 1), (53, 7), (58, 2), (58, 11)], "#5a4a40").pol([(58, 2), (63, 7), (67, 1), (70, 7), (79, 2), (75, 11), (58, 11)], "#c4ccdc")
+    s.pol([(41, 11), (37, 2), (46, 7), (49, 1), (53, 7), (58, 2), (58, 11)], "#5a4a40").pol([(58, 5), (62, 8), (66, 7), (69, 9), (75, 8), (75, 11), (58, 11)] if nu or irado else [(58, 2), (63, 7), (67, 1), (70, 7), (79, 2), (75, 11), (58, 11)], "#c4ccdc")
     s.ret(40, 9, 76, 14, "#8d969e").px("#e4ecf0", (44, 11), (51, 11), (58, 11), (65, 11), (72, 11))
     # Berço-de-Garras
     x0, y0 = 93, 58 - q
@@ -281,7 +391,53 @@ def quebranto(q, v):
         s.pol([(x, y), (x - 7, y - 6), (x + 1, y - 4)], "#3a2c34")
     s.luz("#ff3a4a", (x0 + 5, y0 - 10), (x0 + 7, y0 - 18), (x0 + 9, y0 - 26), (x0 + 11, y0 - 34), (x0 + 12, y0 - 41))
     s.pol([(x0 - 4, y0 - 3), (x0 + 3, y0 - 3), (x0 + 3, y0 + 4), (x0 - 4, y0 + 4)], pr)
+    if nu:                                                             # as duas metades, no chão
+        s.pol([(6, 92), (18, 88), (25, 95), (20, 104), (9, 103)], fe).pol([(11, 95), (17, 93), (17, 97), (12, 98)], "#1a0c0c", False)
+        s.pol([(91, 90), (104, 93), (107, 102), (95, 104), (88, 98)], pr).pol([(95, 95), (101, 96), (100, 100), (95, 98)], "#10141f", False)
+    if irado:
+        return _incendeia(s, q).fim()
     return s.fim()
+
+
+def _rosto(s, pele, rubro):
+    """Sem a máscara: um rosto comum, cansado, com o choro de cada lado de um metal."""
+    s.ret(45, 14, 71, 30, tom(pele, .06)).pol([(46, 28), (52, 26), (58, 29), (64, 26), (70, 28), (66, 36), (58, 38), (50, 36)], "#4a2a5a")
+    s.lin([(48, 20), (54, 17)], "#3a1c48", 2).lin([(62, 17), (68, 20)], "#3a1c48", 2)          # sobrancelha de quem está triste, não bravo
+    for x in (49, 63):
+        s.ret(x, 21, x + 4, 23, "#ffd98a", False).px("#1a1008", (x + 2, 21), (x + 2, 22), (x + 2, 23), (x + 1, 23)).px("#7a4460", (x, 24), (x + 1, 25), (x + 2, 25), (x + 3, 25))
+    s.pol([(57, 21), (59, 21), (61, 27), (55, 27)], tom(pele, .16)).lin([(54, 32), (56, 31), (60, 31), (62, 32)], "#1c0c1c", 1)
+    s.px("#d8742a", (49, 25), (49, 26), (48, 27), (48, 28), (48, 30)).luz("#f0f4ff", (67, 25), (67, 26), (68, 27), (68, 28), (68, 30))
+    s.lin([(58, 14), (57, 18), (59, 21)], rubro).lin([(58, 38), (57, 44), (60, 50), (56, 57), (58, 64)], "#ff4a5a", 3).luz("#ffd0c0", (58, 41), (58, 46), (59, 50), (57, 55), (58, 61))
+
+
+def _furia(s, pele, barba, rubro):
+    """Irado: a boca inteira aberta, cacos da máscara ainda presos na pele."""
+    s.ret(44, 14, 72, 32, tom(pele, -.18))
+    s.pol([(46, 18), (57, 23), (57, 27), (47, 23)], "#120608", False).pol([(70, 18), (59, 23), (59, 27), (69, 23)], "#120608", False)
+    s.luz("#ffffff", (51, 22), (52, 22), (64, 22), (65, 22)).luz("#ff2a2a", (50, 21), (51, 23), (52, 23), (53, 23), (63, 23), (64, 23), (65, 23), (66, 21), (53, 24), (63, 24))
+    s.pol([(47, 29), (69, 29), (67, 42), (61, 47), (55, 47), (49, 42)], "#3a0810", False).pol([(52, 40), (64, 40), (60, 46), (56, 46)], "#a02a3a", False)
+    for x in (48, 52, 56, 60, 64):
+        s.pol([(x, 29), (x + 4, 29), (x + 2, 34 + (x in (48, 64)) * 3)], "#f8f4e8", False)
+    for x in (51, 56, 61):
+        s.pol([(x, 44), (x + 4, 44), (x + 2, 40)], "#f8f4e8", False)
+    s.pol([(44, 14), (52, 13), (49, 19), (46, 27), (44, 24)], "#9a5230").pol([(63, 13), (72, 14), (72, 27), (69, 19)], "#dce0ec")
+    s.lin([(58, 13), (57, 19), (59, 28)], rubro, 2).lin([(58, 47), (56, 54), (60, 60), (58, 65)], "#ff4a5a", 4).luz("#ffe0c0", (58, 15), (58, 21), (57, 52), (59, 57), (59, 62))
+
+
+def _incendeia(corpo, q):
+    """O mesmo corpo, maior e em chamas: sangue de ferro e de prata saindo pelas costas."""
+    s = Sprite(140, 124)
+    for cor, k in (("#5a1020", 1), ("#a8241e", .74), ("#f0702a", .46)):   # labaredas: três tons, da borda pro miolo
+        for n, (x, y, w, h, i) in enumerate(((70, 52, 15, 50, 0), (46, 56, 14, 46, -8), (94, 56, 14, 46, 8), (28, 74, 13, 48, -12), (112, 74, 13, 48, 12), (17, 98, 12, 44, -12), (123, 98, 12, 44, 12))):
+            w, h, g = w * k, h * k, (2 if (n + q) % 2 else -2)
+            s.pol([(x - w * .7, y), (x - w + i * .3, y - h * .35), (x - w * .3 + i * .5 + g, y - h * .6), (x + i + g, y - h), (x + w * .35 + i * .6, y - h * .62), (x + w + i * .3, y - h * .3), (x + w * .7, y)], cor, k == 1)
+            s.el(x - w * .8, y - w * .8, x + w * .8, y + w * .5, cor, False)
+    _poe(s, corpo, 12, 16)
+    for d, x, c in ((-1, 44, "#9a5230"), (1, 96, "#dce0ec")):          # cristais do sangue, rompendo os ombros
+        for k, (a, b) in enumerate(((4, 26), (12, 32), (18, 42))):
+            s.pol([(x + d * (a - 3), 60 + k * 3), (x + d * (a + 6), b + 6), (x + d * (a + 3), 62 + k * 3)], c)
+    s.luz("#ffb060", *[(8 + (i * 37) % 124, 6 + (i * 23 + q * 3) % 96) for i in range(26)])
+    return s
 
 
 def _rodas(s, y, *xs):

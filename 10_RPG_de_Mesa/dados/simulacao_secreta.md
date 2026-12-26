@@ -12,5 +12,8 @@
 | O Forno | 10 | 30 | 96% | 6.9 | 52% | 0.6 |
 | A Garganta | 10 | 32 | 96% | 6.4 | 53% | 0.5 |
 | O Cemitério Aceso | 10 | 46 | 37% | 8.2 | 13% | 2.8 |
-| Quebranto, só no braço | 10 | 14 | 6% | 7.1 | 1% | 3.9 |
-| Quebranto depois de ganhar um nome (como ND 12) | 10 | 12 | 60% | 7.1 | 20% | 2.3 |
+| Quebranto e Cromo, só no braço | 10 | 22 | 1% | 6.9 | 0% | 4.0 |
+| Quebranto sozinho, com o Cromo fora da luta | 10 | 14 | 7% | 7.1 | 1% | 3.8 |
+| Quebranto irado, com a Vida cheia | 10 | 14 | 3% | 4.7 | 0% | 4.0 |
+| Quebranto irado, se estava com um quarto da Vida | 10 | 14 | 30% | 4.5 | 5% | 3.4 |
+| Quebranto com nome e sem Cromo (como ND 12) | 10 | 12 | 58% | 7.0 | 19% | 2.3 |

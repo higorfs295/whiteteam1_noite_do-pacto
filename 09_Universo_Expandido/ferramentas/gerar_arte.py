@@ -38,7 +38,7 @@ def main():
     segredos = []
     for arquivo, desenho, lista in (("monstros.json", DESENHO, amostras), ("monstros_secretos.json", SECRETO, segredos)):
         for m in json.loads((DADOS / arquivo).read_text(encoding="utf-8")):
-            for v in [""] + [x["id"] for x in m["var"]]:
+            for v in [""] + [x["id"] for x in m["var"] + m.get("formas", []) if x["id"] != m["id"]]:
                 quadros = [desenho[m["id"]](q, v) for q in (0, 1)]
                 nome = v or m["id"]
                 salva(tira(quadros), "monstros", nome + ".png")

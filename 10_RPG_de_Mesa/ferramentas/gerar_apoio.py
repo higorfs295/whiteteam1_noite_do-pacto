@@ -125,14 +125,18 @@ def marcadores():
 
 def segredos():
     """Só pro mestre: as cartas do Herbário, pra entregar a quem ganhar, e as criaturas que não estão nos outros marcadores."""
+    TAM = {"quebranto_anfitriao": (36, 40), "quebranto_irado": (72, 66), "cromo_fera": (56, 40)}
     cs = [carta_clausula(*c, de="Herbário") for c in GRIMORIO]
     g = m("donaceleste", "Dona Celeste", 25, 30) + m("panda", "Mingau", 25, 24)
     for x in SECRETOS:
         w = 60 if x["nd"] > 12 else 44 if x["nd"] >= 7 else 36
         n = {"autocobre": 2, "matilhagrudada": 3, "oquecresceu": 2, "grifodespelado": 2, "escorpiaomagma": 2, "quatrofomes": 2, "brasapenada": 2}.get(x["id"], 1)
+        if x["id"] == "cromo":
+            w = 25
         if x["id"] != "iris":        # a gárgula cinza não luta; quem luta são as sete
             g += m(x["id"], x["nome"], w, w, n)
         g += "".join(m(v["id"], v["nome"], 36, 36) for v in x["var"])
+        g += "".join(m(f["id"], f["nome"], *TAM.get(f["id"], (60, 60))) for f in x.get("formas", []) if f["id"] != x["id"])
     return pagina(CSS_CARTA + CSS_MARCA.replace(".folha{", ".tiras{"), em_folhas(cs) + f'<h2>Só pro mestre</h2><p>Recorte no tracejado, dobre no meio e cole as costas.</p><div class="tiras">{g}</div>')
 
 

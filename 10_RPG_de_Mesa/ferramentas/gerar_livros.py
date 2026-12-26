@@ -148,6 +148,12 @@ def ficha(mid):
     return verbete(next(m for m in SECRETOS if m["id"] == mid), titulo="####")
 
 
+def formas(mid):
+    """As formas de um mesmo personagem, lado a lado, com a hora em que cada uma aparece."""
+    m = next(m for m in SECRETOS if m["id"] == mid)
+    return grade(f"#### {f['nome']}\n\n{fig(f['id'], f['nome'], 120)}\n\n**{f['quando']}.** {f['muda']}" for f in m["formas"]).replace('class="grade"', 'class="formas"')
+
+
 def grimorio():
     return "\n\n".join(f"#### {c}º círculo · {c} de Tinta\n\n" + tab(["Cláusula", "Enunciado", "Efeito", "Brecha"], [(f"**{n}**", f"*{e}*", f, b) for k, n, e, f, b in GRIMORIO if k == c]) for c in (1, 2, 3))
 
@@ -197,7 +203,7 @@ MARCAS = {
     "LIVRE": lambda: tab(["Atividade", "Teste", "O que rende"], [(f"**{k}**", *v) for k, v in T["livre"].items()]),
     "PERIGOS": lambda: tab(["Perigo", "Onde", "Como funciona"], [(f"**{a}**", b, c) for a, b, c in T["perigos"]]),
     "GERADOR": lambda: colunas(T["gerador"], ["Quem", "Quer", "Porém", "Prêmio"]), "LUGAR": lambda: colunas(T["lugar"], ["Forma", "Feito", "De quem é", "O que está errado"]),
-    "ESPECIAIS": especiais, "FERRAMENTAS": ferramentas, "FICHA": ficha, "GRIMORIO": grimorio, "RECEITAS": lambda: tab(["Saque", "Vira", "O que faz", "CD"], [(a, f"**{b}**", c, d) for a, b, c, d in EQUIP["receitas"]]),
+    "ESPECIAIS": especiais, "FERRAMENTAS": ferramentas, "FICHA": ficha, "FORMAS": formas, "GRIMORIO": grimorio, "RECEITAS": lambda: tab(["Saque", "Vira", "O que faz", "CD"], [(a, f"**{b}**", c, d) for a, b, c, d in EQUIP["receitas"]]),
     "SIM_SECRETA": lambda: (RPG / "dados/simulacao_secreta.md").read_text(encoding="utf-8").strip(),
     "ELENCO2": lambda: elenco("terras"),
     "T_COMPLICACOES": lambda: num(T["complicacoes"], "Complicação", "1d10"), "T_CLAUSULAS": lambda: num(T["clausulas"], "Letra miúda", "1d8"),
@@ -228,7 +234,7 @@ def bloco(nome, nd, papel, vel=None):
 
 def verbete(m, titulo="###"):
     onde = f"**Onde:** {', '.join(REGIOES[b]['nome'] for b in m['bioma'])}{', só à noite' if m.get('noite') else ''}." if "bioma" in m else f"**Onde:** {m['onde']}."
-    t = f"<div class=\"entrada fera\">\n\n{titulo} {m['nome']}\n\n{fig(m['id'], m['nome'], 90)}\n\n*{m['promessa']}*\n\n{m['desc']}\n\n" + bloco(m["nome"], m["nd"], m["papel"]) + "\n\n"
+    t = f"<div class=\"entrada fera\">\n\n{titulo} {m['nome']}\n\n{fig(m.get('figura', m['id']), m['nome'], 90)}\n\n*{m['promessa']}*\n\n{m['desc']}\n\n" + bloco(m["nome"], m["nd"], m["papel"]) + "\n\n"
     t += "\n".join(f"- **{n}.** {x}" for n, x in m["hab"]) + f"\n- **Fraqueza.** {m['fraq']}\n- **Deixa:** {m['saque']}. {onde}\n\n</div>"
     for v in m["var"]:
         t += f"\n\n<div class=\"entrada variante\">\n\n{titulo}# {v['nome']}\n\n{fig(v['id'], v['nome'], 72)}\n\n**Variante de {m['nome']}.** {v['muda']} No resto, igual.\n\n" + bloco(v["nome"], v["nd"], v["papel"]) + "\n\n</div>"

@@ -61,6 +61,7 @@ for m in MONSTROS + SECRETOS:
     for x in [m] + m["var"]:
         ok(x["papel"] in PAPEL, x["nome"]), ok(ficha_monstro(x["nd"], x["papel"])["vida"] > 0, x["nome"])
         ok((UNI / f"Arte/grandes/{x['id']}.png").exists(), f"{x['nome']}: sem arte")
+    ok(all((UNI / f"Arte/grandes/{f['id']}.png").exists() and f["quando"] and f["muda"] for f in m.get("formas", [])), f"{m['nome']}: forma incompleta")
 # todo monstro citado com ND nos textos tem o ND certo
 norma = lambda s: " ".join(w.rstrip("s") for w in re.split(r"[ -]", re.sub(r"^(um|uma|o|a) ", "", s.lower().replace("ões", "ão"))))
 nds = {norma(x["nome"]): x["nd"] for m in MONSTROS + SECRETOS for x in [m] + m["var"]}

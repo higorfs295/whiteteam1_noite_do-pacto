@@ -60,4 +60,4 @@ O antecedente "Trocado no berço" continua no masculino: é nome de regra e vale
 
 ## 15. Criaturas secretas em arquivo separado
 
-`dados/monstros_secretos.json` e `ferramentas/feras_secretas.py` guardam as 15 criaturas e 13 variantes de três eventos do RPG. Ficam fora de `monstros.json` porque tudo que está lá vai parar no Bestiário, no jogo e no catálogo. Na cronologia pública há só uma pista: o ano 377, com sete dias em branco.
+`dados/monstros_secretos.json` e `ferramentas/feras_secretas.py` guardam as 16 criaturas e 13 variantes de três eventos do RPG. Quebranto e Cromo têm também `formas`: o mesmo personagem em outro momento da cena, com arte própria e sem ficha separada. Ficam fora de `monstros.json` porque tudo que está lá vai parar no Bestiário, no jogo e no catálogo. Na cronologia pública há só uma pista: o ano 377, com sete dias em branco.
