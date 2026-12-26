@@ -67,7 +67,7 @@ A partida salva sozinha a cada minuto, no navegador. Pra guardar ou mudar de apa
 | | |
 |---|---|
 | Mundo | 900 por 280 blocos, gerado por semente: Mar de Vidro, Espinhal, Baixa-Maré, Nova Aurora, Campos Sem Nome, Serra do Ferro-Velho, Deserto de Sal-Estático, Planalto de Prata e Geleira da Memória, mais túneis, Bosque de Baixo, Fossa e Núcleo |
-| Monstros | 55 fichas: 34 espécies e 21 variantes, as mesmas do [bestiário](../09_Universo_Expandido/) |
+| Monstros | 55 fichas: 34 espécies e 21 variantes, as das Cortes no [bestiário](../09_Universo_Expandido/). As das outras terras não entram |
 | Itens | 131, com 70 receitas em três estações |
 | Construção | 43 blocos e 11 paredes, com luz colorida, água que escorre e árvore que cai |
 

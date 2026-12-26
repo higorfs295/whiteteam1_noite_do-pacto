@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mesa de dados · Pacto & Brecha</title>
+<style>
+/*FONTES*/
+:root{--noite:#0b1014;--painel:#131b22;--linha:#26323d;--texto:#e9e5dc;--suave:#a9b3bb;--ambar:#f0b44c;--espinho:#ff6b6b;--mare:#5aa9ff;--musgo:#5fd3a0;--veu:#b28dff}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--noite);color:var(--texto);font:16px/1.45 Atkinson,system-ui,sans-serif}
+h1,h2,h3{font-family:Pixelify,sans-serif;font-weight:400;margin:0;line-height:1.1}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--painel);border:2px solid var(--linha);padding:8px 12px;min-height:44px}
+button:hover{border-color:var(--ambar)}
+button[aria-pressed=true]{background:var(--ambar);border-color:var(--ambar);color:#14100a}
+:focus-visible{outline:3px solid var(--mare);outline-offset:2px}
+input,select{background:#0f161c;border:2px solid var(--linha);padding:8px 10px;min-height:44px;min-width:0;width:100%}
+input[type=number]{-moz-appearance:textfield}input::-webkit-inner-spin-button{display:none}
+header{display:flex;gap:12px;align-items:center;padding:12px 20px;border-bottom:2px solid var(--linha)}
+header h1{font-size:28px}header p{margin:0;color:var(--suave);font-size:14px}
+header .ferro{margin-left:auto;border-color:var(--espinho);color:var(--espinho);font:20px Pixelify}
+main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);max-width:1320px;margin:auto}
+main>section{padding:20px}main>section+section{border-left:2px solid var(--linha);min-height:calc(100vh - 74px)}
+.saida{min-height:210px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;border-bottom:2px solid var(--linha);padding-bottom:16px;margin-bottom:16px}
+.total{font:120px/1 Silkscreen;min-width:2.1ch;text-align:center;color:var(--texto)}
+.total.critico{color:var(--ambar)}.total.falha{color:var(--espinho)}
+.caidos{display:flex;flex-wrap:wrap;gap:6px;max-height:130px;overflow:auto}
+.caidos svg{width:52px;height:52px}.caidos .fora{opacity:.35}
+.recado{min-height:1.5em;margin:8px 0 0;font-size:18px}.conta{color:var(--suave);margin:4px 0 0;font-size:14px}
+svg .f{fill:#1b2731;stroke:currentColor;stroke-width:3;stroke-linejoin:round}svg .r{stroke:currentColor;stroke-width:1.5;fill:none;opacity:.45}
+svg text{font:22px Silkscreen,monospace;fill:var(--texto);text-anchor:middle;dominant-baseline:central}
+.dados{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.dados button{display:grid;justify-items:center;gap:2px;padding:8px 2px}.dados svg{width:46px;height:46px}.dados span{font:14px Silkscreen}
+.d4{color:#5fd3a0}.d6{color:#5aa9ff}.d8{color:#b28dff}.d10{color:#ff6b6b}.d12{color:#d5d9dd}.d20{color:#f0b44c}.d100{color:#ff9d5c}.d2{color:#e6d38a}
+.linha{display:flex;gap:8px;margin:12px 0;align-items:end;flex-wrap:wrap}.linha label{font-size:14px;color:var(--suave);flex:1 1 130px}
+.passo{display:flex}.passo input{text-align:center;border-inline:0}.passo button{width:44px;padding:0;flex:none;font-size:20px}
+.expr{display:flex;gap:8px;margin:12px 0}.expr button{flex:none}
+.hist{list-style:none;margin:8px 0 0;padding:0;max-height:260px;overflow:auto}
+.hist li{display:flex;gap:10px;border-bottom:1px solid var(--linha);padding:6px 0;font-size:15px}.hist b{font:18px Silkscreen;min-width:2.6ch;text-align:right}.hist time{color:var(--suave);margin-left:auto;font-size:13px}
+.abas{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.abas button{font:18px Pixelify}
+.cab{display:flex;align-items:center;gap:8px;margin:0 0 8px}.cab h2{font-size:24px;margin-right:auto}
+.quem{list-style:none;padding:0;margin:12px 0}.quem li{display:grid;grid-template-columns:52px 1fr 76px 44px;gap:8px;align-items:center;padding:8px;border:2px solid var(--linha);margin-bottom:-2px}
+.quem li.vez{border-color:var(--ambar);position:relative;z-index:1;background:#1b1a14}.quem .det{grid-column:2/5;font-size:14px;color:var(--suave);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.quem .det button{min-height:32px;padding:2px 8px;font-size:14px}.quem strong{overflow-wrap:anywhere}
+.sinos{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;max-width:420px}.sinos button{aspect-ratio:1;padding:0;font-size:0;display:grid;place-items:center}.sinos svg{width:60%}
+.cont{display:flex;align-items:center;gap:12px;margin:8px 0 24px}.cont output{font:44px/1 Silkscreen;min-width:1.5ch;text-align:center}
+.tab button{width:100%;text-align:left;margin-bottom:-2px;display:block}.tab summary{font:20px Silkscreen,monospace;padding:12px 0;cursor:pointer;border-top:2px solid currentColor}.tab .grade{margin-bottom:14px}.tab .res{position:sticky;top:0;z-index:1;padding:10px 14px;margin:0 0 16px;font-size:19px;min-height:52px;background:var(--painel)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 18px}td,th{text-align:left;padding:5px 8px;border-bottom:1px solid var(--linha);vertical-align:top}th{font-weight:400;color:var(--ambar)}
+[hidden]{display:none!important}
+dialog{background:#240c0c;color:var(--texto);border:4px solid var(--espinho);padding:40px;text-align:center;max-width:560px}dialog::backdrop{background:#000c}dialog h2{font-size:80px;color:var(--espinho)}dialog p{font-size:20px}
+@media(max-width:900px){main{grid-template-columns:1fr}main>section+section{border-left:0;border-top:2px solid var(--linha);min-height:0}.dados{grid-template-columns:repeat(4,1fr)}.total{font-size:68px}main>section{padding:16px}.saida{min-height:170px;gap:12px}header p{display:none}header{padding:10px 16px}}
+@media(prefers-reduced-motion:no-preference){.girando{animation:g .09s steps(2) infinite}@keyframes g{50%{transform:rotate(14deg)}}}
+</style>
+<header><div><h1>Mesa de dados</h1><p>Pacto & Brecha. Funciona sem internet.</p></div><button class="ferro" id="ferro">Ferro!</button></header>
+<main>
+<section aria-label="Dados">
+  <div class="saida"><div class="total" id="total" aria-live="polite">·</div><div><div class="caidos" id="caidos"></div><p class="recado" id="recado">Toque num dado.</p><p class="conta" id="conta"></p></div></div>
+  <div class="dados" id="dados"></div>
+  <div class="linha">
+    <label>Quantos<span class="passo"><button data-p="n,-1" aria-label="Menos um dado">−</button><input id="n" type="number" value="1" min="1" max="100"><button data-p="n,1" aria-label="Mais um dado">+</button></span></label>
+    <label>Bônus<span class="passo"><button data-p="b,-1" aria-label="Diminuir bônus">−</button><input id="b" type="number" value="0"><button data-p="b,1" aria-label="Aumentar bônus">+</button></span></label>
+    <label>CD ou Defesa (se quiser)<input id="cd" type="number" placeholder="13"></label>
+  </div>
+  <div class="linha"><button id="boa" aria-pressed="false">Jogada Boa +3</button><button id="ruim" aria-pressed="false">Jogada Ruim −3</button></div>
+  <form class="expr" id="expr"><input id="txt" placeholder="ou escreva: 2d6+1d8+3, 4d6m3" aria-label="Expressão de dados" autocomplete="off" autocapitalize="off"><button>Rolar</button></form>
+  <div class="cab" style="margin-top:20px"><h2>Histórico</h2><button id="limpa">Limpar</button></div>
+  <ol class="hist" id="hist"></ol>
+</section>
+<section aria-label="Mesa">
+  <div class="abas" role="tablist" id="abas"></div>
+  <div data-aba="Iniciativa">
+    <div class="cab"><h2>Rodada <span id="rodada" style="font:22px Silkscreen">1</span></h2><button id="prox">Próximo turno</button><button id="zera">Zerar</button></div>
+    <form class="linha" id="entra"><label style="flex:3 1 150px">Quem<input id="qn" placeholder="Nome" autocomplete="off"></label><label>Bônus<input id="qb" type="number" value="0"></label><label>Vida<input id="qv" type="number"></label><button>Entrar</button></form>
+    <div class="linha"><label>Ou traga do bestiário<select id="bicho"></select></label><button id="traz">Trazer</button></div>
+    <ul class="quem" id="quem"></ul>
+  </div>
+  <div data-aba="Relógio" hidden>
+    <div class="cab"><h2>Badaladas</h2><button id="maior">Usar 12</button><button id="calar">Calar</button></div>
+    <p class="conta">Risque uma quando o grupo demorar, falhar feio ou fizer barulho.</p>
+    <div class="sinos" id="sinos"></div>
+    <h2 style="margin-top:28px;font-size:24px">Brechas do mestre</h2>
+    <div class="cont"><button data-br="-1" aria-label="Gastar uma">−</button><output id="br">4</output><button data-br="1" aria-label="Ganhar uma">+</button></div>
+    <p class="conta">Comece com uma por jogador. Cada 1 natural da mesa soma uma aqui sozinho.</p>
+  </div>
+  <div data-aba="Tabelas" class="tab" hidden><p class="res" id="res" aria-live="polite">Escolha uma tabela.</p><div id="tabs"></div></div>
+  <div data-aba="Regras" hidden id="regras"></div>
+</section>
+</main>
+<dialog id="pausa"><h2>Ferro!</h2><p>A cena parou. Ninguém precisa explicar.</p><p>Mudar, pular, avançar ou só tomar água.</p><button id="volta">Continuar quando todo mundo estiver bem</button></dialog>
+<script>/*DADOSJS*/</script>
+<script>
+const D = /*JSON*/null;
+const $ = s => document.querySelector(s), el = (t, p = {}, ...f) => { const e = Object.assign(document.createElement(t), p); e.append(...f); return e; };
+const FORMA = {
+  2: '<circle class="f" cx="32" cy="32" r="26"/><circle class="r" cx="32" cy="32" r="20"/>', 4: '<path class="f" d="M32 5 60 56H4Z"/>', 6: '<path class="f" d="M8 8H56V56H8Z"/>',
+  8: '<path class="f" d="M32 3 59 32 32 61 5 32Z"/><path class="r" d="M5 32H59"/>', 10: '<path class="f" d="M32 3 60 28 32 61 4 28Z"/><path class="r" d="M4 28 32 42 60 28"/>',
+  12: '<path class="f" d="M32 3 60 24 49 58H15L4 24Z"/>', 20: '<path class="f" d="M32 3 58 18V46L32 61 6 46V18Z"/><path class="r" d="M32 3 50 44H14ZM6 18 14 44 32 61 50 44 58 18"/>', 100: '<path class="f" d="M32 3 60 28 32 61 4 28Z"/><path class="r" d="M32 3V61"/>'
+};
+const svg = (l, t, fora) => `<svg viewBox="0 0 64 64" aria-hidden="true" class="d${FORMA[l] ? l : 6}${fora ? ' fora' : ''}">${FORMA[l] || FORMA[6]}<text x="32" y="${l === 4 ? 40 : 32}"${String(t).length > 2 ? ' style="font-size:16px"' : ''}>${t}</text></svg>`;
+// ---------------------------------------------------------------- memória
+const PADRAO = { hist: [], quem: [], vez: 0, rodada: 1, sinos: 0, max: 6, br: 4 };
+let E = { ...PADRAO };
+try { E = { ...PADRAO, ...JSON.parse(localStorage.getItem('mesa-pacto') || '{}') }; } catch {}
+const guarda = () => { try { localStorage.setItem('mesa-pacto', JSON.stringify(E)); } catch {} };
+// ------------------------------------------------------------------ dados
+for (const l of [4, 6, 8, 10, 12, 20, 100, 2]) {
+  const nome = l === 2 ? 'moeda' : 'd' + l, b = el('button', { innerHTML: svg(l, l === 2 ? '?' : l) + `<span>${nome}</span>`, onclick: () => joga(`${Math.max(1, +$('#n').value || 1)}d${l}`, +$('#b').value || 0) });
+  b.setAttribute('aria-label', 'Rolar ' + nome); b.className = 'd' + l; $('#dados').append(b);
+}
+let plano = 0, giro;
+for (const [id, v] of [['#boa', 3], ['#ruim', -3]]) $(id).onclick = () => { plano = plano === v ? 0 : v; $('#boa').ariaPressed = plano === 3; $('#ruim').ariaPressed = plano === -3; };
+document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { const [id, d] = b.dataset.p.split(','), i = $('#' + id); i.value = Math.max(id === 'n' ? 1 : -99, (+i.value || 0) + +d); });
+$('#expr').onsubmit = e => { e.preventDefault(); joga($('#txt').value, 0); };
+const sinal = n => (n < 0 ? '−' : '+') + Math.abs(n);
+function joga(expr, bonus, quem = '') {
+  let r;
+  try { r = rolar(expr, bonus + plano); } catch (x) { $('#recado').textContent = x.message; return; }
+  const cd = $('#cd').value === '' ? null : +$('#cd').value, dados = r.partes.filter(p => p.dados);
+  const moeda = dados.length === 1 && dados[0].lados === 2;
+  let msg = '', cls = '';
+  if (r.natural === 20) { msg = 'Vinte! Crítico: dobre os dados de dano.'; cls = 'critico'; }
+  else if (r.natural === 1) { msg = 'Um. O mestre ganha uma Brecha.'; cls = 'falha'; E.br++; }
+  else if (moeda) msg = dados[0].dados.map(d => d.valor === 1 ? 'Cara' : 'Coroa').join(', ');
+  else if (cd !== null && r.natural !== null) msg = r.total >= cd ? `Passou da CD ${cd} por ${r.total - cd}.` : `Faltou ${cd - r.total} pra CD ${cd}.`;
+  if (r.natural === 20 && cd !== null) msg += ' Acerta sempre.';
+  const conta = r.partes.map((p, i) => (i || p.sinal < 0 ? (p.sinal < 0 ? ' − ' : ' + ') : '') + (p.dados ? `[${p.dados.map(d => d.fora ? `(${d.valor})` : d.valor).join(' ')}]` : p.fixo)).join('') + (bonus ? ` ${sinal(bonus)}` : '') + (plano ? ` ${sinal(plano)} da jogada` : '');
+  const mostra = () => {
+    $('#total').textContent = r.total; $('#total').className = 'total ' + cls;
+    $('#caidos').innerHTML = dados.flatMap(p => p.dados.slice(0, 40).map(d => svg(p.lados, p.lados === 2 ? (d.valor === 1 ? 'C' : 'K') : d.valor, d.fora))).join('');
+    $('#recado').textContent = msg || (quem ? quem : ''); $('#conta').textContent = `${quem ? quem + ': ' : ''}${expr}  ${conta}`;
+  };
+  clearInterval(giro);
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) mostra();
+  else {
+    let k = 0; $('#total').className = 'total girando';
+    giro = setInterval(() => { if (++k > 5) { clearInterval(giro); mostra(); } else $('#total').textContent = 1 + Math.floor(Math.random() * (dados[0]?.lados || 20)); }, 60);
+  }
+  E.hist.unshift({ t: r.total, c: `${quem ? quem + ' · ' : ''}${expr}${bonus ? sinal(bonus) : ''}${plano ? sinal(plano) : ''}  ${conta}`, h: new Date().toTimeString().slice(0, 5), cls });
+  E.hist.length = Math.min(E.hist.length, 60);
+  if (plano) { plano = 0; $('#boa').ariaPressed = $('#ruim').ariaPressed = false; }
+  pinta(); return r;
+}
+$('#limpa').onclick = () => { E.hist = []; pinta(); };
+// ------------------------------------------------------------- iniciativa
+const ordena = () => E.quem.sort((a, b) => b.ini - a.ini);
+function entra(p) { const vez = E.andou && E.quem[E.vez]; E.quem.push(p); ordena(); E.vez = Math.max(0, E.quem.indexOf(vez)); if (!vez) E.vez = 0; pinta(); }
+$('#entra').onsubmit = e => { e.preventDefault(); const n = $('#qn').value.trim(); if (!n) return $('#qn').focus(); entra({ n, ini: sorteia(20) + (+$('#qb').value || 0), v: $('#qv').value }); $('#qn').value = $('#qv').value = ''; $('#qn').focus(); };
+$('#bicho').append(...D.monstros.map((m, i) => el('option', { value: i, textContent: `${m.nome} · ND ${m.nd}` })));
+$('#traz').onclick = () => { const m = D.monstros[$('#bicho').value], n = E.quem.filter(q => q.base === m.nome).length; entra({ n: m.nome + (n ? ' ' + (n + 1) : ''), base: m.nome, ini: sorteia(20) + Math.floor(m.ataque / 2), v: m.vida, m }); };
+$('#prox').onclick = () => { if (!E.quem.length) return; E.andou = true; if (++E.vez >= E.quem.length) { E.vez = 0; E.rodada++; } pinta(); };
+$('#zera').onclick = () => { E.quem = []; E.vez = 0; E.rodada = 1; E.andou = false; pinta(); };
+// --------------------------------------------------------------- relógio
+const SINO = '<svg viewBox="0 0 12 12" shape-rendering="crispEdges" fill="currentColor"><path d="M5 0h2v1h1v1h1v5h1v1h1v1H1V8h1V7h1V2h1V1h1zM5 10h2v1H5z"/></svg>';
+$('#maior').onclick = () => { E.max = E.max === 6 ? 12 : 6; E.sinos = Math.min(E.sinos, E.max); pinta(); };
+$('#calar').onclick = () => { E.sinos = 0; pinta(); };
+document.querySelectorAll('[data-br]').forEach(b => b.onclick = () => { E.br = Math.max(0, E.br + +b.dataset.br); pinta(); });
+// --------------------------------------------------------------- tabelas
+const tira = l => l[sorteia(l.length) - 1];
+for (const g of [...new Set(D.tabelas.map(t => t.grupo))]) {
+  const d = el('details', { open: !$('#tabs').children.length }, el('summary', { textContent: g })), c = el('div', { className: 'grade' });
+  for (const t of D.tabelas.filter(t => t.grupo === g)) c.append(el('button', { textContent: t.molde ? t.nome : `${t.nome} · 1d${t.itens.length}`, onclick: () => { if (t.molde) { let i = 0; $('#res').textContent = t.molde.replace(/#/g, () => { const x = tira(t.partes[i++]); return x[0].toLowerCase() + x.slice(1); }).replace(/^./, x => x.toUpperCase()); } else { const k = sorteia(t.itens.length); $('#res').textContent = `${k}. ${t.itens[k - 1]}`; } $('#res').scrollIntoView({ block: 'nearest' }); } }));
+  d.append(c); $('#tabs').append(d);
+}
+$('#regras').innerHTML = D.regras;
+// ------------------------------------------------------------------ abas
+document.querySelectorAll('[data-aba]').forEach((d, i) => { const b = el('button', { textContent: d.dataset.aba, role: 'tab', onclick: () => { document.querySelectorAll('[data-aba]').forEach(x => x.hidden = x !== d); document.querySelectorAll('#abas button').forEach(x => { x.ariaPressed = x === b; }); } }); b.ariaPressed = i === 0; $('#abas').append(b); });
+$('#ferro').onclick = () => $('#pausa').showModal(); $('#volta').onclick = () => $('#pausa').close();
+function pinta() {
+  $('#hist').replaceChildren(...E.hist.map(h => el('li', {}, el('b', { textContent: h.t, style: h.cls === 'critico' ? 'color:var(--ambar)' : h.cls === 'falha' ? 'color:var(--espinho)' : '' }), el('span', { textContent: h.c }), el('time', { textContent: h.h }))));
+  $('#rodada').textContent = E.rodada; $('#br').textContent = E.br; $('#maior').textContent = E.max === 6 ? 'Usar 12' : 'Usar 6';
+  $('#quem').replaceChildren(...E.quem.map((q, i) => {
+    const li = el('li', { className: i === E.vez ? 'vez' : '' }), ini = el('input', { type: 'number', value: q.ini, onchange: e => { const v = E.quem[E.vez]; q.ini = +e.target.value; ordena(); E.vez = E.quem.indexOf(v); pinta(); } }), vida = el('input', { type: 'number', value: q.v ?? '', placeholder: 'Vida', oninput: e => { q.v = e.target.value; guarda(); } });
+    ini.setAttribute('aria-label', 'Iniciativa de ' + q.n); vida.setAttribute('aria-label', 'Vida de ' + q.n);
+    const x = el('button', { textContent: '×', onclick: () => { E.quem.splice(i, 1); if (i < E.vez) E.vez--; if (E.vez >= E.quem.length) E.vez = 0; pinta(); } }); x.setAttribute('aria-label', 'Tirar ' + q.n); x.style.padding = 0;
+    li.append(ini, el('strong', { textContent: q.n }), vida, x);
+    if (q.m) li.append(el('div', { className: 'det' }, el('span', { textContent: `Defesa ${q.m.defesa} · CD ${q.m.cd} · ${q.m.desl} m` }), el('button', { textContent: `Ataque +${q.m.ataque}`, onclick: () => joga('d20', q.m.ataque, q.n) }), el('button', { textContent: `Dano ${q.m.dano}`, onclick: () => joga(q.m.dano, 0, q.n) }), el('span', { textContent: 'Fraqueza: ' + q.m.fraq })));
+    return li;
+  }));
+  $('#sinos').replaceChildren(...Array.from({ length: E.max }, (_, i) => { const b = el('button', { innerHTML: SINO, onclick: () => { E.sinos = E.sinos === i + 1 ? i : i + 1; pinta(); } }); b.ariaPressed = i < E.sinos; b.setAttribute('aria-label', `Badalada ${i + 1}`); return b; }));
+  guarda();
+}
+pinta();
+</script>
+</html>

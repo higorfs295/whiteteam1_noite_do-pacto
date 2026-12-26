@@ -1,0 +1,84 @@
+"""
+Simula combates pra calibrar o orçamento de encontro. Uso: python3 simular.py
+
+É um modelo simples: ninguém usa cláusula, posição ou plano; o grupo concentra
+os golpes e os monstros batem em alguém ao acaso. Serve pra comparar encontros
+entre si, não pra prever uma mesa de verdade.
+"""
+import random
+import re
+import sys
+from regras import OFICIOS, dominio, vida, tinta, ficha_monstro
+
+GRUPO = [("bombas", 1, 1, 3, 8), ("lamina", 2, 1, 3, 8), ("quebra", -1, 2, 1, 6), ("escriba", 0, 0, 1, 6)]   # ofício, Corpo, Passo, armadura, dado
+
+
+def rola(d, rnd):
+    n, f, b = re.match(r"(\d+)d(\d+)\+?(\d+)?", d).groups()
+    return sum(rnd.randint(1, int(f)) for _ in range(int(n))) + int(b or 0)
+
+
+def combate(nivel, nds, rnd, papel="agil"):
+    g = []
+    for of, corpo, passo, arm, dado in GRUPO:
+        o = OFICIOS[of]
+        atr = 2 + (nivel >= 4) + (nivel >= 8)
+        g.append(dict(v=vida(o, corpo, nivel), m=vida(o, corpo, nivel), d=10 + passo + arm, a=atr + dominio(nivel), dado=dado, b=atr,
+                      n=1 + (nivel >= 5) + (nivel >= 9), cura=tinta(o, nivel) if of == "escriba" else 0, of=of, fresta=(1 + (nivel >= 5) + (nivel >= 9)) if of == "quebra" else 0))
+    ms = [dict(ficha_monstro(nd, p), nd=nd, p=p) for nd, p in nds]
+    for r in range(1, 40):
+        for p in g:
+            vivos = [m for m in ms if m["vida"] > 0]
+            if not vivos:
+                break
+            if p["v"] <= 0:
+                continue
+            if p["cura"]:                                  # Palavra certa em quem está pior
+                pior = min(g, key=lambda q: q["v"] / q["m"])
+                if pior["v"] < pior["m"] * .4:
+                    pior["v"] = max(0, pior["v"]) + sum(rnd.randint(1, 8) for _ in range(p["n"])) + p["b"]
+                    p["cura"] -= 1
+            alvo = min(vivos, key=lambda m: m["vida"])
+            d = rnd.randint(1, 20)
+            boa = 3 if rnd.random() < .4 else 0            # Jogada Boa em 40% dos ataques
+            if d == 20 or (d > 1 and d + p["a"] + boa >= alvo["defesa"]):
+                dano = sum(rnd.randint(1, p["dado"]) for _ in range(p["n"] * (2 if d == 20 else 1))) + p["b"]
+                if boa:
+                    dano += sum(rnd.randint(1, 6) for _ in range(p["fresta"]))
+                alvo["vida"] -= dano
+        vivos = [m for m in ms if m["vida"] > 0]
+        if not vivos:
+            return True, r, sum(max(0, p["v"]) for p in g) / sum(p["m"] for p in g), sum(p["v"] <= 0 for p in g)
+        for m in vivos:
+            for _ in range(2 if m["p"] == "chefe" else 1):
+                de_pe = [p for p in g if p["v"] > 0]
+                if not de_pe:
+                    return False, r, 0, 4
+                p = rnd.choice(de_pe)
+                d = rnd.randint(1, 20)
+                if d == 20 or (d > 1 and d + m["ataque"] >= p["d"]):
+                    p["v"] -= rola(m["dano"], rnd)
+    return False, 40, 0, 4
+
+
+def relatorio(n=2000):
+    rnd = random.Random(412)
+    print("| Nível | Encontro | Soma de ND | Vitória | Rodadas | Vida que sobra | Caídos |\n|---|---|---|---|---|---|---|")
+    casos = []
+    for nv in (1, 3, 5, 7, 9):
+        for f, nome in ((2, "leve"), (3, "justo"), (4, "duro"), (5, "cruel")):
+            alvo, nds = nv * f, []
+            while alvo > 0:                                # monstros de ND perto do nível
+                x = min(alvo, max(1, nv))
+                nds.append((x, rnd.choice(("agil", "bruto", "atirador"))))
+                alvo -= x
+            casos.append((nv, nome, nds))
+    casos += [(3, "chefe: Bomba", [(4, "chefe")]), (6, "chefe: Mãe-Espinho", [(7, "chefe")]), (8, "chefe: Leviatã", [(9, "chefe")]), (10, "chefe: Tabelião", [(12, "chefe")])]
+    for nv, nome, nds in casos:
+        rs = [combate(nv, nds, rnd) for _ in range(n)]
+        md = lambda i: sum(r[i] for r in rs) / n
+        print(f"| {nv} | {nome} | {sum(x for x, _ in nds)} ({len(nds)}) | {md(0):.0%} | {md(1):.1f} | {md(2):.0%} | {md(3):.1f} |")
+
+
+if __name__ == "__main__":
+    relatorio(int(sys.argv[1]) if len(sys.argv) > 1 else 2000)

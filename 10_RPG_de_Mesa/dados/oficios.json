@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "quebra",
+  "nome": "Quebra-Muralhas",
+  "lema": "Toda parede é uma porta que ninguém terminou.",
+  "exemplo": "Corvina",
+  "atr": "Engenho",
+  "vida": 9,
+  "ganho": 4,
+  "resist": [
+   "Engenho",
+   "Passo"
+  ],
+  "armadura": "leve",
+  "tinta": "2 + metade do nível",
+  "pericias": [
+   "Astúcia",
+   "Furtividade",
+   "Conhecer o terreno",
+   "Vigilância",
+   "Leitura de sala"
+  ],
+  "arma": "Lâmina de caco ou agulheiro",
+  "desc": "Invasor de sistemas, cofres e festas. Você acha o caminho que ninguém viu e quase nunca lembra de contar como.",
+  "hab": [
+   [
+    1,
+    "Ver a fresta",
+    "Uma vez por cena, o mestre aponta a fraqueza de uma porta, sistema, criatura ou argumento. O primeiro ataque ou teste que a use é uma Jogada Boa."
+   ],
+   [
+    1,
+    "Golpe na fresta",
+    "Uma vez por turno, ao acertar com Jogada Boa ou por surpresa, +1d6 de dano (+2d6 no nível 5, +3d6 no 9)."
+   ],
+   [
+    3,
+    "Entrar por onde não dá",
+    "Gaste 1 Tinta pra atravessar uma parede, grade ou barreira de até 1 m de espessura."
+   ],
+   [
+    5,
+    "Sair de cena",
+    "Depois de acertar um ataque, mova-se 6 m sem provocar reação e tente se esconder."
+   ],
+   [
+    7,
+    "Fechadura é opinião",
+    "Você é treinado em Astúcia; se já era, vira mestre. Falha sua em Astúcia nunca dispara alarme."
+   ],
+   [
+    10,
+    "A brecha perfeita",
+    "Uma vez por sessão, declare uma brecha num contrato, plano ou lugar. Ela existe e sempre existiu."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Arrombador",
+    "Portas, cofres e o prazer do clique.",
+    [
+     [
+      2,
+      "Mão rápida",
+      "Abrir, desarmar ou furtar algo pequeno custa ação bônus."
+     ],
+     [
+      6,
+      "Caixa dentro da caixa",
+      "Uma vez por cena, ache um compartimento, senha ou passagem num lugar que você revistou."
+     ],
+     [
+      9,
+      "Sair com o cofre",
+      "Uma vez por sessão, revele que já tinha roubado um objeto que coube na mochila. Diga quando."
+     ]
+    ]
+   ],
+   [
+    "Fantasma de Rede",
+    "Você entra pelo fio e sai pela tela.",
+    [
+     [
+      2,
+      "Usuário fantasma",
+      "Você age em sistemas a até 30 m, sem encostar. Seu primeiro teste neles nunca dispara alarme."
+     ],
+     [
+      6,
+      "Olho emprestado",
+      "1 Tinta: veja e fale por câmera, alto-falante ou drone por uma cena."
+     ],
+     [
+      9,
+      "Desliga e liga",
+      "Uma vez por cena, 2 Tinta: uma máquina ou construto a 18 m perde o próximo turno. Chefe resiste com Vontade."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "perito",
+  "nome": "Perito de Cinzas",
+  "lema": "O estrago sempre deixa assinatura.",
+  "exemplo": "Doc",
+  "atr": "Vontade",
+  "vida": 11,
+  "ganho": 5,
+  "resist": [
+   "Vontade",
+   "Corpo"
+  ],
+  "armadura": "média",
+  "tinta": "2 + metade do nível",
+  "pericias": [
+   "Registro",
+   "Paciência",
+   "Rigor de evidência",
+   "Disciplina de escopo",
+   "Luta"
+  ],
+  "arma": "Revólver de rolha ou bastão de ferro",
+  "desc": "Investigador que chega depois e entende antes. Ensina enquanto trabalha, queira a plateia ou não.",
+  "hab": [
+   [
+    1,
+    "Laudo",
+    "Gaste uma ação observando um inimigo: descubra Vida atual, Defesa e fraqueza dele."
+   ],
+   [
+    1,
+    "Anel de ferro",
+    "Seus ataques contam como ferro. Contra feéricos e bestas do Espinhal, +1d6 de dano."
+   ],
+   [
+    3,
+    "Reconstituir a cena",
+    "Num lugar onde algo aconteceu, faça três perguntas de sim ou não ao mestre. Ele responde a verdade."
+   ],
+   [
+    5,
+    "Eu avisei",
+    "Como reação, quando um aliado a 9 m falhar num teste, ele rola de novo e você explica o erro em voz alta."
+   ],
+   [
+    7,
+    "Caso encerrado",
+    "Contra um alvo do seu Laudo, você acerta crítico com 18, 19 ou 20."
+   ],
+   [
+    10,
+    "Prova irrefutável",
+    "Uma vez por sessão, apresente um fato que registrou nesta campanha. Ninguém na cena consegue negá-lo, nem quem devia poder."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Legista de Contratos",
+    "A causa da morte foi a cláusula nove.",
+    [
+     [
+      2,
+      "Ler o defunto",
+      "Tocando um corpo ou objeto quebrado, saiba a última promessa feita diante dele."
+     ],
+     [
+      6,
+      "Contradição",
+      "Uma vez por cena, aponte uma mentira provada: a pessoa fica Abalada e responde uma pergunta."
+     ],
+     [
+      9,
+      "Reabrir o caso",
+      "Uma vez por sessão, uma cena de até uma semana atrás se mostra ao grupo como foi, de um ponto de vista."
+     ]
+    ]
+   ],
+   [
+    "Caçador de Quebra",
+    "Alguém precisa ir atrás do que sobrou.",
+    [
+     [
+      2,
+      "Presa",
+      "O alvo do seu Laudo sofre +1d6 dos seus ataques e não se esconde de você."
+     ],
+     [
+      6,
+      "Isca",
+      "Diga em voz alta a frase que gerou um monstro: até o fim da rodada, ele só ataca você, e com −3."
+     ],
+     [
+      9,
+      "Ponto final",
+      "Contra o alvo do Laudo com menos de um quarto da Vida, seu acerto encerra a luta: você escolhe se ele cai, foge ou descansa."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "vigia",
+  "nome": "Vigia da Madrugada",
+  "lema": "Alguém precisa estar acordado.",
+  "exemplo": "Lírio",
+  "atr": "Sentidos",
+  "vida": 9,
+  "ganho": 4,
+  "resist": [
+   "Sentidos",
+   "Passo"
+  ],
+  "armadura": "leve",
+  "tinta": "2 + metade do nível",
+  "pericias": [
+   "Vigilância",
+   "Conhecer o terreno",
+   "Furtividade",
+   "Paciência",
+   "Comunicação"
+  ],
+  "arma": "Funda de plasma ou arco de cabo",
+  "desc": "Atirador e analista. Percebe o que mudou de lugar, mesmo quando o painel jura que está tudo verde.",
+  "hab": [
+   [
+    1,
+    "Turno da noite",
+    "Você enxerga no escuro a 18 m e nunca é surpreendido enquanto acordado."
+   ],
+   [
+    1,
+    "Marcar alvo",
+    "Uma ação bônus: o alvo fica Marcado. Você e os aliados causam +1d4 nele até ele cair ou você marcar outro."
+   ],
+   [
+    3,
+    "Correlacionar",
+    "Junte duas pistas aparentemente soltas. O mestre diz se têm relação e, se tiverem, qual a próxima pergunta."
+   ],
+   [
+    5,
+    "Tiro de contenção",
+    "Ao acertar, em vez de dano extra, deixe o alvo Preso até o fim do próximo turno dele."
+   ],
+   [
+    7,
+    "Falso positivo",
+    "Uma vez por cena, transforme um crítico contra um aliado que você enxergue em acerto comum."
+   ],
+   [
+    10,
+    "Não no meu turno",
+    "Uma vez por sessão, quando alguém fosse cair a 0 de Vida, fica com 1 e você age imediatamente."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Olho de Torre",
+    "Longe, quieto e com ângulo.",
+    [
+     [
+      2,
+      "Apoio de tiro",
+      "Se não se mover no turno, seu ataque à distância tem +1d6 de dano."
+     ],
+     [
+      6,
+      "Linha de visada",
+      "Seus ataques à distância ignoram cobertura e dobram o alcance."
+     ],
+     [
+      9,
+      "Um aviso",
+      "Uma vez por cena, reação: atire antes de alguém agir. Se acertar, a ação dele muda pra outra que você permitir."
+     ]
+    ]
+   ],
+   [
+    "Central de Plantão",
+    "Você ouve todo mundo ao mesmo tempo.",
+    [
+     [
+      2,
+      "Canal aberto",
+      "O grupo conversa por você a qualquer distância na mesma cidade, sem que ninguém ouça."
+     ],
+     [
+      6,
+      "Coordenar",
+      "Uma vez por rodada, um aliado que ataque o alvo Marcado pode se mover 3 m antes."
+     ],
+     [
+      9,
+      "Alarme geral",
+      "Uma vez por sessão, ninguém do grupo é surpreendido e todos agem antes do primeiro turno."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "bombas",
+  "nome": "Mestre de Bombas",
+  "lema": "Máquina fala. Eu só escuto.",
+  "exemplo": "Dona Ivone",
+  "atr": "Engenho",
+  "vida": 12,
+  "ganho": 6,
+  "resist": [
+   "Corpo",
+   "Vontade"
+  ],
+  "armadura": "pesada",
+  "tinta": "2 + metade do nível",
+  "pericias": [
+   "Conhecer o terreno",
+   "Ofício",
+   "Sangue-frio",
+   "Fôlego",
+   "Trabalho em equipe"
+  ],
+  "arma": "Chave de cano",
+  "desc": "Operário, mecânica, encanador, maquinista. Aguenta a pressão, literal e figurada, e segura a linha da frente.",
+  "hab": [
+   [
+    1,
+    "Pôr a mão",
+    "Tocando uma máquina, você sabe se funciona, o que dói nela e quem mexeu por último."
+   ],
+   [
+    1,
+    "Segurar a linha",
+    "Como reação, receba no lugar de um aliado ao seu lado um golpe que ia acertá-lo, reduzido em 1d8 + Corpo."
+   ],
+   [
+    3,
+    "Gambiarra",
+    "Gaste 1 Tinta e cinco minutos: conserte algo quebrado ou monte um aparelho que funcione por uma cena."
+   ],
+   [
+    5,
+    "Golpe de aríete",
+    "Gaste 1 Tinta ao acertar: o alvo é empurrado 6 m e cai (Corpo resiste)."
+   ],
+   [
+    7,
+    "Já vi isso antes",
+    "Uma vez por cena, você tem sucesso automático num teste de Conhecer o terreno, Ofício ou Sangue-frio."
+   ],
+   [
+    10,
+    "Trinta anos de casa",
+    "Uma vez por sessão, qualquer lugar vira seu: diga três coisas sobre ele (uma saída, um risco, uma ferramenta) e elas estão lá."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Escora",
+    "Você é a parede.",
+    [
+     [
+      2,
+      "Pé firme",
+      "Você não é empurrado nem derrubado, e inimigo ao seu lado não sai de perto sem levar um ataque seu."
+     ],
+     [
+      6,
+      "Aguenta mais um",
+      "Segurar a linha alcança aliados a até 6 m."
+     ],
+     [
+      9,
+      "Não cai",
+      "Uma vez por sessão, até o fim da cena, dano nenhum te leva abaixo de 1. Depois, você fica Exausto."
+     ]
+    ]
+   ],
+   [
+    "Maquinista",
+    "Tudo que gira te obedece.",
+    [
+     [
+      2,
+      "Torre de sucata",
+      "1 Tinta e uma ação: monte um canhão de rolha (Defesa 13, Vida 3 × nível). Ele ataca uma vez por turno seu: 1d8 + Engenho a 18 m. Dura uma cena."
+     ],
+     [
+      6,
+      "Pé na tábua",
+      "Veículo com você ao volante tem +3 na Defesa e não quebra com 1 no dado."
+     ],
+     [
+      9,
+      "Oficina ambulante",
+      "Gambiarra passa a custar uma ação, e o aparelho dura até alguém desligar."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "tabeliao",
+  "nome": "Tabelião de Prata",
+  "lema": "Está escrito.",
+  "exemplo": "Ysolde",
+  "atr": "Vontade",
+  "vida": 8,
+  "ganho": 4,
+  "resist": [
+   "Vontade",
+   "Voz"
+  ],
+  "armadura": "leve",
+  "tinta": "4 + nível",
+  "pericias": [
+   "Clareza",
+   "Imparcialidade",
+   "Rigor de evidência",
+   "Gestão do tempo",
+   "Sangue-frio"
+  ],
+  "arma": "Pena de prata",
+  "desc": "Conjurador de contratos. A magia dele é redação: cada palavra no lugar certo e o mundo obedece.",
+  "hab": [
+   [
+    1,
+    "Cláusulas",
+    "Você conhece 4 cláusulas do 1º círculo e aprende 1 a cada nível. Ataque e CD usam Vontade."
+   ],
+   [
+    1,
+    "Pacto de palavra",
+    "Duas pessoas que concordem na sua frente ficam obrigadas. Quem quebrar sofre −3 em tudo até reparar."
+   ],
+   [
+    3,
+    "Objeção",
+    "Como reação, gaste 1 Tinta: uma criatura a 18 m refaz uma rolagem e fica com a pior."
+   ],
+   [
+    5,
+    "Pausa",
+    "Uma vez por descanso longo, badale: por uma rodada ninguém ataca. Quem tentar perde a ação."
+   ],
+   [
+    7,
+    "Letra da lei",
+    "Seus aliados não podem ser enganados, encantados ou Abalados a até 9 m de você."
+   ],
+   [
+    10,
+    "Cláusula pétrea",
+    "Uma vez por sessão, escreva uma frase. Até o fim da cena ela é verdade pra todo mundo, inclusive pra você."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Juiz de Campo",
+    "A sentença cabe numa frase.",
+    [
+     [
+      2,
+      "Audiência",
+      "Uma vez por cena, exija que alguém pare e responda uma pergunta antes de atacar de novo (Vontade resiste)."
+     ],
+     [
+      6,
+      "Pena proporcional",
+      "Quem ferir um aliado seu a 18 m sofre 1d8, uma vez por rodada."
+     ],
+     [
+      9,
+      "Trânsito em julgado",
+      "Uma vez por sessão, uma decisão sua não pode ser desfeita por ninguém até o amanhecer."
+     ]
+    ]
+   ],
+   [
+    "Notário do Além",
+    "Morto também assina.",
+    [
+     [
+      2,
+      "Firma reconhecida",
+      "Você vê ecos, mortos e contratos presos a pessoas e pode falar com eles."
+     ],
+     [
+      6,
+      "Procurador",
+      "Uma vez por descanso longo, um eco de ND até metade do seu nível te serve por uma cena, se o assunto interessar a ele."
+     ],
+     [
+      9,
+      "Inventário aberto",
+      "Uma vez por sessão, chame alguém que morreu devendo ao grupo. Ele paga."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "escriba",
+  "nome": "Escriba de Campo",
+  "lema": "Deixa eu anotar isso. Você está bem?",
+  "exemplo": "Bené",
+  "atr": "Voz",
+  "vida": 9,
+  "ganho": 4,
+  "resist": [
+   "Voz",
+   "Sentidos"
+  ],
+  "armadura": "leve",
+  "tinta": "3 + metade do nível",
+  "pericias": [
+   "Leitura de sala",
+   "Rigor de evidência",
+   "Comunicação",
+   "Clareza",
+   "Imparcialidade"
+  ],
+  "arma": "Caderno pesado ou besta de bolso",
+  "desc": "Quem cuida do grupo, da história e dos detalhes. Suporte, diplomata e a única pessoa que sabe que dia é hoje.",
+  "hab": [
+   [
+    1,
+    "Palavra certa",
+    "Ação bônus, 1 Tinta: um aliado que te ouça recupera 1d8 + Voz de Vida (2d8 no nível 5, 3d8 no 9)."
+   ],
+   [
+    1,
+    "Conselho de xadrez",
+    "Uma vez por rodada, sem ação: diga a um aliado o que você faria. Se ele fizer, é uma Jogada Boa."
+   ],
+   [
+    3,
+    "Caderno de couro",
+    "Você aprende 2 cláusulas do 1º círculo. No nível 7, mais 1 do 2º. CD com Voz."
+   ],
+   [
+    5,
+    "Ler a sala",
+    "Ao entrar numa cena social, saiba quem manda, quem tem medo e quem está mentindo por omissão."
+   ],
+   [
+    7,
+    "Roque",
+    "Uma vez por cena, troque instantaneamente dois aliados de lugar."
+   ],
+   [
+    10,
+    "A história vai lembrar",
+    "Uma vez por sessão, conte o que um aliado fez de melhor. O grupo inteiro recupera toda a Tinta e 1 Brecha."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Mestre de Ensino",
+    "Errar aqui, comigo, pra não errar lá.",
+    [
+     [
+      2,
+      "De novo, devagar",
+      "Aliado que falhou num teste tem Jogada Boa se tentar a mesma coisa outra vez na cena."
+     ],
+     [
+      6,
+      "Dever de casa",
+      "Num descanso longo, dê a um aliado o treino numa perícia sua até o próximo."
+     ],
+     [
+      9,
+      "Formatura",
+      "Uma vez por sessão, um aliado usa uma habilidade de ofício sua de nível 5 ou menos como se fosse dele."
+     ]
+    ]
+   ],
+   [
+    "Cronista de Estrada",
+    "Alguém tem que contar isso direito.",
+    [
+     [
+      2,
+      "Fama emprestada",
+      "Num lugar novo, decida o que o povo já ouviu falar do grupo. Vale +3 na primeira conversa."
+     ],
+     [
+      6,
+      "Citar a fonte",
+      "Uma vez por cena, uma informação anotada em sessão anterior vale como sucesso em Registro ou Rigor de evidência."
+     ],
+     [
+      9,
+      "Contada de outro jeito",
+      "Uma vez por sessão, reconte uma cena que acabou de acontecer. Um detalhe muda, se ninguém tiver visto de perto."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "lamina",
+  "nome": "Lâmina de Aluguel",
+  "lema": "Metade agora, metade quando eu voltar.",
+  "exemplo": "novo",
+  "atr": "Corpo",
+  "vida": 12,
+  "ganho": 6,
+  "resist": [
+   "Corpo",
+   "Passo"
+  ],
+  "armadura": "pesada",
+  "tinta": "2 + metade do nível",
+  "pericias": [
+   "Luta",
+   "Fôlego",
+   "Sangue-frio",
+   "Disciplina de escopo",
+   "Trabalho em equipe"
+  ],
+  "arma": "Espada de vidro-néon ou marreta",
+  "desc": "Guarda-costas, duelista, segurança de festa. Luta por contrato e cumpre, o que num mundo desses é quase nobreza.",
+  "hab": [
+   [
+    1,
+    "Contrato de sangue",
+    "No começo da cena, jure proteger alguém ou derrubar alguém. Contra quem atrapalhar, +2 no dano (+4 no nível 7)."
+   ],
+   [
+    1,
+    "Segundo fôlego",
+    "Uma vez por cena, ação bônus: recupere 1d10 + nível de Vida."
+   ],
+   [
+    3,
+    "Postura",
+    "Escolha no começo do turno: +2 na Defesa ou +2 no ataque."
+   ],
+   [
+    5,
+    "Dois golpes",
+    "Quando atacar no seu turno, ataque duas vezes. Substitui o dado extra dos níveis 5 e 9."
+   ],
+   [
+    7,
+    "Cláusula de não rendição",
+    "Quando cair a 0 de Vida, você continua lutando até o fim do próximo turno."
+   ],
+   [
+    10,
+    "Preço final",
+    "Uma vez por sessão, um ataque seu acerta, é crítico e ninguém pode reagir."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Duelista",
+    "Um de cada vez, por favor.",
+    [
+     [
+      2,
+      "Passo e resposta",
+      "Quando alguém errar você corpo a corpo, reação: ataque de volta."
+     ],
+     [
+      6,
+      "Desafio",
+      "Ação bônus: um inimigo que te ouça só ataca outro com −3, enquanto você também só atacar a ele."
+     ],
+     [
+      9,
+      "Última lição",
+      "No Desafio, seus críticos acontecem com 18, 19 ou 20."
+     ]
+    ]
+   ],
+   [
+    "Capitão de Bando",
+    "Contrato em grupo sai mais barato.",
+    [
+     [
+      2,
+      "Junto!",
+      "Uma vez por cena, no seu turno, dois aliados se movem 6 m sem provocar reação."
+     ],
+     [
+      6,
+      "Formação",
+      "Aliados ao seu lado têm +1 na Defesa e não ficam Abalados."
+     ],
+     [
+      9,
+      "Agora!",
+      "Uma vez por sessão, todo aliado que te ouve faz um ataque imediatamente."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "tecelao",
+  "nome": "Tecelão de Néon",
+  "lema": "A chuva é tinta. Então eu escrevo.",
+  "exemplo": "novo",
+  "atr": "Sentidos",
+  "vida": 7,
+  "ganho": 3,
+  "resist": [
+   "Sentidos",
+   "Engenho"
+  ],
+  "armadura": "nenhuma",
+  "tinta": "4 + nível",
+  "pericias": [
+   "Astúcia",
+   "Vigilância",
+   "Fôlego",
+   "Leitura de sala",
+   "Gestão do tempo"
+  ],
+  "arma": "Tubo de néon",
+  "desc": "Artista de rua que descobriu que a chuva obedece. Cláusula sem papel, escrita no ar, torta e brilhante.",
+  "hab": [
+   [
+    1,
+    "Cláusulas",
+    "Você conhece 4 cláusulas do 1º círculo e aprende 1 a cada nível. Ataque e CD usam Sentidos."
+   ],
+   [
+    1,
+    "Beber a chuva",
+    "Uma vez por cena, sob chuva ou perto de letreiro, recupere 2 de Tinta e brilhe até o fim dela."
+   ],
+   [
+    3,
+    "Letreiro",
+    "Crie uma imagem luminosa de até 3 m, com som, por uma cena. Quem tocar percebe."
+   ],
+   [
+    5,
+    "Curto-circuito",
+    "Ao causar dano com cláusula, gaste +1 Tinta pra atingir um segundo alvo a até 6 m do primeiro."
+   ],
+   [
+    7,
+    "Mutação controlada",
+    "Uma vez por descanso longo, escolha por uma cena: asas (voo 12 m), escamas (+3 Defesa) ou três olhos (Vigilância sempre 20)."
+   ],
+   [
+    10,
+    "Tempestade",
+    "Uma vez por sessão, chova. Toda cláusula sua custa 0 até o fim da cena, e o mestre ganha 2 Brechas."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Prisma",
+    "Uma luz, sete problemas.",
+    [
+     [
+      2,
+      "Trocar a cor",
+      "O dano das suas cláusulas pode ser de luz, fogo, frio ou choque, à sua escolha."
+     ],
+     [
+      6,
+      "Refratar",
+      "Uma vez por cena, uma cláusula de um alvo só atinge três, a 9 m um do outro."
+     ],
+     [
+      9,
+      "Branco total",
+      "Uma vez por sessão, 3 Tinta: todo inimigo a 18 m sofre 6d6 e fica Ofuscado, Corpo pra metade."
+     ]
+    ]
+   ],
+   [
+    "Pele de Néon",
+    "A mutação é você.",
+    [
+     [
+      2,
+      "Traço instável",
+      "Depois de usar cláusula, role 1d4 até o próximo turno: 1, você brilha e fica Marcado; 2, +2 na Defesa; 3, +6 m; 4, garras de luz (1d8, usam Sentidos)."
+     ],
+     [
+      6,
+      "Aprender a pele",
+      "Você escolhe o resultado do Traço instável."
+     ],
+     [
+      9,
+      "Não era só tinta",
+      "Mutação controlada pode ser usada uma vez por cena, e você escolhe duas formas de uma vez."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "batedor",
+  "nome": "Batedor de Trilha",
+  "lema": "O caminho fala. O difícil é ele parar.",
+  "exemplo": "",
+  "atr": "Sentidos",
+  "vida": 10,
+  "ganho": 5,
+  "resist": [
+   "Sentidos",
+   "Corpo"
+  ],
+  "armadura": "média",
+  "tinta": "2 + metade do nível",
+  "pericias": [
+   "Conhecer o terreno",
+   "Vigilância",
+   "Fôlego",
+   "Furtividade",
+   "Paciência"
+  ],
+  "arma": "Arco de cabo ou lança de costela",
+  "desc": "Guia de savana, túnel, duna ou tempestade. Você vai na frente, volta com notícia e raramente volta sozinho.",
+  "hab": [
+   [
+    1,
+    "Bicho de trilha",
+    "Você tem um companheiro animal ou máquina pequena: Vida 5 × nível, Defesa 13, obedece ordem simples. Uma vez por turno, se ele estiver ao lado do alvo, seu ataque é Jogada Boa. Se cair, volta depois de um descanso longo."
+   ],
+   [
+    1,
+    "Ler o chão",
+    "Diante de um rastro, você sabe quantos passaram, há quanto tempo e se estavam com pressa, sem teste."
+   ],
+   [
+    3,
+    "Terreno conhecido",
+    "Escolha duas das oito terras. Nelas, o grupo não sofre com o clima nem perde o caminho. Escolha outra no nível 6 e no 9."
+   ],
+   [
+    5,
+    "Os dois ao mesmo tempo",
+    "Quando você ataca, o companheiro também age: causa 1d8 + Sentidos, derruba ou traz um objeto."
+   ],
+   [
+    7,
+    "Passagem",
+    "Uma vez por cena, você e quem te seguir atravessam terreno difícil, armadilha ou linha inimiga sem sofrer nada no caminho."
+   ],
+   [
+    10,
+    "Eu já estive aqui",
+    "Uma vez por sessão, declare que o grupo já chegou. A viagem ou travessia termina agora, e vocês escolhem por onde entram."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Voz da Matilha",
+    "Você nunca caça sozinho.",
+    [
+     [
+      2,
+      "Pelo e dente",
+      "Seu companheiro ganha +2 na Defesa e +2 × nível de Vida."
+     ],
+     [
+      6,
+      "Dois rastros",
+      "Você ganha um segundo companheiro."
+     ],
+     [
+      9,
+      "Uivo de volta",
+      "Uma vez por sessão, os bichos da região atendem: por uma cena, fazem uma coisa que bichos fariam."
+     ]
+    ]
+   ],
+   [
+    "Mapeador",
+    "Lugar sem mapa é só lugar com medo de você.",
+    [
+     [
+      2,
+      "Croqui",
+      "Dez minutos observando um lugar: o mestre diz uma entrada, um perigo e um esconderijo."
+     ],
+     [
+      6,
+      "Atalho",
+      "Uma vez por viagem, corte um dia do caminho."
+     ],
+     [
+      9,
+      "O mapa manda",
+      "Uma vez por sessão, desenhe uma passagem num mapa. Ela está lá, e alguém a usa."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fera",
+  "nome": "Fera de Roda",
+  "lema": "Primeiro a gente uiva. Depois a gente conversa.",
+  "exemplo": "",
+  "atr": "Corpo",
+  "vida": 14,
+  "ganho": 7,
+  "resist": [
+   "Corpo",
+   "Vontade"
+  ],
+  "armadura": "média",
+  "tinta": "1 + metade do nível",
+  "pericias": [
+   "Luta",
+   "Fôlego",
+   "Sangue-frio",
+   "Leitura de sala",
+   "Trabalho em equipe"
+  ],
+  "arma": "Marreta ou garras de osso",
+  "desc": "Quem luta no meio da roda pra que ninguém precise lutar em volta dela. Não é preciso ser feral. É preciso não ter vergonha de rosnar.",
+  "hab": [
+   [
+    1,
+    "Sangue quente",
+    "Ação bônus, duas vezes por descanso longo (três no nível 5, quatro no 9): por uma cena, +2 de dano corpo a corpo (+3 no 5, +4 no 9) e todo dano físico que você sofre cai em 2. Enquanto durar, você não usa cláusula nem recua por vontade própria."
+   ],
+   [
+    1,
+    "Rosnado",
+    "Uma ação: um inimigo a 9 m faz Vontade ou fica Abalado. Contra quem já está ferido, é Jogada Boa."
+   ],
+   [
+    3,
+    "Cicatriz que ensina",
+    "Quando um tipo de ataque te acertar, os próximos iguais àquele, na mesma cena, têm −3 contra você."
+   ],
+   [
+    5,
+    "Derrubar o maior",
+    "Ao acertar alguém maior que você, escolha: ele cai ou solta o que está segurando."
+   ],
+   [
+    7,
+    "Ninguém fica pra trás",
+    "Uma vez por cena, quando um aliado cair, mova-se até ele e ataque quem o derrubou, fora do seu turno."
+   ],
+   [
+    10,
+    "A roda inteira",
+    "Uma vez por sessão, uive. Até o fim da cena, todo aliado que ouvir tem Sangue quente, e ninguém cai enquanto você estiver de pé."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Dente",
+    "A distância mais curta entre dois pontos é você.",
+    [
+     [
+      2,
+      "Bote",
+      "No primeiro turno da cena, mova-se o dobro e ataque com Jogada Boa."
+     ],
+     [
+      6,
+      "Rasgar",
+      "Durante o Sangue quente, quem você acertar perde 1d6 de Vida no começo do turno, até alguém gastar uma ação estancando."
+     ],
+     [
+      9,
+      "Fome",
+      "Ao derrubar um inimigo, ataque de novo. Uma vez por turno."
+     ]
+    ]
+   ],
+   [
+    "Guardião da Roda",
+    "O bicho grande dorme na porta.",
+    [
+     [
+      2,
+      "Olha pra mim",
+      "Quem você ferir tem −3 pra atacar qualquer outro até o seu próximo turno."
+     ],
+     [
+      6,
+      "Couro grosso",
+      "O Sangue quente reduz o dano em 4 e vale também contra fogo, frio e choque."
+     ],
+     [
+      9,
+      "Dívida de sangue",
+      "Uma vez por cena, sofra você o dano que um aliado ia sofrer, a qualquer distância que você enxergue."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "enxertador",
+  "nome": "Enxertador",
+  "lema": "Carne é só o modelo de entrada.",
+  "exemplo": "",
+  "atr": "Engenho",
+  "vida": 9,
+  "ganho": 4,
+  "resist": [
+   "Engenho",
+   "Sentidos"
+  ],
+  "armadura": "leve",
+  "tinta": "3 + metade do nível",
+  "pericias": [
+   "Ofício",
+   "Clareza",
+   "Astúcia",
+   "Sangue-frio",
+   "Rigor de evidência"
+  ],
+  "arma": "Serra de osso ou agulheiro",
+  "desc": "Médico, mecânico ou os dois, dependendo de quem está na mesa. Você conserta gente que veio com manual e gente que perdeu o seu.",
+  "hab": [
+   [
+    1,
+    "Drone de bancada",
+    "Você construiu um ajudante voador do tamanho de um pão. Ele carrega 5 kg, enxerga por você a 100 m e tem 1 de Vida. Refazê-lo leva um descanso curto."
+   ],
+   [
+    1,
+    "Remendo quente",
+    "Uma ação, 1 Tinta: recupere 1d8 + Engenho de Vida de criatura ou máquina a seu alcance (2d8 no nível 5, 3d8 no 9). Funciona em qualquer povo."
+   ],
+   [
+    3,
+    "Instalar",
+    "Num descanso longo, você instala ou tira implantes sem clínica. Você e seus pacientes aguentam um a mais."
+   ],
+   [
+    5,
+    "Sobrecarga",
+    "Ação bônus, 1 Tinta: a arma ou o implante de um aliado causa +2d6 no próximo acerto. Depois, um 1 no dado o desliga até o fim da cena."
+   ],
+   [
+    7,
+    "Peça de reposição",
+    "Uma vez por cena, cancele uma condição ou um crítico sofrido por alguém que você já remendou hoje."
+   ],
+   [
+    10,
+    "Obra-prima",
+    "Construa uma coisa que não deveria funcionar. Uma vez por sessão, ela funciona. O mestre diz o que ela pede em troca."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Cirurgião de Beco",
+    "Sem licença, sem recibo, sem óbito.",
+    [
+     [
+      2,
+      "Mão que não treme",
+      "Remendo quente também tira uma condição."
+     ],
+     [
+      6,
+      "Troca de emergência",
+      "Uma vez por cena, 2 Tinta: um aliado com 0 de Vida volta com metade da máxima e um defeito novo até o descanso."
+     ],
+     [
+      9,
+      "Ninguém morre hoje",
+      "Uma vez por sessão, no terceiro sino contra de alguém, ele fica vivo com uma peça nova. Escolha um implante do 1º grau, de graça."
+     ]
+    ]
+   ],
+   [
+    "Mestre de Drones",
+    "Um é companhia. Doze é argumento.",
+    [
+     [
+      2,
+      "Esquadrilha",
+      "Você tem três drones. Numa ação bônus, um deles ataca: 1d6 + Engenho a 30 m."
+     ],
+     [
+      6,
+      "Parede de hélice",
+      "Reação: perca um drone pra anular um ataque contra alguém a 9 m dele."
+     ],
+     [
+      9,
+      "Nuvem",
+      "Uma vez por sessão, por uma cena, os drones são um enxame: 3d6 por turno num raio de 3 m, e a área é cobertura pra quem você quiser."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "cantador",
+  "nome": "Cantador de Varanda",
+  "lema": "Enquanto eu cantar, isto aqui não cai.",
+  "exemplo": "",
+  "atr": "Voz",
+  "vida": 8,
+  "ganho": 4,
+  "resist": [
+   "Voz",
+   "Passo"
+  ],
+  "armadura": "leve",
+  "tinta": "4 + nível",
+  "pericias": [
+   "Comunicação",
+   "Leitura de sala",
+   "Fôlego",
+   "Gestão do tempo",
+   "Disciplina de escopo"
+  ],
+  "arma": "Besta de bolso ou sino de mão",
+  "desc": "Nas Varandas, cantar é engenharia. Fora delas, continua sendo: você segura ponte, plateia e gente assustada com a mesma nota.",
+  "hab": [
+   [
+    1,
+    "Refrão",
+    "Ação bônus, 1 Tinta: comece um refrão que dura enquanto você cantar (uma cena, no máximo). Aliados a 18 m têm, à sua escolha, +1 na Defesa, +1d4 de dano ou +3 m de deslocamento. Um refrão por vez. Sofrer dano pede Voz, CD 13, pra não parar."
+   ],
+   [
+    1,
+    "Cláusulas",
+    "Você conhece 2 cláusulas do 1º círculo e aprende 1 a cada dois níveis. Ataque e CD usam Voz."
+   ],
+   [
+    3,
+    "Nota que quebra vidro",
+    "Uma ação, 1 Tinta: cone de 6 m, 2d8 de dano, Corpo pra metade. Dobra contra vidro, gelo e construto."
+   ],
+   [
+    5,
+    "Segunda voz",
+    "Outro personagem pode cantar com você gastando a ação bônus dele. Enquanto os dois cantarem, valem dois refrões."
+   ],
+   [
+    7,
+    "Todo mundo sabe essa",
+    "Uma vez por cena, uma multidão, tripulação ou plateia faz junto uma coisa simples que você pedir cantando."
+   ],
+   [
+    10,
+    "Sustentar",
+    "Uma vez por sessão, escolha uma coisa que está caindo, acabando ou morrendo. Enquanto você cantar, não cai. Quando parar, cai."
+   ]
+  ],
+  "caminhos": [
+   [
+    "Voz de Tempestade",
+    "Canta pra fora.",
+    [
+     [
+      2,
+      "Trovoada",
+      "Nota que quebra vidro também empurra 6 m."
+     ],
+     [
+      6,
+      "Raio no refrão",
+      "Enquanto um refrão durar, uma vez por turno seu, 1d10 de choque num inimigo a 18 m."
+     ],
+     [
+      9,
+      "Olho do furacão",
+      "Uma vez por sessão, vento por uma cena: projétil não acerta quem você proteger, e inimigos andam metade."
+     ]
+    ]
+   ],
+   [
+    "Voz de Ninar",
+    "Canta pra dentro.",
+    [
+     [
+      2,
+      "Colo",
+      "Quem descansar ouvindo você recupera toda a Vida no descanso curto."
+     ],
+     [
+      6,
+      "Desarmar",
+      "Uma vez por cena, um inimigo que não esteja ferido ouve em vez de atacar, por uma rodada (Vontade resiste)."
+     ],
+     [
+      9,
+      "Lembrar o nome",
+      "Uma vez por sessão, cante o nome de alguém dominado, transformado ou esquecido. Ele volta a si."
+     ]
+    ]
+   ]
+  ]
+ }
+]

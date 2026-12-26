@@ -1,0 +1,100 @@
+[
+ [
+  1,
+  "Olho de vidro bom",
+  "Enxergue no escuro a 18 m e aproxime a imagem como luneta.",
+  "Pisca vermelho quando você mente.",
+  80
+ ],
+ [
+  1,
+  "Mão-ferramenta",
+  "Vale por kit de ferramentas. Desarmado, 1d6.",
+  "Aperta demais quando você está nervoso.",
+  70
+ ],
+ [
+  1,
+  "Pulmão de filtro",
+  "Ignore gás, fumaça e veneno no ar. Prenda o fôlego por dez minutos.",
+  "Faz barulho de cafeteira.",
+  90
+ ],
+ [
+  1,
+  "Placa no peito",
+  "+1 na Defesa, sem armadura pesada.",
+  "Ímã forte te arrasta 3 m.",
+  100
+ ],
+ [
+  1,
+  "Rádio de osso",
+  "Converse em silêncio com quem tiver outro, a até 5 km.",
+  "Às vezes pega a novela.",
+  60
+ ],
+ [
+  1,
+  "Mola no tornozelo",
+  "Salte 6 m e corra 3 m a mais por turno.",
+  "Range em piso de madeira.",
+  80
+ ],
+ [
+  2,
+  "Lâmina de antebraço",
+  "1d8, leve, usa Passo ou Corpo. Ninguém acha em revista comum.",
+  "Prende na manga em 1 no dado.",
+  220
+ ],
+ [
+  2,
+  "Segundo coração",
+  "Uma vez por descanso longo, volte de 0 com um quarto da Vida.",
+  "Bate fora de ritmo. Quem tem bom ouvido te acha.",
+  300
+ ],
+ [
+  2,
+  "Memória lateral",
+  "Grave o que vê. Uma vez por cena, sucesso em Registro.",
+  "Grava também o que você queria esquecer.",
+  250
+ ],
+ [
+  2,
+  "Pele camaleoa",
+  "+3 em Furtividade parado, e a cor muda à vontade.",
+  "Mostra o seu humor sem pedir licença.",
+  240
+ ],
+ [
+  2,
+  "Braço de guindaste",
+  "Levante 300 kg. +2 de dano com arma de duas mãos.",
+  "−1 em Furtividade.",
+  260
+ ],
+ [
+  3,
+  "Asas dobráveis",
+  "Voo de 12 m, por uma cena, uma vez por descanso curto.",
+  "Em lugar apertado não abrem, só tentam.",
+  600
+ ],
+ [
+  3,
+  "Reflexo comprado",
+  "Uma vez por cena, aja de novo no fim da rodada.",
+  "No dia seguinte você está sempre meio segundo atrasado: Exausto até comer.",
+  800
+ ],
+ [
+  3,
+  "Vaga na nuvem",
+  "Se você morrer, uma cópia sua acorda na clínica mais próxima sem lembrar da última sessão.",
+  "A cópia deve à clínica, e a clínica cobra.",
+  1000
+ ]
+]

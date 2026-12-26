@@ -8,7 +8,7 @@ As pastas 01 a 08 são versões finais de uma apresentação que já aconteceu, 
 ## 2. Um tema só: promessa quebrada
 A história original gira em torno de regra, brecha, dívida e registro. Em vez de importar um bestiário genérico, **todo monstro nasce de uma promessa quebrada**. Isso dá um motivo pra cada bicho, uma fraqueza que se descobre conversando e um jeito de criar monstro novo: comece pela frase.
 
-## 3. Povos: de três pra onze
+## 3. Povos: de três pra onze (primeira versão; ver 10 a 12)
 O pedido era pelo menos dobrar. O original tem feéricos, humanos e o meio-fada (Lírio). Entraram oito, escolhidos pra encostar no tema: quem tem ferro no sangue (ferrenhos), quem foi nomeado (nomeados), quem morreu com contrato aberto (ecos), quem não tem "meu" (miceliais) e assim por diante. Os **urutaus** homenageiam o nome do grupo; o logo da UrutauSec **não** foi usado, porque é restrito ao material do grupo.
 
 Nenhum povo é vilão por natureza.
@@ -30,3 +30,24 @@ Os sprites originais são de frente e têm um quadro só, então não servem pra
 
 ## 9. Sem Valorant
 Os paralelos com agentes do Valorant ficaram na apresentação. O próprio repositório registra que a política da Riot não permite usar a propriedade intelectual dela em jogos e aplicativos, e os dois projetos novos são jogos.
+
+## 10. Trocado deixou de ser povo
+A primeira versão tratava "trocado" como a raça dos meio-fada, porque Lírio é as duas coisas. Estava errado: misturava ascendência com biografia e fazia todo híbrido parecer resultado de um rapto. Agora **híbrido** é uma regra que vale pra qualquer par de povos, com 16 misturas que têm nome e arte, e **trocado** é um passado possível, que no RPG virou antecedente. A ficha do Lírio não perdeu nada: ele é meio-fada e foi trocado.
+
+## 11. Onze povos novos
+Entraram onze: ferais, goblins, ciborgues, androides, enxames, bis, toupos, quitinos, pálidos, alísios e teiús. Critérios:
+
+- **Ferais** são gente de duas peles, não doença. Lobisomem é uma das sete linhagens. A maldição clássica continua existindo, separada, com o nome de Mordida, porque "maldição" e "etnia" não podem ser a mesma palavra num jogo em que as pessoas vão escolher ser um.
+- **Goblins** são os clássicos: pequenos, verdes, ladrões na fama. A fama é discutida dentro do mundo. Hobgoblin, bicho-papão e gremlin vêm do folclore, sem nada copiado de outro RPG.
+- **Quatro povos tecnológicos**, porque "robô" não é uma ideia só: carne com peça (ciborgue), pessoa fabricada (androide), pessoa espalhada (enxame) e pessoa copiada (bis). Os nomeados continuam sendo coisa que acordou.
+- **Três subterrâneos**: quem constrói lá embaixo (toupo), quem vive em colmeia (quitino) e quem fugiu pra lá (pálido).
+
+## 12. O mundo cresceu pra fora, sem mudar o que já estava escrito
+O mapa antigo virou o de **uma** das oito terras, e no mapa-múndi ele aparece na escala certa: um décimo do lado, um centésimo da área. Pra que as outras não fossem as Cortes com outra tinta, cada uma ganhou um jeito próprio de segurar a palavra (matilha, licença, troca, testamento, escuro, canto, nó), e daí saem a lei, os monstros e o tipo de aventura.
+
+O enredo da Primeira Cláusula agora ameaça as Cortes, e não o planeta. Quem quiser a versão antiga, em que tudo está ligado, encontra a opção em `05_Segredos.md`.
+
+O arquivo `Mapa_de_Arrebol.png` passou a se chamar `Mapa_das_Cortes.png`, porque o nome antigo ficou falso.
+
+## 13. O jogo 2D não foi alterado
+O jogo se passa nas Cortes e usa as 34 espécies que têm o campo `jogo` (comportamento e velocidade). As 28 novas não têm, então ficam de fora: `11_Jogo_2D/fonte/bestiario.js` faz esse filtro. Pra pôr uma criatura nova no jogo, falta escrever esse campo e dar a ela uma região de lá.

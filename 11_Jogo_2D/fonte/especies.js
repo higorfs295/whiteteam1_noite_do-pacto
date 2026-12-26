@@ -1,5 +1,5 @@
 // Traduz o Bestiário (pasta 09) pra números de jogo. Não há monstro escrito à mão aqui: só as contas.
-import MONSTROS from '../../09_Universo_Expandido/dados/monstros.json' with { type: 'json' };
+import { MONSTROS } from './bestiario.js';
 const PAPEL = { bruto: [1.3, 0, 1.15], agil: [.8, 0, 1], atirador: [.85, 0, 1], conjurador: [.75, 0, 1.05], enxame: [.7, 0, .85], guardiao: [1.1, 3, .9], chefe: [1, 2, 1] };
 // Elemento que dobra o dano, lido do campo "fraqueza" de cada ficha. Quem não tem elemento usa outra regra (ver DECISOES.md).
 export const FRACO = { rato: 'som', lodo: 'gelo', pixel: 'luz', espinheiro: 'fogo', aranha: 'fogo', escorpiao: 'agua', golem: 'oficio', bomba: 'oficio', cupim: 'fogo', lobo: 'fogo', salamandra: 'agua', mariposa: 'luz', rainha: 'ferro', goteira: 'oficio', caranguejo: 'oficio' };

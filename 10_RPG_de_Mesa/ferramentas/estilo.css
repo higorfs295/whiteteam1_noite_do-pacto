@@ -1,0 +1,36 @@
+@font-face{font-family:Titillium;src:url(FONTES/TitilliumWeb-Regular.ttf)}
+@font-face{font-family:Titillium;font-weight:600;src:url(FONTES/TitilliumWeb-SemiBold.ttf)}
+@font-face{font-family:Titillium;font-weight:700;src:url(FONTES/TitilliumWeb-Bold.ttf)}
+@font-face{font-family:Titillium;font-style:italic;src:url(FONTES/TitilliumWeb-Italic.ttf)}
+@font-face{font-family:Dosis;src:url(FONTES/Dosis-Regular.ttf)}
+@font-face{font-family:Dosis;font-weight:700;src:url(FONTES/Dosis-Bold.ttf)}
+:root{--navy:#12324A;--tinta:#18222D;--suave:#44505D;--painel:#F1F3F5;--papel:#F8F6F1;--ambar:#F0B44C;--ambar2:#94600E;--realce:#FBE3B0}
+*{box-sizing:border-box}
+html{font:9.6pt/1.42 Titillium,sans-serif;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0}
+h1,h2,h3,h4{font-family:Dosis,sans-serif;color:var(--navy);line-height:1.12;break-after:avoid;margin:0}
+h1{font-size:30pt;margin:0 0 8pt}
+h2{font-size:19pt;margin:16pt 0 6pt;padding-top:5pt;border-top:1.2pt solid var(--navy)}
+h3{font-size:13.5pt;margin:11pt 0 3pt}
+h4{font-size:11pt;margin:8pt 0 2pt;color:var(--ambar2)}
+p{margin:0 0 5.5pt;orphans:3;widows:3}
+ul,ol{margin:0 0 6pt;padding-left:13pt}li{margin:0 0 2pt}
+blockquote{margin:6pt 0 8pt;padding:6pt 9pt;background:var(--papel);border:.6pt solid #d9d2c0;font-style:italic;break-inside:avoid}
+blockquote p:last-child{margin:0}
+table{border-collapse:collapse;width:100%;margin:5pt 0 9pt;font-size:8.6pt;line-height:1.3}
+th{font-family:Dosis;text-align:left;background:var(--navy);color:#fff;padding:3pt 5pt;font-size:9pt}
+td{padding:2.8pt 5pt;border-bottom:.5pt solid #cfd5da;vertical-align:top}
+tr{break-inside:avoid}thead{display:table-header-group}
+tbody tr:nth-child(even) td{background:var(--painel)}
+a{color:inherit;text-decoration:none}
+hr{border:0;border-top:.6pt solid #cfd5da;margin:8pt 0}
+code{font:8.6pt monospace}
+img{max-width:100%;image-rendering:pixelated}
+.colunas{margin-bottom:4pt;column-count:2;column-gap:20pt}
+.capa{height:261mm;break-after:page;background:var(--navy);color:#fff;margin:-0mm;padding:22mm 16mm 14mm;display:flex;flex-direction:column}
+.capa h1{color:#fff;font-size:44pt;margin:0 0 6pt}.capa .sub{font-size:14pt;color:var(--realce);max-width:120mm}
+.capa .figuras{margin:auto 0;display:flex;align-items:flex-end;gap:9mm;flex-wrap:wrap}.capa .figuras img{height:44mm}
+.capa .mapa{margin:auto 0}.capa .mapa img{width:100%}
+.capa .pe{font-size:9pt;color:#c7d3dc}
+.indice{margin:0 0 12pt}.indice h2{border:0;margin-top:0}.indice ol{list-style:none;padding:0;font-size:10.5pt;column-count:2;column-gap:20pt}.indice li{margin:0 0 5pt}
+.bloco{break-inside:avoid}

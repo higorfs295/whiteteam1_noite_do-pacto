@@ -6,7 +6,7 @@
 
 1. A **chuva de néon é tinta**: as assinaturas dos contratos antigos estão evaporando, porque a Primeira Cláusula tem prazo e ele está no fim.
 2. A **Casa Vésper não limpa a água: ela separa a tinta**. A tinta desce pela casa de bombas velha até o Núcleo e reescreve, gota a gota, a Primeira Cláusula. Foi isso que a Corte da Brasa deixou no lugar dela como garantia.
-3. O contrato da Casa Vésper dura **noventa e nove anos e uma noite**. Vencendo, as bombas param, a Cláusula termina de apagar e toda promessa do mundo perde a força, das boas às ruins.
+3. O contrato da Casa Vésper dura **noventa e nove anos e uma noite**. Vencendo, as bombas param, a Cláusula termina de apagar e toda promessa feita nas Cortes perde a força, das boas às ruins.
 4. A **Casa Nenhures** quer que isso aconteça. Ela junta nomes verdadeiros porque, quando a Cláusula se apagar, quem tiver nomes suficientes escreve a próxima.
 5. Não existe dono da Casa Nenhures. Existe o **Tabelião Oco**: um cargo criado na Quebra pra assinar o contrato falso, com um nome inventado. O cargo ficou, o nome nunca foi de ninguém, e ele quer um.
 6. O **apagão de 398 foi culpa da Corvina**: um teste dela, feito fora do pacto, derrubou a energia da Baixa-Maré. Ela voltou pra tirar o menino do elevador. Lírio deve a vida; ela deve a verdade. As duas dívidas são reais, e é por isso que a frase dela na mini-história não era mentira.
@@ -32,6 +32,25 @@ Há um quarto caminho, que resolve sem luta: **dar um nome ao Tabelião**, de pr
 | Dona Ivone | Que existe uma casa de bombas mais embaixo, e que ela canta | Que a música é o texto da Cláusula |
 | Ysolde | Tudo, menos como termina | Que ninguém mais tem medo dela a ponto de não ajudar |
 | Bené | Que alguma coisa no livro de prata está escrita com letra de outra pessoa | Que a letra é do Tabelião |
+
+## Quanto do mundo depende disso?
+
+**Quase nada, a não ser que você queira.** A verdade em sete frases acima é a história de uma terra só: as Cortes. Quem joga em Urrana ou na Fundura pode passar uma campanha inteira sem ouvir falar da Casa Vésper.
+
+Cada terra tem a sua primeira promessa, e cada uma está com o seu próprio problema:
+
+| Terra | A promessa que segura tudo | O que está acontecendo com ela |
+|---|---|---|
+| As Cortes | A Primeira Cláusula | Tem prazo, e ele vence |
+| Urrana | "Ninguém fica pra trás" | Alguém ficou: a décima terceira matilha, e a mãe dela voltou pra cobrar |
+| Vértice | O contrato social de fundação, com 212 assinaturas iguais | As 212 vias começaram a discordar entre si |
+| Os Tralhares | Uma troca feita com alguém de fora do mundo | O outro lado vem buscar a parte dele |
+| O Areal | O testamento sem nome de herdeiro | Alguém descobriu como ler o nome raspado |
+| A Fundura | "A gente não abre essa porta" | Estão batendo, e as batidas ficaram educadas |
+| As Varandas | Uma nota que não pode parar | Quem canta está rouco |
+| O Mar-sem-Dono | Nenhuma, e tem orgulho disso | As ilhas vivas vão parir um continente, e todo mundo vai querer ser o dono |
+
+O mestre escolhe quanto essas histórias se tocam. **Separadas** é o padrão: cada campanha tem o seu fim. **Ligadas** é pra quem quer uma campanha de anos: a Quebra rachou as oito promessas na mesma noite, e consertar uma aperta ou afrouxa as outras.
 
 ## Os segredos de cada lugar
 

@@ -5,10 +5,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), RAIZ = path.join(AQUI, '..'), ARTE = path.join(RAIZ, '09_Universo_Expandido/Arte'), PAG = path.join(RAIZ, '06_Historia_Noite_do_Pacto/Pagina_interativa/img');
+const FERAS = JSON.parse(fs.readFileSync(path.join(RAIZ, '09_Universo_Expandido/dados/monstros.json'), 'utf8')).filter(m => m.jogo).flatMap(m => [m.id, ...m.var.map(v => v.id)]);   // só a arte de quem aparece no jogo
 const b64 = f => fs.readFileSync(f).toString('base64');
 function imagens() {
   const o = {}, poe = (pasta, pre, so) => { for (const f of fs.readdirSync(pasta).sort()) if (f.endsWith('.png') && (!so || so.includes(f.slice(0, -4)))) o[pre + f.slice(0, -4)] = 'data:image/png;base64,' + b64(path.join(pasta, f)); };
-  poe(path.join(ARTE, 'personagens'), 'p_'); poe(path.join(ARTE, 'povos'), 'povo_', ['capivano']); poe(path.join(ARTE, 'monstros'), 'm_');
+  poe(path.join(ARTE, 'personagens'), 'p_'); poe(path.join(ARTE, 'povos'), 'povo_', ['capivano']); poe(path.join(ARTE, 'monstros'), 'm_', FERAS);
   poe(PAG, '', ['cidade_1', 'cidade_2', 'cidade_3', 'bombas', 'mare', 'sp_corvina', 'sp_doc', 'sp_lirio', 'sp_ivone', 'sp_ysolde', 'sp_bene']); return o;
 }
 const virtual = { name: 'imagens', setup(b) { b.onResolve({ filter: /^virtual:imagens$/ }, () => ({ path: 'imagens', namespace: 'v' })); b.onLoad({ filter: /.*/, namespace: 'v' }, () => ({ contents: 'export default ' + JSON.stringify(imagens()), loader: 'js' })); } };

@@ -3,7 +3,7 @@
 //   el    elemento do golpe; o dobro de dano sai da fraqueza que o Bestiário descreve
 //   i     ícone: [forma, cor, cor do brilho]
 import { BLOCOS, PAREDES } from './blocos.js';
-import MONSTROS from '../../09_Universo_Expandido/dados/monstros.json' with { type: 'json' };
+import { MONSTROS } from './bestiario.js';
 
 export const ITENS = {};
 const I = (id, nome, tipo, o = {}) => { ITENS[id] = { id, nome, tipo, pilha: ['ferramenta', 'corte', 'tiro', 'clausula', 'armadura', 'amuleto'].includes(tipo) ? 1 : 999, desc: '', ...o }; };

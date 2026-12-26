@@ -4,7 +4,7 @@ import { Mundo, LARG, ALT, LUGARES, MAR } from '../fonte/mundo.js';
 import { B, BLOCOS } from '../fonte/blocos.js';
 import { ITENS, RECEITAS, LOJA, Inventario } from '../fonte/itens.js';
 import { GENTE, PEDIDOS, FALAS } from '../fonte/gente.js';
-import MONSTROS from '../../09_Universo_Expandido/dados/monstros.json' with { type: 'json' };
+import { MONSTROS } from '../fonte/bestiario.js';
 
 const SEMENTES = [1, 7, 412, 99999];
 test('mesma semente, mesmo mundo', () => { const a = new Mundo(412), b = new Mundo(412); assert.deepEqual(a.f, b.f); assert.deepEqual(a.a, b.a); assert.notDeepEqual(a.f, new Mundo(413).f); });
