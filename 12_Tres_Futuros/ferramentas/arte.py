@@ -7,6 +7,7 @@ import json
 import re
 from pathlib import Path
 import feras_futuras as F
+import feras_abismo as A
 from gente_futura import ROXO, CEMITERIO, INFERNO
 from gente import corpo
 from pixel import amplia
@@ -16,7 +17,11 @@ GENTE = {"roxo_como_o_vinho": ROXO, "cemiterio_das_fadas": CEMITERIO, "inferno_a
 
 
 def desenha(i, v=""):
-    return F.FIGURAS[i]() if i in F.FIGURAS else F.DESENHO[i](0, v)
+    return F.FIGURAS[i]() if i in F.FIGURAS else (A.DESENHO if i in A.DESENHO else F.DESENHO)[i](0, v)
+
+
+def pessoa(g):
+    return g(0) if callable(g) else corpo(g, 0)
 
 
 def main():
@@ -24,7 +29,7 @@ def main():
         D = json.loads((RAIZ / j / "dados.json").read_text(encoding="utf-8"))
         saida = RAIZ / j / "arte"
         saida.mkdir(exist_ok=True)
-        fig = {e["id"]: corpo(gente[e["id"]], 0) for e in D["especies"]}
+        fig = {e["id"]: pessoa(gente[e["id"]]) for e in D["especies"]}
         for m in D["monstros"]:
             fig[m["id"]] = desenha(m["id"])
             fig.update({v["id"]: desenha(m["id"], v["id"]) for v in m.get("var", [])})

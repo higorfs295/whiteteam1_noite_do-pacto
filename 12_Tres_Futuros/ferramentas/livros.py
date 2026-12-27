@@ -1,5 +1,7 @@
 """
-Monta os seis livros dos três jogos, em Markdown e em PDF. Uso: python3 livros.py [roxo|cemiterio|inferno] [--sem-pdf]
+Monta os livros dos três jogos, em Markdown e em PDF. Uso: python3 livros.py [roxo|cemiterio|inferno] [--sem-pdf]
+
+Cada jogo tem cinco: Jogador, Mundo, Mestre, Bestiário e Aventuras.
 
   <jogo>/fonte/*.md    texto escrito à mão, com marcas {{ASSIM}}
   <jogo>/dados.json    povos, ofícios, reinos, criaturas e personagens prontos
@@ -28,7 +30,9 @@ LEMA = {"roxo_como_o_vinho": "Um jogo de banquetes, duelos e certidões falsas",
 ATR = {"roxo_como_o_vinho": ("Lâmina", "Língua", "Olho", "Raiz"), "cemiterio_das_fadas": ("Força", "Pés", "Cabeça", "Peito"), "inferno_abissal": ("Punho", "Asa", "Voz", "Cinza")}
 SIGLA = {j: j.split("_")[0] for j in COR}
 # capítulos que abrem página; os outros seguem na mesma
-ABRE = r"^(?!.*(oito povos|mundo, enx|O Domínio e|Império de|criaturas|Aventura|A verdade))"
+ABRE = r"^(?!.*(O gás de baixo|Antes de abrir a porta|Se faltar aventura|Folha rápida|Palavras proibidas|O resto do mundo|O ano de))"
+LIVROS = (("1_Livro_do_Jogador", "Livro do Jogador"), ("2_Livro_do_Mundo", "Livro do Mundo"), ("3_Livro_do_Mestre", "Livro do Mestre"), ("4_Bestiario", "Bestiário"), ("5_Aventuras", "Aventuras"))
+DO_MESTRE = ("3", "4", "5")
 
 
 def img(i, alt, alt_px):
@@ -39,9 +43,30 @@ def caixa(classe, corpo):
     return f'<div class="{classe}">\n\n{corpo}\n\n</div>'
 
 
-def especies(j, D):
-    return "\n\n".join(caixa("entrada povo", f"### {e['plural']}\n\n{img(e['id'], e['nome'], 150)}\n\n**{e['origem']}.** {e['texto']}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in e["tracos"])
-                             + f"\n- **O peso.** {e['peso']}\n\n*{e['trato']}*") for e in D["especies"])
+def especies(j, D, grupo=""):
+    def um(e):
+        vive = f"\n\n{e['vive']}" if "vive" in e else ""
+        nomes = f" **Nomes:** {e['nomes']}." if "nomes" in e else ""
+        return caixa("entrada povo", f"### {e['plural']}\n\n{img(e['id'], e['nome'], 150)}\n\n**{e['origem']}.** {e['texto']}{vive}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in e["tracos"])
+                     + f"\n- **O peso.** {e['peso']}\n\n*{e['trato']}*{nomes}")
+    return "\n\n".join(um(e) for e in D["especies"] if not grupo or e.get("grupo") == grupo)
+
+
+def poderes(j, D):
+    fam = list(dict.fromkeys(p["familia"] for p in D["poderes"]))
+    return "\n\n".join(f"### {f}\n\n" + tab([D["poder_nome"], D["poder_custo"], "O que faz"], [(f"**{p['nome']}**", p["custo"], p["texto"]) for p in D["poderes"] if p["familia"] == f]) for f in fam)
+
+
+def faccoes(j, D):
+    return grade(f"### {f['nome']}\n\n{f['quem']}\n\n**Rosto:** {f['rosto']}. **Querem:** {f['quer'][0].lower() + f['quer'][1:]}.\n\n{f['faz']}." for f in D["faccoes"])
+
+
+def faccoes_segredo(j, D):
+    return tab(["Facção", "O que os outros não sabem"], [(f"**{f['nome']}**", f["segredo"]) for f in D["faccoes"]])
+
+
+def gente_de(r):
+    return ("\n\n**Gente:** " + " ".join(f"**{n}**, {q}: quer {k}." for n, q, k in r["gente"]) if r.get("gente") else "") + ("\n\n**Dizem que:** " + " ".join(f"*{b}*" for b in r["boatos"]) if r.get("boatos") else "")
 
 
 def oficios(j, D):
@@ -50,12 +75,12 @@ def oficios(j, D):
 
 
 def reinos(j, D):
-    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n*Antes: {r['antes']}.*\n\n{r['texto']}\n\n**Capital:** {r['capital']}. **Quem manda:** {r['governo'].rstrip('.')}. **Quem mora:** {r['povos']}.\n\n**Quer:** {r['quer'][0].lower() + r['quer'][1:].rstrip('.')}. **Costume:** {r['costume'][0].lower() + r['costume'][1:]}\n\n"
-                             + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"])) for r in D["reinos"])
+    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n*Antes: {r['antes']}.*\n\n{r['texto']}\n\n{r.get('historia', '')}\n\n**Capital:** {r['capital']}. **Quem manda:** {r['governo'].rstrip('.')}. **Quem mora:** {r['povos']}.\n\n**Quer:** {r['quer'][0].lower() + r['quer'][1:].rstrip('.')}. **Costume:** {r['costume'][0].lower() + r['costume'][1:]}\n\n"
+                             + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"]) + gente_de(r)) for r in D["reinos"])
 
 
 def esconde(j, D):
-    return tab(["Lugar", "O que há por baixo"], [(f"**{r['nome']}**", r["esconde"]) for r in D["reinos"]])
+    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n**Por baixo.** {r['esconde']}\n\n**Ganchos:**\n\n" + "\n".join(f"- {g}" for g in r["ganchos"])) for r in D["reinos"])
 
 
 NUMEROS = {"roxo_como_o_vinho": (("corpo", "Corpo"), ("nomeq", "Nome"), ("guarda", "Guarda"), ("dano", "Dano")), "cemiterio_das_fadas": (("carne", "Carne"), ("golpe", "Golpe"), ("vem", "Vêm")), "inferno_abissal": (("alvo", "Alvo"), ("vida", "Vida"), ("dano", "Dano"))}
@@ -65,7 +90,8 @@ def monstros(j, D):
     s = []
     for m in D["monstros"]:
         linha = lambda x: " · ".join(f"**{r}** {x[k]}" for k, r in NUMEROS[j] if k in x)
-        s.append(caixa("entrada", f"### {m['nome']}\n\n{img(m['id'], m['nome'], 150)}\n\n{linha(m)} · *{m['papel']}*\n\n{m['texto']}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in m["hab"]) + f"\n\n**Fraqueza.** {m['fraq']}"))
+        s.append(caixa("entrada", f"### {m['nome']}\n\n{img(m['id'], m['nome'], 150)}\n\n{linha(m)} · *{m['papel']}*\n\n{m['texto']}\n\n**Sinal.** {m['sinal']}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in m["hab"])
+                       + f"\n\n**Como age.** {m['como']}\n\n**Fraqueza.** {m['fraq']}\n\n**Deixa.** {m['deixa']}"))
         for v in m.get("var", []):
             s.append(caixa("entrada variante", f"#### {v['nome']}\n\n{img(v['id'], v['nome'], 100)}\n\n{linha({**m, **v})} · *variante de {m['nome']}*\n\n{v['muda']}"))
     return "\n\n".join(s)
@@ -83,12 +109,12 @@ def prontos(j, D):
 def continentes(j, D):
     """O que qualquer pessoa sabe de cada terra ocupada. O passado do regente fica no livro do mestre."""
     return "\n\n".join(caixa("entrada", f"### {r['terra']}\n\n{img(r['id'], r['nome'], 150)}\n\n*Antes: {r['antes']}.* **{r['titulo']}: {r['nome']}** ({r['povo'][0].lower() + r['povo'][1:]}).\n\n{r['texto']}\n\n{r['mudou']}\n\n**A lei, pelo avesso.** {r['lei']}\n\n"
-                             + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"])) for r in D["regentes"])
+                             + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"]) + gente_de(r)) for r in D["regentes"])
 
 
 def regentes(j, D):
     return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n{img(r['id'], r['nome'], 150)}\n\n**Alvo** {r['alvo']} · **Vida** {r['vida']} · **Dano** {r['dano']} · *{r['povo']}, {r['terra']}*\n\n**Quem era.** {r['era']}\n\n**O que pediu.** {r['pediu']}\n\n"
-                             + "\n".join(f"- **{n}.** {t}" for n, t in r["hab"]) + f"\n\n**Fraqueza.** {r['fraq']}.\n\n**Pra soltar.** {r['solta']}") for r in D["regentes"])
+                             + "\n".join(f"- **{n}.** {t}" for n, t in r["hab"]) + f"\n\n**Fraqueza.** {r['fraq']}.\n\n**Pra soltar.** {r['solta']}\n\n**Gancho.** {r['gancho']}") for r in D["regentes"])
 
 
 def empresta(j, D):
@@ -113,7 +139,9 @@ def monta(j, nome):
             return getattr(contas, arg)(j)
         if k in ("MAPA", "MUNDO"):
             return mapa(j, D, k)
-        return {"ESPECIES": especies, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
+        if k == "ESPECIES":
+            return especies(j, D, arg)
+        return {"PODERES": poderes, "FACCOES": faccoes, "FACCOES_SEGREDO": faccoes_segredo, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
     t = re.sub(r"\{\{(\w+)(?: ([^}]*))?\}\}", marca, t)
     assert "{{" not in t, (j, nome)
     return t
@@ -149,12 +177,12 @@ def main():
             continue
         D = contas.ler(j)
         (RAIZ / j / "pdf").mkdir(exist_ok=True)
-        for nome, quem in (("1_Livro_do_Jogador", "Livro do Jogador"), ("2_Livro_do_Mestre", "Livro do Mestre")):
+        for nome, quem in LIVROS:
             md = monta(j, nome)
             (RAIZ / j / f"{nome}.md").write_text(AVISO + md.strip() + "\n", encoding="utf-8")
             if "--sem-pdf" in sys.argv:
                 continue
-            args = (j, md, D["titulo"], quem + ". " + (LEMA[j] if nome[0] == "1" else "Só quem mestra abre"))
+            args = (j, md, D["titulo"], quem + ". " + ("Só quem mestra abre" if nome[0] in DO_MESTRE else LEMA[j]))
             h = RAIZ / j / f".{nome}.html"
             p, ts = pagina(*args)
             h.write_text(p, encoding="utf-8")
