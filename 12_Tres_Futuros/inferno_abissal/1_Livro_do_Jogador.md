@@ -1127,7 +1127,7 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor. O pr
 
 **Cinzento, Cantador de Nomes.** Punho 1, Asa 1, Voz 3, Cinza 2.
 
-**Talento:** Nome de guerra.
+**Talento:** Nome de guerra. **Tição:** Dizer não.
 
 *É filha de um dos que não acordaram. Encontrou a cama.*
 
@@ -1141,7 +1141,7 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor. O pr
 
 **Chifrudo, Desertor.** Punho 2, Asa 3, Voz 1, Cinza 1.
 
-**Talento:** Voz de comando.
+**Talento:** Voz de comando. **Tição:** Passo de fagulha.
 
 *Assinou a ordem que derrubou a escola da própria avó.*
 
@@ -1155,7 +1155,7 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor. O pr
 
 **Desasado, Quebra-correntes.** Punho 3, Asa 2, Voz 1, Cinza 1.
 
-**Talento:** Não de novo.
+**Talento:** Não de novo. **Tição:** Mão em brasa.
 
 *Sabe qual pena da asa esquerda dele é a dela.*
 
@@ -1169,7 +1169,7 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor. O pr
 
 **Ferrolho, Ferreiro de Cinza.** Punho 2, Asa 1, Voz 1, Cinza 3.
 
-**Talento:** Segurar a brasa.
+**Talento:** Segurar a brasa. **Tição:** Pele de borralho.
 
 *Guardava a gaveta da letra Y. Está vazia desde 415, e alguém a limpa toda noite.*
 
@@ -1183,7 +1183,7 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor. O pr
 
 **Jejuador, Açougueiro.** Punho 2, Asa 1, Voz 1, Cinza 3.
 
-**Talento:** Ponto fraco.
+**Talento:** Ponto fraco. **Tição:** Pele de borralho.
 
 *A última pessoa que comeu foi a mãe de alguém do grupo. Ele sabe de quem. Ninguém mais sabe.*
 
@@ -1197,7 +1197,7 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor. O pr
 
 **Foleiro, Fogueteiro.** Punho 1, Asa 3, Voz 2, Cinza 1.
 
-**Talento:** Só fumaça.
+**Talento:** Só fumaça. **Tição:** Passo de fagulha.
 
 *Vendeu ao império a pólvora que derrubou a terceira ilha das Varandas. Achou que era pra festa.*
 

@@ -2114,7 +2114,11 @@
    ],
    "artes": "Etiqueta 3, Leitura 2, Lavoura 2, Blefe 1, Segredos 1, Fôlego 1",
    "talento": "Antídoto",
-   "segredo": "Serviu o jantar na noite em que o palácio caiu, e não provou a sopa."
+   "segredo": "Serviu o jantar na noite em que o palácio caiu, e não provou a sopa.",
+   "poderes": [
+    "Ao chão",
+    "Ao fundo do copo"
+   ]
   },
   {
    "nome": "Corino de Três Cortes",
@@ -2128,7 +2132,11 @@
    ],
    "artes": "Blefe 3, Encanto 2, Acrobacia 2, Etiqueta 1, Leitura 1, Furtividade 1",
    "talento": "Imitar",
-   "segredo": "Sabe fazer a voz de Ysolde. Já respondeu a três cartas com ela."
+   "segredo": "Sabe fazer a voz de Ysolde. Já respondeu a três cartas com ela.",
+   "poderes": [
+    "À saúde de quem mente",
+    "À segunda dose"
+   ]
   },
   {
    "nome": "Dalva Prego-Torto",
@@ -2142,7 +2150,11 @@
    ],
    "artes": "Duelo 3, Sangue-frio 2, Fôlego 2, Caça 1, Leitura 1, Etiqueta 1",
    "talento": "Segundo da dupla",
-   "segredo": "Leva comida, toda semana, pra uma criança que não existe em registro nenhum."
+   "segredo": "Leva comida, toda semana, pra uma criança que não existe em registro nenhum.",
+   "poderes": [
+    "Ao aço que dorme",
+    "Ao que não morre"
+   ]
   },
   {
    "nome": "Septimus Azedo",
@@ -2156,7 +2168,11 @@
    ],
    "artes": "Segredos 3, Leitura 2, Blefe 2, Etiqueta 1, Encanto 1, Sangue-frio 1",
    "talento": "Documento perfeito",
-   "segredo": "Falsificou uma linha da certidão do imperador. A linha falsa acabou sendo verdade."
+   "segredo": "Falsificou uma linha da certidão do imperador. A linha falsa acabou sendo verdade.",
+   "poderes": [
+    "À lembrança",
+    "Aos ausentes"
+   ]
   },
   {
    "nome": "Lufa de Passagem",
@@ -2170,7 +2186,11 @@
    ],
    "artes": "Acrobacia 3, Encanto 2, Furtividade 2, Etiqueta 1, Leitura 1, Duelo 1",
    "talento": "Troca de par",
-   "segredo": "Desceu das Varandas pra escolher quem merece subir. Tem três vagas e já gastou duas."
+   "segredo": "Desceu das Varandas pra escolher quem merece subir. Tem três vagas e já gastou duas.",
+   "poderes": [
+    "À pressa",
+    "À porta errada"
+   ]
   },
   {
    "nome": "Doutora Onze",
@@ -2184,7 +2204,11 @@
    ],
    "artes": "Fôlego 3, Leitura 2, Sangue-frio 2, Etiqueta 1, Lavoura 1, Segredos 1",
    "talento": "Causa da morte",
-   "segredo": "Examinou os dois corpos na manhã depois da batalha. O laudo oficial, que ela assinou, só fala de um."
+   "segredo": "Examinou os dois corpos na manhã depois da batalha. O laudo oficial, que ela assinou, só fala de um.",
+   "poderes": [
+    "Ao que não morre",
+    "À lembrança"
+   ]
   }
  ],
  "mundo": {

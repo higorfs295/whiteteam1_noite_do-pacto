@@ -1505,9 +1505,9 @@
    "id": "papatripas",
    "nome": "Papa-tripas",
    "papel": "polícia",
-   "alvo": 14,
-   "vida": 30,
-   "dano": "2d10",
+   "alvo": 15,
+   "vida": 55,
+   "dano": "3d10",
    "texto": "A polícia e o exército do império. Um corpo pequeno, liso, com uma boca grande demais, e **cinco braços**: quatro no lugar de braços e pernas, o quinto saindo do alto da cabeça. Os braços são compridos como corda de varal e ainda **esticam**. Ele anda nas mãos, sem pressa, e chega antes de você.",
    "hab": [
     [
@@ -1536,7 +1536,7 @@
      "id": "papatripas_sargento",
      "nome": "Papa-tripas Degustador",
      "alvo": 16,
-     "vida": 90,
+     "vida": 110,
      "dano": "3d10",
      "muda": "O sargento. Usa guardanapo e escolhe. Prende até quatro pessoas e sabe, pelo gosto do medo, quem é da resistência: um preso que falhar em Cinza (16) revela um nome. O Banquete dele nunca dura menos de cinco dias."
     },
@@ -1856,7 +1856,7 @@
    ],
    "fraq": "Pão velho. Mordem e não largam. Também têm horror a menta.",
    "sinal": "Um estalinho no rodapé, como chuva que só cai num canto.",
-   "como": "Vêm de baixo do assoalho quando a luz apaga. Fogem de uma luz do Fogareiro.",
+   "como": "Vêm de baixo do assoalho quando a luz apaga. Fogem de uma luz forte.",
    "deixa": "O dente emprestado sabe um segredo do dono anterior."
   },
   {
@@ -2338,7 +2338,10 @@
     2
    ],
    "talento": "Nome de guerra",
-   "segredo": "É filha de um dos que não acordaram. Encontrou a cama."
+   "segredo": "É filha de um dos que não acordaram. Encontrou a cama.",
+   "poderes": [
+    "Dizer não"
+   ]
   },
   {
    "nome": "Bento Meia-Volta",
@@ -2351,7 +2354,10 @@
     1
    ],
    "talento": "Voz de comando",
-   "segredo": "Assinou a ordem que derrubou a escola da própria avó."
+   "segredo": "Assinou a ordem que derrubou a escola da própria avó.",
+   "poderes": [
+    "Passo de fagulha"
+   ]
   },
   {
    "nome": "Irmã Queda",
@@ -2364,7 +2370,10 @@
     1
    ],
    "talento": "Não de novo",
-   "segredo": "Sabe qual pena da asa esquerda dele é a dela."
+   "segredo": "Sabe qual pena da asa esquerda dele é a dela.",
+   "poderes": [
+    "Mão em brasa"
+   ]
   },
   {
    "nome": "Ferro-Que-Abriu",
@@ -2377,7 +2386,10 @@
     3
    ],
    "talento": "Segurar a brasa",
-   "segredo": "Guardava a gaveta da letra Y. Está vazia desde 415, e alguém a limpa toda noite."
+   "segredo": "Guardava a gaveta da letra Y. Está vazia desde 415, e alguém a limpa toda noite.",
+   "poderes": [
+    "Pele de borralho"
+   ]
   },
   {
    "nome": "Doze-Nós",
@@ -2390,7 +2402,10 @@
     3
    ],
    "talento": "Ponto fraco",
-   "segredo": "A última pessoa que comeu foi a mãe de alguém do grupo. Ele sabe de quem. Ninguém mais sabe."
+   "segredo": "A última pessoa que comeu foi a mãe de alguém do grupo. Ele sabe de quem. Ninguém mais sabe.",
+   "poderes": [
+    "Pele de borralho"
+   ]
   },
   {
    "nome": "Fuça da Silva",
@@ -2403,7 +2418,10 @@
     1
    ],
    "talento": "Só fumaça",
-   "segredo": "Vendeu ao império a pólvora que derrubou a terceira ilha das Varandas. Achou que era pra festa."
+   "segredo": "Vendeu ao império a pólvora que derrubou a terceira ilha das Varandas. Achou que era pra festa.",
+   "poderes": [
+    "Passo de fagulha"
+   ]
   }
  ],
  "mundo": {

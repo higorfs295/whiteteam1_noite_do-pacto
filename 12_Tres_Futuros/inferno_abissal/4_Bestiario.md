@@ -50,7 +50,7 @@ O **Hálito de Baixo** sai das rachaduras, cinza e morno, e fica nos lugares fec
 
 <img src="arte/papatripas.png" alt="Papa-tripas" align="right" height="150">
 
-**Alvo** 14 · **Vida** 30 · **Dano** 2d10 · *polícia*
+**Alvo** 15 · **Vida** 55 · **Dano** 3d10 · *polícia*
 
 A polícia e o exército do império. Um corpo pequeno, liso, com uma boca grande demais, e **cinco braços**: quatro no lugar de braços e pernas, o quinto saindo do alto da cabeça. Os braços são compridos como corda de varal e ainda **esticam**. Ele anda nas mãos, sem pressa, e chega antes de você.
 
@@ -75,7 +75,7 @@ A polícia e o exército do império. Um corpo pequeno, liso, com uma boca grand
 
 <img src="arte/papatripas_sargento.png" alt="Papa-tripas Degustador" align="right" height="100">
 
-**Alvo** 16 · **Vida** 90 · **Dano** 3d10 · *variante de Papa-tripas*
+**Alvo** 16 · **Vida** 110 · **Dano** 3d10 · *variante de Papa-tripas*
 
 O sargento. Usa guardanapo e escolhe. Prende até quatro pessoas e sabe, pelo gosto do medo, quem é da resistência: um preso que falhar em Cinza (16) revela um nome. O Banquete dele nunca dura menos de cinco dias.
 
@@ -397,7 +397,7 @@ Milhares de dentes com perninhas. Foram arrancados, juntados num pote e esquecid
 - **Por toda parte.** Atacam todos num raio de cinco metros. Golpe comum lhes causa metade.
 - **Empréstimo.** Quem levar dano fica com um dente a mais. Ele fala à noite, com a voz de outra pessoa.
 
-**Como age.** Vêm de baixo do assoalho quando a luz apaga. Fogem de uma luz do Fogareiro.
+**Como age.** Vêm de baixo do assoalho quando a luz apaga. Fogem de uma luz forte.
 
 **Fraqueza.** Pão velho. Mordem e não largam. Também têm horror a menta.
 

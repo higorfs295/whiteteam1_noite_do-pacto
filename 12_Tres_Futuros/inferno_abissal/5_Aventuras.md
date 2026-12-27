@@ -110,7 +110,7 @@ No caminho, alguém os segue. Cinco braços. Uma tira de pano na boca, com onze 
 
 Fica embaixo da escola. O elevador sobe na cozinha. **Regra da porta fechada:** o que se vê é um salão limpo, claro, com catorze cortinas brancas, uma cadeira e música baixa. Atrás das cortinas não se descreve nada. Só vozes.
 
-**Quem está lá:** Tenro (papa-tripas, 30 de Vida), dois de ronda jogando dama no corredor (chegam em três rodadas se houver barulho), e um **Vigia-Pupila** pequeno no teto, 8 de Vida, virado pra porta principal.
+**Quem está lá:** Tenro (papa-tripas magro, 30 de Vida), dois de ronda jogando dama no corredor (chegam em três rodadas se houver barulho), e um **Vigia-Pupila** pequeno no teto, 8 de Vida, virado pra porta principal.
 
 | Eles tentam | Alvo | Se der | Se não der |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 As contas dos três jogos. Uso: python3 contas.py
 
 dados(jogo)  tabela de chance por rolagem, calculada exata (sem sorteio)
-luta(jogo)   simulação: quatro personagens prontos que só batem e só se defendem
+luta(jogo)   simulação: os quatro primeiros personagens prontos, que só batem e só se defendem
 
 A simulação não conhece dom, talento, fraqueza, plano, fuga nem conversa. Serve pra
 comparar uma criatura com a outra, não pra prever a sua mesa. Semente fixa.
@@ -67,7 +67,7 @@ def achata(monstros, campos):
 def luta_roxo(m, qtd, prontos, rnd):
     """Lâmina + Duelo ao atacar; o melhor entre Lâmina e Raiz + Fôlego ou Sangue-frio ao defender."""
     art = lambda p, a: next((int(x.split()[-1]) for x in p["artes"].split(", ") if x.startswith(a)), 0)
-    pcs = [dict(atq=p["atr"][0] + art(p, "Duelo"), dfs=max(p["atr"][0] + art(p, "Acrobacia"), p["atr"][3] + max(art(p, "Fôlego"), art(p, "Sangue-frio"))), v=5 + (p["especie"] == "Juramentado") - (p["especie"] == "Taceiro")) for p in prontos]
+    pcs = [dict(atq=p["atr"][0] + art(p, "Duelo"), dfs=max(p["atr"][0] + art(p, "Acrobacia"), p["atr"][3] + max(art(p, "Fôlego"), art(p, "Sangue-frio"))), v=5 + (p["especie"] in ("Juramentado", "Ferrenho livre")) - (p["especie"] == "Taceiro")) for p in prontos]
     rola = lambda n: sum(rnd.random() < 1 / 3 for _ in range(n))
     inim = [m["corpo"]] * qtd
     for rod in range(1, 41):
@@ -108,14 +108,14 @@ def luta_cemiterio(m, qtd, prontos, rnd):
                 continue
             i = vivos[0]
             if r >= 4:
-                inim[i] -= 2 if r >= 7 else 0 if m["id"] == "conviva_bigorna" else 1
+                inim[i] -= (1 if m["id"].startswith("salgado") else 2) if r >= 7 else 0 if m["id"] in ("conviva_bigorna", "salgado", "salgado_estatua") else 1
             if r < 7 and inim[i] > 0 and i not in atacou:
                 atacou.add(i)
                 golpe_cemiterio(m, p, d, baixa)
         if all(x <= 0 for x in inim):
             return True, rod, sum(p["v"] <= 0 for p in pcs) + garra
         for i, x in enumerate(inim):
-            for _ in range(2 if m["papel"] == "chefe" else 1):
+            for _ in range(2 if m["papel"] == "chefe" or m["id"] == "nogente_praca" else 1):
                 vivos = [p for p in pcs if p["v"] > 0]
                 if x > 0 and i not in atacou and vivos:
                     golpe_cemiterio(m, rnd.choice(vivos), d, 0)
@@ -138,6 +138,9 @@ def golpe_cemiterio(m, p, d, baixa):
         p["preso"] = p["preso"] or r <= 3
 
 
+VIDA = {"Ferrolho": 6, "Último ferrenho": 8}      # povos que mudam a Vida inicial
+
+
 def luta_inferno(m, qtd, prontos, rnd, grau=1, letras=0):
     d10 = lambda n=1: sum(rnd.randint(1, 10) for _ in range(n))
     def dano(t):
@@ -145,7 +148,7 @@ def luta_inferno(m, qtd, prontos, rnd, grau=1, letras=0):
         return d10(int(a.split("d")[0])) + int(b or 0)
     extra = (grau >= 2) + (grau >= 5)
     luta = {o["nome"]: 2 * (o["atr"] in ("Punho", "Asa")) for o in ler("inferno_abissal")["oficios"]}     # +2 de ofício só ajuda a bater se o ofício for de bater
-    pcs = [dict(a=max(p["atr"][:3]) + extra + luta[p["oficio"]], d=max(p["atr"][1], p["atr"][3]) + extra, v=20 + 4 * p["atr"][3] + 4 * grau + 6 * (p["especie"] == "Ferrolho"), fogo=0, letra=6) for p in prontos]
+    pcs = [dict(a=max(p["atr"][:3]) + extra + luta[p["oficio"]], d=max(p["atr"][1], p["atr"][3]) + extra, v=20 + 4 * p["atr"][3] + 4 * grau + VIDA.get(p["especie"], 0), fogo=0, letra=6) for p in prontos]
     alvo, vida = m["alvo"] - letras // 3, m["vida"] - 90 * (letras // 3)
     cheia = [p["v"] for p in pcs]
     inim, caidas = [max(20, vida)] * qtd, 0
@@ -190,6 +193,7 @@ def luta_inferno(m, qtd, prontos, rnd, grau=1, letras=0):
 
 def roda(f, *a, **k):
     rnd = random.Random(7)
+    a = [*a[:2], a[2][:4]]                       # sempre quatro, pra dar pra comparar
     r = [f(*a, rnd, **k) for _ in range(N)]
     return sum(x[0] for x in r) / N, sum(x[1] for x in r) / N, sum(x[2] for x in r) / N
 
@@ -199,16 +203,16 @@ def luta(jogo):
     nota = f"\n\nQuatro personagens prontos contra a criatura, {N} vezes. **Eles só batem**: sem dom, talento, fraqueza nem fuga. Serve pra comparar."
     if jogo.startswith("roxo"):
         M = achata(D["monstros"], ("corpo", "guarda", "dano"))
-        cenas = [("vindimador", 1), ("vindimador", 2), ("podador", 1), ("mastim", 2), ("barril", 1), ("pretendente", 1), ("videira", 1)]
+        cenas = [("vindimador", 1), ("vindimador", 2), ("podador", 1), ("mastim", 2), ("cisne", 1), ("javali", 1), ("cortina", 1), ("raposa", 1), ("barril", 1), ("pretendente", 1), ("ponteira", 1), ("pretendente_primeiro", 1), ("saturnal", 1), ("videira", 1)]
         L = [[(f"{q} × " if q > 1 else "") + M[i]["nome"], *(lambda r: (pc(r[0]), f"{r[1]:.0f}", f"{r[2]:.1f}".replace(".", ",")))(roda(luta_roxo, M[i], q, D["prontos"]))] for i, q in cenas]
         return tab(["Contra", "Vencem", "Rodadas", "Caem, em média"], L) + nota
     if jogo.startswith("cemiterio"):
         M = achata(D["monstros"], ("carne", "golpe"))
-        cenas = [("conviva_resto", 4), ("conviva", 1), ("conviva", 2), ("conviva", 4), ("conviva_bigorna", 1), ("carroca", 1), ("sineiro", 1), ("banquete", 1)]
+        cenas = [("conviva_resto", 4), ("conviva", 1), ("conviva", 2), ("conviva", 4), ("conviva_farda", 2), ("conviva_bigorna", 1), ("aprendiz", 1), ("espiamuro", 1), ("gaioleiro", 1), ("matilha", 1), ("encharcado", 1), ("salgado", 1), ("nogente", 1), ("carroca", 1), ("sentinela", 1), ("sineiro", 1), ("nogente_praca", 1), ("banquete", 1)]
         L = [[(f"{q} × " if q > 1 else "") + M[i]["nome"], *(lambda r: (pc(r[0]), f"{r[1]:.0f}", f"{r[2]:.1f}".replace(".", ",")))(roda(luta_cemiterio, M[i], q, D["prontos"]))] for i, q in cenas]
         return tab(["Contra", "Vencem", "Rodadas", "Baixas (caídos ou contagiados)"], L) + nota + " O Ruído de cada rodada, que chamaria mais deles, também ficou de fora."
     M = achata(D["monstros"] + D["regentes"], ("alvo", "vida", "dano"))
-    cenas = [("querubim", 2, 1, 0), ("querubim", 4, 1, 0), ("arauto", 1, 1, 0), ("cobrador", 1, 2, 0), ("serafim", 1, 2, 0), ("tourofornalha", 1, 3, 0), ("bocarra", 1, 3, 0),
+    cenas = [("querubim", 2, 1, 0), ("querubim", 4, 1, 0), ("papatripas", 1, 1, 0), ("papatripas", 2, 1, 0), ("harpia", 1, 2, 0), ("quimera", 1, 2, 0), ("engolechoro", 1, 2, 0), ("figueira", 1, 3, 0), ("dragaocarvao", 1, 4, 0), ("arauto", 1, 1, 0), ("cobrador", 1, 2, 0), ("serafim", 1, 2, 0), ("tourofornalha", 1, 3, 0), ("bocarra", 1, 3, 0),
              *((r["id"], 1, 4, 0) for r in D["regentes"]), ("icarus", 1, 6, 0), ("icarus", 1, 6, 6), ("icarus", 1, 6, 9), ("icarus", 1, 6, 12), ("icarus", 1, 6, 15)]
     L = [[(f"{q} × " if q > 1 else "") + M[i]["nome"] + (f", {l} letras riscadas" if i == "icarus" else ""), g, *(lambda r: (pc(r[0]), f"{r[1]:.0f}", f"{r[2]:.1f}".replace(".", ",")))(roda(luta_inferno, M[i], q, D["prontos"], grau=g, letras=l))] for i, q, g, l in cenas]
     return tab(["Contra", "Grau", "Vencem", "Rodadas", "Quedas (letras perdidas)"], L) + nota + " Usam Fogo quando falta pouco."

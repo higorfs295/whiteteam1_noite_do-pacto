@@ -98,25 +98,32 @@ As asas do imperador são quatrocentas e doze penas de donas diferentes, costura
 
 | Contra | Grau | Vencem | Rodadas | Quedas (letras perdidas) |
 |---|---|---|---|---|
-| 2 × Querubim de Serviço | 1 | 100% | 2 | 0,0 |
-| 4 × Querubim de Serviço | 1 | 100% | 5 | 0,1 |
-| Arauto do Nome | 1 | 100% | 2 | 0,0 |
-| Pescador de Nomes | 2 | 100% | 4 | 0,0 |
-| Serafim Fiscal | 2 | 100% | 4 | 0,0 |
-| Touro-Fornalha | 3 | 100% | 4 | 0,2 |
-| Portão-Boca | 3 | 100% | 6 | 0,2 |
-| Rauá Três-Luas | 4 | 100% | 7 | 1,4 |
-| A Última Versão | 4 | 100% | 9 | 2,8 |
-| Uxuá Mil-Heranças | 4 | 100% | 8 | 1,1 |
-| Rei Catraca | 4 | 100% | 7 | 1,4 |
-| Maestrina Sem-Ar | 4 | 100% | 8 | 2,2 |
-| Almirante Fervura | 4 | 100% | 8 | 1,8 |
-| A Rainha Outra Vez | 4 | 100% | 9 | 1,1 |
-| Icarus Quebranto, 0 letras riscadas | 6 | 21% | 15 | 16,8 |
-| Icarus Quebranto, 6 letras riscadas | 6 | 100% | 8 | 3,7 |
-| Icarus Quebranto, 9 letras riscadas | 6 | 100% | 6 | 1,4 |
-| Icarus Quebranto, 12 letras riscadas | 6 | 100% | 4 | 0,4 |
-| Icarus Quebranto, 15 letras riscadas | 6 | 100% | 2 | 0,1 |
+| 2 × Querubim de Serviço | 1 | 100% | 3 | 0,0 |
+| 4 × Querubim de Serviço | 1 | 100% | 6 | 0,7 |
+| Papa-tripas | 1 | 100% | 4 | 0,1 |
+| 2 × Papa-tripas | 1 | 100% | 8 | 1,1 |
+| Harpia de Sino | 2 | 100% | 4 | 0,0 |
+| Quimera de Repartição | 2 | 100% | 9 | 0,5 |
+| Engole-Choro | 2 | 100% | 5 | 0,0 |
+| Figueira-Forca | 3 | 100% | 4 | 0,0 |
+| Dragão-Carvoeiro | 4 | 100% | 10 | 1,5 |
+| Arauto do Nome | 1 | 100% | 3 | 0,0 |
+| Pescador de Nomes | 2 | 100% | 5 | 0,1 |
+| Serafim Fiscal | 2 | 100% | 6 | 0,2 |
+| Touro-Fornalha | 3 | 100% | 6 | 0,6 |
+| Portão-Boca | 3 | 100% | 8 | 0,6 |
+| Rauá Três-Luas | 4 | 100% | 10 | 3,7 |
+| A Última Versão | 4 | 100% | 13 | 6,7 |
+| Uxuá Mil-Heranças | 4 | 100% | 11 | 3,2 |
+| Rei Catraca | 4 | 100% | 10 | 3,6 |
+| Maestrina Sem-Ar | 4 | 100% | 11 | 5,3 |
+| Almirante Fervura | 4 | 100% | 12 | 4,7 |
+| A Rainha Outra Vez | 4 | 100% | 13 | 3,5 |
+| Icarus Quebranto, 0 letras riscadas | 6 | 0% | 11 | 12,0 |
+| Icarus Quebranto, 6 letras riscadas | 6 | 53% | 12 | 9,4 |
+| Icarus Quebranto, 9 letras riscadas | 6 | 98% | 8 | 4,0 |
+| Icarus Quebranto, 12 letras riscadas | 6 | 100% | 5 | 1,3 |
+| Icarus Quebranto, 15 letras riscadas | 6 | 100% | 3 | 0,3 |
 
 Quatro personagens prontos contra a criatura, 4000 vezes. **Eles só batem**: sem dom, talento, fraqueza nem fuga. Serve pra comparar. Usam Fogo quando falta pouco.
 

@@ -1670,7 +1670,7 @@
    "id": "nogente",
    "nome": "Nó de Gente",
    "papel": "mutante, enxame",
-   "carne": 10,
+   "carne": 14,
    "golpe": 3,
    "vem": "um, onde houve multidão",
    "texto": "Sete ou oito convivas que se agarraram na mesma porta, no mesmo dia, e ninguém soltou. O Contágio, sem ter pra onde ir, foi emendando. Hoje é uma bola de braços do tamanho de uma carroça. Rola. Cada boca pede desculpa às outras.",
@@ -1772,8 +1772,8 @@
    "id": "encharcado",
    "nome": "Encharcado",
    "papel": "mutante, perseguidor",
-   "carne": 8,
-   "golpe": 2,
+   "carne": 12,
+   "golpe": 3,
    "vem": "um, saindo de porão alagado",
    "texto": "Dormiu num lugar que inundou e foi enchendo. É redondo, translúcido, e dá pra ver peixe lá dentro. Anda com um barulho de bota molhada e apaga vela só de chegar perto.",
    "hab": [
@@ -1828,7 +1828,7 @@
    "id": "aprendiz",
    "nome": "Aprendiz",
    "papel": "mutante, inteligente",
-   "carne": 5,
+   "carne": 7,
    "golpe": 3,
    "vem": "um só, e sempre o mesmo",
    "texto": "Um dia ele ficou diante de uma porta que abre puxando. Empurrou por três semanas. Na quarta, **puxou**. Desde então, aprende uma coisa por noite. Tem as mãos cada vez mais finas, com um dedo a mais, e os olhos já acompanham conversa.",
@@ -2212,7 +2212,10 @@
    ],
    "meios": "Panela d8, Faca d6, Lábia d6",
    "talento": "Render",
-   "segredo": "Deixou o irmão do outro lado da Cinta, no guichê, e disse que ia buscar água."
+   "segredo": "Deixou o irmão do outro lado da Cinta, no guichê, e disse que ia buscar água.",
+   "poderes": [
+    "Lugar a mais"
+   ]
   },
   {
    "nome": "Tatu Raso",
@@ -2226,7 +2229,10 @@
    ],
    "meios": "Ferramentas d8, Pá d6, Túnel d6",
    "talento": "Muro bom",
-   "segredo": "Enterrou alguém com o nome errado, de propósito."
+   "segredo": "Enterrou alguém com o nome errado, de propósito.",
+   "poderes": [
+    "Três voltas"
+   ]
   },
   {
    "nome": "Candeia",
@@ -2240,7 +2246,10 @@
    ],
    "meios": "Reza d8, Cantar d6, Andar leve d6",
    "talento": "Tirar o quebranto",
-   "segredo": "Dançou na festa em que tudo começou, e se divertiu."
+   "segredo": "Dançou na festa em que tudo começou, e se divertiu.",
+   "poderes": [
+    "Chamar"
+   ]
   },
   {
    "nome": "Seu Anísio",
@@ -2254,7 +2263,10 @@
    ],
    "meios": "Andar leve d8, História d6, Bengala d6",
    "talento": "Rota de fuga",
-   "segredo": "A bisneta que levava flor sumiu há onze dias. Uma costela já caiu."
+   "segredo": "A bisneta que levava flor sumiu há onze dias. Uma costela já caiu.",
+   "poderes": [
+    "Flor em osso"
+   ]
   },
   {
    "nome": "Ana-e-Elias",
@@ -2268,7 +2280,10 @@
    ],
    "meios": "Varrer d8, Discutir d6, Vassoura d6",
    "talento": "De costas pra parede",
-   "segredo": "Estavam se separando naquela tarde. Ainda não decidiram quem fica com a casa."
+   "segredo": "Estavam se separando naquela tarde. Ainda não decidiram quem fica com a casa.",
+   "poderes": [
+    "Fio vermelho"
+   ]
   },
   {
    "nome": "Miúda",
@@ -2282,7 +2297,10 @@
    ],
    "meios": "Escuta d8, Remendar d6, Correr d6",
    "talento": "Isca de som",
-   "segredo": "Uma noite, alguém respondeu no rádio, de fora. Ela desligou de susto e não contou a ninguém."
+   "segredo": "Uma noite, alguém respondeu no rádio, de fora. Ela desligou de susto e não contou a ninguém.",
+   "poderes": [
+    "Não tem ninguém"
+   ]
   }
  ],
  "mundo": {

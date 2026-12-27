@@ -28,6 +28,7 @@ AVISO = "<!-- Gerado por 12_Tres_Futuros/ferramentas/livros.py. Edite fonte/ ou 
 COR = {"roxo_como_o_vinho": ("#4A1D52", "#8A3A6E", "#EBD3F0", "#F6F1F7"), "cemiterio_das_fadas": ("#26403A", "#6B6420", "#DCE8C8", "#EFF3EE"), "inferno_abissal": ("#5A1216", "#A24410", "#FFD9A8", "#F8F0EC")}
 LEMA = {"roxo_como_o_vinho": "Um jogo de banquetes, duelos e certidões falsas", "cemiterio_das_fadas": "Um jogo de silêncio, sopa e gente que ainda bate à porta", "inferno_abissal": "Um jogo de resistência, brasa e nomes roubados"}
 ATR = {"roxo_como_o_vinho": ("Lâmina", "Língua", "Olho", "Raiz"), "cemiterio_das_fadas": ("Força", "Pés", "Cabeça", "Peito"), "inferno_abissal": ("Punho", "Asa", "Voz", "Cinza")}
+PLURAL = {"roxo_como_o_vinho": "Brindes", "cemiterio_das_fadas": "Rito", "inferno_abissal": "Tição"}
 SIGLA = {j: j.split("_")[0] for j in COR}
 # capítulos que abrem página; os outros seguem na mesma
 ABRE = r"^(?!.*(O gás de baixo|Antes de abrir a porta|Se faltar aventura|Folha rápida|Palavras proibidas|O resto do mundo|O ano de))"
@@ -111,7 +112,7 @@ def prontos(j, D):
         v = p.get("atr") or p["dados"]
         esp = next(e["id"] for e in D["especies"] if e["nome"] == p["especie"])
         return (f"### {p['nome']}\n\n{img(esp, p['especie'], 110)}\n\n**{p['especie']}, {p['oficio']}.** " + ", ".join(f"{a} {x}" for a, x in zip(ATR[j], v)) + ".\n\n"
-                + (f"**Artes:** {p['artes']}.\n\n" if "artes" in p else f"**Meios:** {p['meios']}.\n\n" if "meios" in p else "") + f"**Talento:** {p['talento']}.\n\n*{p['segredo']}*")
+                + (f"**Artes:** {p['artes']}.\n\n" if "artes" in p else f"**Meios:** {p['meios']}.\n\n" if "meios" in p else "") + f"**Talento:** {p['talento']}. **{PLURAL[j]}:** {', '.join(p['poderes'])}.\n\n*{p['segredo']}*")
     return grade(um(p) for p in D["prontos"])
 
 
@@ -144,6 +145,9 @@ def monta(j, nome):
         if k == "FIG":
             i, leg, tam = arg.split("|")
             return caixa(f"quadro {tam}", f'<img src="arte/{i}.png" alt="{html.escape(leg)}" height="{260 if tam == "grande" else 170}">\n\n*{leg}.*')
+        if k == "PAR":                       # duas figuras lado a lado: id|legenda|id|legenda
+            a = arg.split("|")
+            return caixa("quadro par", "\n\n".join(f'<img src="arte/{i}.png" alt="{html.escape(leg)}" height="200">\n\n*{leg}.*' for i, leg in zip(a[::2], a[1::2])))
         if k == "CONTAS":
             return getattr(contas, arg)(j)
         if k in ("MAPA", "MUNDO"):
@@ -164,7 +168,7 @@ def capa(titulo, sub, figs):
 G.capa = capa
 CSS = """
 .mapona{margin:3mm 0 5mm;break-inside:avoid}.mapona p{margin:0}.mapona img{width:100%}
-.quadro{text-align:center;break-inside:avoid;margin:3mm 0 5mm}.quadro img{height:auto;width:auto;max-width:100%}.quadro.grande img{max-height:74mm}.quadro.media img{max-height:50mm}.quadro p{margin:0 0 2mm}
+.quadro{text-align:center;break-inside:avoid;margin:3mm 0 5mm}.quadro img{height:auto;width:auto;max-width:100%}.quadro.grande img{max-height:74mm}.quadro.media img{max-height:50mm}.quadro p{margin:0 0 2mm}.quadro.par{column-count:2;column-gap:8mm}.quadro.par p:nth-child(2n+1){break-before:column}.quadro.par p:first-child{break-before:auto}.quadro.par img{max-height:58mm}
 .capa .mapa img{image-rendering:auto}
 """
 

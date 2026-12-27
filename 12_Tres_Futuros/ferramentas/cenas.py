@@ -339,8 +339,11 @@ def cena_trono_quebrado():
         olho = c[..., :3].sum(-1) > 610
         c[..., :3] = np.where(olho[..., None], c[..., :3], c[..., :3] * .38 + np.array([18, 28, 26]))
         cola(im, Image.fromarray(c.astype("uint8")), x, y)
-    g = F._gato(0).fim()
-    cola(im, g, 344, 226)
+    # onde queimaram os dois na última noite: um círculo de cinza em que ninguém pisa, e uma flor recente
+    s = Sprite(W, H)
+    s.el(334, 232, 382, 248, "#1c1e1c", False).el(339, 234, 377, 246, "#3a3c38", False).lin([(344, 242), (356, 238)], "#141412", 2).lin([(362, 243), (371, 238)], "#141412", 2)
+    s.lin([(358, 241), (361, 230)], "#6a8a5a", 1).el(358, 226, 364, 231, "#f4f0f4", False).px("#e8c060", (361, 228), (361, 229))
+    cola(im, s, 0, 0)
     d = ImageDraw.Draw(im)
     for _ in range(60):
         d.point((rnd.randint(180, 400), rnd.randint(10, 220)), fill=rnd.choice(("#c8dcb0", "#8aa88a")))

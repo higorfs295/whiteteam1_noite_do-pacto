@@ -8,15 +8,37 @@
 
 Começou com gente morrendo. Depois, com gente que morria e voltava pra jantar. As fadas fecharam o próprio reino, brigaram entre si pra saber de quem era a culpa, e o resto do mundo declarou guerra ao que estava lá dentro. A guerra durou uma estação. Não houve vencedor, porque de um lado não sobrou ninguém que soubesse o que é perder.
 
-Hoje existe o **Domínio dos Mortos**: quase tudo o que era território das fadas, atrás de um muro de sal que já recuou três vezes, e mais quatro praias do outro lado do mar. Lá dentro moram os **convivas**. São cinza-esverdeados, fortes, têm presas e garras, e um dia tiveram dono. Agora não têm. Têm fome.
+Hoje existe o **Domínio dos Mortos**: quase tudo o que era território das fadas, atrás de um muro de sal. Lá dentro moram os **convivas**. São cinza-esverdeados, fortes, têm presas e garras, e um dia tiveram dono. O dono morreu na última noite da guerra. Eles continuam. Têm fome.
 
-Vocês ficaram do lado de dentro.
+Vocês ficaram do lado de dentro. **Ninguém aqui sabe como está o mundo lá fora.** O rádio só dá chiado, os barcos que partem não escrevem, e o portão não abre. Talvez não haja mais ninguém. Talvez esteja tudo bem, e isso seria pior.
 
-**Vocês jogam com** sobreviventes de um abrigo: um porão, uma capela, um metrô. De dia saem pra buscar o que falta. De noite seguram a porta. No meio disso cozinham, brigam, enterram e contam piada.
+**Vocês jogam com** sobreviventes de um abrigo: um porão, uma capela, um metrô. Tem gente de todos os povos presa aqui, porque a guerra trouxe o mundo inteiro e não levou de volta. De dia saem pra buscar o que falta. De noite seguram a porta. No meio disso cozinham, brigam, enterram e contam piada.
 
 **Este jogo é sobre** o que vocês não largam. O abrigo tem ficha, como se fosse um personagem. É o mais importante de todos.
 
-**É outro jogo.** Não usa as regras de *Pacto & Brecha*. Você precisa de um conjunto de dados de RPG (d4, d6, d8, d10, d12), das fichas e de um relógio que faça barulho, se tiver coragem.
+### O que é preciso
+
+De três a seis pessoas. Uma é o **mestre**: descreve o Domínio, faz o papel de todos os outros e mexe na trilha de Ruído. As demais criam um sobrevivente cada, e logo um segundo. Uma sessão leva umas três horas. Tenham à mão:
+
+- um conjunto de **dados de RPG** (d4, d6, d8, d10, d12), de preferência dois;
+- as fichas, lápis, e uma folha grande pra **planta do abrigo**;
+- uma vela, se puder; um relógio que faça barulho, se tiver coragem.
+
+É outro jogo. Não usa as regras de *Pacto & Brecha*, e ninguém precisa conhecer aquele pra jogar este.
+
+### Os cinco livros
+
+| Livro | Quem lê |
+|---|---|
+| **Livro do Jogador**: regras, povos, ofícios, ritos, abrigo | Todos |
+| **Livro do Mundo**: o Domínio, os oito lugares que resistem, os abrigos pequenos, os boatos | Todos |
+| **Livro do Mestre**: o que aconteceu, o que há do lado de fora, a campanha | Só quem mestra |
+| **Bestiário**: vinte e uma criaturas, seis delas mutantes | Só quem mestra |
+| **Aventuras**: cinco dias ruins, em ordem | Só quem mestra |
+
+### Pacto da Mesa
+
+Este jogo tem morte, contágio, amputação, luto e fome. Antes da primeira sessão, cada um diz o que fica de fora, sem explicar. Combinem um gesto que para tudo na hora. E leiam juntos a regra de morrer: aqui se morre, e o jogo é feito pra que isso valha alguma coisa.
 
 {{FIG conviva|Um conviva. Ainda de gravata|media}}
 
@@ -44,6 +66,11 @@ Quando for arriscado, role o Dado que serve **mais um Meio**: uma perícia ou um
 - **Sem Meio, ou com pressa:** role só o Dado.
 - **Com ajuda:** quem ajuda entrega o Meio dele. Você rola três dados. Se der errado, dá errado pros dois.
 - **Escuro, ferido, com medo:** o Dado cai um passo (d10 vira d8).
+- **Com calma e luz:** o Dado sobe um passo. Quase nunca acontece. Aproveitem.
+- **Contra outra pessoa:** as duas rolam, e o maior dado leva. Empate: as duas se machucam, ou as duas fazem barulho.
+- **O grupo todo:** todos rolam. Se metade tirar 4 ou mais, o grupo passa. Quem tirou 3 ou menos conta o que quase estragou.
+
+**Subir e descer.** A escada é d4, d6, d8, d10, d12. Abaixo de d4, o objeto quebra e a pessoa não consegue. Acima de d12 não há nada.
 
 {{CONTAS dados}}
 
@@ -65,6 +92,8 @@ Cada lugar tem uma trilha de **0 a 10**, no meio da mesa, à vista de todos.
 | Gritar, quebrar vidro | +2 |
 | Tiro, sino, criança chorando | +3 |
 | Ficar dez minutos parado, em silêncio | −1 |
+| Chuva forte, vento, trem ao longe | −2, enquanto durar |
+| Combinar tudo por gesto antes de entrar | A primeira falha não faz Ruído |
 
 | Chega a | Vem |
 |---|---|
@@ -86,13 +115,16 @@ Cada lugar tem uma trilha de **0 a 10**, no meio da mesa, à vista de todos.
 
 ## Faça seu sobrevivente
 
-1. **Povo.** Oito opções: dois traços e um peso.
+1. **Povo.** São vinte e oito: oito que a guerra fez, dois mutantes e dezoito que já existiam. Cada um dá dois traços e um peso.
 2. **Dados.** Distribua **d10, d8, d6 e d6** entre Força, Pés, Cabeça e Peito.
-3. **Ofício.** Seis opções: um dom, um talento à escolha e um Meio em **d8**.
+3. **Ofício.** São doze: um dom, um talento à escolha entre cinco e um Meio em **d8**.
 4. **Meios.** Mais dois, em **d6**: o que você sabia fazer antes, ou uma coisa que não larga.
 5. **Carne 6. Contágio 0.**
-6. **O que ficou.** Escreva o nome de quem você não conseguiu trazer.
-7. **Faça já o segundo.** Só nome, povo e ofício. Não é pessimismo. É organização.
+6. **Um Rito.** Escolha um. Alguém da família ensinou, e você achava bobagem.
+7. **Seis coisas.** As três do ofício, uma arma, e duas da tabela de equipamento que não sejam raridade.
+8. **O que ficou.** Escreva o nome de quem você não conseguiu trazer.
+9. **O que você acha que há lá fora?** Uma frase. O mestre vai anotar.
+10. **Faça já o segundo.** Só nome, povo e ofício. Não é pessimismo. É organização.
 
 ### Ferida e descanso
 
@@ -108,17 +140,49 @@ Você evolui lembrando. No fim da sessão, marque 1 pra cada sim:
 - Você deu nome a algum morto?
 - O abrigo riu?
 
-Com **5 Lembranças**, apague-as e suba um Dado ou um Meio um passo, ou pegue um talento do ofício.
+Com **5 Lembranças**, apague-as e escolha: subir um Dado ou um Meio um passo, pegar um talento do ofício, aprender um Rito ou ganhar um Meio novo em d6.
 
-## Os oito povos
+**Mudar de ofício.** Quem passa um mês fazendo o serviço de um morto pode trocar um talento seu por um dele. É preciso usar alguma coisa que era dele.
+
+## Os que a guerra fez
 
 São o que sobrou, o que levantou e o que ficou no meio do caminho.
 
-{{ESPECIES}}
+{{ESPECIES restou}}
 
-## Os seis ofícios
+## Os mutantes
+
+O Contágio nem sempre termina o serviço. Quando ele para no meio e muda de ideia, a pessoa fica. Meio-mordidos são os mais comuns. Estes dois são raros, e nenhum guichê sabe em que fila eles entram.
+
+{{ESPECIES mutante}}
+
+## Os que já estavam aqui
+
+A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então fechou a porta. Quase todo povo que existe tem alguém preso no Domínio, longe de casa e sem notícia dela.
+
+{{ESPECIES antigo}}
+
+**Misturas.** Se a sua família vem de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de humano com eco não tem filhos. No resto, ninguém tem tempo de perguntar.
+
+## Os doze ofícios
 
 {{OFICIOS}}
+
+## Os Ritos
+
+A magia grande das cortes acabou junto com elas. Ficou a pequena, a de cozinha: vela no batente, fio no pulso, prato pra quem não vem. Antes da guerra era superstição. Agora a fronteira entre vivo e morto está tão gasta que **funciona**.
+
+**Como se faz.** Pague o que ele custa, faça o gesto e role **Peito** com o Meio que explicar melhor.
+
+| Você tirou | O Rito |
+|---|---|
+| **7 ou mais** | Pega |
+| **4 a 6** | Pega, e pede uma coisa a mais: outra vez o custo, ou 1 de Ruído |
+| **3 ou menos** | Não pega. O custo já foi |
+
+Cada Rito só se tenta uma vez por noite. Quem sabe um pode ensiná-lo a outro em três noites, de graça. Cobrar dá azar, e aqui o azar tem presas.
+
+{{PODERES}}
 
 ## Lutar, se não tiver jeito
 
@@ -139,6 +203,28 @@ Arma pesada tira 1 a mais e faz 1 de Ruído a mais. Depois de todo mundo, **cada
 | **3 ou menos** | Entra inteiro, e ele **agarra** |
 
 **Agarrado**, você só pode tentar se soltar (Força), e um aliado pode ajudar. Se a rodada acabar e você continuar preso, é **garra no peito**.
+
+### Outras coisas que se fazem numa briga
+
+| Em vez de bater, você | Com 7 ou mais | Com 4 a 6 |
+|---|---|---|
+| **Derruba** | Ele perde a próxima vez | Ele cai, e você também |
+| **Segura a porta** | Ninguém passa nesta rodada | Passa um |
+| **Joga alguma coisa longe** | Vão todos olhar | Vai metade, e o Ruído sobe 1 |
+| **Solta um aliado** | Está solto | Está solto, e agora é você |
+| **Chama pelo nome** | Para e olha pra você por uma rodada | Para, olha e lembra. Rola Peito quem o conhecia |
+| **Sai de cena** | Não estava mais lá | Deixou alguma coisa cair |
+
+### Estados
+
+| Estado | O que faz | Como sai |
+|---|---|---|
+| **Agarrado** | Só pode tentar se soltar | Força, ou ajuda |
+| **No chão** | Pés cai dois passos | Gaste a sua vez |
+| **Molhado** | No frio, perde 1 de Carne por hora | Fogo e roupa seca |
+| **Em pânico** | Cabeça e Peito caem um passo | Alguém segura a sua mão por um minuto |
+| **Sangrando** | Convivas escolhem você primeiro | Pano, água, maleta |
+| **Com fome** | Não recupera Carne dormindo | Comer |
 
 ### Fugir
 
@@ -177,6 +263,55 @@ Desenhe a planta juntos. O abrigo tem quatro dados, e todos começam em **d8**:
 
 Se um deles descer abaixo de d4, acabou: a porta cede, alguém vai embora, o Sineiro acha o lugar.
 
+### Que lugar é esse?
+
+Escolham um. Ele já vem com uma vantagem e um problema.
+
+| Abrigo | A vantagem | O problema |
+|---|---|---|
+| **Porão de teatro** | Fantasias, cordas, e o Ânimo começa em d10 | O piano do palco toca sozinho com vento |
+| **Vagão de metrô** | Duas saídas, sempre | Não dá pra acender fogo |
+| **Caixa-d'água** | Água, e ninguém sobe calado | Vinte metros de escada, com os feridos nas costas |
+| **Escola** | Horta e biblioteca | Vinte e seis janelas |
+| **Banco** | O Muro começa em d12 | O cofre só abre por fora |
+| **Barca** | Convivas não sabem nadar | Sabem andar no fundo |
+| **Padaria** | Forno, e a Despensa começa em d10 | O cheiro |
+| **Igreja** | Todo mundo respeita uma fila | O sino. Ele está lá em cima, e o vento sabe |
+
+### Quem mora com vocês
+
+Sorteiem ou escolham **seis moradores**. Cada um precisa de um nome. Alguns vão ser o próximo personagem de alguém.
+
+| d12 | Quem | Ajuda | Atrapalha |
+|---|---|---|---|
+| 1 | Uma avó que costura | Agasalho pra todos | Diz que já comeu |
+| 2 | Um menino que sabe consertar rádio | Notícia | Quer ouvir alto |
+| 3 | Um padre sem igreja | Ânimo | Quer enterrar todos direito, hoje |
+| 4 | Um casal que briga por gesto | Vigia dobrada | Um dia vão gritar |
+| 5 | Um soldado sem farda | Sabe atirar | Não diz por que a tirou |
+| 6 | Uma goblin com um saco | O que faltar | Já era de vocês |
+| 7 | Um cantor | Uma noite boa por semana | É proibido |
+| 8 | Uma grávida de sete meses | Todo mundo se comporta melhor | Dois meses |
+| 9 | Um meio-mordido | Avisa quando eles vêm | A corda no tornozelo |
+| 10 | Uma cadela | O mesmo, com rabo | Come como gente |
+| 11 | Um capivano | O Ânimo não cai de susto | Não corre |
+| 12 | Alguém que não fala | Trabalha por três | Ontem falou dormindo |
+
+### Obras
+
+Com **uma semana** sem que nada caia abaixo de d6, o abrigo pode ganhar uma obra. Uma pessoa manda, as outras ajudam.
+
+| Obra | O que faz |
+|---|---|
+| **Porta dupla** | O primeiro ataque de cada noite não desce o Muro |
+| **Horta no escuro** | A Despensa só é rolada dia sim, dia não |
+| **Feltro no teto** | O Ruído de dentro cai pela metade |
+| **Enfermaria** | Cuidar recupera 2 de Carne |
+| **Saída dos fundos** | Uma vez, todos escapam. Depois ela precisa ser refeita em outro lugar |
+| **Parede dos nomes** | Enterrar dá 2 Lembranças. Todo mundo para diante dela |
+| **Sala do chá** | O Chá de Nome sobe um passo de Peito |
+| **Campainha de barbante** | Ninguém é surpreendido de noite |
+
 ### De dia
 
 São três turnos, e em cada um cada pessoa faz **uma coisa**:
@@ -200,28 +335,83 @@ O mestre rola 1d6 e soma o maior Ruído do dia, dividido por 3.
 
 Enquanto houver alguém contando história em voz baixa, o Ânimo não desce. Isso é regra.
 
+### Sair
+
+Cada saída tem quatro perguntas. O grupo responde antes de abrir a porta, por gesto se der:
+
+1. **O que viemos buscar?** Uma coisa só.
+2. **Por onde se volta?** Não é o mesmo caminho.
+3. **Quanto Ruído a gente aguenta?** Digam um número. Quando chegar nele, voltem.
+4. **Quem não vem, se der errado?** Ninguém responde. Mas todo mundo pensa.
+
+**Andar pela cidade** leva um turno a cada dez quarteirões. De noite, o dobro, e o Ruído começa em 2.
+
+### Viagem longa
+
+Entre um lugar que resiste e outro há de dois a seis dias. Cada dia, role 1d6 e somem 1 se houver ferido:
+
+| d6 | No caminho |
+|---|---|
+| 1 | Nada. Um dia inteiro de nada. O Ânimo sobe |
+| 2 | Uma casa trancada por dentro |
+| 3 | Outro grupo, com medo de vocês |
+| 4 | Rastro. São muitos, e vão pro mesmo lado |
+| 5 | Chuva fria: molhados, sem lugar seco |
+| 6 | Eles. O mestre diz quantos. Vocês dizem onde se escondem |
+| 7 | Alguém conhecido. Do jeito errado |
+
+### O frio
+
+É inverno. Noite sem fogo e sem Pão partido, cobertor ou bicho: 1 de Carne. Fogo se vê de longe: enquanto estiver aceso, a noite soma 1 no dado. **Escolham toda noite.** O jogo mora nessa escolha.
+
 ## O que se leva
 
 Ninguém usa dinheiro. Troca-se. **1 ração** é a medida de tudo. Você leva até **6 coisas**.
 
-| Arma | Dado | Nota |
-|---|---|---|
-| Pé de cabra | d8 | Abre porta. Faz barulho abrindo porta |
-| Pá | d6 | Pesada. Também enterra |
-| Faca de pão | d6 | Silenciosa: lutar com ela não soma Ruído |
-| Lança de varal | d8 | Você bate antes. Quebra no 1 e no 2 |
-| Espingarda | d10 | Tira 4 de Carne. Faz 3 de Ruído. Tem dois tiros |
-| Sino de bolso | d4 | Não fere. Chama todos pra onde você o jogar |
+| Arma | Dado | Troca-se por | Nota |
+|---|---|---|---|
+| Pedaço de pau | d4 | nada | Quebra no 1 e no 2 |
+| Faca de pão | d6 | 1 ração | Silenciosa: lutar com ela não soma Ruído |
+| Pá | d6 | 2 rações | Pesada. Também enterra |
+| Martelo de borracha | d6 | 2 rações | Silencioso. Derruba com um passo a mais |
+| Tesoura de jardim | d6 | 2 rações | Corta corda, lençol e dedo |
+| Pé de cabra | d8 | 3 rações | Abre porta. Faz barulho abrindo porta |
+| Lança de varal | d8 | 3 rações | Você bate antes. Quebra no 1 e no 2 |
+| Machado de bombeiro | d10 | 5 rações | Pesado. Cada golpe soma 1 de Ruído a mais |
+| Arpão | d8 | 5 rações | A distância, com corda. Traz de volta o que acertar |
+| Estilingue | d4 | 1 ração | Acerta vidro, sino e nuca. Quem ouve olha pro outro lado |
+| Besta de feira | d8 | 6 rações | A distância, em silêncio. Um turno pra armar |
+| Espingarda | d10 | 10 rações | Tira 4 de Carne. Faz 3 de Ruído. Tem dois tiros |
+| Garrafa com pano | d8 | 2 rações | 2 de Carne em todos num cômodo. O cômodo também |
+| Sino de bolso | d4 | 4 rações | Não fere. Chama todos pra onde você o jogar |
 
-| Coisa | Dado | Serve pra |
+| Proteção | Troca-se por | O que faz |
 |---|---|---|
-| Lampião | d8 | Anular o escuro, e aparecer de longe |
-| Botas de feltro | d8 | Andar leve |
-| Corda | d8 | Descer, amarrar, puxar alguém do poço |
-| Maleta | d6 | Curar 2 de Carne. Desce sempre que é usada |
-| Rádio | d4 | Ouvir a Cinta. Eles não ouvem você |
-| Boneco de pano | d6 | Peito, à noite. Não pergunte de quem era |
-| Sal | d6 | Uma linha no chão segura um conviva por uma rodada |
+| Lista telefônica amarrada no peito | 1 ração | A primeira garra no peito do dia para na letra M |
+| Jaqueta de couro | 4 rações | Golpe que entra pela metade tira 0, uma vez por cena |
+| Tampa de panela | 2 rações | Ninguém o agarra de frente. Soma 1 de Ruído quando apanha |
+| Colete da Liga | 9 rações | Tira 1 de todo golpe. Pés cai um passo |
+
+| Coisa | Dado | Troca-se por | Serve pra |
+|---|---|---|---|
+| Lampião | d8 | 3 rações | Anular o escuro, e aparecer de longe |
+| Botas de feltro | d8 | 4 rações | Andar leve |
+| Corda | d8 | 2 rações | Descer, amarrar, puxar alguém do poço |
+| Maleta | d6 | 5 rações | Curar 2 de Carne. Desce sempre que é usada |
+| Rádio | d4 | 4 rações | Ouvir o chiado. Às vezes, dentro do chiado, alguém |
+| Boneco de pano | d6 | 1 ração | Peito, à noite. Não pergunte de quem era |
+| Sal | d6 | 3 rações | Uma linha no chão segura um conviva por uma rodada |
+| Giz | d6 | meia ração | Deixar recado, marcar porta, ensinar |
+| Baralho | d6 | 1 ração | O Ânimo não desce na noite em que se jogar |
+| Mapa do metrô | d8 | 3 rações | Saber por onde se sai. Desatualizado |
+| Binóculo | d8 | 4 rações | Ver antes. Reflete luz |
+| Guarda-chuva | d6 | 2 rações | Contra chuva, contra corvo, pra parecer normal |
+| Despertador | d4 | 2 rações | 2 de Ruído, na hora e no lugar que você escolher |
+| Sabão | d6 | 1 ração | Tirar cheiro. O Ânimo de uma pessoa sobe só de ver |
+| Bicicleta | d8 | 7 rações | Três vezes mais rápido. A corrente range |
+| Carrinho de mercado | d6 | 2 rações | Leva vinte coisas. Uma roda guincha, sempre |
+| Vela | d4 | meia ração | Ritos, luz, alguém pra olhar |
+| Caderneta de endereços | d6 | 1 ração | Um nome certo por saída, se o lugar for do bairro |
 
 | Raridade | O que faz | O defeito |
 |---|---|---|
@@ -229,41 +419,11 @@ Ninguém usa dinheiro. Troca-se. **1 ração** é a medida de tudo. Você leva a
 | **Badalo Mudo** | Cala um Sineiro pra sempre | Pesa o que pesa um sino |
 | **Lista de Convidados** | Quarenta mil nomes, em ordem de chegada | Um deles é o seu |
 | **Colher de Pau que Lembra** | A sopa sai com o gosto da casa de cada um | Todos choram, e o Ruído sobe 1 |
-
-## O Domínio e a volta dele
-
-{{MAPA}}
-
-O desenho é o de antes: as mesmas serras, os mesmos rios, a mesma costa. Quem conhecia as Cortes ainda sabe o caminho. É isso que dói. O que sobrou dos vivos são **manchas** dentro do Domínio, e entre uma e outra se anda depressa.
-
-{{MUNDO}}
-
-O resto do mundo fechou a porta. Esqueceu o fundo do mar. Convivas não respiram: entraram na água numa ponta e saíram na outra, meses depois, com algas no cabelo.
-
-| Do outro lado | O que aconteceu | Quem ainda segura |
-|---|---|---|
-| **Norte de Urrana** | As matilhas acharam que era uma visita | Doze matilhas numa linha só, com fogo. Não caçam: empurram de volta pra água |
-| **Os Tralhares** | Caíram em onze dias. Vendiam fantasia de conviva quando os de verdade chegaram | Uma frota de barracas, sempre em movimento, que não encosta em terra |
-| **Praia do Areal** | Os convivas entraram numa pirâmide. Os reis mortos os puseram pra fora, ofendidos | Dezenove reis e quem trabalha pra eles. É a única praia que diminui |
-| **Ponta de Vértice** | "Exercício de segurança", diz o anúncio, há quatro meses | Uma cerca, e muita gente bem paga pra não olhar |
-
-**Três regras valem em todo lugar:**
-
-1. **Nome prende.** Um conviva chamado pelo nome para e olha. Por uma rodada, é alguém.
-2. **Sal cansa.** Eles atravessam, mas devagar e contrariados.
-3. **O que faz barulho à noite é comida.** Mesmo que seja o seu melhor amigo.
-
-{{REINOS}}
-
-### O que todo mundo sabe
-
-| Ano | O que aconteceu |
-|---|---|
-| 413 | Gente some. Gente cinza ataca gente nas estradas |
-| 414 | O império das fadas é isolado. Começa a guerra civil, no meio do começo do fim |
-| 415 | O mundo inteiro declara guerra ao império, pra conter aquilo. Levantam a Cinta |
-| 416 | O dono some. Os convivas ficam. Tudo o que era das fadas vira ruína |
-| 417 | Agora. No verão eles atravessaram o mar a pé. Este é o primeiro inverno |
+| **Chave do Lado de Dentro** | Tranca qualquer porta, até as sem fechadura | Quem trancou não consegue abrir |
+| **Pente de Vovó Pavio** | Um apagado penteado com ele pode voar por um minuto | Um fio de cabelo de cada pessoa presente fica branco |
+| **Despertador do Turno das Oito** | Todo conviva que o ouvir vai trabalhar, por uma hora | No dia seguinte ele toca sozinho, às oito |
+| **Pá Trezentos e Treze** | O que se cobre com ela não levanta, com nome ou sem | Cada vez que é usada, alguém esquece um nome que sabia |
+| **Casaco do Último a Sair** | Você é o último em que eles reparam | Você é o último a sair |
 
 ## Sobreviventes prontos
 
@@ -276,5 +436,8 @@ O resto do mundo fechou a porta. Esqueceu o fundo do mar. Convivas não respiram
 - **Ruído:** em 4 vêm alguns, em 7 vêm muitos, em 10 vem o Sineiro.
 - **Bater:** 7 ou mais tira 2, 4 a 6 tira 1 e você apanha. Pesada: +1.
 - **Agarrado no fim da rodada:** garra no peito, e 72 horas.
+- **Rito:** pague, faça o gesto, role Peito. Uma vez por noite cada.
 - **Abrigo:** Muro, Despensa, Ânimo, Silêncio.
+- **Frio:** fogo ou 1 de Carne. O fogo se vê de longe.
+- **Nome:** um conviva chamado pelo nome para e olha.
 - **Na dúvida:** corra. Devagar.

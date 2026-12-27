@@ -117,6 +117,11 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 
 ## Histórico de versões
 
+**Três futuros, segunda versão (27/12/2026)**
+- Os três RPGs da pasta 12 deixaram de ser resumos: cada um tem agora cinco livros (Jogador, Mundo, Mestre, Bestiário e Aventuras), de 23 a 29 povos jogáveis, 12 ofícios, um sistema de poderes, facções, de 20 a 30 criaturas e quatro ou cinco aventuras prontas.
+- *Inferno Abissal*: povos derivados e povos de baixo da Raiz do Mundo, e os papa-tripas como polícia. *Cemitério das Fadas*: Quebranto e Cromo morreram na guerra, seis mutantes, e um mundo vivo do lado de fora que só o mestre conhece. *Roxo como o Vinho*: Quebranto morreu em batalha, os 21 povos originais voltaram, e o imperador ganhou duas armas divinas.
+- *Portas Fechadas* foi ajustado às novas rotas.
+
 **Três futuros (27/12/2026)**
 - Pasta 12 com três RPGs independentes, um pra cada rota da aventura *O Enjeitado* quando o grupo foge: *Roxo como o Vinho*, *Cemitério das Fadas* e *Inferno Abissal*. Cada um tem regras, povos, reinos, mapas, fichas e livros próprios.
 - *Portas Fechadas* ganhou as três rotas, campanha por campanha, e a regra das Garras Demoníacas.

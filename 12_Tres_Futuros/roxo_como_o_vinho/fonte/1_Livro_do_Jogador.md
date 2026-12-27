@@ -354,9 +354,7 @@ A moeda do continente é a **rolha**, carimbada pelo Jardim. Dez rolhas pagam um
 
 ## As armas do imperador
 
-{{FIG bencao_de_baco|Bênção de Baco, o punhal|media}}
-
-{{FIG toque_do_delirio|Toque do Delírio, a manopla da mão esquerda|media}}
+{{PAR bencao_de_baco|Bênção de Baco, o punhal|toque_do_delirio|Toque do Delírio, a manopla da mão esquerda}}
 
 O primeiro barril da primeira safra não tinha vinho. Tinha duas coisas que ninguém forjou, embrulhadas em folha de parreira, ainda mornas. Os velhos reconheceram os símbolos e desviaram os olhos: são de **Baco**, o deus que as antigas cortes expulsaram, porque toda festa dele acabava em verdade.
 
