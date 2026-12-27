@@ -35,6 +35,28 @@ Os quatro generais das cortes souberam disso por uma camareira. Sabiam que havia
 
 Os dois sangues se encontraram no chão. **Dali nasceu a videira.** Ela é os dois.
 
+### O que o tirano fez com os povos
+
+A lista do caderno tinha nomes de gente. A partir de 413 passou a ter nomes de povos, e a razão de cada um cabe numa linha. **Dê a razão só a quem perguntar.** Ela não consola.
+
+| Povo | Por quê |
+|---|---|
+| **Quitinos e pálidos** | Estavam no caminho quando ele subiu. Foi em 412, antes do casebre. O último pálido e os toupos são os únicos que poderiam ter avisado alguém |
+| **Prata e Espinho** | Assinaram o exílio, ou estavam na sala |
+| **Urutaus** | Tinham visto. Ele não suportava ser visto |
+| **Nove linhagens ferais** | Procurava Sarmento, porque a nona princesa estava na lista. Doze matilhas sabiam o nome e não disseram |
+| **Mareanos** | Na última noite mandou o mar sair, pra encalhar os navios da Maré. Não pensou em quem morava embaixo. Foi a única vez em que não escolheu, e foi a pior |
+
+Os regentes sabem disso tudo e escreveram *causas da guerra*.
+
+### O banquete, por dentro
+
+A videira tinha quarenta dias, e o vinho era de uvas que ela mesma pisou. Dentro dele estavam os dois homens. **Sarmento queria que ninguém mais fosse pequeno. Icarus queria que ninguém pudesse ser largado num corredor.** Foi isso que o vinho fez com cada um: deu a forma mais forte que aquele sangue podia ter. Só naquele dia, porque naquele dia o menino estava rindo, e os dois ouviam.
+
+- **Por que as cópias morreram.** O vinho devolvia cada um a si mesmo. Pra quem era feito de outro, não havia pra onde devolver.
+- **Por que quem recusou azedou.** Segurar a taça já era estar no brinde.
+- **Dá pra repetir?** Sim, uma vez: no último banquete da campanha, se Amaro rir daquele jeito. Não conte.
+
 ### Quem sabe
 
 | Quem | Sabe |
@@ -42,6 +64,8 @@ Os dois sangues se encontraram no chão. **Dali nasceu a videira.** Ela é os do
 | **Amaro** | Tudo, do vão da porta. Contou uma vez, a um regente. Disseram que ele estava cansado |
 | **Os quatro regentes** | Quem deu o golpe, e que mandaram atacar com a criança dentro |
 | **Doutora Onze** | Havia dois corpos |
+| **Senhor Musgo** | São duas vozes na raiz, e a segunda pediu pelo menino |
+| **Os trinta noitibós** | Têm o depoimento dos urutaus, em trinta partes. Um deles estava mesmo no galho da janela |
 | **Velho Trovão** | O filho morreu lutando. Sente no vento |
 | **A Matilha do Neto** | Tem o casaco, com o rasgo nas costas |
 | **O Espelho Grande** | Viu a luta inteira |
@@ -104,23 +128,32 @@ O gato branco, de coleira de prata e cobre. Dorme no trono, às vezes com o impe
 
 | Cadeira | Quem | Quer | O que diz à mesa | O que fez naquela noite |
 |---|---|---|---|---|
-| **Espinho** | Dom Serafim Roseira | Que o menino assine sem ler | "Majestade, é só uma formalidade de quarenta páginas." | Sabia que Sarmento existia. Era primo dele |
-| **Maré** | Almirante Nívea Sal | Os portos, e dormir | "Eu não ameacei. Descrevi a maré." | Deu a ordem às lanças |
-| **Prata** | Irmã Pena | Que ninguém leia as atas do norte | "Perdoe, esse volume está em restauro. Todos estão." | Escreveu a versão oficial, e odeia o estilo |
-| **Serra** | Governadora Ilda Lingote | Alimentar a Serra até a primavera | "Assino. Onde? Em qual das duas versões?" | Chegou tarde, com quatro mil mortos, e aceitou a farinha |
+| **Espinho** (púrpuro) | Dom Serafim Roseira | Que o menino assine sem ler | "Majestade, é só uma formalidade de quarenta páginas." | Sabia que Sarmento existia. Era primo dele |
+| **Maré** (feérica antiga) | Almirante Nívea Sal | Os portos, e dormir | "Eu não ameacei. Descrevi a maré." | Deu a ordem às lanças |
+| **Prata** (púrpura) | Irmã Pena | Que ninguém leia as atas do norte | "Perdoe, esse volume está em restauro. Todos estão." | Escreveu a versão oficial, e odeia o estilo |
+| **Serra** (juramentada) | Governadora Ilda Lingote | Alimentar a Serra até a primavera | "Assino. Onde? Em qual das duas versões?" | Chegou tarde, com quatro mil mortos, e aceitou a farinha |
 | **Vazia** | A cadeira do povo | Que alguém tenha coragem de sentar | | |
+
+**Nívea não consegue mentir.** Estava num dos nove navios na hora da taça e continua feérica. Por isso bebe vinho falso toda noite: quem esqueceu a ordem que deu pode dizer *não me lembro* e estar dizendo a verdade. Cadeira a cadeira, as cortes que os outros três representam quase não existem mais. Eles sabem.
 
 Nenhum deles é monstro. Todos acham que evitaram uma guerra civil, e **podem ter razão**. A cadeira vazia é o melhor gancho do livro. Ofereça-a aos jogadores no segundo banquete.
 
 ### Os de fora
 
-- **Duquesa Acácia Azeda**, de Vinagre. Assinou o exílio do bebê. É a única pessoa do continente que quer contar tudo, e pelo pior motivo.
-- **Velho Trovão**, em Urrana. Avô feral de Amaro. Cego, enorme, conta histórias com o final faltando.
-- **A Nona Princesa**, no Espinhal que sobrou. Está viva, dorme quase sempre e nunca disse que o neto é dela. Mandou uma tesoura de presente, sem cartão.
-- **A Menina Prego**, seis anos, na Serra. Última princesa ferrenha. Morde.
+- **Duquesa Acácia Azeda**, de Vinagre. Nasceu na Maré, foi escrivã das três cortes e assinou o exílio do bebê. É a única pessoa do continente que quer contar tudo, e pelo pior motivo.
+- **Velho Trovão**, em Urrana. Avô feral de Amaro, lobo. Cego, enorme, conta histórias com o final faltando. Sabe que nove matilhas morreram pra não dizer o nome do filho dele. Acende as fogueiras delas toda noite, sozinho, e deixa que achem que é outra pessoa.
+- **A Nona Princesa**, no Espinhal que sobrou. O corpo não resistiu ao inverno. O espinheiro em volta da cama, sim, e fala com a voz dela. Já não é fada nem está na conta de ninguém. Nunca disse que o neto é dela. Mandou uma tesoura de presente, sem cartão.
+- **A Menina Prego**, seis anos, na Serra. Última princesa ferrenha, e a **única ferrenha do mundo que não jurou nem bebeu do banquete**. Morde.
 - **Presidente Marca-d'Água**, do Rótulo. Vende o vinho falso que faz esquecer.
-- **Lote 7**, no almoxarifado de Vértice. Cópia do tirano aos vinte e seis anos. Não sabe. É gentil. Decida você se isso é uma bomba ou um perdão.
+- **O presente de Lote 7**, no almoxarifado de Vértice. Lote 7 era a cópia do tirano aos vinte e seis anos, e era gentil. Morreu na noite do banquete, com um embrulho na mão. Dentro há um cachecol. É a prova de que aquele homem, sem o corredor, faria cachecóis.
+- **O último bicho-papão.** Recusou a taça e a coroa e foi embora. Está muito mais perto do que se pensa. Veja o **evento secreto**, no livro *Aventuras*.
 - **Baco.** Aparece como uma tia, um tio, um coro bêbado ou o cheiro do lugar. Quer que contem a verdade, e quer que haja música enquanto contam.
+
+## Os que restaram sozinhos, por dentro
+
+Os números servem pra emergência. Quase todos eles são uma conversa.
+
+{{FIGURANTES_MESTRE}}
 
 ## O que cada reino esconde
 
@@ -168,6 +201,10 @@ A verdade desta campanha tem **sete pedaços**. Entregue um por banquete, mais o
 | 6. A lança era da Maré | O casaco, comparado com o arsenal |
 | 7. O outro também tinha um nome | A duquesa |
 
+### Dar o luto em fatias, também
+
+Doze povos sumiram ou quase. Não faça disso um capítulo, faça disso **um objeto por sessão**: uma porta com duas maçanetas, um banco de quatro braços, um guichê com a luz acesa. Os jogadores perguntam. Alguém responde em uma frase e muda de assunto. Na quinta vez, ninguém muda de assunto.
+
 ### Quando os jogadores mentem
 
 É o esporte do jogo. Deixe a mentira funcionar e **anote-a**. No próximo banquete, faça alguém acreditar nela com consequência. A melhor punição pra uma mentira boa é um convite.
@@ -200,11 +237,11 @@ Uma por ano, até Amaro fazer dezoito. Cada estação tem de duas a quatro sess�
 
 ### Estação 2. Crescer
 
-**Aventura pronta.** Consequência obrigatória: a Serra tem uma princesa, e agora alguém importante sabe. Se os jogadores a protegerem, Velha Bigorna passa a dever a eles. Se a entregarem, Ilda Lingote renuncia, e a cadeira da Serra fica com alguém muito pior.
+**Aventura pronta.** Consequência obrigatória: a Serra tem uma princesa sem lacre, e agora alguém importante sabe. Se os jogadores a protegerem, Velha Bigorna passa a dever a eles, e se coça só de pensar em como agradecer. Se a entregarem, Ilda Lingote renuncia, e a cadeira da Serra fica com alguém muito pior.
 
 ### Estação 3. Florir
 
-**Aventura pronta.** Depois dela, leve Amaro a Urrana, atendendo a um convite do avô. Seis dias de ponte, uma matilha que quer ficar com ele, um velho cego que precisa ouvir de alguém como o filho morreu. **Deixe que Amaro conte.** Os jogadores só precisam garantir que ninguém interrompa.
+**Aventura pronta.** Depois dela, leve Amaro a Urrana, atendendo a um convite do avô. Seis dias de ponte, três matilhas que querem ficar com ele, nove fogueiras vazias, um velho cego que precisa ouvir de alguém como o filho morreu. **Deixe que Amaro conte.** Os jogadores só precisam garantir que ninguém interrompa.
 
 ### Estação 4. Amadurecer
 
@@ -214,7 +251,7 @@ Uma por ano, até Amaro fazer dezoito. Cada estação tem de duas a quatro sess�
 
 O banquete dos dezoito anos. Vêm todos. Três coisas acontecem ao mesmo tempo:
 
-- **Os Martelos Parados** entram com nove armaduras, uma delas muito pequena, e uma pergunta.
+- **Os Martelos Parados** entram com nove armaduras, uma delas muito pequena, e uma pergunta. Se a menina responder que sim, todos os lacres da Serra caem no chão ao mesmo tempo. É um barulho que ninguém esquece.
 - **A Festa que Não Acaba** chega ao palácio, porque era pra lá que ela vinha desde o começo.
 - **A Videira-Mãe** floresce por dentro das paredes. Quem adormecer não acorda. Ela quer que o menino fique onde é seguro, pra sempre, e é o jeito de dois homens que não tiveram tempo.
 
@@ -227,6 +264,18 @@ A cena final é no pátio. Os dois nomes, em voz alta. O melhor é que quem os d
 - **O Jardim aberto.** Os dois nomes são ditos. A videira recolhe as raízes devagar, as pontes afundam, e o mundo volta a ter mar no meio. Cada reino decide se ainda quer visita.
 - **A coroa partida.** O império se divide em paz, com tratado, choro e festa. Uma menina de dez anos governa a Serra, com conselho e hora de dormir. Um rapaz de dezoito vai aprender carpintaria.
 - **Vinho falso.** O continente inteiro bebe e esquece. É uma paz. Alguém, um dia, encontra um caderno.
+
+### O evento secreto
+
+Há uma aventura escondida no fim do livro *Aventuras*: **O Último Armário**. É mais difícil que tudo neste jogo e não faz parte das cinco estações. Só acontece se os jogadores estranharem a conta, isto é, se alguém perguntar, em algum momento, *e o bicho-papão que não bebeu?* Plante os sinais e espere.
+
+| Estação | Um sinal, de passagem |
+|---|---|
+| 1 | Uma criança do palácio diz que não tem mais nada embaixo da cama. Diz isso com pena |
+| 2 | Um ogro abaixa o fogo quando se fala no primo |
+| 2 | Uma família conta que o caçula dorme muito bem. Bem demais |
+| 3 | Na Rua do Armário, um dos móveis está trancado por fora. Há uma tigela de leite ao lado, cheia, com nata |
+| 3 | Amaro pede que tirem a cama e ponham o colchão no chão. Não diz por quê |
 
 ## Tabelas
 
@@ -262,7 +311,7 @@ A cena final é no pátio. Os dois nomes, em voz alta. O melhor é que quem os d
 | 7 | Um brinde foi feito, e ninguém sabe por quem |
 | 8 | A noiva é o noivo de outra pessoa |
 | 9 | Serviram o prato que mata um dos convidados, por engano ou não |
-| 10 | Um eco pede a palavra. Foi convidado há quarenta anos |
+| 10 | Um eco pede a palavra, numa língua que só ele ainda fala |
 | 11 | A orquestra toca uma cantiga de Urrana. O imperador se levanta |
 | 12 | Baco está na porta, de avental, perguntando onde põe as travessas |
 
@@ -322,6 +371,21 @@ Este mundo nasce quando o grupo encontra Quebranto no casebre e **foge sem comba
 | Vontade | Raiz |
 | Uma dívida | Um Segredo |
 | Uma cláusula | Um Brinde |
-| O povo | O mesmo povo, na lista dos povos de sempre |
+| O povo | Veja abaixo |
+
+**O povo.** Pergunte uma coisa só: *onde seu personagem estava no dia da coroação?*
+
+| Era | Estava no banquete e bebeu | Não estava, ou não bebeu |
+|---|---|---|
+| Feérico | Púrpuro. Se segurou a taça e recusou, Vinagre | Feérico antigo, se for da Maré. Se for da Prata ou do Espinho, estava lá |
+| Ferrenho | Juramentado | Juramentado, um pouco mais tarde |
+| Humano, androide | Enxertado | Enxertado |
+| Goblin, hobgoblin | Bugbear | Goblin |
+| Mascate | Spriggan | Goblin, alto |
+| Bicho-papão, gremlin | Ogro, troll de pedra | Só há três no mundo, e não são você |
+| Vigia-cego | Noitibó | Não houve quem não bebesse |
+| Feral | Feral, se for lobo, queixada ou sucuri | O mesmo |
+| Qualquer outro que ainda exista | Fica como é | Fica como é |
+| Mareano, quitino, urutau, pálido, bis | | Volta como **Eco**, com a memória de quem era. É o jeito mais triste e um dos melhores de jogar |
 
 O personagem que recebeu o sonho de Ysolde e **não avisou ninguém** começa com um Segredo sobre si mesmo.

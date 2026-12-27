@@ -92,21 +92,6 @@ def papatripas(q, v):
     return s.img
 
 
-def jejuador(q=0):
-    """Um papa-tripas em miniatura, com a boca amarrada. Povo jogável: por isso cabe na página dos outros."""
-    s = _camada(60, 62)
-    p, e = "#a8928c", "#8a7672"
-    for pts, k, a in (([(27, 34), (16, 24), (7, 34), (5, 53)], e, 2.0), ([(33, 34), (44, 24), (53, 34), (55, 53)], e, 1.1), ([(30, 22), (29, 14), (33, 10)], p, -1.2)):
-        _sobe(s, _braco(60, 62, pts, k, 2.4, 1.6, 2.6, ang=a, olho=a < 0))
-    c = _camada(60, 62).pol([(23, 29), (37, 29), (40, 40), (35, 50), (25, 50), (20, 40)], "#5a6a62").lin([(30, 31), (30, 49)], "#3a463e").el(20, 17, 40, 33, p)
-    c.pol([(20, 23), (40, 23), (40, 29), (20, 29)], "#e8dcc4").lin([(22, 26), (38, 26)], "#c0b094").pol([(39, 24), (47, 22), (45, 27), (48, 31), (39, 28)], "#e8dcc4")
-    c.px("#8a5a3a", *[(43 + i % 2, 23 + i * 2) for i in range(4)]).px(tom(p, -.5), (26, 21), (27, 21), (33, 21), (34, 21))
-    _sobe(s, c)
-    for pts, a in (([(22, 36), (13, 39), (15, 48)], 1.2), ([(38, 36), (47, 39), (45, 47)], 1.9)):
-        _sobe(s, _braco(60, 62, pts, p, 2.4, 1.6, 2.6, ang=a))
-    return s.img
-
-
 def pupila(q, v):
     s = Sprite(56, 96)
     for i in range(7):
@@ -541,4 +526,4 @@ def baleiacaldeira(q, v):
     return s.fim()
 
 
-DESENHO = {k: v for k, v in globals().items() if callable(v) and getattr(v, "__module__", "") == __name__ and not k.startswith("_") and k != "jejuador"}
+DESENHO = {k: v for k, v in globals().items() if callable(v) and getattr(v, "__module__", "") == __name__ and not k.startswith("_")}

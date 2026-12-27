@@ -33,16 +33,28 @@ Moravam debaixo do terceiro andar, num lugar sem luz onde nada chegava inteiro. 
 Três coisas que nenhum deles conta:
 
 - **Eles têm fome de companhia, e não sabem.** O Banquete dura enquanto a vítima lhes der alguma coisa: grito, súplica, raiva. Quem fica quieto os confunde. Quem lhes pergunta o nome os desmonta por um instante. (Em jogo: *Calar* dá um dia. Perguntar o nome, Voz 17, dá dois. Só funciona uma vez.)
-- **O que cresce de volta cresce por vontade deles.** Um papa-tripas que decide parar pode mandar o corpo da vítima terminar de se curar. É assim que os jejuadores soltaram as primeiras pessoas. É assim que se salva alguém no último dia: convencendo o dono da mesa.
-- **O Marechal Sobremesa não come há onze anos.** A mesa posta pra dois é pra primeira pessoa que ele levou, que lhe perguntou se estava com frio. Ele ainda guarda a cadeira. Se os jejuadores souberem disso, a guerra deles muda.
+- **O que cresce de volta cresce por vontade deles.** Um papa-tripas que decide parar pode mandar o corpo da vítima terminar de se curar. Aconteceu duas vezes em vinte e quatro anos. É assim que se salva alguém no último dia: convencendo o dono da mesa.
+- **O Marechal Sobremesa não come há onze anos.** A mesa posta pra dois é pra primeira pessoa que ele levou, que lhe perguntou se estava com frio. Ele ainda guarda a cadeira. Se alguém se sentar nela e perguntar a mesma coisa, a guerra muda.
 
 ### O que as três Listas não pegaram
 
 | Povo | A conta oficial | A verdade |
 |---|---|---|
-| **Humanos** | Extintos, menos um governador | Três mil na Torre do Lago, seis mil espalhados. O maior grupo tem ar pra um ano |
-| **Ferrenhos** | Extintos | Setenta e três, na Galeria Setenta e Três, com nove bigornas. Uma delas não esfria |
-| **Feéricos** | Quatrocentas e doze procuradas | São quatrocentas e catorze. A Nona, no espinheiro, consta como morta. E há uma menina de quatro anos, na Última Varanda, com asas do tamanho de uma mão. **Ninguém fora da ilha sabe.** Ela é a primeira a nascer em vinte e quatro anos |
+| **Humanos** | Extintos, menos um governador | Mil na Torre do Lago, dois mil espalhados. O maior grupo tem ar pra um ano |
+| **Ferrenhos** | Extintos | Vinte e quatro, na Galeria Vinte e Quatro, com três bigornas. Uma delas não esfria |
+| **Feéricos** | Cento e trinta e sete procuradas | São cento e trinta e nove. A Nona, no espinheiro, consta como morta. E há uma menina de quatro anos, na Última Varanda, com asas do tamanho de uma mão. **Ninguém fora da ilha sabe.** Ela é a primeira a nascer em vinte e quatro anos |
+
+### Os que ninguém conta, por dentro
+
+{{FIGURANTES_MESTRE}}
+
+### Os danados e ele
+
+Metade dos danados descende de gente que **ele mesmo** perfurou, nos anos em que ainda caçava com as próprias mãos. O sangue lembra. Quando Icarus está na mesma cidade, todo danado sente uma batida a mais no peito, fora do ritmo. Em jogo:
+
+- **Eles sempre sabem se ele está perto**, e se está dormindo, furioso ou triste. Às quintas, ao anoitecer, a batida a mais fica muito lenta.
+- **Ele também os sente**, como quem tem um dente doendo. Nunca disse isso a ninguém. Mandou caçá-los e não assinou o motivo.
+- **Um danado que encoste a testa no peito dele** ouve o que há lá dentro. São dois corações. Um é pequeno e bate muito depressa. Vale por uma pergunta respondida com a verdade.
 
 {{FIG cova_de_garras|Cova-de-Garras, foice e cetro. É mais alta que o dono|media}}
 
@@ -125,9 +137,7 @@ Se alguém **cortar a vermelha**, ele grita o nome do gato, recupera 100 de Vida
 | **Capitã Faísca** | Vidro | Lucro, e um pouco de justiça | "Transporto fugitivo de graça. O piano é que é caro." |
 | **Escrivão-Mor** | Nomes | Lembrar qual dos três ele era | "Assine aqui. E aqui. E, por favor, me diga quem eu sou." |
 | **Tia Ainda** | Varanda | Mais sete vozes | "Canta feio? Ótimo. Feio também segura." |
-| **Doze-Nós** | Onde precisarem | Que ninguém agradeça | "Não me agradeça. Conte os nós. Hoje são doze." |
-
-**Doze-Nós** é um dos personagens prontos. Se alguém jogar com ele, tire-o desta lista e dê a fala a outro jejuador.
+| **Seu Doze** | Cinzas, à noite, com uma vassoura | Que ninguém agradeça | "Doze era o meu gancho. Fiquei com o número. O nome eu dei pra outro usar." |
 
 ## O que cada província esconde
 
@@ -247,7 +257,7 @@ São sete partes, cada uma de duas a quatro sessões. As quatro primeiras têm a
 
 ### Parte 2. A Mesa Posta e O Piano
 
-**Duas aventuras prontas.** Aqui os jogadores conhecem os papa-tripas de perto, ganham um aliado entre eles e abrem a estrada clandestina: das Raízes ao Vidro, do Vidro à Varanda. No fim, sabem que existe uma torre com três mil humanos e um ano de ar. Esse relógio corre a campanha inteira. **Mostre o número em cada parte.**
+**Duas aventuras prontas.** Aqui os jogadores conhecem os papa-tripas de perto, ganham um aliado entre eles e abrem a estrada clandestina: das Raízes ao Vidro, do Vidro à Varanda. No fim, sabem que existe uma torre com mil humanos e um ano de ar. Esse relógio corre a campanha inteira. **Mostre o número em cada parte.**
 
 ### Parte 3. Oito mil assinaturas
 
@@ -257,7 +267,7 @@ O General Mansa tem uma carta de deserção com oito mil assinaturas e nenhuma d
 - **O espião arrependido.** Cabo Sete tem dezesseis anos e um relatório pronto. Vai entregar a quem lhe disser primeiro que fez um bom trabalho.
 - **O dia.** O império manda um Touro-Fornalha buscar a carta. O general precisa escolher entre a carta e os oito mil. Se os jogadores lhe derem uma terceira opção, a província é deles.
 
-A Galeria Setenta e Três se abre. Lá está a **Bigorna que Não Esfria**. Forjar nela leva sete noites. Peça a cada jogador, em cada noite, uma coisa pra pôr no fogo.
+A Galeria Vinte e Quatro se abre. Lá está a **Bigorna que Não Esfria**. Forjar nela leva sete noites. Peça a cada jogador, em cada noite, uma coisa pra pôr no fogo.
 
 ### Parte 4. Presente
 
@@ -291,7 +301,7 @@ Com a coleira, na luta final, a terceira cauda dorme. Também é possível fazê
 
 ### Parte 7. O nome dito sem medo
 
-As Correntes do Trono Rubro são cinco hábitos dele: o sino, o prato intocado, o retrato que manda refazer, o hino e a contagem das penas. Quebrar cada uma é uma cena de meia hora, feita em paralelo, com o grupo dividido e os aliados da campanha ao lado. Traga todo mundo de volta. O jejuador, o governador, a avó, o piano.
+As Correntes do Trono Rubro são cinco hábitos dele: o sino, o prato intocado, o retrato que manda refazer, o hino e a contagem das penas. Quebrar cada uma é uma cena de meia hora, feita em paralelo, com o grupo dividido e os aliados da campanha ao lado. Traga todo mundo de volta. Seu Doze, o governador, a avó, o piano.
 
 Depois, a escada. São quatro mil e cem degraus, um pra cada passo da Rua da Fila. **Na metade, os Ecos passam a responder sem dado igual.** Se os jogadores tiveram personagens que não acordaram, é aqui que os dois elencos sobem juntos.
 
@@ -333,7 +343,7 @@ Depois, a escada. São quatro mil e cem degraus, um pra cada passo da Rua da Fil
 | 6 | Um vendedor de letras. Uma delas é de alguém do grupo |
 | 7 | Futebol no túnel. Faltam dois no time de lá |
 | 8 | Uma Montaria sem cavaleiro, parada na frente de uma casa vazia |
-| 9 | Um Peixe-de-Paletó tentando vender seguro a um jejuador |
+| 9 | Um Peixe-de-Paletó tentando vender seguro a um danado, que ouve o coração dele e ri |
 | 10 | Um gato branco. Vivo, comum. A rua inteira finge que não viu |
 
 ### Decretos

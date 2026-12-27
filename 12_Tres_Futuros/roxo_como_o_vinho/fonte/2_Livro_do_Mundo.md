@@ -6,9 +6,9 @@
 
 ## O ano de 417
 
-O continente cheira a uva. No outono cheira mais. Nas cidades do Jardim, a manhã começa com andaime, e o meio-dia com pedreiro cantando. À tarde chegam as caravanas pela ponte: ferais de casaco novo, teiús com pasta, goblins com o que você perdeu na semana passada. À noite há sempre um banquete em algum lugar, e sempre alguém que não devia ter ido.
+O continente cheira a uva. No outono cheira mais. Nas cidades do Jardim, a manhã começa com andaime, e o meio-dia com pedreiro cantando. À tarde chegam as caravanas pela ponte: lobos de casaco novo, teiús com pasta, goblins com o que você perdeu na semana passada. Um spriggan de três metros pergunta o preço do pão e ilumina a rua inteira sem querer. À noite há sempre um banquete em algum lugar, e sempre alguém que não devia ter ido.
 
-Faz um ano que a guerra acabou. As pessoas falam dela pouco e bebem muito. Perguntam "de onde você é?" e esperam a segunda resposta. Muita gente mudou de pele, de nome ou de lado. Muita gente não mudou nada, e isso também virou opinião política.
+Faz um ano que a guerra acabou, e há casas vazias demais. As pessoas falam dela pouco e bebem muito. Quem põe a mesa ainda erra a conta dos pratos. Perguntam "de onde você é?" e esperam a segunda resposta. Quase todo mundo mudou de pele, de nome ou de lado. Quem não mudou nada é tão raro que virou opinião política.
 
 E há um menino de treze anos que sabe o nome de trezentos convidados, bebe suco e às vezes olha pra uma janela.
 
@@ -22,11 +22,12 @@ E há um menino de treze anos que sabe o nome de trezentos convidados, bebe suco
 
 | Ano | O que aconteceu |
 |---|---|
-| 412 | Alguma coisa voltou de debaixo da Raiz do Mundo. Um grupo de aventureiros jantou com ela e foi embora sem avisar ninguém |
+| 412 | Alguma coisa voltou de debaixo da Raiz do Mundo, atravessando a Fundura. O trem deixou de receber passageiros de dois bairros. Um grupo de aventureiros jantou com ela e foi embora sem avisar ninguém |
 | 413 | Feéricos importantes aparecem mortos. As cortes dizem que é coincidência |
 | 414 | Morrem Ysolde de Prata, Senhora do Pacto, e a família real ferrenha, na mesma semana |
-| 415 | O império fecha as fronteiras. Um tirano governa. Os livros o chamam de "o Período" |
-| 416 | **A Noite do Último Brinde.** Prata, Maré, Espinho e Serra atacam o palácio juntos. O tirano morre em batalha. Morrem onze mil. Uma videira nasce no pátio. Um menino é encontrado, medido, reconhecido e coroado |
+| 415 | O império fecha as fronteiras. Um tirano governa. Os livros o chamam de "o Período". Navios vão a Urrana e voltam. Calam-se os urutaus |
+| 416 | **A Noite do Último Brinde.** O que resta da Prata, da Maré, do Espinho e da Serra ataca o palácio. O mar sai do lugar por cinquenta e um minutos. O tirano morre em batalha. Morrem onze mil em terra, e no mar ninguém conta. Uma videira nasce no pátio. Um menino é encontrado, medido, reconhecido e coroado |
+| 416, quarenta dias depois | **O Banquete da Coroação.** Cinco mil bebem. De manhã há cinco povos que não existiam. Todas as cópias do mundo morrem no mesmo minuto |
 | 417 | Agora. Primeira safra |
 
 ### A versão oficial
@@ -43,12 +44,65 @@ Nasceu onde ele caiu. Tem um ano e o tronco da largura de uma casa. O palácio n
 
 - **Lembra.** Quem bebe pode ver um pedaço da noite em que a uva foi pisada, ou de alguma outra.
 - **Obriga.** Promessa brindada pega.
-- **Muda.** Quem bebeu na coroação ficou roxo. Quem bebeu depois, em geral, só ficou bêbado.
+- **Muda, ou mudou.** Quem bebeu no dia da coroação virou outra coisa. Quem bebeu depois só ficou bêbado. Já se tentou de tudo: a mesma pipa, a mesma taça, a mesma música.
 - **Falsificam.** O falso faz o contrário: faz esquecer.
 
 ### Baco
 
 O nome voltou a ser dito este ano, primeiro em taverna, depois em templo. Era o deus da vinha, da festa e do que se confessa às quatro da manhã. As três cortes o expulsaram há seis séculos, com ata. Nenhum templo dele ficou de pé, e mesmo assim, em 417, há quem acorde com uva na mão e uma frase na cabeça. As duas relíquias que o imperador usa, a **Bênção de Baco** e o **Toque do Delírio**, são dele. Ninguém sabe se são presente ou adiantamento.
+
+## Quem não está mais aqui
+
+Em toda casa do continente há um prato a menos. Este capítulo existe porque a duquesa de Vinagre exigiu, e tinha razão: **quem não é escrito some duas vezes**.
+
+| Povo | O que houve | O que ficou |
+|---|---|---|
+| **Feéricos da Prata e do Espinho** | A lista começou por eles. Os poucos centos que chegaram à coroação beberam e são púrpuros | Duas cortes inteiras que só existem em retrato |
+| **Feéricos da Maré** | Metade morreu. Da outra metade, quase todos beberam, ou recusaram e azedaram | Cento e doze, embarcados. São os últimos feéricos antigos do mundo |
+| **Ferrenhos livres** | Quatro mil na batalha, a família real antes dela, e depois a farinha | Todos juraram. Todos beberam |
+| **Humanos** | A lista, a batalha, a fome, o inverno | Todos os que se conhecem têm um ramo na pele |
+| **Androides** | Nenhum morreu. Fizeram fila pelo ramo, em três dias | São enxertados, e assinam assim |
+| **Bis** | Morreram todos no mesmo minuto, na noite do banquete. O vinho não aceita dois da mesma pessoa | Quatrocentas gavetas vazias em Etiqueta |
+| **Mareanos** | O tirano mandou o mar sair. O mar demorou a voltar | Cinco |
+| **Quitinos** | O tirano subiu ao mundo por dentro da cidade deles | Ninguém. Os toupos guardam a ata |
+| **Pálidos** | O mesmo, uma estação antes na linha | Um |
+| **Urutaus** | Viram tudo, e disseram. Ele mandou calar quem olhava | Ninguém. Trinta filhos deles com pálidos beberam no banquete, e hoje são **noitibós** |
+| **Nove linhagens ferais** | Onças, ursos, hienas, morcegos e outras cinco. Perguntaram-lhes um nome, e elas não disseram | Nove fogueiras acesas |
+| **Gremlins** | Beberam, e são trolls de pedra | Um casal, que ficou em casa com gripe |
+| **Bichos-papões** | Beberam, e são ogros | Um recusou, e foi embora. Não se sabe pra onde |
+
+No terceiro dia de cada mês, à tarde, os sinos do continente não tocam por um minuto. Não foi decreto. Alguém esqueceu, uma vez, e ficou.
+
+### Os que restaram sozinhos
+
+São pessoas, e não povos. Não dá pra jogar com nenhuma delas, e qualquer uma pode mudar a sua campanha. Os cinco mareanos se deram os próprios títulos, porque não havia mais ninguém pra fazê-lo.
+
+{{FIGURANTES}}
+
+## Os espinhados, enfim
+
+{{FIG espinhado|Uma espinhada de lobo. A flor é de cada um|media}}
+
+Um capítulo só deles, por decreto. O texto do decreto cabe aqui inteiro:
+
+> *Espinhado é povo.*
+
+Amaro o escreveu no segundo dia, com a letra ainda torta. A regência pediu que ele acrescentasse um artigo sobre impostos. Ele acrescentou um ponto final.
+
+**Antes.** Todo filho de feral com fada nascia com pelo, flor e um segredo. As cortes os chamavam de *feras-de-espinho* e os guardavam em torre, em sótão, em propriedade no campo. As matilhas os recebiam sem perguntar e também sem perguntar nada a eles. Aprendiam cedo a podar o espinho rente e a rir baixo.
+
+**Depois.** Descobriu-se que eram muitos. Quando as três cortes acabaram, os espinhados eram um dos poucos grupos que sabia ler, lutar, servir à mesa e desaparecer. O Jardim precisou deles antes de gostar deles.
+
+| Agora têm | E ainda |
+|---|---|
+| **Uma cadeira no conselho**, com Dona Silva sentada | Põem a cadeira dela perto da corrente de ar |
+| **A Casa da Roseira**, escola e tribunal | O vizinho pediu um muro |
+| **O Dia da Primeira Flor**, feriado no começo da primavera: cada um sai à rua com a flor à mostra | Alguns ainda saem de chapéu |
+| **Um imperador que é um quarto deles** | Ouvem isso todos os dias, de gente que espera um obrigado |
+
+**Como se tratam.** Mostram a flor antes de dizer o nome. A de lobo costuma ser rosa, a de queixada, flor de cacto, a de sucuri, maracujá-do-mato. Quem arranca a flor de outro sem pedir está desafiando, e ninguém precisa jogar luva. Quando uma flor nasce de uma cor nova, a Casa toca o sino, e alguém vai buscar bolo.
+
+**O vaso vazio.** Fica na entrada. É pra uma flor que ninguém viu: a de um carpinteiro que, dizem, era pai do imperador e morreu na estrada, antes da batalha. É o que dizem.
 
 ## Como se vive
 
@@ -75,7 +129,7 @@ Uma rolha compra um pão ou um boato ruim. Dez, uma noite limpa. Cem, um vestido
 
 {{MAPA}}
 
-É o mesmo Arrebol de sempre, com a mesma costa e as mesmas serras. O que mudou foi o que cresceu em cima, e quem veio morar. As fronteiras novas foram desenhadas às pressas, por gente com sono.
+É o mesmo Arrebol de sempre, com a mesma costa e as mesmas serras. O que mudou foi o que cresceu em cima, quem veio morar e quem não veio. As fronteiras novas foram desenhadas às pressas, por gente com sono.
 
 {{REINOS}}
 
@@ -83,7 +137,7 @@ Uma rolha compra um pão ou um boato ruim. Dez, uma noite limpa. Cem, um vestido
 
 {{MUNDO}}
 
-Onde havia vinte dias de barco há uma estrada de raiz. Ninguém pediu licença. Os outros continentes não foram conquistados, nem caíram, nem viraram outra coisa: acordaram com vizinhos. Urrana, o Areal e a gente de Vértice têm reino próprio nas Cortes, descritos acima. Aqui estão as terras de lá.
+Onde havia vinte dias de barco há uma estrada de raiz. Ninguém pediu licença. Os outros continentes não foram conquistados. Alguns foram feridos, todos perderam gente, e acordaram com vizinhos. Urrana, o Areal e a gente de Vértice têm reino próprio nas Cortes, descritos acima. Aqui estão as terras de lá.
 
 {{TERRAS}}
 
@@ -107,4 +161,6 @@ Onde havia vinte dias de barco há uma estrada de raiz. Ninguém pediu licença.
 | **"Subiu no andaime"** | Enriqueceu depressa |
 | **"Beber do dele"** | Acreditar na versão oficial |
 | **"Com o gato"** | Sob proteção. Nunca se diz de quem |
+| **"Beber no dia seguinte"** | Chegar atrasado a uma coisa que mudaria a sua vida |
+| **"Tem armário fechado aí"** | Desconfie. Alguma coisa ficou de fora da conta |
 | **"Pergunta pro menino"** | Quando todos os adultos estão mentindo |

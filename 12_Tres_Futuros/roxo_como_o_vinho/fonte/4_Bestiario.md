@@ -34,6 +34,8 @@
 | 5 | A sombra do lustre tem gente pendurada |
 | 6 | O gato do imperador rosna pra uma cadeira vazia. A cadeira recua |
 
+> A vigésima primeira criatura não está neste livro. Se alguém perguntar por ela, feche-o devagar e abra *Aventuras* no fim.
+
 ## As criaturas
 
 {{MONSTROS}}

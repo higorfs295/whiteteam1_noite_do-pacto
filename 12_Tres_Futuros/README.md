@@ -12,11 +12,13 @@ Quando o grupo foge de Quebranto, o mundo segue por uma de três rotas. Cada uma
 | **Tom** | Intriga, duelo, comédia de salão | Sobrevivência e luto | Rebelião e horror |
 | **Dados** | Punhado de d6: 5 e 6 são cachos, 1 é borra | Dois dados, vale o maior | 2d10, Brasa contra Cinza |
 | **O que acaba** | Reputação | Objetos, silêncio, comida | As letras do seu nome |
-| **Povos jogáveis** | 29: os 21 originais e 8 da safra | 28: 18 originais, 8 da guerra e 2 mutantes | 23: 11 derivados, 9 de baixo da Raiz e os 3 últimos |
+| **Povos jogáveis** | 26: 8 da safra, 5 que evoluíram no banquete e 13 originais. Quatro têm linhagens | 17: 9 da guerra e 8 originais | 19: 12 derivados e 7 de baixo da Raiz |
+| **Não jogáveis, com verbete** | Cinco mareanos, o último pálido, o casal gremlin e um segredo | A segunda via, só como personagem pronto | Últimos humanos, fadas e ferrenhos, e as avulsas |
 | **Ofícios** | 12, com 5 talentos cada | 12, com 5 talentos cada | 12, com 5 talentos cada |
 | **Poderes** | 24 Brindes | 20 Ritos | 24 Tições |
-| **Criaturas** | 20, e mais variantes | 21, seis delas mutantes | 30, e sete regentes |
+| **Criaturas** | 20, e mais variantes | 22, sete delas mutantes | 30, e sete regentes |
 | **Aventuras prontas** | 4 | 5 | 4 |
+| **Evento secreto** | O Último Armário, com Kooka | A Terceira Lua, com Lupércio Duas-Mortes | Ainda não há |
 | **Quebranto** | Morreu em batalha | Morreu na guerra, com Cromo | É o imperador |
 | **Ano** | 417 | 417 | 440 |
 
@@ -62,10 +64,11 @@ Pra refazer os livros de um jogo só, use `python3 livros.py roxo`, `cemiterio` 
 | `feras_abismo.py` | Papa-tripas e o que saiu da Raiz do Mundo |
 | `feras_jardim.py` | Criaturas do Roxo e as duas armas de Amaro |
 | `feras_cemiterio.py` | Mutantes e assombros do Cemitério |
+| `feras_evoluidas.py` | Quem evoluiu no banquete, sobreviventes, danados, Kooka e Lupércio |
 
 ## O que foi conferido, e o que não foi
 
-- **Conferido por programa:** personagens prontos seguem as regras do próprio livro; nenhum segredo de reino, terra, facção, criatura ou regente aparece nos dois livros do jogador; nada do mundo de fora vaza pro jogador do Cemitério; Quebranto e Cromo não aparecem vivos lá; todo povo original está no Roxo; todo link e figura existe; as fichas têm campos de verdade; as façanhas somam as quinze letras do nome do imperador; a costa dos seis mapas é a do universo original.
+- **Conferido por programa:** personagens prontos seguem as regras do próprio livro; nenhum segredo de reino, terra, facção, criatura ou regente aparece nos dois livros do jogador; nada do mundo de fora vaza pro jogador do Cemitério; Quebranto e Cromo não aparecem vivos lá; os povos de cada jogo são os que foram pedidos, e nenhum povo retirado do Cemitério aparece no texto; os dois vilões secretos e a princesa escondida não aparecem pro jogador; todo link e figura existe; as fichas têm campos de verdade; as façanhas somam as quinze letras do nome do imperador; a costa dos seis mapas é a do universo original.
 - **Calculado:** a tabela de chances de cada livro é exata. A de lutas é simulação, quatro mil vezes cada, com personagens que só batem.
 - **Não testado:** ninguém jogou nenhum dos três ainda. Durações e dificuldade são estimativa.
 

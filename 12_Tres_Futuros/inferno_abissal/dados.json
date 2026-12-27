@@ -96,7 +96,7 @@
    ],
    "capital": "Obediência",
    "governo": "Um governador humano, com autorização assinada.",
-   "povos": "cinzentos, sem-nome e doze famílias que ninguém menciona",
+   "povos": "cinzentos, danados, sem-nome e quatro famílias que ninguém menciona",
    "quer": "Bater a cota de carvão e não ser notada.",
    "costume": "Cumprimenta-se em voz baixa, com o nome inteiro. É a coisa mais corajosa que se faz no dia.",
    "texto": "O velho deserto de sal e as crateras, cobertos de cinza até o joelho. Neva cinza o ano todo. Aqui se produz o que o império come, queima e veste. As crianças aprendem na escola que sempre foi assim, e em casa, sussurrando, que não.",
@@ -115,7 +115,7 @@
     ],
     [
      "Vila Letra Z",
-     "A última a ser chamada. Ainda há doze famílias, e ninguém lá tem sobrenome que comece com outra letra."
+     "A última a ser chamada. Ainda há quatro famílias, e ninguém lá tem sobrenome que comece com outra letra."
     ],
     [
      "Refeitório Sete",
@@ -146,8 +146,8 @@
      "que as crianças saibam a palavra *antes*"
     ],
     [
-     "Irmão Doze",
-     "jejuador que varre a escola",
+     "Seu Doze",
+     "danado que varre a escola à noite",
      "que ninguém agradeça"
     ]
    ],
@@ -189,7 +189,7 @@
      "Fabrica os touros-fornalha, um por lua."
     ],
     [
-     "Galeria Setenta e Três",
+     "Galeria Vinte e Quatro",
      "Só os que moram lá sabem que existe."
     ],
     [
@@ -207,7 +207,7 @@
     78
    ],
    "icone": "vulcao",
-   "historia": "A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depois a cidade, depois a serra. Dos ferrenhos restaram setenta e três, e o império não sabe. As mães que sobraram na marcha pariram filhos vermelhos na beira da Boca. O exército levou as crianças e devolveu os berços.",
+   "historia": "A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depois a cidade, depois a serra. Dos ferrenhos restaram vinte e quatro, e o império não sabe. As mães que sobraram na marcha pariram filhos vermelhos na beira da Boca. O exército levou as crianças e devolveu os berços.",
    "gente": [
     [
      "General Mansa",
@@ -291,7 +291,7 @@
     ],
     [
      "Irmã Cálamo",
-     "uma das quatrocentas e doze, debaixo de um hábito largo",
+     "uma das cento e trinta e sete, debaixo de um hábito largo",
      "voar uma vez, de dia"
     ],
     [
@@ -420,7 +420,7 @@
      "Onde se fazem barcos que não deviam boiar."
     ]
    ],
-   "esconde": "No vidro, a quarenta metros, há uma torre inteira com as luzes acesas e gente dentro: três mil humanos, o maior grupo que resta. O ar deles acaba em um ano.",
+   "esconde": "No vidro, a quarenta metros, há uma torre inteira com as luzes acesas e gente dentro: mil humanos, o maior grupo que resta. O ar deles acaba em um ano.",
    "antes": "Mar de Vidro",
    "regioes": [
     "ancoras"
@@ -601,7 +601,7 @@
    ],
    "ganchos": [
     "Sete vozes perderam a voz na mesma noite.",
-    "Um papa-tripas apareceu, com um pano na boca, pedindo pão.",
+    "Um danado chegou dizendo que, lá de baixo, dá pra ouvir o imperador dormir. Ele fala um nome.",
     "A corrente da terceira ilha está sendo puxada, devagar, por alguém lá embaixo."
    ]
   }
@@ -738,6 +738,28 @@
    ],
    "peso": "Quando ouvir um uivo da matilha, faça Voz (14) ou marche na direção dele por uma rodada.",
    "trato": "Não puxe a coleira. Nem pra ajudar."
+  },
+  {
+   "id": "danado",
+   "nome": "Danado",
+   "plural": "Danados",
+   "grupo": "derivado",
+   "origem": "Descendem de quem tinha a mordida",
+   "texto": "Havia gente contaminada: uns pela velha maldição dos lobos, outros pelas garras dele, nos anos da caçada. Estavam em porão, em cela, em quarto trancado por quem os amava. Quando a Boca se abriu, o bafo de baixo entrou por debaixo da porta, e a doença **terminou de outro jeito**. Não sobrou pelo nenhum no corpo, nem cabelo, nem cílio. As veias subiram pra flor da pele, grossas, escuras, e pulsam à vista. Vieram as garras, vieram as presas, e o mundo inteiro ficou alto demais. *Danado* era xingamento. Eles gostaram da palavra.",
+   "vive": "Moram em porão, por gosto, com feltro na parede. Falam baixo e andam descalços. Um danado ouve a patrulha três ruas antes, ouve a sua barriga, ouve o que você decidiu não dizer. Os pais ficaram trancados anos; os filhos têm horror a chave, e nenhuma casa deles tem tranca. Pra dizer *amo você*, encostam a testa no peito do outro e escutam.",
+   "tracos": [
+    [
+     "Ouvir o sangue",
+     "Você sabe quantas pessoas há em volta, onde estão e quem tem medo, mesmo atrás de parede. Nunca é surpreendido."
+    ],
+    [
+     "Garras e presas",
+     "Desarmado, você causa 2d10 com Punho ou Asa, e sobe por qualquer parede ou teto."
+    ]
+   ],
+   "peso": "Tudo é alto demais. Sino, sirene ou holofote na cara: Cinza (14) ou perca a próxima ação. Todo dia, às seis e às seis, dói.",
+   "trato": "Baixe a voz e tire o relógio do pulso.",
+   "nomes": "Veia, Doze, Rosa Sem-Lua, Careca, Pulso, Dona Vigília"
   },
   {
    "id": "foleiro",
@@ -1002,116 +1024,6 @@
    ],
    "peso": "Luz do sol direta: 1d10 de dano por rodada.",
    "trato": "Aceite a condolência, mesmo que ninguém tenha morrido ainda."
-  },
-  {
-   "id": "jejuador",
-   "nome": "Jejuador",
-   "plural": "Jejuadores",
-   "grupo": "baixo",
-   "origem": "São papa-tripas que pararam",
-   "texto": "Cinco braços compridos demais e nenhuma perna. O quinto sai do alto da cabeça. É o mesmo corpo da polícia do império, e a mesma fome. A diferença é uma tira de pano amarrada na boca, com um nó pra cada dia sem comer ninguém.",
-   "vive": "São trinta e dois no mundo inteiro. Vivem de pão, caldo e culpa, e se reúnem às quartas. Cada um guarda o nome da última pessoa que comeu e trabalha pela família dela, quase sempre em segredo. Dormem presos, por gentileza com os outros.",
-   "nomes": "Doze-Nós, Magro, Irmão Vazio, Penitência, Não-Hoje, Quarta-Feira",
-   "tracos": [
-    [
-     "Cinco braços",
-     "Alcance de dez metros. Você segura, escala e carrega quatro coisas de uma vez, e faz duas ações pequenas por rodada."
-    ],
-    [
-     "Conheço a mesa",
-     "Você sabe onde os papa-tripas penduram, há quantos dias, e quanto falta. Um Banquete seu resgate tem 1 dia a mais."
-    ]
-   ],
-   "peso": "Diante de sangue fresco, com 0 de Fogo, faça Cinza (14) ou desfaça um nó e morda.",
-   "trato": "Eles sentam longe na hora do almoço. Se convidar pra perto, convide sério."
-  },
-  {
-   "id": "avulsa",
-   "nome": "Avulsa",
-   "plural": "Avulsas",
-   "grupo": "baixo",
-   "origem": "São sombras que ficaram sem dono",
-   "texto": "Quando o império leva alguém inteiro, às vezes a sombra escapa. As que caíram na Boca voltaram de pé: planas, escuras, educadas, sempre na parede mais próxima. Lembram do gesto do dono, nunca do rosto.",
-   "vive": "Procuram quem perderam, medindo os outros pelo contorno. Muitas adotam alguém e passam a andar atrás dessa pessoa com um orgulho discreto. De noite, no escuro total, não existem, e dizem que é parecido com dormir.",
-   "nomes": "Contorno, Meio-Dia, Rasteira, Senhor Perfil, Penumbra, Atrás",
-   "tracos": [
-    [
-     "Na parede",
-     "Você anda por qualquer superfície como sombra: passa por baixo de porta e não é tocado por arma comum enquanto não atacar."
-    ],
-    [
-     "Gesto do dono",
-     "Uma vez por cena, repita um gesto que seu dono sabia fazer: use um Atributo com o valor 3."
-    ]
-   ],
-   "peso": "Sem luz nenhuma, você some até alguém acender. Com luz de todos os lados, também.",
-   "trato": "Cumprimente a parede."
-  },
-  {
-   "id": "humano",
-   "nome": "Último humano",
-   "plural": "Últimos humanos",
-   "grupo": "ultimo",
-   "origem": "Restam uns nove mil, escondidos",
-   "texto": "Pele que sangra vermelho, cabelo que embranquece, mentira na ponta da língua. Já foram o povo mais comum do mundo. A Lista de Barro levou quinze anos pra ser cumprida, e quase foi.",
-   "vive": "Vivem em porões, no fundo do Lago de Vidro e na Última Varanda. Têm pressa, medo e um hábito que os outros povos acham comovente: fazem planos pro ano que vem.",
-   "nomes": "Maria do Amparo, João, Téo, Conceição, Ivo, Lurdes",
-   "tracos": [
-    [
-     "Jeitinho",
-     "Uma vez por aventura, transforme uma falha em sucesso com um custo que o mestre escolhe."
-    ],
-    [
-     "Conhecido de alguém",
-     "Em qualquer esconderijo do mundo há uma pessoa que conheceu alguém da sua família."
-    ]
-   ],
-   "peso": "O império paga uma província por você. Todo Alarme causado na sua presença sobe 1 a mais.",
-   "trato": "Não diga em voz alta o que eles são."
-  },
-  {
-   "id": "feerico",
-   "nome": "Última fada",
-   "plural": "Últimas fadas",
-   "grupo": "ultimo",
-   "origem": "Restam quatrocentas e doze, com asa",
-   "texto": "Ainda têm as duas. Andam de capa grossa em pleno calor e viram de costas pra parede ao sentar. O brilho dos olhos ficou, e elas aprenderam a piscar pouco.",
-   "vive": "Cada uma sabe o número exato das que faltam, e o atualiza. Não mentem, e por isso quase não falam. A Lista de Prata tem o nome de todas, com quatrocentas e doze linhas ainda sem risco.",
-   "nomes": "Alvéola, Íris de Prata, Sereno, Dona Orvalho, Lis, Cálamo",
-   "tracos": [
-    [
-     "Asas",
-     "Você voa. Em cena aberta, isso resolve quase tudo e estraga o resto."
-    ],
-    [
-     "Palavra inteira",
-     "O que você promete acontece com +3, e o que os outros lhe prometem também os prende."
-    ]
-   ],
-   "peso": "Você não consegue mentir. E ele sente quando você abre as asas, em qualquer lugar do mundo: o Alarme sobe 2.",
-   "trato": "Elas contam as saídas. Deixe a cadeira perto da porta."
-  },
-  {
-   "id": "ferrenho",
-   "nome": "Último ferrenho",
-   "plural": "Últimos ferrenhos",
-   "grupo": "ultimo",
-   "origem": "Restam setenta e três, numa galeria só",
-   "texto": "Baixos, largos, cor de ferrugem, com minério no lugar do sangue. A família do pai dele foi a primeira da Lista de Ferro, e o povo inteiro veio em seguida. Os que restam não choram, porque enferrujam e não há mais óleo.",
-   "vive": "Guardam nove bigornas e um idioma que tem dezesseis palavras pra promessa e nenhuma pra desistir. Ensinam tudo o que sabem a qualquer chifrudo que bater dois dedos na mesa. É assim que reconhecem os netos.",
-   "nomes": "Dona Malho, Tenório Aro, Bigorna, Rebite, Cravo, Vó Têmpera",
-   "tracos": [
-    [
-     "Sangue de ferro",
-     "+8 de Vida, e as suas mãos causam 1d10+2."
-    ],
-    [
-     "Forjar de verdade",
-     "O que você constrói num descanso não quebra. Uma arma sua por aventura consegue ferir regente."
-    ]
-   ],
-   "peso": "Pesado: água e lava o levam pro fundo. E cada um de vocês que morrer é 1 dos 73.",
-   "trato": "Traga óleo. Não pergunte pra quê."
   }
  ],
  "oficios": [
@@ -2392,8 +2304,8 @@
    ]
   },
   {
-   "nome": "Doze-Nós",
-   "especie": "Jejuador",
+   "nome": "Rosa Sem-Lua",
+   "especie": "Danado",
    "oficio": "Açougueiro",
    "atr": [
     2,
@@ -2402,7 +2314,7 @@
     3
    ],
    "talento": "Ponto fraco",
-   "segredo": "A última pessoa que comeu foi a mãe de alguém do grupo. Ele sabe de quem. Ninguém mais sabe.",
+   "segredo": "Ouviu o irmão ser levado, três ruas adiante, e ficou quieta. Conta os passos daquela noite toda vez que se deita.",
    "poderes": [
     "Pele de borralho"
    ]
@@ -3099,12 +3011,12 @@
    "segredo": "Há um informante no topo, e é Maestro Pausa-Curta. O império tem a irmã dele. Ele só entrega coisas verdadeiras e já inúteis, e está ficando sem elas."
   },
   {
-   "nome": "Os Jejuadores",
-   "quem": "Trinta e dois papa-tripas que pararam de comer gente.",
-   "rosto": "Irmão Doze, que varre a escola",
+   "nome": "A Rua Sem Tranca",
+   "quem": "Danados que farejam os Refeitórios.",
+   "rosto": "Seu Doze, que varre a escola",
    "quer": "Tirar mais um. Só mais um",
-   "faz": "Sabem onde ficam os Refeitórios. Levam pão a quem voltou",
-   "segredo": "Um deles recai a cada dois meses. Eles não contam. Têm uma cela, e votam. O próximo voto é sobre o próprio Irmão Doze."
+   "faz": "Sabem onde ficam as mesas, porque as ouvem. Levam pão a quem voltou",
+   "segredo": "Um deles trabalha pro Marechal. Fareja quem ele manda, em troca da irmã, pendurada há quatro meses numa mesa que não a termina. Os outros já ouviram o coração dele acelerar quando se fala nela. Estão esperando que ele conte."
   },
   {
    "nome": "A Corte do Avesso",
@@ -3156,5 +3068,47 @@
   }
  ],
  "poder_nome": "Tição",
- "poder_custo": "Fogo"
+ "poder_custo": "Fogo",
+ "figurantes": [
+  {
+   "id": "humano",
+   "nome": "Os últimos humanos",
+   "sub": "Uns três mil",
+   "texto": "Pele que sangra vermelho, cabelo que embranquece, mentira na ponta da língua. A Lista de Barro levou quinze anos e quase foi cumprida.",
+   "quer": "fazer planos pro ano que vem",
+   "fala": "Você tem filho? Então conta uma coisa dele. Qualquer coisa.",
+   "segredo": "Mil estão na Torre do Lago, dois mil espalhados. Quem esconde um deles sobe 1 de Alarme por aventura, e ganha um Conhecido em toda província.",
+   "jogo": "Vida 20, sem poderes. Uma vez por aventura, um humano na cena transforma uma falha do grupo em sucesso, com um custo ridículo."
+  },
+  {
+   "id": "feerico",
+   "nome": "As últimas fadas",
+   "sub": "Cento e trinta e sete, com asa",
+   "texto": "Andam de capa grossa em pleno calor e sentam de costas pra parede. Não mentem, e por isso quase não falam. Cada uma sabe o número exato das que faltam.",
+   "quer": "voar uma vez, de dia",
+   "fala": "Cento e trinta e sete. Ontem.",
+   "segredo": "São cento e trinta e nove. Ele sente quando uma abre as asas, em qualquer lugar do mundo: o Alarme sobe 2.",
+   "jogo": "Vida 24. O que uma fada promete ao grupo acontece com +3."
+  },
+  {
+   "id": "ferrenho",
+   "nome": "Os últimos ferrenhos",
+   "sub": "Vinte e quatro, dizem que nenhum",
+   "texto": "Baixos, largos, cor de ferrugem. O império os dá por extintos. Há quem jure que uma chaminé, na Marca dos Chifres, solta fumaça às quartas. Quem jura costuma ser avó.",
+   "quer": "ensinar uma forja a um neto",
+   "fala": "Bate dois dedos na mesa, menino.",
+   "segredo": "Vinte e quatro, numa galeria só, com três bigornas. Uma delas não esfria.",
+   "jogo": "Vida 36, mão de 1d10+2. São os únicos que forjam arma capaz de ferir um regente."
+  },
+  {
+   "id": "avulsa",
+   "nome": "As avulsas",
+   "sub": "Sombras sem dono. Ninguém contou",
+   "texto": "Quando o império leva alguém inteiro, às vezes a sombra escapa. Ficam na parede mais próxima, educadas, repetindo o gesto que o dono fazia melhor. Medem os vivos pelo contorno, à procura.",
+   "quer": "caber em alguém",
+   "fala": "*(não falam. Tiram o chapéu.)*",
+   "segredo": "Uma avulsa sabe em que gaveta está o nome do dono: ela aponta pra lá quando ninguém olha. Uma delas segue Icarus há vinte e quatro anos, de longe. É pequena e tem quatro patas.",
+   "jogo": "Não lutam nem são feridas. Se um personagem perder a última letra, a sombra dele vira avulsa, e é ela quem guia o resgate."
+  }
+ ]
 }

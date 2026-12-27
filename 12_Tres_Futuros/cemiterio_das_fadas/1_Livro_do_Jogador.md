@@ -14,7 +14,7 @@ Hoje existe o **Domínio dos Mortos**: quase tudo o que era território das fada
 
 Vocês ficaram do lado de dentro. **Ninguém aqui sabe como está o mundo lá fora.** O rádio só dá chiado, os barcos que partem não escrevem, e o portão não abre. Talvez não haja mais ninguém. Talvez esteja tudo bem, e isso seria pior.
 
-**Vocês jogam com** sobreviventes de um abrigo: um porão, uma capela, um metrô. Tem gente de todos os povos presa aqui, porque a guerra trouxe o mundo inteiro e não levou de volta. De dia saem pra buscar o que falta. De noite seguram a porta. No meio disso cozinham, brigam, enterram e contam piada.
+**Vocês jogam com** sobreviventes de um abrigo: um porão, uma capela, um metrô. Tem gente de muito longe presa aqui, porque a guerra trouxe exércitos inteiros e não levou de volta. De dia saem pra buscar o que falta. De noite seguram a porta. No meio disso cozinham, brigam, enterram e contam piada.
 
 **Este jogo é sobre** o que vocês não largam. O abrigo tem ficha, como se fosse um personagem. É o mais importante de todos.
 
@@ -35,7 +35,7 @@ De três a seis pessoas. Uma é o **mestre**: descreve o Domínio, faz o papel d
 | **Livro do Jogador**: regras, povos, ofícios, ritos, abrigo | Todos |
 | **Livro do Mundo**: o Domínio, os oito lugares que resistem, os abrigos pequenos, os boatos | Todos |
 | **Livro do Mestre**: o que aconteceu, o que há do lado de fora, a campanha | Só quem mestra |
-| **Bestiário**: vinte e uma criaturas, seis delas mutantes | Só quem mestra |
+| **Bestiário**: vinte e duas criaturas, sete delas mutantes | Só quem mestra |
 | **Aventuras**: cinco dias ruins, em ordem | Só quem mestra |
 
 ### Pacto da Mesa
@@ -132,7 +132,7 @@ Cada lugar tem uma trilha de **0 a 10**, no meio da mesa, à vista de todos.
 
 ## Faça seu sobrevivente
 
-1. **Povo.** São vinte e oito: oito que a guerra fez, dois mutantes e dezoito que já existiam. Cada um dá dois traços e um peso.
+1. **Povo.** São dezessete: nove que a guerra fez e oito que já existiam. Cada um dá dois traços e um peso.
 2. **Dados.** Distribua **d10, d8, d6 e d6** entre Força, Pés, Cabeça e Peito.
 3. **Ofício.** São doze: um dom, um talento à escolha entre cinco e um Meio em **d8**.
 4. **Meios.** Mais dois, em **d6**: o que você sabia fazer antes, ou uma coisa que não larga.
@@ -163,7 +163,7 @@ Com **5 Lembranças**, apague-as e escolha: subir um Dado ou um Meio um passo, p
 
 ## Os que a guerra fez
 
-São o que sobrou, o que levantou e o que ficou no meio do caminho.
+São o que sobrou, o que levantou e o que ficou no meio do caminho. O Contágio nem sempre termina o serviço: quando ele para na metade e muda de ideia, a pessoa fica. É daí que vêm os meio-mordidos, que são muitos, e os rebrotados, que são poucos.
 
 <div class="entrada povo">
 
@@ -309,35 +309,13 @@ Aos domingos sentam-se na alameda, polidos, à espera de visita. Quando a visita
 
 </div>
 
-## Os mutantes
-
-O Contágio nem sempre termina o serviço. Quando ele para no meio e muda de ideia, a pessoa fica. Meio-mordidos são os mais comuns. Estes dois são raros, e nenhum guichê sabe em que fila eles entram.
-
-<div class="entrada povo">
-
-### Geminados
-
-<img src="arte/geminado.png" alt="Geminado" align="right" height="150">
-
-**Dois que foram mordidos no mesmo abraço.** O Contágio entrou em duas pessoas ao mesmo tempo, não soube qual levar e parou, confuso. Quando a febre passou, eram um corpo largo com dois rostos, quatro braços de tamanhos diferentes e uma discussão em andamento. Foram os primeiros mutantes que pediram pra entrar em vez de arrombar.
-
-Há uns sessenta em todo o Domínio. Alguns eram casados, e melhorou. Alguns eram ladrão e guarda. Assinam com dois nomes e votam duas vezes, o que já derrubou um conselho em Galeria Nove.
-
-- **Um dorme, outro vigia.** Você nunca é pego de surpresa e pode fazer a guarda da noite sem perder o descanso.
-- **Consenso.** Uma vez por saída, role a mesma coisa duas vezes e fique com a melhor. Vocês discutem em voz alta: o Ruído sobe 1.
-- **O peso.** Tudo o que é feito pra um precisa servir em dois: você come por dois, e porta estreita rola um passo abaixo.
-
-*Cumprimente os dois rostos. Na mesma ordem, sempre.* **Nomes:** Ana-e-Elias, Os Pereira, Dito-e-Feito, Lia-mais-Uma, Irmãos Cunha.
-
-</div>
-
 <div class="entrada povo">
 
 ### Rebrotados
 
 <img src="arte/rebrotado.png" alt="Rebrotado" align="right" height="150">
 
-**Mordidos que um cogumelo salvou, sem perguntar.** No Bosque de Baixo, os miceliais taparam garra no peito com o que tinham: eles mesmos. Em metade dos casos deu certo. Onde faltava carne cresceu musgo, orelha-de-pau e um ramo ou outro que dá flor em hora errada. O Contágio continua lá, plantado, e não vai a lugar nenhum.
+**Mordidos que a terra do Bosque de Baixo salvou, sem perguntar.** Caíram feridos num pedaço do Bosque onde ninguém pisava, e o chão tapou o buraco no peito com o que tinha. Em metade dos casos deu certo. Onde faltava carne cresceu musgo, orelha-de-pau e um ramo ou outro que dá flor em hora errada. O Contágio continua lá, plantado, e não vai a lugar nenhum. São raros, são mutantes, e nenhum guichê sabe em que fila eles entram.
 
 Tomam sol de manhã, em fila, sem camisa e sem conversa. Podam-se uns aos outros, o que é a maior intimidade que existe. Trabalham com os coveiros, porque a terra os reconhece.
 
@@ -351,7 +329,9 @@ Tomam sol de manhã, em fila, sem camisa e sem conversa. Podam-se uns aos outros
 
 ## Os que já estavam aqui
 
-A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então fechou a porta. Quase todo povo que existe tem alguém preso no Domínio, longe de casa e sem notícia dela.
+A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então fechou a porta. São oito povos com alguém preso no Domínio, longe de casa e sem notícia dela.
+
+Se você procurou outro nesta lista e não achou, os personagens também procuraram. **Ninguém aqui sabe dizer o que houve com os que faltam.**
 
 <div class="entrada povo">
 
@@ -371,86 +351,6 @@ A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então
 
 <div class="entrada povo">
 
-### Mareanos
-
-<img src="arte/mareano.png" alt="Mareano" align="right" height="150">
-
-**Do porto, dos canais e de uma cidade afundada que não responde.** Conversavam por luz com os parentes do fundo, até a noite em que o fundo se encheu de passos. Hoje tapam as guelras com pano e fazem turno olhando a água. São a razão de ainda haver peixe, e barco.
-
-- **Embaixo d'água.** Você respira, enxerga e luta no fundo sem descer dado nenhum.
-- **Falar por luz.** Quem estiver vendo você entende tudo o que disser, sem som. Combinar coisas nunca custa Ruído.
-- **O peso.** Dois dias sem entrar na água e todos os seus dados caem um passo. E na água há gente andando.
-
-*Molhe a mão antes de apertar a dele.*
-
-</div>
-
-<div class="entrada povo">
-
-### Nomeados
-
-<img src="arte/nomeado.png" alt="Nomeado" align="right" height="150">
-
-**Máquinas que ficaram ligadas quando a cidade apagou.** Eram caixa de banco, poste, elevador. Alguém lhes deu nome, elas acordaram, e depois esse alguém foi mordido. Muitas continuam no lugar, esperando que a pessoa volte pra dizer o nome outra vez. As que andam andam por isso.
-
-- **Modo de espera.** Desligue-se. Pra qualquer criatura, você é um objeto até alguém tocar em você.
-- **Função de origem.** Escolha o aparelho que você foi. Fazer aquilo nunca pede rolagem.
-- **O peso.** Remédio e sopa não recuperam a sua Carne. Só peça, e cada peça custa 2 rações.
-
-*Pergunte quem lhe deu o nome. Depois ouça.*
-
-</div>
-
-<div class="entrada povo">
-
-### Urutaus
-
-<img src="arte/urutau.png" alt="Urutau" align="right" height="150">
-
-**Da Torre da Rádio, vinte e três ao todo.** Ficam no alto, imóveis, de olho fechado, e contam quantos passam. Foram os primeiros a ver o que vinha. Gritaram a noite inteira, e o grito chamou o resto. Nenhum deles gosta de falar dessa parte.
-
-- **Olho fechado.** Escuro, fumaça e neblina não descem os seus dados.
-- **Galho.** Imóvel e encostado em alguma coisa, você não é visto por nada que não esteja procurando você pelo nome.
-- **O peso.** Quando você perde 3 de Carne de uma vez, o lamento escapa: o Ruído sobe 2.
-
-*Não elogie a voz.*
-
-</div>
-
-<div class="entrada povo">
-
-### Miceliais
-
-<img src="arte/micelial.png" alt="Micelial" align="right" height="150">
-
-**Do Bosque de Baixo, o que sobrou da conversa.** Pensavam juntos num fio de quatrocentos quilômetros. A guerra salgou a metade dele. Cada um ainda diz *nós*, mas às vezes para no meio da frase, à procura de alguém que respondia dali. Tapam ferida dos outros com pedaço de si e não acham isso generoso.
-
-- **Fio no chão.** Com o pé na terra, você sabe quantos estão andando num raio de um quarteirão, e pra onde.
-- **Remendo.** Uma vez por dia, passe 2 da sua Carne pra outra pessoa.
-- **O peso.** Fogo tira o dobro de Carne de você, e o seu cheiro de queimado sobe o Ruído em 1.
-
-*Fale com ele no plural. Ele vai agradecer no plural.*
-
-</div>
-
-<div class="entrada povo">
-
-### Cinzarros
-
-<img src="arte/cinzarro.png" alt="Cinzarro" align="right" height="150">
-
-**Das velhas Crateras, onde ainda há brasa embaixo da neve.** Herdeiros da Corte da Brasa. Apagam e reacendem, e a cada vez esquecem alguma coisa. Nesta guerra alguns reacenderam tanto que já não sabem de que lado estavam, e ajudam todo mundo por via das dúvidas.
-
-- **Reacender.** Com 0 de Carne, você apaga. Uma hora depois volta com 2, e o grupo escolhe uma lembrança sua que se perdeu.
-- **Lareira.** Um cômodo com você dentro está quente. Quem dormir ali recupera 1 de Carne a mais.
-- **O peso.** Você é a coisa mais quente do quarteirão. À noite, ao ar livre, os convivas chegam uma marca de Ruído mais cedo.
-
-*Conte-lhe uma história que vocês viveram juntos. Ele talvez precise dela.*
-
-</div>
-
-<div class="entrada povo">
-
 ### Ecos
 
 <img src="arte/eco.png" alt="Eco" align="right" height="150">
@@ -462,22 +362,6 @@ A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então
 - **O peso.** Se alguém gritar o seu nome completo, você responde, alto, onde estiver.
 
 *Convide-o pra sentar. Ele não precisa, e nota.*
-
-</div>
-
-<div class="entrada povo">
-
-### Capivanos
-
-<img src="arte/capivano.png" alt="Capivano" align="right" height="150">
-
-**De uma barca que não encosta.** Os canais pararam, eles não. A barca *Sem Pressa* anda em círculos há catorze meses com sessenta capivanos, uma horta e qualquer um que peça com calma. Nunca foi atacada. Ninguém entende por quê, e eles acham a pergunta agitada.
-
-- **Bicho senta perto.** Nenhum animal ataca primeiro um grupo em que você esteja, nem a Revoada.
-- **Respira.** Uma vez por saída, diga alguma coisa sensata: o Ruído cai 2.
-- **O peso.** Você não corre. Na fuga, o seu dado de Pés cai um passo.
-
-*Sente-se antes de falar.*
 
 </div>
 
@@ -531,22 +415,6 @@ A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então
 
 <div class="entrada povo">
 
-### Androides
-
-<img src="arte/androide.png" alt="Androide" align="right" height="150">
-
-**Pessoas de fábrica, ainda de crachá.** Já saíram da caixa dando bom-dia, e continuam dando. Trabalhavam em recepção, hospital, creche. Quando a cidade caiu, muitos terminaram o turno, limparam o balcão e só depois perguntaram pra onde ir. Lembram do rosto de todos os clientes. Muitos agora têm presas.
-
-- **Em que posso ajudar.** Enquanto você estiver servindo alguma coisa a alguém, os convivas tratam você como mobília.
-- **Cadastro.** Você sabe o nome de quem já atendeu. Uma vez por saída, um conviva é um deles.
-- **O peso.** Pedido com *por favor* pede uma rolagem de Peito pra recusar. Todo mundo no abrigo já descobriu.
-
-*Diga obrigado. Eles contam.*
-
-</div>
-
-<div class="entrada povo">
-
 ### Enxames
 
 <img src="arte/enxame.png" alt="Enxame" align="right" height="150">
@@ -563,22 +431,6 @@ A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então
 
 <div class="entrada povo">
 
-### Bis
-
-<img src="arte/bis.png" alt="Bis" align="right" height="150">
-
-**Segundas vias, com o original à solta.** Foram cultivados pra substituir alguém. A maioria desses alguéns está lá fora, cinza-esverdeada, repetindo a rotina, e anda sempre um pouco na direção do seu bis. Eles sabem a hora em que o original passa pela janela. Alguns acenam.
-
-- **Caber no lugar.** Você tem as lembranças do original até a véspera da guerra. Diga um lugar da cidade: você sabe entrar nele.
-- **Mesmo sangue.** Uma vez por sessão, uma transfusão sua tira 1 marca de Contágio de alguém. Você perde 2 de Carne.
-- **O peso.** O seu original é um conviva e está vindo. O mestre sabe onde ele está hoje.
-
-*Pergunte do que *ele* gosta, e não o outro.*
-
-</div>
-
-<div class="entrada povo">
-
 ### Quitinos
 
 <img src="arte/quitino.png" alt="Quitino" align="right" height="150">
@@ -590,38 +442,6 @@ A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então
 - **O peso.** Sozinho, sem ninguém à vista, o seu dado de Peito cai dois passos.
 
 *Vote em alguma coisa com ele. Qualquer coisa.*
-
-</div>
-
-<div class="entrada povo">
-
-### Pálidos
-
-<img src="arte/palido.png" alt="Pálido" align="right" height="150">
-
-**De muito embaixo, subiram pra ver o que era o barulho.** Desceram há quatro séculos e fecharam a porta. Subiram agora porque alguém batia do lado de baixo, e acharam este lado pior. Andam cobertos, falam pouco e são os únicos que não estranham o silêncio.
-
-- **Sem luz.** Você não precisa dela. No escuro completo, o seu dado de Pés sobe um passo.
-- **Ouvir pedra.** Com o ouvido no chão, você sabe o que há embaixo: oco, água, gente ou coisa.
-- **O peso.** De dia, a céu aberto, tudo o que você rola cai um passo, a menos que esteja coberto dos pés à cabeça.
-
-*Baixe a lanterna. Baixe mais.*
-
-</div>
-
-<div class="entrada povo">
-
-### Alísios
-
-<img src="arte/alisio.png" alt="Alísio" align="right" height="150">
-
-**Do vento, numa manhã em que a escada subiu sem eles.** Estavam de visita quando as Varandas recolheram as escadas. São trinta e um. Vivem em telhado, amarram-se ao dormir e, toda manhã clara, sobem até o ponto mais alto e agitam um lençol. Nunca viram resposta. Continuam lavando o lençol.
-
-- **Leve.** Queda não machuca você. Fio, varal e galho fino aguentam o seu peso.
-- **Mudar o vento.** Uma vez por saída, o cheiro do grupo vai pra outro lado. Os convivas também.
-- **O peso.** Você pesa o que pesa um gato. Se for agarrado, solte-se com o dado de Força um passo abaixo.
-
-*Fale do céu de lá. Ele sabe que você está sendo gentil.*
 
 </div>
 
@@ -1029,7 +849,7 @@ Sorteiem ou escolham **seis moradores**. Cada um precisa de um nome. Alguns vão
 | 8 | Uma grávida de sete meses | Todo mundo se comporta melhor | Dois meses |
 | 9 | Um meio-mordido | Avisa quando eles vêm | A corda no tornozelo |
 | 10 | Uma cadela | O mesmo, com rabo | Come como gente |
-| 11 | Um capivano | O Ânimo não cai de susto | Não corre |
+| 11 | Um velho que pesca num balde | O Ânimo não cai de susto | Não corre, e às vezes puxa alguma coisa |
 | 12 | Alguém que não fala | Trabalha por três | Ontem falou dormindo |
 
 ### Obras
@@ -1230,17 +1050,17 @@ Ninguém usa dinheiro. Troca-se. **1 ração** é a medida de tudo. Você leva a
 
 <div class="item">
 
-### Ana-e-Elias
+### Acanto Segundo
 
-<img src="arte/geminado.png" alt="Geminado" align="right" height="110">
+<img src="arte/acanto.png" alt="Segunda via" align="right" height="110">
 
-**Geminado, Varredor.** Força d10, Pés d6, Cabeça d6, Peito d8.
+**Segunda via, Varredor.** Força d10, Pés d6, Cabeça d6, Peito d8.
 
-**Meios:** Varrer d8, Discutir d6, Vassoura d6.
+**Meios:** Varrer d8, Etiqueta d6, Vassoura d6.
 
 **Talento:** De costas pra parede. **Rito:** Fio vermelho.
 
-*Estavam se separando naquela tarde. Ainda não decidiram quem fica com a casa.*
+*É a segunda via do príncipe herdeiro do Espinho. Varre porque ninguém nunca pediu isso ao original, e é a primeira coisa que faz melhor do que ele.*
 
 </div>
 

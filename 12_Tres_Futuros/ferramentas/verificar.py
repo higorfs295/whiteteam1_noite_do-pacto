@@ -24,7 +24,7 @@ def ok(c, m):
 
 CHAVES = {"roxo_como_o_vinho": ("corpo", "nomeq", "guarda", "dano"), "cemiterio_das_fadas": ("carne", "golpe", "vem"), "inferno_abissal": ("alvo", "vida", "dano")}
 # povos, ofícios, poderes, criaturas (mínimo de cada) e grupos que têm de aparecer no livro do jogador
-MINIMO = {"roxo_como_o_vinho": (29, 12, 24, 20, {"safra", "antigo"}), "cemiterio_das_fadas": (28, 12, 20, 21, {"restou", "mutante", "antigo"}), "inferno_abissal": (23, 12, 24, 30, {"derivado", "baixo", "ultimo"})}
+MINIMO = {"roxo_como_o_vinho": (26, 12, 24, 20, {"safra", "banquete", "antigo"}), "cemiterio_das_fadas": (17, 12, 20, 22, {"restou", "antigo"}), "inferno_abissal": (19, 12, 24, 30, {"derivado", "baixo"})}
 PALAVRAS = 20000                            # abaixo disto o jogo voltou a ser um resumo
 ANTIGOS = {e["id"] for e in json.loads((RAIZ.parent / "09_Universo_Expandido/dados/povos.json").read_text(encoding="utf-8"))}
 novos = []
@@ -46,16 +46,16 @@ for j in COR:
         ok(len(o["talentos"]) == 5 and len(o["dom"]) == 2, f"{j}: {o['nome']}")
     arte = {p.stem for p in (RAIZ / j / "arte").glob("*.png")}
     ok({e["id"] for e in D["especies"]} <= arte, f"{j}: povo sem arte")
-    for m in D["monstros"]:
+    for m in D["monstros"] + D.get("secretos", []):
         ok(all(m.get(x) for x in ("sinal", "como", "deixa")), f"{j}: {m['nome']} incompleto")
-    for m in D["monstros"] + D.get("regentes", []):
+    for m in D["monstros"] + D.get("regentes", []) + D.get("secretos", []):
         ok(all(k in m for k in CHAVES[j]) and m["hab"] and m["fraq"], f"{j}: {m['nome']} sem número")
         ok({m["id"], *(v["id"] for v in m.get("var", []))} <= arte, f"{j}: {m['nome']} sem arte")
     # personagens prontos seguem a regra do próprio livro
     poder = {x["nome"]: x["familia"] for x in D["poderes"]}
     for p in D["prontos"]:
         o = next((x for x in D["oficios"] if x["nome"] == p["oficio"]), None)
-        ok(o and p["talento"] in [t[0] for t in o["talentos"]] and any(e["nome"] == p["especie"] for e in D["especies"]), f"{p['nome']}: origem")
+        ok(o and p["talento"] in [t[0] for t in o["talentos"]] and any(e["nome"] == p["especie"] for e in D["especies"] + D.get("especies_unicas", [])), f"{p['nome']}: origem")
         v = p.get("atr") or p["dados"]
         ok(sorted(v) == {"roxo_como_o_vinho": [1, 2, 2, 3], "cemiterio_das_fadas": ["d10", "d6", "d6", "d8"], "inferno_abissal": [1, 1, 2, 3]}[j], f"{p['nome']}: atributos {v}")
         ok(len({poder.get(x) for x in p["poderes"]} - {None}) == (2 if j.startswith("roxo") else 1), f"{p['nome']}: poderes {p['poderes']}")
@@ -74,8 +74,20 @@ for j in COR:
         ok(not any(g in jog for g in r.get("ganchos", [])), f"{j}: gancho de {r['nome']} vazou")
     for f in D["faccoes"]:
         ok(f["segredo"] not in jog and f["segredo"] in mes and f["faz"] in jog, f"{j}: facção {f['nome']}")
-    for m in D["monstros"]:
+    for m in D["monstros"] + D.get("secretos", []):
         ok(m["fraq"] not in jog and m["fraq"] in mes, f"{j}: fraqueza de {m['nome']}")
+    for m in D.get("secretos", []):             # o vilão secreto nem nome tem nos livros abertos
+        ok(m["texto"] in L["5_Aventuras"] and not any(v["muda"] in jog for v in m["var"]), f"{j}: {m['nome']} fora do livro de aventuras")
+        ok(m["nome"].split()[0] not in jog, f"{j}: {m['nome']} aparece pro jogador")
+    for f in D.get("figurantes", []):
+        ok(f["segredo"] not in jog and f["jogo"] not in jog and f["segredo"] in mes, f"{j}: segredo de {f['nome']}")
+        ok((f["texto"] in jog) != bool(f.get("oculto")), f"{j}: {f['nome']} no livro errado")
+        ok(not any(e["id"] == f["id"] for e in D["especies"]), f"{j}: {f['nome']} não é jogável")
+    for e in D.get("especies_unicas", []):
+        ok(sum(p["especie"] == e["nome"] for p in D["prontos"]) == 1 and f"### {e['plural']}" not in jog, f"{j}: {e['nome']} é um só")
+    for e in D["especies"]:
+        for n, _, fig, texto, muda in e.get("linhagens", []):
+            ok(f"#### {n}" in jog and muda in jog and (not fig or fig in arte), f"{j}: linhagem {n}")
     for r in D.get("regentes", []):
         ok(not any(x in jog for x in (r["fraq"], r["solta"], r["era"], r["pediu"])), f"{j}: segredo de {r['nome']} vazou")
         ok(r["mudou"] in jog and r["empresta"][1] in mes, f"{j}: {r['nome']} fora dos livros")
@@ -104,10 +116,24 @@ ok(len(novos) == len(set(novos)), "povo novo repetido entre os jogos")
 # o que o usuário decidiu sobre cada mundo
 R, C, I = (contas.ler(j) for j in COR)
 ler = lambda j, n: (RAIZ / j / f"{n}.md").read_text(encoding="utf-8")
-ok({e["id"] for e in R["especies"] if e["grupo"] == "antigo"} == ANTIGOS, "Roxo: faltam povos originais")
+POVO = lambda D, g=None: {e["id"] for e in D["especies"] if g in (None, e["grupo"])}
+SUMIU_ROXO = {"ferrenho", "humano", "mareano", "urutau", "androide", "bis", "quitino", "palido"}
+ok(POVO(R, "antigo") == ANTIGOS - SUMIU_ROXO, "Roxo: povos antigos")
+ok(POVO(R, "banquete") == {"spriggan", "bugbear", "ogro", "trollpedra", "noitibo"} and "espinhado" in POVO(R, "safra"), "Roxo: quem evoluiu no banquete")
+lin = {e["id"]: [l[0] for l in e.get("linhagens", [])] for e in R["especies"]}
+ok(lin["feral"] == ["Lobo", "Queixada", "Sucuri"] and set(lin["abelhudo"]) == {"Abelha", "Vespa", "Joaninha", "Formiga"} and lin["goblin"] == ["Goblin", "Hobgoblin"], f"Roxo: linhagens {lin}")
+ok(sum(f["sub"].startswith("Mareano") for f in R["figurantes"]) == 5, "Roxo: cinco mareanos")
+ok(not any("Prego" in ler("roxo_como_o_vinho", n).replace("Dalva Prego-Torto", "") for n in ("1_Livro_do_Jogador", "2_Livro_do_Mundo")), "Roxo: a princesa escondida apareceu pro jogador")
 ok("morto em batalha" in ler("roxo_como_o_vinho", "1_Livro_do_Jogador") and "**Morreu em batalha**" in ler("roxo_como_o_vinho", "3_Livro_do_Mestre"), "Roxo: a morte de Quebranto")
 ok(all("Bênção de Baco" in ler("roxo_como_o_vinho", n) and "Toque do Delírio" in ler("roxo_como_o_vinho", n) for n in ("1_Livro_do_Jogador", "3_Livro_do_Mestre")), "Roxo: as armas de Amaro")
-ok({e["id"] for e in C["especies"] if e["grupo"] == "antigo"} == ANTIGOS - {"humano", "feerico", "toupo"}, "Cemitério: faltam povos (humano, feérico e toupo são restante, apagado e coveiro)")
+SAIU = {"mareano", "urutau", "nomeado", "androide", "capivano", "micelial", "cinzarro", "bis", "palido", "alisio"}
+ok(POVO(C, "antigo") == ANTIGOS - {"humano", "feerico", "toupo"} - SAIU and "geminado" not in POVO(C) and any(m["id"] == "geminado" for m in C["monstros"]), "Cemitério: povos (humano, feérico e toupo são restante, apagado e coveiro)")
+for n, _ in LIVROS:
+    achou = re.findall(r"(?i)\bmarean\w+|\burutau\w*|\bandroides?\b|\bcapivan\w+|\bmicelia\w+|\bcinzarros?\b|\bal[íi]sios?\b|\bnomeados\b|\bpálidos\b", ler("cemiterio_das_fadas", n))
+    ok(not achou, f"Cemitério/{n}: povo que saiu {set(achou)}")
+ok(POVO(I) & {"humano", "feerico", "ferrenho", "avulsa", "jejuador"} == set() and "danado" in POVO(I), "Inferno: povos")
+ok(not any(re.search(r"(?i)jejuador", ler("inferno_abissal", n)) for n, _ in LIVROS), "Inferno: jejuador")
+ok(not any(re.search(r"(?i)setenta e três|quatrocentas e (doze|catorze) (procurad|debaixo)|três mil na torre|nove mil", ler("inferno_abissal", n)) for n, _ in LIVROS), "Inferno: número antigo dos últimos")
 ok(sum(m.get("familia") == "mutante" for m in C["monstros"]) >= 2, "Cemitério: mutantes")
 fora = ler("cemiterio_das_fadas", "1_Livro_do_Jogador") + ler("cemiterio_das_fadas", "2_Livro_do_Mundo")
 ok("Mapa_do_Mundo" not in fora and not any(t["texto"] in fora or any(l[1] in fora for l in t["lugares"]) for t in C["terras"]), "Cemitério: o jogador ficou sabendo do mundo de fora")

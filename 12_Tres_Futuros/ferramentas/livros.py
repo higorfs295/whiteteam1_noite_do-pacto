@@ -45,12 +45,39 @@ def caixa(classe, corpo):
 
 
 def especies(j, D, grupo=""):
+    def linhagem(e, l):
+        nome, quanto, fig, texto, regra = l
+        return caixa("entrada variante", f"#### {nome}\n\n" + (f"{img(fig, nome, 100)}\n\n" if fig else "") + f"*{e['plural']}, linhagem {quanto}.* {texto}\n\n**Muda:** {regra}")
+
     def um(e):
         vive = f"\n\n{e['vive']}" if "vive" in e else ""
         nomes = f" **Nomes:** {e['nomes']}." if "nomes" in e else ""
         return caixa("entrada povo", f"### {e['plural']}\n\n{img(e['id'], e['nome'], 150)}\n\n**{e['origem']}.** {e['texto']}{vive}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in e["tracos"])
-                     + f"\n- **O peso.** {e['peso']}\n\n*{e['trato']}*{nomes}")
-    return "\n\n".join(um(e) for e in D["especies"] if not grupo or e.get("grupo") == grupo)
+                     + f"\n- **O peso.** {e['peso']}\n\n*{e['trato']}*{nomes}" + ("\n\n**Escolha uma linhagem**, logo abaixo." if e.get("linhagens") else ""))
+    return "\n\n".join(b for e in D["especies"] if not grupo or e.get("grupo") == grupo for b in [um(e)] + [linhagem(e, l) for l in e.get("linhagens", [])])
+
+
+def povo_de(D, p):
+    """O povo de um personagem pronto. especies_unicas guarda quem só existe como pronto."""
+    return next(e for e in D["especies"] + D.get("especies_unicas", []) if e["nome"] == p["especie"])
+
+
+def figura_de(D, p):
+    return p.get("figura") or povo_de(D, p)["id"]
+
+
+def figurantes(j, D):
+    """O que todo mundo sabe de quem não é jogável. O segredo fica em figurantes_mestre."""
+    return "\n\n".join(caixa("entrada", f"#### {f['nome']}\n\n{img(f['id'], f['nome'], 130)}\n\n*{f['sub']}.* {f['texto']}\n\n**Quer** {f['quer']}. {fala(f)}") for f in D["figurantes"] if not f.get("oculto"))
+
+
+def fala(f):
+    """Em itálico. Se a fala já traz rubrica entre asteriscos, inverte: a rubrica é que fica em itálico."""
+    return f["fala"] if f["fala"].startswith("*") else f"“{f['fala']}”" if "*" in f["fala"] else f"*“{f['fala']}”*"
+
+
+def figurantes_mestre(j, D):
+    return "\n\n".join(caixa("entrada", f"#### {f['nome']}\n\n" + (f"{img(f['id'], f['nome'], 100)}\n\n*{f['sub']}.* {f['texto']}\n\n**Quer** {f['quer']}. {fala(f)}\n\n" if f.get("oculto") else "") + f"**Só você sabe.** {f['segredo']}\n\n**Em jogo.** {f['jogo']}") for f in D["figurantes"])
 
 
 def poderes(j, D):
@@ -96,9 +123,9 @@ def esconde(j, D):
 NUMEROS = {"roxo_como_o_vinho": (("corpo", "Corpo"), ("nomeq", "Nome"), ("guarda", "Guarda"), ("dano", "Dano")), "cemiterio_das_fadas": (("carne", "Carne"), ("golpe", "Golpe"), ("vem", "Vêm")), "inferno_abissal": (("alvo", "Alvo"), ("vida", "Vida"), ("dano", "Dano"))}
 
 
-def monstros(j, D):
+def monstros(j, D, lista="monstros"):
     s = []
-    for m in D["monstros"]:
+    for m in D[lista]:
         linha = lambda x: " · ".join(f"**{r}** {x[k]}" for k, r in NUMEROS[j] if k in x)
         s.append(caixa("entrada", f"### {m['nome']}\n\n{img(m['id'], m['nome'], 150)}\n\n{linha(m)} · *{m['papel']}*\n\n{m['texto']}\n\n**Sinal.** {m['sinal']}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in m["hab"])
                        + f"\n\n**Como age.** {m['como']}\n\n**Fraqueza.** {m['fraq']}\n\n**Deixa.** {m['deixa']}"))
@@ -110,8 +137,8 @@ def monstros(j, D):
 def prontos(j, D):
     def um(p):
         v = p.get("atr") or p["dados"]
-        esp = next(e["id"] for e in D["especies"] if e["nome"] == p["especie"])
-        return (f"### {p['nome']}\n\n{img(esp, p['especie'], 110)}\n\n**{p['especie']}, {p['oficio']}.** " + ", ".join(f"{a} {x}" for a, x in zip(ATR[j], v)) + ".\n\n"
+        povo = p["especie"] + (f" {p['linhagem']}" if p.get("linhagem") else "")
+        return (f"### {p['nome']}\n\n{img(figura_de(D, p), povo, 110)}\n\n**{povo}, {p['oficio']}.** " + ", ".join(f"{a} {x}" for a, x in zip(ATR[j], v)) + ".\n\n"
                 + (f"**Artes:** {p['artes']}.\n\n" if "artes" in p else f"**Meios:** {p['meios']}.\n\n" if "meios" in p else "") + f"**Talento:** {p['talento']}. **{PLURAL[j]}:** {', '.join(p['poderes'])}.\n\n*{p['segredo']}*")
     return grade(um(p) for p in D["prontos"])
 
@@ -154,7 +181,9 @@ def monta(j, nome):
             return mapa(j, D, k)
         if k == "ESPECIES":
             return especies(j, D, arg)
-        return {"PODERES": poderes, "FACCOES": faccoes, "FACCOES_SEGREDO": faccoes_segredo, "TERRAS": terras, "TERRAS_ESCONDE": terras_esconde, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
+        if k == "SECRETOS":
+            return monstros(j, D, "secretos")
+        return {"FIGURANTES": figurantes, "FIGURANTES_MESTRE": figurantes_mestre, "PODERES": poderes, "FACCOES": faccoes, "FACCOES_SEGREDO": faccoes_segredo, "TERRAS": terras, "TERRAS_ESCONDE": terras_esconde, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
     t = re.sub(r"\{\{(\w+)(?: ([^}]*))?\}\}", marca, t)
     assert "{{" not in t, (j, nome)
     return t

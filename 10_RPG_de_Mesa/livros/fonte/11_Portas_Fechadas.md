@@ -643,7 +643,7 @@ Quem acordar e correr na hora se salva, com quem conseguir avisar em uma hora. F
 
 **O novo imperador.** A nona princesa da Corte do Espinho teve um filho fora do casamento, com um feral, e nunca contou. Esse filho, uma **fera-de-espinho**, foi viver longe e formou família com uma mulher humana de quem ninguém sabe o nome. Só sobrou o menino deles. **Amaro** é quase todo humano: a pele levemente roxa, as presas, a cauda de lobo e umas vinhas que florescem no braço são o quarto de fada e o quarto de feral. Ele assume o trono, a Serra vira estado vassalo, e a ordem do mundo muda de lugar.
 
-**O que muda nas suas campanhas.** Não há mais três cortes pra jogar uma contra a outra: há uma, com regentes. Nenhum povo sumiu, e uma videira nascida no pátio da batalha liga os continentes por pontes de raiz. Contrato feito com corte antiga precisa de carimbo novo. A Serra não assina nada sozinha. **O jogo desta rota é *Pacto & Brecha: Roxo como o Vinho*.**
+**O que muda nas suas campanhas.** Não há mais três cortes pra jogar uma contra a outra: há uma, com regentes. O ano de ditadura custou caro: urutaus, quitinos, androides e bis se foram, quase não há mareano nem fada antiga, e os ferrenhos vivos juraram todos ao trono. Na coroação serviram um vinho novo, e **quem bebeu naquele dia acordou de outra raça**. Uma videira nascida no pátio da batalha liga os continentes por pontes de raiz. Contrato feito com corte antiga precisa de carimbo novo. A Serra não assina nada sozinha. **O jogo desta rota é *Pacto & Brecha: Roxo como o Vinho*.**
 
 #### Rota do Cemitério: lutaram e fugiram no meio
 

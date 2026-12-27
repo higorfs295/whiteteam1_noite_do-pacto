@@ -8,13 +8,13 @@
 
 O imperador tem quase três metros, pele vermelha, chifres de touro e asas que não são dele. Tem dois nomes, e obriga o mundo a dizer os dois. Governa de uma cidade de osso, na borda do buraco que já foi a Raiz do Mundo.
 
-Faz vinte e quatro anos. Nos quinze primeiros, ele cumpriu três listas: a de **Prata**, com as fadas; a de **Ferro**, com os ferrenhos; a de **Barro**, com os humanos. Os três povos que mandavam no mundo hoje cabem num porão cada um. Quem anda na rua agora são os netos deles, que nasceram diferentes, e a gente que subiu de baixo quando o buraco abriu.
+Faz vinte e quatro anos. Nos quinze primeiros, ele cumpriu três listas: a de **Prata**, com as fadas; a de **Ferro**, com os ferrenhos; a de **Barro**, com os humanos. Dos três povos que mandavam no mundo quase não resta ninguém. Quem anda na rua agora são os netos deles, que nasceram diferentes, e a gente que subiu de baixo quando o buraco abriu.
 
 A ordem é mantida pelos **papa-tripas**. Têm cinco braços e nenhuma perna. Você não quer saber o resto antes do jantar, e vai precisar saber mesmo assim: está em *Captura e Banquete*.
 
 Houve heróis, antes. Uma noite foram todos dormir, e **ninguém acordou**.
 
-**Vocês jogam com** quem veio depois: a neta de um deles, o soldado que desertou, o cadeado que se abriu sozinho, o papa-tripas que parou de comer. Têm um esconderijo, um caminho clandestino e uma lista de nomes. Não têm exército nenhum.
+**Vocês jogam com** quem veio depois: a neta de um deles, o soldado que desertou, o cadeado que se abriu sozinho, a danada que ouve a patrulha três ruas antes. Têm um esconderijo, um caminho clandestino e uma lista de nomes. Não têm exército nenhum.
 
 **Este jogo é sobre** ficar de pé. É barulhento, heroico e exagerado. Vocês vão pular de penhasco, atravessar lava num barco de pedra e gritar o próprio nome na cara de um querubim. Vão perder pedaços pelo caminho. O jogo é escolher quais.
 
@@ -124,7 +124,7 @@ Quem morre **sentenciado** não ecoa. É por isso que ninguém nunca ouviu Ysold
 
 ## Faça seu rebelde
 
-1. **Povo.** Vinte e três, em três grupos: os **derivados** dos povos de antes, os que vieram **de baixo** e os **últimos**. Cada um dá dois traços e um peso.
+1. **Povo.** Dezenove, em dois grupos: doze **derivados** dos povos de antes e sete que vieram **de baixo**. Cada um dá dois traços e um peso.
 2. **Ofício.** Doze. Cada um dá um dom, um talento à escolha entre cinco, e +2 em tudo o que for a cara dele.
 3. **Atributos.** Distribua **3, 2, 1 e 1**.
 4. **Nome.** Escreva **seis letras** nos quadrados. Se o seu nome for maior, use as que mais doeria perder. Se for menor, complete com o sobrenome.
@@ -205,11 +205,7 @@ Moravam sob a Raiz do Mundo. Uns vieram com o exército e desertaram, outros só
 
 {{ESPECIES baixo}}
 
-## Os últimos
-
-Quase não restam. **Só um por mesa**, e o grupo todo precisa concordar, porque a presença dele muda a campanha: esconder essa pessoa passa a ser parte de tudo. Os três povos continuam na Lista, com linhas ainda sem risco.
-
-{{ESPECIES ultimo}}
+**E os humanos, as fadas, os ferrenhos?** Ninguém joga com eles. São tão poucos que cada um é um acontecimento, e um acontecimento pertence ao mestre. O mesmo vale pras sombras avulsas. Estão no *Livro do Mundo*.
 
 ## Os doze ofícios
 

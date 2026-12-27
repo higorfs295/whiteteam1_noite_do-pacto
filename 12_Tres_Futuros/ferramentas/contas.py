@@ -67,7 +67,7 @@ def achata(monstros, campos):
 def luta_roxo(m, qtd, prontos, rnd):
     """Lâmina + Duelo ao atacar; o melhor entre Lâmina e Raiz + Fôlego ou Sangue-frio ao defender."""
     art = lambda p, a: next((int(x.split()[-1]) for x in p["artes"].split(", ") if x.startswith(a)), 0)
-    pcs = [dict(atq=p["atr"][0] + art(p, "Duelo"), dfs=max(p["atr"][0] + art(p, "Acrobacia"), p["atr"][3] + max(art(p, "Fôlego"), art(p, "Sangue-frio"))), v=5 + (p["especie"] in ("Juramentado", "Ferrenho livre")) - (p["especie"] == "Taceiro")) for p in prontos]
+    pcs = [dict(atq=p["atr"][0] + art(p, "Duelo"), dfs=max(p["atr"][0] + art(p, "Acrobacia"), p["atr"][3] + max(art(p, "Fôlego"), art(p, "Sangue-frio"))), v=5 + (p["especie"] == "Juramentado") - (p["especie"] == "Taceiro")) for p in prontos]
     rola = lambda n: sum(rnd.random() < 1 / 3 for _ in range(n))
     inim = [m["corpo"]] * qtd
     for rod in range(1, 41):
@@ -138,7 +138,7 @@ def golpe_cemiterio(m, p, d, baixa):
         p["preso"] = p["preso"] or r <= 3
 
 
-VIDA = {"Ferrolho": 6, "Último ferrenho": 8}      # povos que mudam a Vida inicial
+VIDA = {"Ferrolho": 6}      # povos que mudam a Vida inicial
 
 
 def luta_inferno(m, qtd, prontos, rnd, grau=1, letras=0):
@@ -202,13 +202,13 @@ def luta(jogo):
     D = ler(jogo)
     nota = f"\n\nQuatro personagens prontos contra a criatura, {N} vezes. **Eles só batem**: sem dom, talento, fraqueza nem fuga. Serve pra comparar."
     if jogo.startswith("roxo"):
-        M = achata(D["monstros"], ("corpo", "guarda", "dano"))
-        cenas = [("vindimador", 1), ("vindimador", 2), ("podador", 1), ("mastim", 2), ("cisne", 1), ("javali", 1), ("cortina", 1), ("raposa", 1), ("barril", 1), ("pretendente", 1), ("ponteira", 1), ("pretendente_primeiro", 1), ("saturnal", 1), ("videira", 1)]
+        M = achata(D["monstros"] + D["secretos"], ("corpo", "guarda", "dano"))
+        cenas = [("vindimador", 1), ("vindimador", 2), ("podador", 1), ("mastim", 2), ("cisne", 1), ("javali", 1), ("cortina", 1), ("raposa", 1), ("barril", 1), ("pretendente", 1), ("ponteira", 1), ("pretendente_primeiro", 1), ("saturnal", 1), ("videira", 1), ("kooka_colcha", 6), ("kooka_papao", 1), ("kooka", 1)]
         L = [[(f"{q} × " if q > 1 else "") + M[i]["nome"], *(lambda r: (pc(r[0]), f"{r[1]:.0f}", f"{r[2]:.1f}".replace(".", ",")))(roda(luta_roxo, M[i], q, D["prontos"]))] for i, q in cenas]
         return tab(["Contra", "Vencem", "Rodadas", "Caem, em média"], L) + nota
     if jogo.startswith("cemiterio"):
-        M = achata(D["monstros"], ("carne", "golpe"))
-        cenas = [("conviva_resto", 4), ("conviva", 1), ("conviva", 2), ("conviva", 4), ("conviva_farda", 2), ("conviva_bigorna", 1), ("aprendiz", 1), ("espiamuro", 1), ("gaioleiro", 1), ("matilha", 1), ("encharcado", 1), ("salgado", 1), ("nogente", 1), ("carroca", 1), ("sentinela", 1), ("sineiro", 1), ("nogente_praca", 1), ("banquete", 1)]
+        M = achata(D["monstros"] + D["secretos"], ("carne", "golpe"))
+        cenas = [("conviva_resto", 4), ("conviva", 1), ("conviva", 2), ("conviva", 4), ("conviva_farda", 2), ("conviva_bigorna", 1), ("aprendiz", 1), ("espiamuro", 1), ("gaioleiro", 1), ("matilha", 1), ("encharcado", 1), ("salgado", 1), ("nogente", 1), ("carroca", 1), ("sentinela", 1), ("sineiro", 1), ("nogente_praca", 1), ("banquete", 1), ("geminado", 1), ("geminado_acordo", 1), ("uivado", 3), ("lupercio", 1)]
         L = [[(f"{q} × " if q > 1 else "") + M[i]["nome"], *(lambda r: (pc(r[0]), f"{r[1]:.0f}", f"{r[2]:.1f}".replace(".", ",")))(roda(luta_cemiterio, M[i], q, D["prontos"]))] for i, q in cenas]
         return tab(["Contra", "Vencem", "Rodadas", "Baixas (caídos ou contagiados)"], L) + nota + " O Ruído de cada rodada, que chamaria mais deles, também ficou de fora."
     M = achata(D["monstros"] + D["regentes"], ("alvo", "vida", "dano"))

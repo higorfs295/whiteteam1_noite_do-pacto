@@ -10,13 +10,13 @@
 
 O imperador tem quase três metros, pele vermelha, chifres de touro e asas que não são dele. Tem dois nomes, e obriga o mundo a dizer os dois. Governa de uma cidade de osso, na borda do buraco que já foi a Raiz do Mundo.
 
-Faz vinte e quatro anos. Nos quinze primeiros, ele cumpriu três listas: a de **Prata**, com as fadas; a de **Ferro**, com os ferrenhos; a de **Barro**, com os humanos. Os três povos que mandavam no mundo hoje cabem num porão cada um. Quem anda na rua agora são os netos deles, que nasceram diferentes, e a gente que subiu de baixo quando o buraco abriu.
+Faz vinte e quatro anos. Nos quinze primeiros, ele cumpriu três listas: a de **Prata**, com as fadas; a de **Ferro**, com os ferrenhos; a de **Barro**, com os humanos. Dos três povos que mandavam no mundo quase não resta ninguém. Quem anda na rua agora são os netos deles, que nasceram diferentes, e a gente que subiu de baixo quando o buraco abriu.
 
 A ordem é mantida pelos **papa-tripas**. Têm cinco braços e nenhuma perna. Você não quer saber o resto antes do jantar, e vai precisar saber mesmo assim: está em *Captura e Banquete*.
 
 Houve heróis, antes. Uma noite foram todos dormir, e **ninguém acordou**.
 
-**Vocês jogam com** quem veio depois: a neta de um deles, o soldado que desertou, o cadeado que se abriu sozinho, o papa-tripas que parou de comer. Têm um esconderijo, um caminho clandestino e uma lista de nomes. Não têm exército nenhum.
+**Vocês jogam com** quem veio depois: a neta de um deles, o soldado que desertou, o cadeado que se abriu sozinho, a danada que ouve a patrulha três ruas antes. Têm um esconderijo, um caminho clandestino e uma lista de nomes. Não têm exército nenhum.
 
 **Este jogo é sobre** ficar de pé. É barulhento, heroico e exagerado. Vocês vão pular de penhasco, atravessar lava num barco de pedra e gritar o próprio nome na cara de um querubim. Vão perder pedaços pelo caminho. O jogo é escolher quais.
 
@@ -140,7 +140,7 @@ Quem morre **sentenciado** não ecoa. É por isso que ninguém nunca ouviu Ysold
 
 ## Faça seu rebelde
 
-1. **Povo.** Vinte e três, em três grupos: os **derivados** dos povos de antes, os que vieram **de baixo** e os **últimos**. Cada um dá dois traços e um peso.
+1. **Povo.** Dezenove, em dois grupos: doze **derivados** dos povos de antes e sete que vieram **de baixo**. Cada um dá dois traços e um peso.
 2. **Ofício.** Doze. Cada um dá um dom, um talento à escolha entre cinco, e +2 em tudo o que for a cara dele.
 3. **Atributos.** Distribua **3, 2, 1 e 1**.
 4. **Nome.** Escreva **seis letras** nos quadrados. Se o seu nome for maior, use as que mais doeria perder. Se for menor, complete com o sobrenome.
@@ -318,6 +318,24 @@ Dormem encostados, comem em fila e marcham no mesmo passo sem perceber. Os que f
 - **O peso.** Quando ouvir um uivo da matilha, faça Voz (14) ou marche na direção dele por uma rodada.
 
 *Não puxe a coleira. Nem pra ajudar.* **Nomes:** Pata, Rauana, Descompasso, Umbu, Sete-Luas, Ganido.
+
+</div>
+
+<div class="entrada povo">
+
+### Danados
+
+<img src="arte/danado.png" alt="Danado" align="right" height="150">
+
+**Descendem de quem tinha a mordida.** Havia gente contaminada: uns pela velha maldição dos lobos, outros pelas garras dele, nos anos da caçada. Estavam em porão, em cela, em quarto trancado por quem os amava. Quando a Boca se abriu, o bafo de baixo entrou por debaixo da porta, e a doença **terminou de outro jeito**. Não sobrou pelo nenhum no corpo, nem cabelo, nem cílio. As veias subiram pra flor da pele, grossas, escuras, e pulsam à vista. Vieram as garras, vieram as presas, e o mundo inteiro ficou alto demais. *Danado* era xingamento. Eles gostaram da palavra.
+
+Moram em porão, por gosto, com feltro na parede. Falam baixo e andam descalços. Um danado ouve a patrulha três ruas antes, ouve a sua barriga, ouve o que você decidiu não dizer. Os pais ficaram trancados anos; os filhos têm horror a chave, e nenhuma casa deles tem tranca. Pra dizer *amo você*, encostam a testa no peito do outro e escutam.
+
+- **Ouvir o sangue.** Você sabe quantas pessoas há em volta, onde estão e quem tem medo, mesmo atrás de parede. Nunca é surpreendido.
+- **Garras e presas.** Desarmado, você causa 2d10 com Punho ou Asa, e sobe por qualquer parede ou teto.
+- **O peso.** Tudo é alto demais. Sino, sirene ou holofote na cara: Cinza (14) ou perca a próxima ação. Todo dia, às seis e às seis, dói.
+
+*Baixe a voz e tire o relógio do pulso.* **Nomes:** Veia, Doze, Rosa Sem-Lua, Careca, Pulso, Dona Vigília.
 
 </div>
 
@@ -541,99 +559,7 @@ Vivem a vida inteira esperando o casulo. Um dia param, se enrolam e saem outra c
 
 </div>
 
-<div class="entrada povo">
-
-### Jejuadores
-
-<img src="arte/jejuador.png" alt="Jejuador" align="right" height="150">
-
-**São papa-tripas que pararam.** Cinco braços compridos demais e nenhuma perna. O quinto sai do alto da cabeça. É o mesmo corpo da polícia do império, e a mesma fome. A diferença é uma tira de pano amarrada na boca, com um nó pra cada dia sem comer ninguém.
-
-São trinta e dois no mundo inteiro. Vivem de pão, caldo e culpa, e se reúnem às quartas. Cada um guarda o nome da última pessoa que comeu e trabalha pela família dela, quase sempre em segredo. Dormem presos, por gentileza com os outros.
-
-- **Cinco braços.** Alcance de dez metros. Você segura, escala e carrega quatro coisas de uma vez, e faz duas ações pequenas por rodada.
-- **Conheço a mesa.** Você sabe onde os papa-tripas penduram, há quantos dias, e quanto falta. Um Banquete seu resgate tem 1 dia a mais.
-- **O peso.** Diante de sangue fresco, com 0 de Fogo, faça Cinza (14) ou desfaça um nó e morda.
-
-*Eles sentam longe na hora do almoço. Se convidar pra perto, convide sério.* **Nomes:** Doze-Nós, Magro, Irmão Vazio, Penitência, Não-Hoje, Quarta-Feira.
-
-</div>
-
-<div class="entrada povo">
-
-### Avulsas
-
-<img src="arte/avulsa.png" alt="Avulsa" align="right" height="150">
-
-**São sombras que ficaram sem dono.** Quando o império leva alguém inteiro, às vezes a sombra escapa. As que caíram na Boca voltaram de pé: planas, escuras, educadas, sempre na parede mais próxima. Lembram do gesto do dono, nunca do rosto.
-
-Procuram quem perderam, medindo os outros pelo contorno. Muitas adotam alguém e passam a andar atrás dessa pessoa com um orgulho discreto. De noite, no escuro total, não existem, e dizem que é parecido com dormir.
-
-- **Na parede.** Você anda por qualquer superfície como sombra: passa por baixo de porta e não é tocado por arma comum enquanto não atacar.
-- **Gesto do dono.** Uma vez por cena, repita um gesto que seu dono sabia fazer: use um Atributo com o valor 3.
-- **O peso.** Sem luz nenhuma, você some até alguém acender. Com luz de todos os lados, também.
-
-*Cumprimente a parede.* **Nomes:** Contorno, Meio-Dia, Rasteira, Senhor Perfil, Penumbra, Atrás.
-
-</div>
-
-## Os últimos
-
-Quase não restam. **Só um por mesa**, e o grupo todo precisa concordar, porque a presença dele muda a campanha: esconder essa pessoa passa a ser parte de tudo. Os três povos continuam na Lista, com linhas ainda sem risco.
-
-<div class="entrada povo">
-
-### Últimos humanos
-
-<img src="arte/humano.png" alt="Último humano" align="right" height="150">
-
-**Restam uns nove mil, escondidos.** Pele que sangra vermelho, cabelo que embranquece, mentira na ponta da língua. Já foram o povo mais comum do mundo. A Lista de Barro levou quinze anos pra ser cumprida, e quase foi.
-
-Vivem em porões, no fundo do Lago de Vidro e na Última Varanda. Têm pressa, medo e um hábito que os outros povos acham comovente: fazem planos pro ano que vem.
-
-- **Jeitinho.** Uma vez por aventura, transforme uma falha em sucesso com um custo que o mestre escolhe.
-- **Conhecido de alguém.** Em qualquer esconderijo do mundo há uma pessoa que conheceu alguém da sua família.
-- **O peso.** O império paga uma província por você. Todo Alarme causado na sua presença sobe 1 a mais.
-
-*Não diga em voz alta o que eles são.* **Nomes:** Maria do Amparo, João, Téo, Conceição, Ivo, Lurdes.
-
-</div>
-
-<div class="entrada povo">
-
-### Últimas fadas
-
-<img src="arte/feerico.png" alt="Última fada" align="right" height="150">
-
-**Restam quatrocentas e doze, com asa.** Ainda têm as duas. Andam de capa grossa em pleno calor e viram de costas pra parede ao sentar. O brilho dos olhos ficou, e elas aprenderam a piscar pouco.
-
-Cada uma sabe o número exato das que faltam, e o atualiza. Não mentem, e por isso quase não falam. A Lista de Prata tem o nome de todas, com quatrocentas e doze linhas ainda sem risco.
-
-- **Asas.** Você voa. Em cena aberta, isso resolve quase tudo e estraga o resto.
-- **Palavra inteira.** O que você promete acontece com +3, e o que os outros lhe prometem também os prende.
-- **O peso.** Você não consegue mentir. E ele sente quando você abre as asas, em qualquer lugar do mundo: o Alarme sobe 2.
-
-*Elas contam as saídas. Deixe a cadeira perto da porta.* **Nomes:** Alvéola, Íris de Prata, Sereno, Dona Orvalho, Lis, Cálamo.
-
-</div>
-
-<div class="entrada povo">
-
-### Últimos ferrenhos
-
-<img src="arte/ferrenho.png" alt="Último ferrenho" align="right" height="150">
-
-**Restam setenta e três, numa galeria só.** Baixos, largos, cor de ferrugem, com minério no lugar do sangue. A família do pai dele foi a primeira da Lista de Ferro, e o povo inteiro veio em seguida. Os que restam não choram, porque enferrujam e não há mais óleo.
-
-Guardam nove bigornas e um idioma que tem dezesseis palavras pra promessa e nenhuma pra desistir. Ensinam tudo o que sabem a qualquer chifrudo que bater dois dedos na mesa. É assim que reconhecem os netos.
-
-- **Sangue de ferro.** +8 de Vida, e as suas mãos causam 1d10+2.
-- **Forjar de verdade.** O que você constrói num descanso não quebra. Uma arma sua por aventura consegue ferir regente.
-- **O peso.** Pesado: água e lava o levam pro fundo. E cada um de vocês que morrer é 1 dos 73.
-
-*Traga óleo. Não pergunte pra quê.* **Nomes:** Dona Malho, Tenório Aro, Bigorna, Rebite, Cravo, Vó Têmpera.
-
-</div>
+**E os humanos, as fadas, os ferrenhos?** Ninguém joga com eles. São tão poucos que cada um é um acontecimento, e um acontecimento pertence ao mestre. O mesmo vale pras sombras avulsas. Estão no *Livro do Mundo*.
 
 ## Os doze ofícios
 
@@ -1177,15 +1103,15 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor. O pr
 
 <div class="item">
 
-### Doze-Nós
+### Rosa Sem-Lua
 
-<img src="arte/jejuador.png" alt="Jejuador" align="right" height="110">
+<img src="arte/danado.png" alt="Danado" align="right" height="110">
 
-**Jejuador, Açougueiro.** Punho 2, Asa 1, Voz 1, Cinza 3.
+**Danado, Açougueiro.** Punho 2, Asa 1, Voz 1, Cinza 3.
 
 **Talento:** Ponto fraco. **Tição:** Pele de borralho.
 
-*A última pessoa que comeu foi a mãe de alguém do grupo. Ele sabe de quem. Ninguém mais sabe.*
+*Ouviu o irmão ser levado, três ruas adiante, e ficou quieta. Conta os passos daquela noite toda vez que se deita.*
 
 </div>
 

@@ -29,7 +29,7 @@ Isso é um dia bom.
 | 416 | A Boca é aberta. Coroação. Contam-se os anos do Trono Rubro a partir daqui |
 | 416 a 431 | As três Listas: Prata, Ferro e Barro |
 | 416 a 430 | Caem a Serra, Urrana, Vértice, o Areal, a Fundura. As Varandas caem quase todas. Em cada terra, um regente |
-| 422 | O primeiro papa-tripas para de comer. Ninguém acredita |
+| 422 | Os contaminados pela mordida saem dos porões, sem cabelo e sem sono. O império procura uma palavra pra eles, e acha *danados* |
 | 431 | Decreto: *o assunto dos povos antigos está encerrado*. Há festa. É proibido faltar |
 | 440 | Agora. Ainda há quem cante |
 
@@ -43,11 +43,17 @@ Ele tinha um caderno. No caderno, antes de ser imperador, já havia nomes: quem 
 
 | Povo | Antes | Hoje, pelo que se sabe | Onde |
 |---|---|---|---|
-| **Feéricos** | Alguns milhões | 412, com asa | Embaixo de hábito, de manto, de telhado |
-| **Ferrenhos** | Uma serra inteira | 73 | Ninguém sabe. Dizem que uma chaminé solta fumaça às quartas |
-| **Humanos** | A maior parte do mundo | Uns nove mil | Porões, a Última Varanda e algum lugar que ninguém conta |
+| **Feéricos** | Alguns milhões | 137, com asa | Embaixo de hábito, de manto, de telhado |
+| **Ferrenhos** | Uma serra inteira | Nenhum, na conta oficial | Ninguém sabe. Dizem que uma chaminé solta fumaça às quartas |
+| **Humanos** | A maior parte do mundo | Uns três mil | Porões, a Última Varanda e algum lugar que ninguém conta |
 
 Os outros povos sobreviveram mudando. Nenhum deles mudou porque quis. Esta é a diferença entre o que ensinam na escola e o que se conta em casa: na escola, **ele nos fez**. Em casa, **nós ficamos**.
+
+### Os que ninguém conta em voz alta
+
+Não são personagens de jogador. São gente que vocês podem achar, esconder ou perder.
+
+{{FIGURANTES}}
 
 ## Os papa-tripas
 
@@ -70,7 +76,7 @@ São a polícia, o exército e o pesadelo. Subiram da Raiz em 416, na segunda le
 
 **O Banquete** dura de três a sete dias. O que eles comem volta a crescer enquanto não se dão por satisfeitos. Quem voltou não fala disso, e quem ama alguém que voltou aprende a não mastigar perto.
 
-**Os que pararam.** Em 422, numa quarta-feira, um deles olhou pra pessoa pendurada e não conseguiu. Tirou-a dali, levou-a até a rua e amarrou um pano na própria boca. Hoje são trinta e dois **jejuadores**. O império os caça com mais vontade do que caça vocês.
+**Quem os ouve.** Só um povo sabe, antes de todo mundo, que eles vêm: os **danados**. Escutam os dedos no telhado a três ruas de distância. Por isso, em bairro pobre, quando uma pessoa sem cabelo para de falar no meio da frase, a rua inteira para também. O império paga bem por um danado, vivo ou não. Ninguém vende.
 
 ## Quem manda e como
 

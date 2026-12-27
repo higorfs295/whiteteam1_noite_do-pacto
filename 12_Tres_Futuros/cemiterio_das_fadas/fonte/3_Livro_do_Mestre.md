@@ -41,7 +41,7 @@ A Terceira cumpriu. Queimou os dois na mesma fogueira, no pátio, antes do sol. 
 
 ### Não o traga de volta
 
-Todo jogador vai achar que ele está vivo. Há boatos, há uma facção que finge, há um casebre queimado. Deixe procurarem. O que vão achar é uma coleira, uma lança que ninguém limpa e um lugar no pátio onde a neve não para. **O vilão deste jogo é uma palavra que ninguém disse.** Não o substitua por fantasma, irmão, filho ou gato parecido.
+Todo jogador vai achar que ele está vivo. Há boatos, há uma facção que finge, há um casebre queimado. Deixe procurarem. O que vão achar é uma coleira, uma lança que ninguém limpa e um lugar no pátio onde a neve não para. **O vilão deste jogo é uma palavra que ninguém disse.** Não o substitua por fantasma, irmão, filho ou gato parecido. Há um homem que gostaria de ocupar a cadeira vazia, e ele é outra história: está no **evento secreto**, no fim do livro *Aventuras*.
 
 ### Como isto se conserta
 
@@ -71,6 +71,27 @@ O que acontece depois: quarenta mil pessoas largam o garfo. Não voltam à vida.
 
 {{TERRAS}}
 
+### Os povos que faltam
+
+Vários povos de *Pacto & Brecha* não aparecem neste jogo, nem dentro do Domínio nem fora dele. **Este livro não diz o que houve, e não é esquecimento.** Pode ter sido a lista, em 413. Pode ter sido a primeira semana. Pode ser que estejam isolados em algum lugar, bem, contando os dias. Você também não sabe.
+
+- **Não responda.** Se um jogador perguntar, devolva: *o que o seu personagem acha?* Anote. Aquilo passa a ser um boato.
+- **Não faça disso uma pista.** Não há mistério a resolver aqui, só uma lista na parede de uma escola.
+- **Uma vez, na campanha inteira,** deixe um dos espaços da lista amanhecer preenchido, com letra de adulto: *eu vi*. Sem mais nada.
+
+Há uma única exceção conhecida, e ela varre o chão do abrigo de vocês. Veja abaixo.
+
+### A Segunda Via
+
+{{FIG acanto|Acanto Segundo, de avental. A coroa ele devolveu|media}}
+
+**Acanto Segundo** é um dos personagens prontos e **o único de sua espécie**: a cópia do príncipe herdeiro da Corte do Espinho. O povo dele não está na lista do Livro do Jogador, e ninguém mais pode escolhê-lo. Se ninguém jogar com ele, faça-o morar no abrigo.
+
+- **O original, Dom Acanto**, foi mordido na segunda noite de 414. É um conviva feérico. Está sentado à mesa comprida, à esquerda do lugar vazio, de coroa.
+- **O sonho.** Uma vez por capítulo, Acanto Segundo vê o que o príncipe vê. É a melhor espionagem do Domínio, e funciona nos dois sentidos.
+- **O que ele pode fazer que mais ninguém pode.** Os convivas da Corte do Espinho, uns seis mil, abaixam a cabeça pra ele. Se um dia ele sentar no lugar do original, ficarão quietos por uma hora. Ele sabe. Tem horror a isso.
+- **A pergunta dele:** *se enterrarem o príncipe com o nome certo, o que acontece comigo?* Você decide. Decida a favor dele.
+
 ### O que cada terra esconde
 
 {{TERRAS_ESCONDE}}
@@ -82,7 +103,7 @@ Use **um** por capítulo, no máximo.
 | O sinal | O que é | O que os personagens podem achar |
 |---|---|---|
 | A garrafa com a carta | Nonato, do barco quarenta e dois | Que há alguém vivo. E que alguém carimbou |
-| O balão que voltou | Vigia Brisa, das Varandas | Que há quem os veja |
+| O balão que voltou | Vigia Brisa, que subiu na última corda | Que há quem os veja |
 | As batidas no túnel | A irmã de Mestre Sete-Palmos | Que vêm buscá-los. Ou que são eles |
 | Uma frase no rádio, fora de hora | Um ex-locutor bêbado, em Vértice: "Desculpa. Desculpa, gente." | Que a gravação é uma gravação |
 | Um teiú com uma mala | Inventariante Escama, que atravessou sozinho | Que existe uma lista completa. E que o muro tem um buraco |
@@ -162,6 +183,8 @@ O Contágio não é uma doença. É uma ordem dentro de um corpo. Quando o corpo
 | 5 | Segurando uma porta fechada | A porta |
 | 6 | Num abraço | Outra pessoa |
 
+**E se já houvesse outra ordem lá dentro?** Alguém que já carregasse uma maldição antes da garra entrar no peito teria duas, brigando pelo mesmo corpo. Aconteceu uma vez. Está no evento secreto.
+
 **O Aprendiz** é especial. Apresente-o cedo, como coisa sem importância. É o único conviva do Domínio que um dia pode perguntar alguma coisa.
 
 ### O que evitar
@@ -196,6 +219,16 @@ A cada capítulo, risque do mapa um pedaço de uma das manchas claras. Deixe os 
 | 1 vez | Fecham a porta a quem vem de fora |
 | 2 vezes | Pedem ajuda. Um mensageiro chega, já mordido |
 | 3 vezes | Cai. Ponha um conhecido dos jogadores na mesa comprida |
+
+### O evento secreto
+
+No fim do livro *Aventuras* há uma sexta história, fora da campanha: **A Terceira Lua**. É a mais difícil de todas. Só a use se os jogadores perguntarem *por que ninguém bateu à porta ontem?*
+
+| Noite de lua | O sinal | O que é |
+|---|---|---|
+| Primeira | Nenhum conviva na rua. A Fila está parada, virada pro mesmo lado | Ele aprendeu que conseguia |
+| Segunda | Pegadas em volta do abrigo, viradas pra fora. Um cervo limpo na soleira | Ele estava tomando conta de vocês |
+| Terceira | A aventura | |
 
 ### Entre os capítulos
 
@@ -313,6 +346,7 @@ Este mundo nasce quando o grupo **luta com Quebranto e foge no meio**, com o gat
 | Arma ou ferramenta preferida | Um Meio em d8 |
 | Cláusulas | Um Rito cada, até três |
 | Dívida | O nome em "O que ficou" |
-| O povo | O mesmo povo. Humano vira Restante, feérico vira Apagado, toupo vira Coveiro |
+| O povo | O mesmo, se ainda estiver na lista. Humano vira Restante, feérico vira Apagado, toupo vira Coveiro. Se o povo falta aqui, o personagem não estava no Domínio, e ninguém sabe dele |
+| A Mordida | **Fale com o mestre em particular.** Neste mundo, ela muda tudo |
 
 **Uma cena pra eles.** A Terceira os reconhece da descrição. Faz uma pergunta só: "Vocês acharam que estavam ganhando?"

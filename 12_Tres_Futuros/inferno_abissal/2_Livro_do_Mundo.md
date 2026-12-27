@@ -31,7 +31,7 @@ Isso é um dia bom.
 | 416 | A Boca é aberta. Coroação. Contam-se os anos do Trono Rubro a partir daqui |
 | 416 a 431 | As três Listas: Prata, Ferro e Barro |
 | 416 a 430 | Caem a Serra, Urrana, Vértice, o Areal, a Fundura. As Varandas caem quase todas. Em cada terra, um regente |
-| 422 | O primeiro papa-tripas para de comer. Ninguém acredita |
+| 422 | Os contaminados pela mordida saem dos porões, sem cabelo e sem sono. O império procura uma palavra pra eles, e acha *danados* |
 | 431 | Decreto: *o assunto dos povos antigos está encerrado*. Há festa. É proibido faltar |
 | 440 | Agora. Ainda há quem cante |
 
@@ -45,11 +45,63 @@ Ele tinha um caderno. No caderno, antes de ser imperador, já havia nomes: quem 
 
 | Povo | Antes | Hoje, pelo que se sabe | Onde |
 |---|---|---|---|
-| **Feéricos** | Alguns milhões | 412, com asa | Embaixo de hábito, de manto, de telhado |
-| **Ferrenhos** | Uma serra inteira | 73 | Ninguém sabe. Dizem que uma chaminé solta fumaça às quartas |
-| **Humanos** | A maior parte do mundo | Uns nove mil | Porões, a Última Varanda e algum lugar que ninguém conta |
+| **Feéricos** | Alguns milhões | 137, com asa | Embaixo de hábito, de manto, de telhado |
+| **Ferrenhos** | Uma serra inteira | Nenhum, na conta oficial | Ninguém sabe. Dizem que uma chaminé solta fumaça às quartas |
+| **Humanos** | A maior parte do mundo | Uns três mil | Porões, a Última Varanda e algum lugar que ninguém conta |
 
 Os outros povos sobreviveram mudando. Nenhum deles mudou porque quis. Esta é a diferença entre o que ensinam na escola e o que se conta em casa: na escola, **ele nos fez**. Em casa, **nós ficamos**.
+
+### Os que ninguém conta em voz alta
+
+Não são personagens de jogador. São gente que vocês podem achar, esconder ou perder.
+
+<div class="entrada">
+
+#### Os últimos humanos
+
+<img src="arte/humano.png" alt="Os últimos humanos" align="right" height="130">
+
+*Uns três mil.* Pele que sangra vermelho, cabelo que embranquece, mentira na ponta da língua. A Lista de Barro levou quinze anos e quase foi cumprida.
+
+**Quer** fazer planos pro ano que vem. *“Você tem filho? Então conta uma coisa dele. Qualquer coisa.”*
+
+</div>
+
+<div class="entrada">
+
+#### As últimas fadas
+
+<img src="arte/feerico.png" alt="As últimas fadas" align="right" height="130">
+
+*Cento e trinta e sete, com asa.* Andam de capa grossa em pleno calor e sentam de costas pra parede. Não mentem, e por isso quase não falam. Cada uma sabe o número exato das que faltam.
+
+**Quer** voar uma vez, de dia. *“Cento e trinta e sete. Ontem.”*
+
+</div>
+
+<div class="entrada">
+
+#### Os últimos ferrenhos
+
+<img src="arte/ferrenho.png" alt="Os últimos ferrenhos" align="right" height="130">
+
+*Vinte e quatro, dizem que nenhum.* Baixos, largos, cor de ferrugem. O império os dá por extintos. Há quem jure que uma chaminé, na Marca dos Chifres, solta fumaça às quartas. Quem jura costuma ser avó.
+
+**Quer** ensinar uma forja a um neto. *“Bate dois dedos na mesa, menino.”*
+
+</div>
+
+<div class="entrada">
+
+#### As avulsas
+
+<img src="arte/avulsa.png" alt="As avulsas" align="right" height="130">
+
+*Sombras sem dono. Ninguém contou.* Quando o império leva alguém inteiro, às vezes a sombra escapa. Ficam na parede mais próxima, educadas, repetindo o gesto que o dono fazia melhor. Medem os vivos pelo contorno, à procura.
+
+**Quer** caber em alguém. *(não falam. Tiram o chapéu.)*
+
+</div>
 
 ## Os papa-tripas
 
@@ -78,7 +130,7 @@ São a polícia, o exército e o pesadelo. Subiram da Raiz em 416, na segunda le
 
 **O Banquete** dura de três a sete dias. O que eles comem volta a crescer enquanto não se dão por satisfeitos. Quem voltou não fala disso, e quem ama alguém que voltou aprende a não mastigar perto.
 
-**Os que pararam.** Em 422, numa quarta-feira, um deles olhou pra pessoa pendurada e não conseguiu. Tirou-a dali, levou-a até a rua e amarrou um pano na própria boca. Hoje são trinta e dois **jejuadores**. O império os caça com mais vontade do que caça vocês.
+**Quem os ouve.** Só um povo sabe, antes de todo mundo, que eles vêm: os **danados**. Escutam os dedos no telhado a três ruas de distância. Por isso, em bairro pobre, quando uma pessoa sem cabelo para de falar no meio da frase, a rua inteira para também. O império paga bem por um danado, vivo ou não. Ninguém vende.
 
 ## Quem manda e como
 
@@ -126,13 +178,13 @@ Escondem, ensinam, carregam recado. Uma vez por ano, à mesma hora, todos acende
 
 <div class="item">
 
-### Os Jejuadores
+### A Rua Sem Tranca
 
-Trinta e dois papa-tripas que pararam de comer gente.
+Danados que farejam os Refeitórios.
 
-**Rosto:** Irmão Doze, que varre a escola. **Querem:** tirar mais um. Só mais um.
+**Rosto:** Seu Doze, que varre a escola. **Querem:** tirar mais um. Só mais um.
 
-Sabem onde ficam os Refeitórios. Levam pão a quem voltou.
+Sabem onde ficam as mesas, porque as ouvem. Levam pão a quem voltou.
 
 </div>
 
@@ -256,17 +308,17 @@ O velho deserto de sal e as crateras, cobertos de cinza até o joelho. Neva cinz
 
 A Lista de Barro começou aqui. Entre 416 e 431, quem era humano foi chamado por ordem alfabética, e a cidade seguinte só soube quando chegou a sua letra. Os que sobraram respiraram a cinza das minas, e os filhos deles já nasceram de outra cor. O império declarou o assunto encerrado e fez uma festa.
 
-**Capital:** Obediência. **Quem manda:** Um governador humano, com autorização assinada. **Quem mora:** cinzentos, sem-nome e doze famílias que ninguém menciona.
+**Capital:** Obediência. **Quem manda:** Um governador humano, com autorização assinada. **Quem mora:** cinzentos, danados, sem-nome e quatro famílias que ninguém menciona.
 
 **Quer:** bater a cota de carvão e não ser notada. **Costume:** cumprimenta-se em voz baixa, com o nome inteiro. É a coisa mais corajosa que se faz no dia.
 
 - **A Escola da Resposta Única.** Há uma professora que ensina outra coisa às terças.
 - **Minas de Ar.** O gás de baixo é engarrafado aqui.
 - **Muro dos Dois Nomes.** Nomes de mortos escritos por baixo da tinta oficial.
-- **Vila Letra Z.** A última a ser chamada. Ainda há doze famílias, e ninguém lá tem sobrenome que comece com outra letra.
+- **Vila Letra Z.** A última a ser chamada. Ainda há quatro famílias, e ninguém lá tem sobrenome que comece com outra letra.
 - **Refeitório Sete.** Um dos salões onde os papa-tripas penduram. As janelas foram pintadas por dentro.
 
-**Gente:** **Hélio Sim**, governador, dos últimos humanos, e com autorização assinada pra existir: quer não ser o próximo. **Professora Nair**, ensina outra coisa às terças: quer que as crianças saibam a palavra *antes*. **Irmão Doze**, jejuador que varre a escola: quer que ninguém agradeça.
+**Gente:** **Hélio Sim**, governador, dos últimos humanos, e com autorização assinada pra existir: quer não ser o próximo. **Professora Nair**, ensina outra coisa às terças: quer que as crianças saibam a palavra *antes*. **Seu Doze**, danado que varre a escola à noite: quer que ninguém agradeça.
 
 **Dizem que:** *O governador dorme com a autorização debaixo do travesseiro, e ela tem data de validade.* *Há um quarto na cidade que ninguém aluga.* *A neve de Obediência tem gosto. Não prove.*
 
@@ -280,7 +332,7 @@ A Lista de Barro começou aqui. Entre 416 e 431, quem era humano foi chamado por
 
 O celeiro de soldados do império. Quem nasceu depois da coroação nasceu com chifre, e o império diz que isso os faz filhos dele. Os avós deles, sem chifre nenhum, não dizem nada, e servem o café olhando pro chão.
 
-A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depois a cidade, depois a serra. Dos ferrenhos restaram setenta e três, e o império não sabe. As mães que sobraram na marcha pariram filhos vermelhos na beira da Boca. O exército levou as crianças e devolveu os berços.
+A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depois a cidade, depois a serra. Dos ferrenhos restaram vinte e quatro, e o império não sabe. As mães que sobraram na marcha pariram filhos vermelhos na beira da Boca. O exército levou as crianças e devolveu os berços.
 
 **Capital:** Touro-Deitado. **Quem manda:** Um general que foi pastor. **Quem mora:** chifrudos, salamandros e avós.
 
@@ -289,7 +341,7 @@ A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depo
 - **Curral de Gente.** O quartel. O nome é oficial.
 - **Vila dos Avós.** Ninguém ali tem chifre. Todos têm história.
 - **Forja dos Touros.** Fabrica os touros-fornalha, um por lua.
-- **Galeria Setenta e Três.** Só os que moram lá sabem que existe.
+- **Galeria Vinte e Quatro.** Só os que moram lá sabem que existe.
 - **O Campo dos Berços.** Oito mil, vazios, em fileira. As avós passam pano neles.
 
 **Gente:** **General Mansa**, criou-se pastor; manda em oito mil: quer uma data pra carta. **Vó Têmpera**, dos últimos ferrenhos, escondida como avó de outra pessoa: quer ensinar uma forja a alguém antes de morrer. **Cabo Sete**, chifrudo de dezesseis anos, exemplar: quer um elogio.
@@ -318,7 +370,7 @@ A Lista de Prata foi lida aqui, em voz alta, durante onze dias, e cada nome resp
 - **Muro do Presente.** Onze dias de nomes, gravados com unha.
 - **Torres de Espera.** De onde os papa-tripas pescavam. Hoje são ninho de andorinha.
 
-**Gente:** **Abadessa Pluma**, nunca caiu: quer terminar a asa. **Irmã Cálamo**, uma das quatrocentas e doze, debaixo de um hábito largo: quer voar uma vez, de dia. **Mestre Alfinete**, alfaiate do Berçário, forçado: quer um motivo pra errar o ponto.
+**Gente:** **Abadessa Pluma**, nunca caiu: quer terminar a asa. **Irmã Cálamo**, uma das cento e trinta e sete, debaixo de um hábito largo: quer voar uma vez, de dia. **Mestre Alfinete**, alfaiate do Berçário, forçado: quer um motivo pra errar o ponto.
 
 **Dizem que:** *De noite, o vento no Penhasco soa como alguém respondendo *presente*.* *Os querubins têm medo de uma freira específica.* *A asa que elas costuram bate sozinha quando ninguém olha.*
 

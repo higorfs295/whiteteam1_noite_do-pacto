@@ -8,6 +8,8 @@
 
 **Pedido, na segunda versão:** mais profundidade nos três; no Inferno, a quase extinção de humanos, feéricos e ferrenhos, raças derivadas e raças de baixo da Raiz, os papa-tripas como polícia (cinco braços, um no alto da cabeça, os órgãos que regeneram de três a sete dias), criaturas derivadas de árvores, peixes, dragões, quimeras, harpias e lesmas; no Cemitério, Quebranto e Cromo mortos na guerra, os outros reinos e raças ainda vivos, os personagens sem saber disso, e ao menos dois mutantes; no Roxo, a morte de Quebranto em batalha, a volta dos outros povos, o punhal Bênção de Baco e a manopla esquerda Toque do Delírio.
 
+**Pedido, na terceira versão:** no Roxo, quem morreu, quem evoluiu no banquete e no quê, os cinco mareanos com título, as linhagens de abelhudo, as três de feral, os espinhados como raça oficial, a princesa ferrenha escondida e Kooka; no Cemitério, a saída de onze povos sem explicação, o geminado como monstro, a única segunda via como personagem pronto e um vilão nascido da Mordida com o Contágio; no Inferno, os últimos e as avulsas fora das mãos do jogador, os números a um terço, o fim dos jejuadores e os Danados.
+
 **Invenção, a aprovar pela equipe:**
 
 | Jogo | O que eu inventei |
@@ -57,18 +59,26 @@ Cada um fez um pedido razoável e recebeu uma resposta monstruosa. Isso os deixa
 
 ## Cinco livros por jogo
 
-A primeira versão tinha dois livros curtos por jogo, umas cinco mil palavras, e a crítica foi justa: parecia cenário, e não jogo. Agora cada um tem de vinte e cinco a trinta e duas mil, em cinco livros (contagem do Markdown gerado, com marcação). O que cresceu não foi enfeite:
+A primeira versão tinha dois livros curtos por jogo, umas cinco mil palavras, e a crítica foi justa: parecia cenário, e não jogo. Agora cada um tem perto de trinta mil, em cinco livros (contagem do Markdown gerado, com marcação). O que cresceu não foi enfeite:
 
-- **Escolha de personagem:** de 8 povos e 6 ofícios pra 23 a 29 povos e 12 ofícios, e um sistema de poderes que não havia, com custo próprio (taça, sacrifício doméstico, Fogo).
+- **Escolha de personagem:** de 8 povos e 6 ofícios pra 17 a 26 povos e 12 ofícios, e um sistema de poderes que não havia, com custo próprio (taça, sacrifício doméstico, Fogo).
 - **Coisas pra fazer:** cada jogo ganhou subsistemas que só servem a ele. O Vinho tem intriga, processo e salão. O Cemitério tem abrigo com obras, moradores, frio e saída planejada. O Inferno tem captura, Banquete, perseguição e batalha.
 - **Lugares com gente:** cada reino tem história, cinco lugares, três pessoas com um desejo, boatos (uns falsos) e, só pro mestre, segredo e ganchos.
 - **Criatura com comportamento:** sinal antes de aparecer, como age, fraqueza que não é bater, e o que deixa.
 
 `verificar.py` reprova se um jogo cair abaixo de vinte mil palavras.
 
-## Vinho: ninguém sumiu
+## Vinho: quem bebeu, quem morreu, quem ficou em casa
 
-Os povos da safra tomaram o lugar dos originais na primeira versão. Agora os 21 originais estão de volta, cada um com o que a videira mudou ou não mudou na vida dele. A safra é um grupo a mais. As outras terras também voltaram, com capítulo próprio.
+A segunda versão trazia os 21 povos de volta. A terceira segue outra ideia, pedida: **a tirania matou muita gente, e o vinho da coroação mudou quase todo o resto**. A regra que organiza tudo é uma só: bebeu no dia, evoluiu; quem bebeu depois, não.
+
+Pra cada povo que falta inventei uma causa curta, porque os jogadores vão perguntar. Os mareanos morreram quando o tirano mandou o mar sair; os urutaus, porque viam; os quitinos e os pálidos, porque ele subiu pela Fundura; os bis, no mesmo minuto dos originais. A nova raça dos filhos de urutau com pálido se chama **noitibó**. O pálido que evoluiu sozinho é **Senhor Musgo**.
+
+**Linhagens com regra própria.** Vespa, joaninha e formiga mudam um traço do abelhudo. As duas raras têm uma habilidade que nenhum outro povo tem, como pedido, e o preço dela é acabar.
+
+**Kooka** é o último bicho-papão somado ao que restou de Quebranto na Raiz do Mundo. Não é ele: é o rancor do exílio, de antes do fim. Assim Quebranto continua morto, e o pacto pedido existe. Quem a vence batendo não vence: na simulação, quatro iniciantes perdem sempre. Ela se desfaz cama por cama.
+
+**O spriggan** usa os elementos pedidos: teixo ou carvalho branco, runas de Ogham, luz nas fendas que muda com a emoção, galhada e folhas que não caem. [Awen, Ogham e Cernunnos vieram do pedido e de memória. Não conferi fontes.]
 
 **As armas de Amaro** são divinas e o dono é uma criança sensata. Por isso as duas são fortes no que revelam, e não no que matam: o punhal faz o outro sentir o que ele sente, a manopla mostra o que a pessoa mais deseja. As duas cobram dele um preço emocional. Elas também servem ao final da campanha: é com elas que ele pode, uma vez, mostrar a verdade a todo mundo.
 
@@ -76,9 +86,13 @@ Os povos da safra tomaram o lugar dos originais na primeira versão. Agora os 21
 
 Quebranto e Cromo morrem na última noite da guerra, no mesmo pátio. O livro do mestre diz com todas as letras que nenhum dos dois volta e proíbe trocá-los por fantasma ou parente. O vilão passou a ser **uma ordem que ninguém desfez**, o que explica os mortos sem mestre sem precisar de um mestre escondido.
 
+**Onze povos saíram, e o livro não diz por quê.** Nem ao mestre. Há uma lista na parede de uma escola, com espaços vazios. O verificador reprova se um dos nomes voltar ao texto.
+
+**Lupércio Duas-Mortes** carrega duas ordens no mesmo corpo: a da matilha abandonada, que chama, e a do Banquete, que manda. O Contágio o matou, o lobo o trouxe de volta, três dias seguidos. É o único mordido que pensa, e os mortos lhe obedecem na lua cheia. É gentil, e quer ser dono por bondade. O perigo do evento é que a proposta dele é boa. A saída usa as duas curas que o jogo já tinha, juntas na mesma noite. A simulação conta só a primeira queda dele: a luta de verdade é mais difícil que os 14% da tabela.
+
 **O mundo de fora existe, e só o mestre sabe.** Os livros do jogador trazem cinco boatos que se contradizem e a frase *não sabemos*. O mapa-múndi e as seis terras estão só no livro do mestre, com uma tabela de sinais pra dar a verdade aos poucos. O isolamento tem causa: o Deserto de Sal-Estático já estragava rádio no universo original, e agora é um muro em volta.
 
-Humano, feérico e toupo não aparecem entre os povos originais daquele jogo porque já estão lá com outro nome: restante, apagado e coveiro.
+Humano, feérico e toupo também não aparecem entre os povos originais daquele jogo, por outro motivo: já estão lá com outro nome: restante, apagado e coveiro.
 
 **Mutantes.** Pra não serem só monstros com mais braço, têm uma regra: o Contágio é uma ordem dentro do corpo, e quando o corpo não consegue cumpri-la, ela muda o corpo. Cada mutante conta onde ficou preso. A mesma regra serve pro mestre inventar outros.
 
@@ -89,6 +103,10 @@ Humano, feérico e toupo não aparecem entre os povos originais daquele jogo por
 Os papa-tripas seguem a descrição pedida: cinco braços, um no topo da cabeça, compridos e elásticos; prendem, comem os órgãos vitais mastigando no ouvido, e eles se regeneram por três a sete dias. Pra isso virar jogo, e não só horror, o Banquete é uma **captura com prazo**: quem foi levado joga o que a cabeça faz, os outros têm os dias contados pra buscá-lo. O livro manda fechar a porta da cena antes do detalhe e pede acordo da mesa antes de usar. As criaturas novas seguem o critério de mostrar **o que foram**: cada uma é uma coisa comum que obedeceu demais.
 
 A polícia estava fraca na simulação: um deles caía em duas rodadas. Subi Alvo, Vida e dano. Agora uma dupla custa, em média, uma queda a um grupo iniciante.
+
+**Danados.** Descendem de quem estava contaminado pela mordida quando a Boca se abriu. Tomei as duas mordidas que o universo tem, a dos lobos e a das garras de Quebranto. Saiu daí a ligação deles com o imperador: eles o ouvem, e ele os sente.
+
+**Os últimos a um terço.** Humanos de 9.000 pra 3.000, fadas de 412 pra 137, ferrenhos de 73 pra 24. As asas do imperador continuam com 412 penas: são das mortas também.
 
 ## Números
 

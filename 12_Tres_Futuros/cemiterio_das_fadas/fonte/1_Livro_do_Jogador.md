@@ -12,7 +12,7 @@ Hoje existe o **Domínio dos Mortos**: quase tudo o que era território das fada
 
 Vocês ficaram do lado de dentro. **Ninguém aqui sabe como está o mundo lá fora.** O rádio só dá chiado, os barcos que partem não escrevem, e o portão não abre. Talvez não haja mais ninguém. Talvez esteja tudo bem, e isso seria pior.
 
-**Vocês jogam com** sobreviventes de um abrigo: um porão, uma capela, um metrô. Tem gente de todos os povos presa aqui, porque a guerra trouxe o mundo inteiro e não levou de volta. De dia saem pra buscar o que falta. De noite seguram a porta. No meio disso cozinham, brigam, enterram e contam piada.
+**Vocês jogam com** sobreviventes de um abrigo: um porão, uma capela, um metrô. Tem gente de muito longe presa aqui, porque a guerra trouxe exércitos inteiros e não levou de volta. De dia saem pra buscar o que falta. De noite seguram a porta. No meio disso cozinham, brigam, enterram e contam piada.
 
 **Este jogo é sobre** o que vocês não largam. O abrigo tem ficha, como se fosse um personagem. É o mais importante de todos.
 
@@ -33,7 +33,7 @@ De três a seis pessoas. Uma é o **mestre**: descreve o Domínio, faz o papel d
 | **Livro do Jogador**: regras, povos, ofícios, ritos, abrigo | Todos |
 | **Livro do Mundo**: o Domínio, os oito lugares que resistem, os abrigos pequenos, os boatos | Todos |
 | **Livro do Mestre**: o que aconteceu, o que há do lado de fora, a campanha | Só quem mestra |
-| **Bestiário**: vinte e uma criaturas, seis delas mutantes | Só quem mestra |
+| **Bestiário**: vinte e duas criaturas, sete delas mutantes | Só quem mestra |
 | **Aventuras**: cinco dias ruins, em ordem | Só quem mestra |
 
 ### Pacto da Mesa
@@ -115,7 +115,7 @@ Cada lugar tem uma trilha de **0 a 10**, no meio da mesa, à vista de todos.
 
 ## Faça seu sobrevivente
 
-1. **Povo.** São vinte e oito: oito que a guerra fez, dois mutantes e dezoito que já existiam. Cada um dá dois traços e um peso.
+1. **Povo.** São dezessete: nove que a guerra fez e oito que já existiam. Cada um dá dois traços e um peso.
 2. **Dados.** Distribua **d10, d8, d6 e d6** entre Força, Pés, Cabeça e Peito.
 3. **Ofício.** São doze: um dom, um talento à escolha entre cinco e um Meio em **d8**.
 4. **Meios.** Mais dois, em **d6**: o que você sabia fazer antes, ou uma coisa que não larga.
@@ -146,19 +146,15 @@ Com **5 Lembranças**, apague-as e escolha: subir um Dado ou um Meio um passo, p
 
 ## Os que a guerra fez
 
-São o que sobrou, o que levantou e o que ficou no meio do caminho.
+São o que sobrou, o que levantou e o que ficou no meio do caminho. O Contágio nem sempre termina o serviço: quando ele para na metade e muda de ideia, a pessoa fica. É daí que vêm os meio-mordidos, que são muitos, e os rebrotados, que são poucos.
 
 {{ESPECIES restou}}
 
-## Os mutantes
-
-O Contágio nem sempre termina o serviço. Quando ele para no meio e muda de ideia, a pessoa fica. Meio-mordidos são os mais comuns. Estes dois são raros, e nenhum guichê sabe em que fila eles entram.
-
-{{ESPECIES mutante}}
-
 ## Os que já estavam aqui
 
-A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então fechou a porta. Quase todo povo que existe tem alguém preso no Domínio, longe de casa e sem notícia dela.
+A guerra trouxe soldado, médico, comerciante e curioso do mundo inteiro. Então fechou a porta. São oito povos com alguém preso no Domínio, longe de casa e sem notícia dela.
+
+Se você procurou outro nesta lista e não achou, os personagens também procuraram. **Ninguém aqui sabe dizer o que houve com os que faltam.**
 
 {{ESPECIES antigo}}
 
@@ -294,7 +290,7 @@ Sorteiem ou escolham **seis moradores**. Cada um precisa de um nome. Alguns vão
 | 8 | Uma grávida de sete meses | Todo mundo se comporta melhor | Dois meses |
 | 9 | Um meio-mordido | Avisa quando eles vêm | A corda no tornozelo |
 | 10 | Uma cadela | O mesmo, com rabo | Come como gente |
-| 11 | Um capivano | O Ânimo não cai de susto | Não corre |
+| 11 | Um velho que pesca num balde | O Ânimo não cai de susto | Não corre, e às vezes puxa alguma coisa |
 | 12 | Alguém que não fala | Trabalha por três | Ontem falou dormindo |
 
 ### Obras

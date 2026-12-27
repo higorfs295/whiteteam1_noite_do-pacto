@@ -15,7 +15,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ.parent / "10_RPG_de_Mesa/ferramentas"))
 import gerar_fichas as GF
 from gerar_fichas import Ficha, HexColor, white, mm, A4, A, L, canvas, Image, ImageReader
-from livros import COR, ATR
+from livros import COR, ATR, povo_de, figura_de
 import contas
 
 ARTES = {"Lâmina": ("Duelo", "Acrobacia", "Caça"), "Língua": ("Encanto", "Etiqueta", "Blefe"), "Olho": ("Leitura", "Segredos", "Furtividade"), "Raiz": ("Fôlego", "Lavoura", "Sangue-frio")}
@@ -152,11 +152,11 @@ def inferno(s, png):
 
 
 def dados(j, D, p):
-    e = next(x for x in D["especies"] if x["nome"] == p["especie"])
+    e = povo_de(D, p)
     o = next(x for x in D["oficios"] if x["nome"] == p["oficio"])
     tal = next(t for t in o["talentos"] if t[0] == p["talento"])
     pod = {x["nome"]: x for x in D["poderes"]}
-    d = dict(poder="\n".join(f"{n} ({pod[n]['custo']}): {pod[n]['texto']}" for n in p["poderes"]), nome=p["nome"], povo=p["especie"], oficio=p["oficio"], tracos="\n".join([f"{a}: {b}" for a, b in e["tracos"]] + ["Peso: " + e["peso"]]), dom=f"{o['dom'][0]}: {o['dom'][1]}\n{tal[0]}: {tal[1]}")
+    d = dict(poder="\n".join(f"{n} ({pod[n]['custo']}): {pod[n]['texto']}" for n in p["poderes"]), nome=p["nome"], povo=p["especie"] + (f" {p['linhagem']}" if p.get("linhagem") else ""), oficio=p["oficio"], tracos="\n".join([f"{a}: {b}" for a, b in e["tracos"]] + ["Peso: " + e["peso"]]), dom=f"{o['dom'][0]}: {o['dom'][1]}\n{tal[0]}: {tal[1]}")
     if j.startswith("roxo"):
         d.update({"a_" + a: v for a, v in zip(ATR[j], p["atr"])}, seg0="Meu: " + p["segredo"], equip=o["leva"][0].upper() + o["leva"][1:] + ".")
         d.update({"r_" + x.rsplit(" ", 1)[0]: x.rsplit(" ", 1)[1] for x in p["artes"].split(", ")})
@@ -180,7 +180,7 @@ def main():
         c = canvas.Canvas(str(RAIZ / j / f"pdf/{D['titulo'].replace(' ', '_')}_Ficha.pdf"), pagesize=A4, invariant=1)
         c.setTitle(f"Ficha · {D['titulo']}"), c.setAuthor("White Team 1")
         for i, p in enumerate([None] + D["prontos"]):
-            esp = p and next(e["id"] for e in D["especies"] if e["nome"] == p["especie"])
+            esp = p and figura_de(D, p)
             c.bookmarkPage(f"p{i}"), c.addOutlineEntry(p["nome"] if p else "Em branco", f"p{i}")
             f(Folha(c, f"p{i}_" if p else "", dados(j, D, p) if p else {}), RAIZ / j / f"arte/{esp}.png" if p else None)
             c.showPage()

@@ -95,11 +95,11 @@ A cidade sabe onde fica. Ninguém conta. Três caminhos, **(meio dia)** cada:
 
 ### Cena 2: o homem que varre a escola
 
-No caminho, alguém os segue. Cinco braços. Uma tira de pano na boca, com onze nós.
+No caminho, alguém os segue. Descalço, sem um fio de cabelo, óculos escuros à noite. As veias do pescoço batem à vista, devagar.
 
-> Ele para longe. Senta. Pousa as cinco mãos no chão, abertas, uma por uma, pra vocês contarem. "Eu trabalhei lá. Eu sei em que dia estão." Ele olha pro seu pão. "Pode comer. Eu gosto de ver alguém comer."
+> Ele encosta a vassoura no muro e escuta vocês por um tempo, com a cabeça de lado. "Cinco corações. O do meio está com pressa." Senta no meio-fio. "Eu fiquei lá seis dias. No gancho doze. De olho fechado a gente ouve melhor." Ele olha pro seu pão. "Pode comer. Eu gosto do barulho."
 
-É o **Irmão Doze**, jejuador. Se houver um Jejuador no grupo, é um velho amigo dele. Quer ajudar e quer que não confiem nele. Ele sabe que:
+É **Seu Doze**, danado, e varre a escola que fica em cima daquilo. Se houver um Danado no grupo, é um velho amigo dele. Toda noite conta quantos ainda respiram lá embaixo. Ele sabe que:
 
 - O dono da mesa chama-se **Tenro** e é novo. Não consegue se satisfazer, e tem vergonha.
 - Há catorze pendurados. Dois são policiais que riram do Marechal.
@@ -127,13 +127,13 @@ Fica embaixo da escola. O elevador sobe na cozinha. **Regra da porta fechada:** 
 
 - **Mataram:** ele agradece o guardanapo, por hábito.
 - **Fugiram dele:** em uma semana vira Degustador e pede transferência pra perto de vocês.
-- **Perguntaram o nome e ouviram a resposta:** amanhã há uma tira de pano na maçaneta do esconderijo, sem nenhum nó. É um pedido. Irmão Doze sabe o que fazer com ela.
+- **Perguntaram o nome e ouviram a resposta:** em uma semana o Refeitório Sete amanhece de porta aberta, a cadeira virada e o guardanapo dobrado em cima. Tenro desceu de volta, sozinho, pra onde não há nada. Seu Doze escutou os passos até sumirem. "Ia repetindo o nome", diz.
 
 ### Depois
 
 O do gancho ao lado se chama **Assobio**. É sem-nome. Quando Lurdes o vir, vai pôr uma mesa no quarto. Pequena.
 
-**Ganhem:** um conhecido entre os jejuadores, a instalação **Enfermaria**, e o respeito da cidade. Quem ficou preso volta com uma marca de queda e uma história que só conta se quiser.
+**Ganhem:** um conhecido na Rua Sem Tranca, a instalação **Enfermaria**, e o respeito da cidade. Quem ficou preso volta com uma marca de queda e uma história que só conta se quiser.
 
 ## O Piano
 
@@ -172,9 +172,9 @@ A **Capitã Faísca** aceita quarenta passageiros. O preço é um piano, que est
 
 > É um piano de cauda, preto, no meio de um chão de vidro laranja. Está inteiro. Debaixo dele, muito fundo, alguém acende e apaga uma luz.
 
-Dentro do piano há um bilhete, num pote selado: **"Somos três mil. O ar dá até o outono do ano que vem. Quem achar isto, toque o dó."** Tocar o dó responde. Lá embaixo, uma janela inteira se acende. Depois, outra. Depois, a torre toda.
+Dentro do piano há um bilhete, num pote selado: **"Somos mil. O ar dá até o outono do ano que vem. Quem achar isto, toque o dó."** Tocar o dó responde. Lá embaixo, uma janela inteira se acende. Depois, outra. Depois, a torre toda.
 
-É nesse momento que a **Quimera de Naufrágio** sobe pela rachadura. Os três marinheiros da coluna dela dão ordens que não combinam. Eles serviam no navio que trouxe metade daquelas três mil pessoas. **Se alguém contar que elas estão vivas**, dois dos três choram, e o terceiro vira o leme.
+É nesse momento que a **Quimera de Naufrágio** sobe pela rachadura. Os três marinheiros da coluna dela dão ordens que não combinam. Eles serviam no navio que trouxe metade daquelas mil pessoas. **Se alguém contar que elas estão vivas**, dois dos três choram, e o terceiro vira o leme.
 
 **A chave de Ivo** abre a eclusa da torre, por fora, uma única vez. Dá pra tirar trinta pessoas hoje, ou guardar a chave e buscar um jeito de tirar todas. Não há resposta certa. Se a gastarem, o relógio do ar cai pra seis meses, porque a eclusa vaza.
 

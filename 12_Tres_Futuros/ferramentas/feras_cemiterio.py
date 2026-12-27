@@ -1,8 +1,8 @@
 """
-feras_cemiterio.py — mutantes, assombros e máquinas de Cemitério das Fadas, e os dois povos mutantes.
+feras_cemiterio.py — mutantes, assombros e máquinas de Cemitério das Fadas, e o povo que a terra salvou.
 
 Mesmo contrato de feras_futuras.py: fn(q, v), com q = quadro (0 ou 1) e v = id da
-variante, ou "". Os povos (geminado, rebrotado) recebem só o quadro.
+variante, ou "". O rebrotado recebe só o quadro.
 """
 import math
 from PIL import Image
@@ -398,20 +398,6 @@ def manequim(q, v):
 
 
 # ------------------------------------------------------------ os dois povos mutantes
-def geminado(q=0):
-    """Dois rostos, quatro braços de tamanhos diferentes e uma discussão em andamento."""
-    s = Sprite(56, 62)
-    a, b, ra, rb = "#a8ac90", "#c09a80", "#5a4a6a", "#4a6a5a"
-    s.ret(17, 47, 25, 58, "#3a3444").ret(31, 47, 39, 58, "#34443e").ret(15, 56, 26, 61, "#2a1c18").ret(31, 56, 42, 61, "#2a1c18")
-    s.pol([(13, 28), (28, 26), (28, 49), (14, 49)], ra).pol([(28, 26), (43, 28), (42, 49), (28, 49)], rb).lin([(28, 27), (28, 48)], "#c0182a", 1).px("#c0182a", (26, 32), (30, 35), (26, 39), (30, 43))
-    s.lin([(15, 31), (8, 38), (10, 46)], ra, 5, True).el(7, 44, 14, 50, a).lin([(17, 36), (24, 42)], ra, 4, True).el(22, 39, 28, 45, a)
-    s.lin([(41, 31), (49, 34), (50, 25 - q)], rb, 6, True).el(46, 19 - q, 54, 26 - q, b).lin([(40, 38), (45, 46)], rb, 3, True).el(43, 44, 48, 49, b)
-    s.lin([(50, 21 - q), (50, 15 - q)], b, 2)                                                        # um deles está explicando
-    s.el(11, 8, 28, 27, a).el(28, 6, 45, 25, b).pol([(11, 17), (12, 8), (20, 5), (28, 9), (22, 12), (15, 12)], "#3a2c34").pol([(28, 9), (34, 3), (44, 6), (46, 16), (42, 11), (34, 10)], "#8a4a24")
-    s.px("#1a1a1a", (16, 17), (17, 17), (22, 17), (23, 17), (33, 15), (34, 15), (39, 15), (40, 15)).lin([(16, 22), (22, 23)], "#5a2a2a").el(34, 18, 39, 23, "#4a1a1a", False).lin([(15, 14), (18, 15)], "#3a2c34").lin([(21, 15), (24, 14)], "#3a2c34").px("#f0ead0", (17, 23), (36, 19))
-    return s.fim()
-
-
 def rebrotado(q=0):
     s = Sprite(52, 64)
     p, m = "#a89a7e", "#5a7a42"
@@ -432,5 +418,5 @@ def rebrotado(q=0):
     return s.fim()
 
 
-POVOS = {"geminado": geminado, "rebrotado": rebrotado}
+POVOS = {"rebrotado": rebrotado}
 DESENHO = {k: v for k, v in globals().items() if callable(v) and getattr(v, "__module__", "") == __name__ and not k.startswith("_") and k not in POVOS}

@@ -117,6 +117,12 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 
 ## Histórico de versões
 
+**Três futuros, terceira versão (27/12/2026)**
+- *Roxo como o Vinho*: 26 povos. A tirania e o vinho da coroação mudaram quem existe: chegaram spriggans, bugbears, ogros, trolls de pedra e noitibós, os espinhados viraram povo oficial, e oito povos deixaram de ser jogáveis. Cinco sobreviventes mareanos e outros moradores têm verbete próprio. Evento secreto novo: *O Último Armário*.
+- *Cemitério das Fadas*: 17 povos. Onze saíram, e o livro não explica por quê. O geminado virou criatura, a única segunda via do mundo virou personagem pronto, e há o evento secreto *A Terceira Lua*.
+- *Inferno Abissal*: 19 povos. Chegaram os danados, os jejuadores saíram, e os últimos humanos, fadas e ferrenhos, reduzidos a um terço, passaram a ser figuras do mestre.
+- 34 figuras novas em pixel art na pasta 12, e *Portas Fechadas* ajustado.
+
 **Três futuros, segunda versão (27/12/2026)**
 - Os três RPGs da pasta 12 deixaram de ser resumos: cada um tem agora cinco livros (Jogador, Mundo, Mestre, Bestiário e Aventuras), de 23 a 29 povos jogáveis, 12 ofícios, um sistema de poderes, facções, de 20 a 30 criaturas e quatro ou cinco aventuras prontas.
 - *Inferno Abissal*: povos derivados e povos de baixo da Raiz do Mundo, e os papa-tripas como polícia. *Cemitério das Fadas*: Quebranto e Cromo morreram na guerra, seis mutantes, e um mundo vivo do lado de fora que só o mestre conhece. *Roxo como o Vinho*: Quebranto morreu em batalha, os 21 povos originais voltaram, e o imperador ganhou duas armas divinas.

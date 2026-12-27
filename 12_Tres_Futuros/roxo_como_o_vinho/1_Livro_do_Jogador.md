@@ -8,9 +8,11 @@
 
 ## O jogo
 
-Durante três anos, alguém passou pelo reino das fadas matando quem mandava nele. Morreram os príncipes, os conselheiros, a família real da Serra inteira. Depois ele sentou no trono e trancou a porta. Em 416, três cortes que não se falavam cercaram o palácio. Lutaram uma noite inteira. De manhã o tirano estava **morto em batalha**, junto com onze mil pessoas, e no meio do entulho havia um menino.
+Durante três anos, alguém passou pelo reino das fadas com uma lista. Primeiro morreu quem mandava. Depois, quem tinha visto. Depois, povos inteiros. A Corte de Prata e a do Espinho quase acabaram. A família real da Serra acabou. Então ele sentou no trono e trancou a porta. Em 416, três cortes que não se falavam juntaram o que lhes restava e cercaram o palácio. Lutaram uma noite inteira. De manhã o tirano estava **morto em batalha**, junto com onze mil pessoas, e no meio do entulho havia um menino.
 
-O menino se chama **Amaro Espinheiro**. É neto bastardo da nona princesa do Espinho, que teve um filho com um homem-lobo e nunca contou. Hoje existe uma corte só, o **Jardim Púrpura**, e ele senta no trono dela. A Serra dos ferrenhos virou estado vassalo. Uma videira que ninguém plantou cresceu no pátio, desceu por baixo do mar e ligou o mundo inteiro com **pontes de raiz**. De repente, todo mundo é vizinho. Todo mundo veio ver.
+O menino se chama **Amaro Espinheiro**. É neto bastardo da nona princesa do Espinho, que teve um filho com um homem-lobo e nunca contou. Hoje existe uma corte só, o **Jardim Púrpura**, e ele senta no trono dela. A Serra dos ferrenhos virou estado vassalo. Uma videira que ninguém plantou cresceu no pátio, desceu por baixo do mar e ligou o mundo inteiro com **pontes de raiz**. De repente, todo mundo que sobrou é vizinho.
+
+No dia da coroação houve um **banquete**, e serviu-se o primeiro vinho. Quem bebeu ali, naquele dia, **virou outra coisa**: fada virou púrpura, goblin virou bugbear, mascate virou árvore sagrada. Quem bebeu depois só ficou bêbado. Um ano mais tarde, o mundo ainda está se acostumando com o próprio rosto.
 
 Vocês foram convidados pro banquete.
 
@@ -40,7 +42,7 @@ De três a seis pessoas. Uma é o **mestre**: descreve o mundo, faz o papel de t
 
 ### Pacto da Mesa
 
-Fala-se aqui de morte de família, exílio, bebida e gente adulta manipulando um menino. Antes da primeira taça, cada um diz o que fica de fora, sem explicar. Combinem um gesto que para tudo na hora. Duas regras já vêm escritas: **nada de violência gráfica nem de romance com o imperador**, que tem treze anos, e **ninguém precisa beber de verdade**.
+Fala-se aqui de morte de família, de povos que acabaram, de exílio, de bebida e gente adulta manipulando um menino. Antes da primeira taça, cada um diz o que fica de fora, sem explicar. Combinem um gesto que para tudo na hora. Duas regras já vêm escritas: **nada de violência gráfica nem de romance com o imperador**, que tem treze anos, e **ninguém precisa beber de verdade**.
 
 <div class="quadro grande">
 
@@ -115,7 +117,7 @@ Só os jogadores rolam. Quando uma criatura ataca, você rola a defesa. Quando a
 
 ## Faça seu convidado
 
-1. **Povo.** São vinte e nove. Vinte e um são os de sempre, e oito **a videira fez**. Cada um dá dois traços e um peso.
+1. **Povo.** São vinte e seis: oito que **a videira fez**, cinco que **o banquete mudou num dia só** e treze **que ficaram**. Cada um dá dois traços e um peso. Alguns têm **linhagens**: escolha uma.
 2. **Ofício.** São doze. Cada um dá 1 dom, 1 talento à escolha entre cinco, e +1 na Arte indicada.
 3. **Atributos.** Distribua **3, 2, 2 e 1** entre Lâmina, Língua, Olho e Raiz.
 4. **Artes.** Três em **2** e três em **1**. O ofício soma 1 na dele. As outras ficam em 0, e você rola só o Atributo.
@@ -149,7 +151,9 @@ Com **4 rolhas**, apague-as e escolha: +1 numa Arte (até 4), um talento do seu 
 
 ## Os povos da safra
 
-São oito, e nenhum existia deste jeito há um ano. A videira mudou todo mundo que tocou.
+São oito, e nenhum existia deste jeito há um ano. A videira mudou todo mundo que tocou. Juntos, são quase toda a gente do continente.
+
+**Linhagens.** Alguns povos têm mais de uma. Escolha a sua e siga o que ela muda. As **raras** têm uma habilidade que mais ninguém no mundo tem: **só uma por mesa**.
 
 <div class="entrada povo">
 
@@ -157,9 +161,9 @@ São oito, e nenhum existia deste jeito há um ano. A videira mudou todo mundo q
 
 <img src="arte/purpuro.png" alt="Púrpuro" align="right" height="150">
 
-**Feéricos das três cortes que beberam na coroação.** A pele tomou a cor do vinho na mesma noite. São elegantes, ansiosos e ainda se confundem na hora de dizer a que corte pertencem.
+**Feéricos das três cortes que beberam no banquete da coroação.** Da Corte de Prata e da Corte do Espinho sobrou quase ninguém: uns poucos centos, contados numa manhã só. Todos esses beberam. Da Maré sobrou metade, e muitos dessa metade beberam também. A pele tomou a cor do vinho na mesma noite, e de manhã já eram outro povo. São elegantes, ansiosos, e ainda se confundem na hora de dizer a que corte pertencem.
 
-Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a própria pele. Uma vez por mês, alguém acorda na cama de infância, na corte antiga, sem saber como andou até lá. Ninguém comenta.
+Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a própria pele. Uma vez por mês, alguém acorda na cama de infância, na corte antiga, sem saber como andou até lá. A casa costuma estar vazia. Ninguém comenta. Quem foi da Prata reconhece quem foi da Prata pelo jeito de contar as pessoas de uma sala antes de sentar.
 
 - **Brinde.** Uma vez por banquete, quando você ergue a taça, todos na sala precisam responder ou explicar por que não.
 - **Meia asa.** Você plana, não voa. Queda nunca lhe faz Corte.
@@ -171,37 +175,73 @@ Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a
 
 <div class="entrada povo">
 
-### Espinhados
+### Vinagres
 
-<img src="arte/espinhado.png" alt="Espinhado" align="right" height="150">
+<img src="arte/vinagre.png" alt="Vinagre" align="right" height="150">
 
-**Filhos de feral com feérico, as antigas feras-de-espinho.** Pelo com flor, dente e boas maneiras. Passaram a vida toda sendo a piada da corte. Agora o imperador é um quarto deles, e todo mundo ri mais baixo.
+**Feéricos da Maré que recusaram a taça.** A taça passou de mão em mão no banquete da coroação. Eles a seguraram, olharam o vinho e a devolveram cheia. Só que recusar um brinde também é um brinde: o que não entrou pela boca entrou pela mão. Azedaram. Envelhecem, o que pra uma fada é novidade, e encaram isso com o humor de quem perdeu a casa e guardou a chave. Cabelo branco, língua afiada, memória perfeita.
 
-As mães os escondiam. Agora há fila de casamento. Aceitam os convites, comem tudo, e guardam numa caixa os nomes de quem atravessava a rua um ano atrás.
+São quase todos gente da Maré, que foi morar no gelo, longe do mar, pra não ver o que o mar virou. Moram com livros. Dizem que é melhor assim, porque alguém precisa lembrar de como era. Cozinham muito bem e por orgulho nunca elogiam o próprio prato.
 
-- **Faro de linhagem.** Encostando em alguém, você sabe se essa pessoa mentiu sobre a própria família.
-- **Eriçar.** Quando levar Corte de perto, devolva 1.
-- **O peso.** Quando alguém ofende o imperador, segure-se com Raiz + Sangue-frio (1) ou responda na hora.
+- **Azedar.** Uma vez por ato, cancele o efeito de um gole de vinho de alguém que você vê.
+- **Eu estava lá.** Pergunte ao mestre um fato verdadeiro sobre as três cortes, uma vez por banquete.
+- **O peso.** Você não pode beber vinho pra ganhar dados.
 
-*São convidados pra tudo e servidos por último.* **Nomes:** Sarça, Uivo-Doce, Carqueja, Brenha, Dimas, Rosa-Brava.
+*Oficialmente exilados. Extraoficialmente, convidados: ninguém mais sabe usar os talheres antigos.* **Nomes:** Acácia, Septimus, Acídia, Lauro, Ágata, Severino Azedo.
 
 </div>
 
 <div class="entrada povo">
 
-### Juramentados
+### Espinhados
 
-<img src="arte/juramentado.png" alt="Juramentado" align="right" height="150">
+<img src="arte/espinhado.png" alt="Espinhado" align="right" height="150">
 
-**Ferrenhos que prestaram vassalagem.** Baixos, largos e proibidos de usar o próprio brasão. Levam um lacre roxo no aro da testa, e o lacre coça quando pensam em rebelião. Coça bastante.
+**Filhos de feral com feérico, e de todos os que vieram depois.** Durante quatrocentos anos chamaram-nos de *feras-de-espinho*, e não estavam em lista nenhuma: nem nas cortes, que os escondiam, nem nas matilhas, que não perguntavam. O segundo decreto do imperador tinha uma linha só: ***espinhado é povo***. Agora têm nome no registro, cadeira no conselho e fila de casamento. Têm pelo com flor, dente, boas maneiras e memória de quem atravessava a rua.
 
-Usam o broche do Jardim do lado de dentro do casaco. Dizem que é pra não riscar. Trabalham dobrado, comem juntos e contam os dias até alguma coisa que não explicam a ninguém de fora.
+São uns quatro mil, e não param de aparecer: toda semana alguém tira o chapéu numa repartição e mostra a primeira flor que escondeu desde criança. Fundaram a **Casa da Roseira**, em frente ao palácio, com porta larga e sem fechadura. Ali se ensina a podar o próprio espinho, a uivar baixo e a ler contrato. Aceitam os convites, comem tudo e guardam os nomes numa caixa. A flor de cada um é diferente, e a do pai do imperador ninguém soube dizer qual era. Penduraram um vaso vazio na entrada.
 
-- **Pele de bigorna.** Você tem 1 quadrado a mais de Corpo.
-- **Conhece a dobradiça.** Uma vez por ato, abra, trave ou quebre uma porta sem rolar.
-- **O peso.** Quebrar um juramento em voz alta custa 2 Cortes, e não de quem ouviu.
+- **Faro de linhagem.** Encostando em alguém, você sabe se essa pessoa mentiu sobre a própria família.
+- **Eriçar.** Quando levar Corte de perto, devolva 1.
+- **O peso.** Quando alguém ofende o seu povo ou o imperador, segure-se com Raiz + Sangue-frio (1) ou responda na hora.
 
-*Guardas, ferreiros e credores. O Jardim deve a eles as dobradiças de todas as portas.* **Nomes:** Dalva, Tenório, Lingote, Berta Malho, Cravo, Ilda.
+*Diga *espinhado*. A outra palavra custa o convite, e às vezes o dedo.* **Nomes:** Sarça, Uivo-Doce, Carqueja, Brenha, Dimas, Rosa-Brava, Tojo, Dona Silva.
+
+**Escolha uma linhagem**, logo abaixo.
+
+</div>
+
+<div class="entrada variante">
+
+#### De lobo
+
+*Espinhados, linhagem comum.* Roseira no pelo, cauda, ouvido fino. É a mais numerosa, e a do imperador.
+
+**Muda:** Você ouve o que se diz do outro lado de uma porta fechada, uma vez por ato.
+
+</div>
+
+<div class="entrada variante">
+
+#### De queixada
+
+<img src="arte/espinhado_queixada.png" alt="De queixada" align="right" height="100">
+
+*Espinhados, linhagem comum.* Cacto e cerdas. Largo, teimoso, com flor amarela uma vez por ano, e nesse dia ninguém trabalha.
+
+**Muda:** Quando Eriçar, devolva 2 em vez de 1 se estiver encurralado.
+
+</div>
+
+<div class="entrada variante">
+
+#### De sucuri
+
+<img src="arte/espinhado_sucuri.png" alt="De sucuri" align="right" height="100">
+
+*Espinhados, linhagem comum.* Maracujá-do-mato em escama. Fala devagar e aperta a mão por tempo demais.
+
+**Muda:** Quem você segurar fica Preso, e a sua flor deixa essa pessoa com sono: 1 dado a menos.
 
 </div>
 
@@ -211,15 +251,57 @@ Usam o broche do Jardim do lado de dentro do casaco. Dizem que é pra não risca
 
 <img src="arte/enxertado.png" alt="Enxertado" align="right" height="150">
 
-**Humanos com um ramo da videira plantado na pele.** Foi a cura oferecida aos feridos da reconstrução: um ramo na carne, que fecha o corte e floresce em março. Funciona. O ramo também escuta, mas isso ninguém leu na bula.
+**Os humanos que restaram, e todos os antigos androides.** A guerra levou muita gente, e foi entre os humanos que levou mais. A cura oferecida aos feridos era um ramo da videira na carne, que fecha o corte e floresce em março. Funcionou. Quem não aceitou não passou do inverno. **Até onde se sabe, todo humano vivo tem um ramo**, menos um, e esse usa coroa. Os androides fizeram fila por conta própria: mil e duzentos, em três dias. Queriam alguma coisa que crescesse. O ramo também escuta, mas isso ninguém leu na bula.
 
-A moda começou com um médico que queria salvar uma perna. Hoje há quem plante um ramo pra conseguir emprego. O ramo tem gosto próprio: escolhe música, vira pro sol, reclama de casaco.
+São a maioria do continente, e quem faz o pão. O ramo tem gosto próprio: escolhe música, vira pro sol, reclama de casaco. Os que nasceram humanos escondem a flor na primeira semana e depois param. Os que foram fabricados fazem o contrário: mostram a todo mundo, na rua, a primeira folha.
 
 - **Poda.** Uma vez por banquete, arranque um broto e recupere 2 de Corpo.
 - **Gente comum.** Em meio a criados, guardas ou povo, ninguém nota você até você querer.
 - **O peso.** A videira sabe onde você está. Perto dela, você tem 1 dado a menos pra se esconder.
 
-*São a maioria do continente, e quem faz o pão.* **Nomes:** Benta, Lázaro, Dorotéia, Zé da Cepa, Muda, Basílio.
+*São a maioria do continente, e quem faz o pão.* **Nomes:** Benta, Lázaro, Dorotéia, Zé da Cepa, Muda, Basílio, Onze, Unidade Flor.
+
+**Escolha uma linhagem**, logo abaixo.
+
+</div>
+
+<div class="entrada variante">
+
+#### De carne
+
+*Enxertados, linhagem comum.* Nasceu humano. O ramo saiu de um corte de verdade, e a cicatriz conta de qual noite.
+
+**Muda:** Gente comum vale também em festa de nobre: você passa por criado mesmo de vestido.
+
+</div>
+
+<div class="entrada variante">
+
+#### De fábrica
+
+<img src="arte/enxertado_fabrica.png" alt="De fábrica" align="right" height="100">
+
+*Enxertados, linhagem comum.* Foi androide. O ramo encontrou parafuso, deu a volta e floresceu pelo ombro. Já não é máquina, e ainda guarda o manual.
+
+**Muda:** Troque Gente comum por **Li o manual**: uma vez por banquete, tenha Arte 3 em qualquer coisa por uma cena.
+
+</div>
+
+<div class="entrada povo">
+
+### Juramentados
+
+<img src="arte/juramentado.png" alt="Juramentado" align="right" height="150">
+
+**Todos os ferrenhos que restaram.** Depois da batalha veio o inverno, e com o inverno, a farinha. O preço era um juramento e uma taça. A Serra inteira jurou, e a Serra inteira bebeu. **Não existe ferrenho livre.** O vinho não lhes mudou a cor. Mudou o aro da testa: nele cresceu um lacre roxo, que não sai e que coça quando pensam em rebelião. Coça bastante. São baixos, largos e proibidos de usar o próprio brasão.
+
+Usam o broche do Jardim do lado de dentro do casaco. Dizem que é pra não riscar. Trabalham dobrado, comem juntos e contam os dias até alguma coisa que não explicam a ninguém de fora. À mesa, sempre sobra um prato pequeno. Se você perguntar de quem é, o lacre de todos coça ao mesmo tempo.
+
+- **Pele de bigorna.** Você tem 1 quadrado a mais de Corpo.
+- **Conhece a dobradiça.** Uma vez por ato, abra, trave ou quebre uma porta sem rolar.
+- **O peso.** Quebrar um juramento em voz alta custa 2 Cortes, e não de quem ouviu.
+
+*Guardas, ferreiros e credores. O Jardim deve a eles as dobradiças de todas as portas.* **Nomes:** Dalva, Tenório, Lingote, Berta Malho, Cravo, Ilda.
 
 </div>
 
@@ -243,37 +325,67 @@ Brotaram num outono só, já adultos, já com sede. Não tiveram infância e col
 
 <div class="entrada povo">
 
-### Vinagres
-
-<img src="arte/vinagre.png" alt="Vinagre" align="right" height="150">
-
-**Feéricos que recusaram o vinho.** Envelhecem. Pra uma fada, isso é novidade, e eles a encaram com o humor de quem perdeu a casa e guardou a chave. Cabelo branco, língua afiada, memória perfeita.
-
-Moram no frio, com livros. Envelhecem depressa desde que recusaram a taça, e dizem que é melhor assim, porque alguém precisa lembrar de como era. Cozinham muito bem e por orgulho nunca elogiam o próprio prato.
-
-- **Azedar.** Uma vez por ato, cancele o efeito de um gole de vinho de alguém que você vê.
-- **Eu estava lá.** Pergunte ao mestre um fato verdadeiro sobre as três cortes, uma vez por banquete.
-- **O peso.** Você não pode beber vinho pra ganhar dados.
-
-*Oficialmente exilados. Extraoficialmente, convidados: ninguém mais sabe usar os talheres antigos.* **Nomes:** Acácia, Septimus, Acídia, Lauro, Ágata, Severino Azedo.
-
-</div>
-
-<div class="entrada povo">
-
 ### Abelhudos
 
 <img src="arte/abelhudo.png" alt="Abelhudo" align="right" height="150">
 
-**Povo que saiu das flores da videira.** Um palmo menores que um humano, listrados, ocupadíssimos. Carregam carta, pólen e a reputação de todo mundo. Falam no plural até se conhecerem melhor.
+**Povo que saiu das flores da videira.** Um palmo menores que um humano, listrados, ocupadíssimos. Carregam carta, pólen e a reputação de todo mundo. Falam no plural até se conhecerem melhor. Nem todas saíram da mesma flor: quase todas são abelhas, muitas são vespas, e de vez em quando, sem que ninguém saiba por quê, uma flor abre e lá dentro há outra coisa.
 
-Uma casa abelhuda tem sessenta pessoas, um corredor e nenhuma porta. Sabem de tudo e sofrem com isso. A maior prova de amizade que uma abelhuda oferece é um silêncio.
+Uma casa abelhuda tem sessenta pessoas, um corredor e nenhuma porta. Sabem de tudo e sofrem com isso. A maior prova de amizade que uma abelhuda oferece é um silêncio. Quando nasce uma joaninha ou uma formiga, a colmeia inteira para de zumbir, e a mãe passa uma semana respondendo a mesma pergunta.
 
 - **Correio.** Uma mensagem sua chega a qualquer lugar da cidade antes do fim do ato.
 - **Zumbido.** Junte dois abelhudos, ou um e uma flor, e você sabe quem entrou no prédio hoje.
 - **O peso.** Se alguém perguntar direto o que você ouviu, você conta alguma coisa. Pode escolher qual.
 
-*Não se fecha a janela na cara de um deles. A carta pode ser sua.* **Nomes:** Zuzu, Melina, Favo, Própolis, Zangão Bento, Néctar.
+*Não se fecha a janela na cara de um deles. A carta pode ser sua.* **Nomes:** Zuzu, Melina, Favo, Própolis, Zangão Bento, Néctar, Ferroada, Pintadinha, Carreira.
+
+**Escolha uma linhagem**, logo abaixo.
+
+</div>
+
+<div class="entrada variante">
+
+#### Abelha
+
+*Abelhudos, linhagem a maioria.* Oito em cada dez. Redonda, educada, com uma sacola de cartas atravessada no peito. É a que você imaginou.
+
+**Muda:** Fica com os dois traços acima, como estão.
+
+</div>
+
+<div class="entrada variante">
+
+#### Vespa
+
+<img src="arte/abelhudo_vespa.png" alt="Vespa" align="right" height="100">
+
+*Abelhudos, linhagem comum.* Fina, comprida, elegante e sem paciência nenhuma. Faz a segurança das agências e as cobranças. Não tem mel, tem agenda.
+
+**Muda:** Troque Correio por **Ferrão**: uma vez por ato, um golpe seu faz 2 Cortes a mais e não se gasta.
+
+</div>
+
+<div class="entrada variante">
+
+#### Joaninha
+
+<img src="arte/abelhudo_joaninha.png" alt="Joaninha" align="right" height="100">
+
+*Abelhudos, linhagem rara.* Uma em cada três mil. Casco vermelho, sete pintas, e uma calma que incomoda as outras. Ninguém sabe de que flor sai.
+
+**Muda:** Troque Zumbido por **Sete pintas**, que nenhum outro povo tem: são sete por estação. Apague uma e faça alguém, você ou outro, rolar tudo de novo e ficar com o melhor.
+
+</div>
+
+<div class="entrada variante">
+
+#### Formiga
+
+<img src="arte/abelhudo_formiga.png" alt="Formiga" align="right" height="100">
+
+*Abelhudos, linhagem rara.* Uma em cada três mil. Sem asa, preta, com seis membros e uma linha reta na cabeça. A flor de onde sai morre no mesmo dia.
+
+**Muda:** Troque Zumbido por **Cem vezes**, que nenhum outro povo tem: você ergue, arrasta ou segura qualquer coisa até o peso de uma carruagem cheia, por quanto tempo quiser. Sem rolar.
 
 </div>
 
@@ -295,135 +407,253 @@ Passam a vida desviando de cotovelo. Amam feltro, tapete e gente que fala baixo.
 
 </div>
 
-## Os povos de sempre
+## Os povos do banquete
 
-O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e uma história nova pra contar. Muitos nem gostam de uva.
+<div class="quadro media">
+
+<img src="arte/taca_da_coroacao.png" alt="O Salão da Taça, no dia. Ninguém ali foi dormir com a cara com que chegou" height="170">
+
+*O Salão da Taça, no dia. Ninguém ali foi dormir com a cara com que chegou.*
+
+</div>
+
+No dia da coroação havia três mil convidados e mais uns dois mil penetras. Todos beberam da mesma pipa. Os feéricos amanheceram púrpuros. Os outros **evoluíram**: o vinho procurou em cada um a coisa mais forte que aquele sangue podia ser, e a pôs de pé.
+
+Três coisas são certas, e muita gente já perdeu dinheiro duvidando:
+
+1. **Só valeu naquele dia.** O mesmo vinho, da mesma pipa, na manhã seguinte, era vinho.
+2. **Quem não bebeu não mudou.** Por isso ainda há goblins.
+3. **Ninguém volta.** Já tentaram.
 
 <div class="entrada povo">
 
-### Feéricos
+### Spriggans
 
-<img src="arte/feerico.png" alt="Feérico" align="right" height="150">
+<img src="arte/spriggan.png" alt="Spriggan" align="right" height="150">
 
-**Das antigas cortes, sem uma gota do vinho novo.** Nem todo mundo bebeu na coroação. Alguns estavam viajando, outros estavam de luto, uns poucos simplesmente não gostam de vinho. Têm a pele de sempre, as asas inteiras, e uma pergunta que os púrpuros evitam: *você vai beber quando?*
+**Mascates que beberam no dia da coroação.** Eram filhos de goblin com humano, altos demais pros Tralhares, vendedores de estrada com uma mala nas costas. Beberam pra fechar negócio. O vinho procurou neles o que havia de mais antigo e achou árvore. São a forma mais poderosa que aquele sangue pode tomar: **corpo de árvore sagrada**, com três metros de altura e runas de Ogham fundas na casca, que ninguém entalhou. Pelas fendas da madeira sai luz.
+
+A luz é a força da terra passando por dentro deles. Os velhos usam uma palavra velha, *awen*: a centelha de que vêm a vida e a música. Dourada ou branco-azulada quando estão em paz; **esmeralda ou violeta quando lutam**, e aí convém sair da frente. Na cabeça, os galhos se torceram em galhada de cervo, com folhas que brilham e não caem. Há quem se ajoelhe, porque existe um deus antigo com aquela silhueta, senhor das florestas. Eles ficam sem jeito. Ainda perguntam o preço de tudo e ainda dão desconto a criança. São duzentos e sete.
+
+- **Aura de awen.** Uma vez por ato, acenda. Dourada: um aliado recupera 2 Cortes. Violeta: até o fim da cena, você tem 2 dados a mais em Lâmina, e todo golpe seu faz 1 Corte a mais.
+- **Corpo de árvore sagrada.** Tire 1 do Dano de todo golpe. Você tem 1 quadrado a mais de Corpo.
+- **O peso.** Você não passa em porta comum, não se esconde, e a cor da sua luz conta a todos o que você sente. Fogo ignora a casca.
+
+*Pergunte o que a runa do peito quer dizer. Ele também quer saber.* **Nomes:** Mala-Velha, Dom Teixo, Carvalha, Preço-Justo, Ogham, Dona Estrada.
+
+**Escolha uma linhagem**, logo abaixo.
+
+</div>
+
+<div class="entrada variante">
+
+#### Teixo Antigo
+
+*Spriggans, linhagem incomum.* Madeira avermelhada, quase preta, retorcida, folha escura. O teixo é a árvore da morte e do que volta depois dela.
+
+**Muda:** Quando chegar a Corpo 0, uma vez por estação, levante com 2 na rodada seguinte. Sobra uma cicatriz de seiva dourada.
+
+</div>
+
+<div class="entrada variante">
+
+#### Carvalho Branco
+
+<img src="arte/spriggan_carvalho.png" alt="Carvalho Branco" align="right" height="100">
+
+*Spriggans, linhagem incomum.* Madeira clara, tronco largo, porte de rei que nunca pediu coroa. O carvalho é a árvore da realeza e da força dos deuses.
+
+**Muda:** Uma ordem sua, dada com a luz acesa, é obedecida por uma rodada. Raiz (3) resiste. Uma vez por banquete.
+
+</div>
+
+<div class="entrada povo">
+
+### Bugbears
+
+<img src="arte/bugbear.png" alt="Bugbear" align="right" height="150">
+
+**Goblins e hobgoblins que beberam no dia da coroação.** Foram dormir com um metro e pouco e acordaram com dois e meio, cobertos de pelo cor de ferrugem, com orelha de morcego, garra e uma voz que faz tremer a louça. Os que eram goblins continuam rápidos. Os que eram hobgoblins continuam em fila, só que a fila agora ocupa a rua. Por dentro, nada mudou, e essa é a parte difícil.
+
+Ninguém avisa a um goblin de dois metros e meio que ele não cabe mais no duto. Ficam presos com frequência. Formaram a guarda de honra do Mercado da Rolha, onde são ótimos: assustam sem querer e pedem desculpa por querer. Muitos dormem encolhidos, por hábito. À noite, com a janela aberta, andam sem fazer barulho nenhum, e isso sim dá medo.
+
+- **Sair do escuro.** Se atacar antes de ser visto, o primeiro golpe faz 2 Cortes a mais.
+- **Braço comprido.** Você alcança três metros, e carrega uma pessoa em cada um sem perder o passo.
+- **O peso.** Você se esquece do tamanho. Quando azedar em lugar fechado, alguma coisa cara quebra.
+
+*Ofereça cadeira reforçada, sem comentar que é reforçada.* **Nomes:** Fofo, Sargento Três-Filas, Dona Rosca-Grande, Cutelo, Susto, Pequeno.
+
+</div>
+
+<div class="entrada povo">
+
+### Ogros
+
+<img src="arte/ogro.png" alt="Ogro" align="right" height="150">
+
+**Bichos-papões que beberam no dia da coroação.** Moravam em armário e viviam do medo de criança. Beberam, e o armário não fechou mais. Têm três metros de altura e quase isso de largura, presas de javali, pele cor de ameixa e uma barriga que responde quando falam com ela. O medo já não os alimenta. Agora é comida mesmo, em quantidade, e descobriram que adoram cozinhar.
+
+As melhores cozinhas do Jardim têm um ogro no fogão. Sentam-se à cabeceira porque é onde cabem. Guardam da vida antiga um talento: sabem do que cada pessoa tem medo, e usam isso pra escolher a sobremesa certa. **Não resta nenhum bicho-papão**, dizem, e se corrigem: um não bebeu. Ninguém sabe onde ele foi parar, e quando se pergunta, o ogro abaixa o fogo.
+
+- **Do que você tem medo.** Olhe pra alguém e saiba do que essa pessoa mais tem medo. Uma vez por ato. Dizer em voz alta faz 2 Manchas.
+- **Montanha.** Você tem 2 quadrados a mais de Corpo e conta como duas pessoas pra segurar, empurrar ou bloquear.
+- **O peso.** Coma antes de cada ato. Com fome, você tem 1 dado a menos em Língua e em Olho.
+
+*Repita o prato. Eles contam.* **Nomes:** Zilda, Tio Caldeirão, Madame Bocado, Guarda-Roupa, Farta, Seu Buxo.
+
+</div>
+
+<div class="entrada povo">
+
+### Trolls de pedra
+
+<img src="arte/trollpedra.png" alt="Troll de pedra" align="right" height="150">
+
+**Gremlins que beberam no dia da coroação.** Eram os menores de todos, orelhudos, nervosos, inimigos de qualquer coisa com engrenagem. O vinho lhes deu o contrário: três metros de granito e quartzo, musgo no ombro, um passo que se sente no estômago. Pensam devagar pela primeira vez na vida e estão achando muito bom.
+
+Ficam parados por horas, encantados com o silêncio que há dentro de uma pedra. Os taceiros os adoram, porque nunca esbarram em nada. As máquinas ainda param quando um deles chega perto, só que agora por respeito. Viram estátua ao sol se quiserem, e não se quiserem também não. Visitam, uma vez por mês, um casal muito velho que mora numa oficina, e levam o banco de sentar.
+
+- **Granito.** O primeiro Corte de cada rodada não entra.
+- **Mão pesada nas coisas.** Encoste numa máquina, fechadura ou relógio: ele para até você ir embora.
+- **O peso.** Você age sempre por último, e não sabe nadar, correr nem cochichar.
+
+*Espere a resposta. Ela vem. Está vindo.* **Nomes:** Seixo, Dona Laje, Cascalho, Pedreira, Musgo-no-Ombro, Quartzo.
+
+</div>
+
+<div class="entrada povo">
+
+### Noitibós
+
+<img src="arte/noitibo.png" alt="Noitibó" align="right" height="150">
+
+**Os trinta filhos de urutau com pálido.** Os urutaus viam tudo e foram mortos por isso, até o último. Dos pálidos sobrou um. Mas havia trinta pessoas que eram filhas dos dois povos: tinham bico, não tinham olhos e viviam de vigiar a noite pelos outros. Foram à coroação de luto. Beberam em pé, em silêncio, a mesma taça. De manhã tinham **plumagem de luar, asas que não fazem som e, no rosto que era cego, um disco prateado que enxerga o que já passou**.
+
+São trinta. Todos se conhecem, e nenhum dorme longe dos outros mais de uma lua. Cumprem duas tradições inteiras com trinta pessoas: de dia viram galho, como os avós de um lado; de noite escutam, como os avós do outro. Guardam o último depoimento dos urutaus, decorado, em trinta partes. Só dá pra ouvi-lo com todos na sala.
+
+- **Olho de lua.** Olhando um lugar no escuro, veja a última coisa importante que aconteceu ali. Uma vez por ato.
+- **Asa sem som.** Você voa no escuro, sem ruído, por quanto tempo quiser. Imóvel, passa por galho, viga ou enfeite.
+- **O peso.** À luz do dia você tem 2 dados a menos em Olho. E são trinta no mundo: **um só por mesa**.
+
+*Não pergunte quantos eram antes. Pergunte o nome de um.* **Nomes:** Vigília, Mãe-da-Lua, Trigésimo, Penumbra, Curiango, Hora-Nona.
+
+</div>
+
+## Os povos que ficaram
+
+Nem todos. Este livro não finge que estão todos aqui: o **Livro do Mundo** diz quem falta. Estes são os que atravessaram a lista, a batalha e o inverno e continuam sendo o que eram.
+
+<div class="entrada povo">
+
+### Feéricos antigos
+
+<img src="arte/feerico.png" alt="Feérico antigo" align="right" height="150">
+
+**Da Maré, e só da Maré: os últimos.** Não estavam na sala. Na noite do banquete havia nove navios da Corte da Maré em patrulha, longe, e a taça não chegou até lá. Quando voltaram, eram os únicos feéricos do mundo com a pele de sempre e as asas inteiras. São cento e doze. Os púrpuros os olham com saudade, os vinagres com inveja, e todos evitam a mesma pergunta: *você vai beber quando?*
+
+Moram a bordo. Em terra, andam aos pares e dormem de botas. Quando um deles morre, os outros apagam uma lanterna do mastro e não acendem outra no lugar. Têm uma cantiga com três vozes, uma por corte, e agora cantam as três.
 
 - **Palavra inteira.** O que você afirma é verdade, e todos sabem: 2 dados a mais pra convencer alguém de algo literalmente verdadeiro.
 - **Asas.** Você voa por um ato, uma vez por banquete. Queda nunca lhe faz Corte.
-- **O peso.** Você não consegue dizer uma frase falsa. Ferro puro lhe faz 1 Corte por rodada na mão.
+- **O peso.** Você não consegue dizer uma frase falsa. Ferro puro lhe faz 1 Corte por rodada na mão. E você é um dos cento e doze: **um só por mesa**, se a mesa concordar.
 
-*Pergunte duas vezes, com palavras diferentes. A primeira resposta foi exata demais.*
-
-</div>
-
-<div class="entrada povo">
-
-### Humanos
-
-<img src="arte/humano.png" alt="Humano" align="right" height="150">
-
-**De toda parte, como sempre.** Continuam sendo o povo mais comum do continente. Não ganharam cor nova, vivem pouco, casam com todo mundo. Pela primeira vez há alguém quase deles no trono, e eles não sabem se isso é bom sinal.
-
-- **Jeitinho.** Uma vez por banquete, transforme uma falha em sucesso. O mestre escolhe o preço.
-- **Conhecido.** Em qualquer cozinha, porto ou cadeia há alguém que lhe deve um favor pequeno. Diga o nome.
-- **O peso.** Ninguém o leva a sério na primeira vez: a sua primeira rolagem de Língua em cada banquete perde 1 dado.
-
-*Trate pelo nome. Quase ninguém se dá ao trabalho.*
+*Pergunte duas vezes, com palavras diferentes. A primeira resposta foi exata demais.* **Nomes:** Moscatela, Onda-Curta, Salino, Brisa-de-Quilha, Espuma, Nívea.
 
 </div>
 
 <div class="entrada povo">
 
-### Ferrenhos livres
+### Ferais
 
-<img src="arte/ferrenho.png" alt="Ferrenho livre" align="right" height="150">
+<img src="arte/feral.png" alt="Feral" align="right" height="150">
 
-**Da Serra, sem juramento.** Metade da Serra jurou. A outra metade subiu a montanha e não desceu. Moram em galerias altas, forjam de noite e mandam pão pros primos juramentados com um bilhete dentro. O bilhete nunca é gentil. O pão é ótimo.
+**De Urrana: lobos, queixadas e sucuris.** Eram doze linhagens. Em 415, o tirano mandou gente ao outro lado do mar perguntar por um homem que um dia tinha uivado embaixo de uma janela do Espinho. Nenhuma matilha respondeu. Voltaram com navios. **Restaram três linhagens: os lobos, os queixadas e as sucuris.** O avô do imperador é um lobo, e isso mudou o jeito como são recebidos na porta. Mudou menos depois da porta.
 
-- **Sangue de ferro.** Corpo 6. Sua mão nua faz 1 Corte a mais, e fere fada.
-- **Promessa de dois dedos.** O que você promete batendo dois dedos na mesa vale como brinde, sem taça.
-- **O peso.** Se quebrar uma promessa, leve 2 Manchas. Você não nada, afunda.
+Vão a banquete com a roupa certa, o sorriso certo e as unhas pintadas de preto, pra ninguém reparar no tamanho. Em casa, em Urrana, ainda acendem doze fogueiras. Nove não têm ninguém em volta, e todo mundo cuida delas.
 
-*Elogie a ferramenta. O dono vem depois.*
+- **Segunda pele.** Uma vez por banquete, vire a fera por uma cena: +2 dados em Lâmina, e nenhum em Língua.
+- **Faro.** Você reconhece qualquer pessoa pelo cheiro, inclusive de máscara, e sente medo, veneno e mentira nervosa.
+- **O peso.** Com Corpo 2 ou menos, Raiz (2) ou a fera vem sem convite.
+
+*Não fale do imperador como se fosse mérito deles.* **Nomes:** Rauá, Trovão, Caetetu, Dona Laçada, Uivo, Cerdas.
+
+**Escolha uma linhagem**, logo abaixo.
+
+</div>
+
+<div class="entrada variante">
+
+#### Lobo
+
+*Ferais, linhagem comum.* Fala com as orelhas. Não come sozinho.
+
+**Muda:** Quando um aliado atacar o mesmo alvo antes de você, role 1 dado a mais.
+
+</div>
+
+<div class="entrada variante">
+
+#### Queixada
+
+<img src="arte/feral_queixada.png" alt="Queixada" align="right" height="100">
+
+*Ferais, linhagem comum.* Baixo, largo, em bando. Não recua, nem em conversa.
+
+**Muda:** Na segunda pele, ninguém consegue empurrá-lo, encurralá-lo nem tirá-lo de uma porta.
+
+</div>
+
+<div class="entrada variante">
+
+#### Sucuri
+
+<img src="arte/feral_sucuri.png" alt="Sucuri" align="right" height="100">
+
+*Ferais, linhagem comum.* Alta, lenta, paciente. Gosta de poltrona perto do fogo.
+
+**Muda:** Na segunda pele, troque Corte por Preso. O alvo só sai com Lâmina ou Raiz (3).
 
 </div>
 
 <div class="entrada povo">
 
-### Mareanos
+### Goblins
 
-<img src="arte/mareano.png" alt="Mareano" align="right" height="150">
+<img src="arte/goblin.png" alt="Goblin" align="right" height="150">
 
-**Do mar das Cortes, que ganhou pontes.** Os barcos perderam metade do serviço no dia em que a raiz chegou à praia. Os mareanos responderam como sempre: viraram a noite, fizeram conta e abriram pedágio embaixo das pontes. Falam em luz, no rosto, e fofocam à mesa sem abrir a boca.
+**Dos Tralhares: os que não beberam naquele dia.** Metade do povo foi à coroação vender coisa, e onde há festa de graça goblin bebe. Os que beberam ali, naquele dia, acordaram outra coisa. Os que ficaram em casa cuidando da barraca continuam goblins, e muitos beberam depois, baldes, com esperança. **Não adianta.** Só valeu naquele dia. Dá uma ressaca comum e uma tristeza específica.
 
-- **Língua acesa.** Você conversa em silêncio com quem enxergar o seu rosto. Ninguém ouve o que combinaram.
-- **Duas respirações.** Água, gás e fumaça não lhe fazem mal.
-- **O peso.** O que você sente acende no rosto: 1 dado a menos em Blefe com quem conhece a língua.
+Metade do palácio velho está à venda nas ilhas deles, incluindo a porta. Vendem ao Jardim o que era do Jardim. Toda família tem agora um primo de três metros que volta no feriado, senta no chão pra caber na sala e chora com a sopa.
 
-*Olhe pra cara. Está tudo escrito.*
+- **Tá aqui em algum lugar.** Uma vez por ato, tire do bolso um objeto comum que faria sentido alguém ter perdido.
+- **Cabe em qualquer canto.** Duto, cristaleira, barril, manga de duquesa: você entra.
+- **O peso.** Diante de coisa brilhante e sem vigia, Raiz (2) ou pegue.
 
-</div>
+*Conte os talheres com eles. Fazem questão.* **Nomes:** Catraco, Fuça, Tralha, Dona Rosca, Botão, Sargento Fila.
 
-<div class="entrada povo">
-
-### Nomeados
-
-<img src="arte/nomeado.png" alt="Nomeado" align="right" height="150">
-
-**Máquinas que ganharam nome.** O palácio tinha elevadores, portas e um lustre com opinião. Com as torres no chão, ficaram sem função e se empregaram na obra. São eles que sabem onde passava cada cano, cada fio e cada amante do velho regime.
-
-- **Porta de serviço.** Fechadura, engrenagem ou cofre lhe responde uma pergunta por ato.
-- **Corpo de lata.** Veneno e Embriaguez não lhe fazem efeito. Beber lhe dá o dado mesmo assim, uma vez por banquete.
-- **O peso.** Seu nome está gravado no seu corpo. Quem o ler tem 2 dados a mais contra você.
-
-*Peça por favor. Lembram de quem apertava o botão com o dedo todo.*
+**Escolha uma linhagem**, logo abaixo.
 
 </div>
 
-<div class="entrada povo">
+<div class="entrada variante">
 
-### Urutaus
+#### Goblin
 
-<img src="arte/urutau.png" alt="Urutau" align="right" height="150">
+*Goblins, linhagem comum.* Pequeno, veloz, com um bolso a mais do que a roupa tem.
 
-**Gente-pássaro dos galhos.** Contam que na noite da batalha havia um galho a mais na janela do palácio. Os urutaus não negam nem confirmam. Só cobram caro por depoimento.
-
-- **Virar galho.** Imóvel, você não é notado, nem no meio do salão. Dura até se mexer.
-- **Pálpebra fendida.** Você nunca é surpreendido. Uma vez por banquete, diga que estava olhando: pergunte ao mestre o que viu.
-- **O peso.** Luz forte: 1 dado a menos em Olho.
-
-*Não pergunte há quanto tempo estão ali.*
+**Muda:** Fica com os dois traços acima.
 
 </div>
 
-<div class="entrada povo">
+<div class="entrada variante">
 
-### Miceliais
+#### Hobgoblin
 
-<img src="arte/micelial.png" alt="Micelial" align="right" height="150">
+<img src="arte/goblin_hob.png" alt="Hobgoblin" align="right" height="100">
 
-**Dos que conversam por baixo da terra.** A videira cresceu dentro da conversa deles, sem pedir licença, falando alto e sonhando com um berço. Foram os primeiros a entender de onde ela vinha. Ninguém perguntou, e eles acharam que era falta de educação dizer.
+*Goblins, linhagem comum.* Alto, fardado, faz fila por gosto. Ficou de guarda enquanto os outros foram à festa, e por isso ainda é hobgoblin.
 
-- **Memória do chão.** Tocando terra ou raiz, faça uma pergunta sobre quem passou ali nesta estação.
-- **Esporo calmante.** Uma vez por ato, tire 2 de Embriaguez ou um acesso de fúria de alguém.
-- **O peso.** Fogo lhe faz 1 Corte a mais. E a videira também ouve o que você ouve.
-
-*Tire o sapato. É cortesia.*
-
-</div>
-
-<div class="entrada povo">
-
-### Cinzarros
-
-<img src="arte/cinzarro.png" alt="Cinzarro" align="right" height="150">
-
-**Gente que morre e reacende.** Estão no terceiro ou quarto governo de suas vidas e não se impressionam. Alguns morreram na batalha e acordaram de manhã, no entulho, sem lembrar de que lado estavam. É um problema jurídico interessante.
-
-- **Reacender.** Se morrer, volte ao amanhecer com 1 de Corpo. Risque um Segredo ou uma lembrança. Sem o que riscar, acabou.
-- **Brasa na palma.** Acenda, aqueça ou ameace queimar qualquer coisa que toque.
-- **O peso.** Água lhe faz 1 Corte por rodada.
-
-*Apresente-se de novo. Pode ser necessário.*
+**Muda:** Troque Cabe em qualquer canto por **Em formação**: ao lado de um aliado, os dois tiram 1 do Dano de cada golpe.
 
 </div>
 
@@ -433,7 +663,7 @@ O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e um
 
 <img src="arte/eco.png" alt="Eco" align="right" height="150">
 
-**Quem ficou depois da morte.** O massacre encheu os corredores deles. Há ecos de camareira, de ministro, de guarda. O Jardim lhes deu uma ala do palácio, com cadeiras que ninguém usa, e uma pensão que não têm como gastar.
+**Quem ficou depois da morte.** Houve mortos demais, e nem todos foram embora. Há ecos de camareira, de ministro, de guarda. O Jardim lhes deu uma ala do palácio, com cadeiras que ninguém usa, e uma pensão que não têm como gastar. São o único lugar onde ainda se ouvem certas línguas.
 
 - **Sem corpo.** Atravesse uma parede por ato. Quem não souber que você é eco não percebe até tentar tocá-lo.
 - **Eu estava lá.** Escolha uma noite da história. Você a viu. Uma pergunta por banquete, com resposta verdadeira.
@@ -461,33 +691,49 @@ O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e um
 
 <div class="entrada povo">
 
-### Ferais
+### Cinzarros
 
-<img src="arte/feral.png" alt="Feral" align="right" height="150">
+<img src="arte/cinzarro.png" alt="Cinzarro" align="right" height="150">
 
-**De Urrana, com duas peles.** O avô do imperador é um deles, e isso mudou o jeito como são recebidos na porta. Mudou menos depois da porta. Vão a banquete com a roupa certa, o sorriso certo, e as unhas pintadas de preto pra ninguém reparar no tamanho.
+**Gente que morre e reacende.** Estão no terceiro ou quarto governo de suas vidas e não se impressionam. Muitos morreram na batalha e acordaram de manhã, no entulho, sem lembrar de que lado estavam. É um problema jurídico interessante, e a razão de ainda serem muitos.
 
-- **Segunda pele.** Uma vez por banquete, vire a fera por uma cena: +2 dados em Lâmina, e nenhum em Língua.
-- **Faro.** Você reconhece qualquer pessoa pelo cheiro, inclusive de máscara, e sente medo, veneno e mentira nervosa.
-- **O peso.** Com Corpo 2 ou menos, Raiz (2) ou a fera vem sem convite.
+- **Reacender.** Se morrer, volte ao amanhecer com 1 de Corpo. Risque um Segredo ou uma lembrança. Sem o que riscar, acabou.
+- **Brasa na palma.** Acenda, aqueça ou ameace queimar qualquer coisa que toque.
+- **O peso.** Água lhe faz 1 Corte por rodada.
 
-*Não fale do imperador como se fosse mérito deles.*
+*Apresente-se de novo. Pode ser necessário.*
 
 </div>
 
 <div class="entrada povo">
 
-### Goblins
+### Nomeados
 
-<img src="arte/goblin.png" alt="Goblin" align="right" height="150">
+<img src="arte/nomeado.png" alt="Nomeado" align="right" height="150">
 
-**Dos Tralhares, com desconto.** Chegaram antes do socorro, com sacos. Metade do palácio velho está à venda nas ilhas deles, incluindo a porta. Vieram à reconstrução como fornecedores e agora vendem ao Jardim o que era do Jardim.
+**Máquinas que ganharam nome.** O palácio tinha elevadores, portas e um lustre com opinião. Com as torres no chão, ficaram sem função e se empregaram na obra. São eles que sabem onde passava cada cano, cada fio e cada amante do velho regime. Os androides os convidaram pra fila do ramo. Agradeceram: *já temos nome*.
 
-- **Tá aqui em algum lugar.** Uma vez por ato, tire do bolso um objeto comum que faria sentido alguém ter perdido.
-- **Cabe em qualquer canto.** Duto, cristaleira, barril, manga de duquesa: você entra.
-- **O peso.** Diante de coisa brilhante e sem vigia, Raiz (2) ou pegue.
+- **Porta de serviço.** Fechadura, engrenagem ou cofre lhe responde uma pergunta por ato.
+- **Corpo de lata.** Veneno e Embriaguez não lhe fazem efeito. Beber lhe dá o dado mesmo assim, uma vez por banquete.
+- **O peso.** Seu nome está gravado no seu corpo. Quem o ler tem 2 dados a mais contra você.
 
-*Conte os talheres com eles. Fazem questão.*
+*Peça por favor. Lembram de quem apertava o botão com o dedo todo.*
+
+</div>
+
+<div class="entrada povo">
+
+### Miceliais
+
+<img src="arte/micelial.png" alt="Micelial" align="right" height="150">
+
+**Dos que conversam por baixo da terra.** A videira cresceu dentro da conversa deles, sem pedir licença, falando alto e sonhando com um berço. Foram os primeiros a entender de onde ela vinha. Ninguém perguntou, e eles acharam que era falta de educação dizer.
+
+- **Memória do chão.** Tocando terra ou raiz, faça uma pergunta sobre quem passou ali nesta estação.
+- **Esporo calmante.** Uma vez por ato, tire 2 de Embriaguez ou um acesso de fúria de alguém.
+- **O peso.** Fogo lhe faz 1 Corte a mais. E a videira também ouve o que você ouve.
+
+*Tire o sapato. É cortesia.*
 
 </div>
 
@@ -497,29 +743,13 @@ O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e um
 
 <img src="arte/ciborgue.png" alt="Ciborgue" align="right" height="150">
 
-**De Vértice, com peças em dia.** Vieram com a República do Rótulo, na leva dos engenheiros. Alguns trocaram uma peça cara por um ramo da videira e juram que coça menos. Outros vieram justamente pra fugir da mensalidade.
+**De Vértice, com peças em dia.** Vieram com a República do Rótulo, na leva dos engenheiros. Alguns trocaram uma peça cara por um ramo da videira e juram que coça menos: não viraram enxertados, viraram discussão. Outros vieram justamente pra fugir da mensalidade.
 
 - **Peça de fábrica.** Escolha uma Arte que tenha a ver com uma peça sua: você rola 1 dado a mais nela, sempre.
 - **Modo manual.** Uma vez por ato, ignore a borra de uma rolagem.
 - **O peso.** Quem souber o número da sua licença desliga essa peça até o fim da cena.
 
 *Não encoste sem avisar. Tem gente que ainda paga aquilo.*
-
-</div>
-
-<div class="entrada povo">
-
-### Androides
-
-<img src="arte/androide.png" alt="Androide" align="right" height="150">
-
-**Fabricados, e depois donos de si.** As casas nobres os compravam como criados, e criado ouve tudo. Quando a batalha quebrou os contratos, mil e duzentos androides ficaram sem dono numa noite só. Fundaram uma agência de emprego. Escolhem o patrão.
-
-- **Sem pulso.** Você passa por desligado, por móvel ou por estátua. Não come, não bebe, não envenena.
-- **Li o manual.** Uma vez por banquete, você é competente em alguma coisa: Arte 3 por uma cena, qualquer uma.
-- **O peso.** Existe uma frase que o comanda. Escreva-a e entregue ao mestre.
-
-*Pergunte o que gostam de fazer. A pausa é longa, e é boa.*
 
 </div>
 
@@ -541,27 +771,11 @@ O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e um
 
 <div class="entrada povo">
 
-### Bis
-
-<img src="arte/bis.png" alt="Bis" align="right" height="150">
-
-**Cópias de alguém.** Todo nobre de Vértice tinha uma segunda via no cofre, pra emergência. Houve emergência. Agora há seis marqueses que são cópias, com carteira, viúva e dívida do original, e o Principado dos Testamenteiros não dorme.
-
-- **A mesma cara.** Você passa pelo original diante de qualquer pessoa, porta ou cachorro.
-- **Lembrança emprestada.** Uma vez por banquete, saiba uma coisa que o original sabia.
-- **O peso.** O que ele devia, você deve. Comece com −1 numa Casa.
-
-*Pergunte do que gostam *desde que acordaram*.*
-
-</div>
-
-<div class="entrada povo">
-
 ### Toupos
 
 <img src="arte/toupo.png" alt="Toupo" align="right" height="150">
 
-**Da Fundura, onde a raiz passou.** A videira furou onze estações de trem deles. Vieram reclamar, com planta e carimbo, e acabaram contratados: ninguém mais no continente sabe por onde as raízes andam. Usam óculos escuros em salão e reclamam do teto alto.
+**Da Fundura, onde agora moram quase sozinhos.** Dividiam a Fundura com dois povos. Hoje mantêm acesas as casas dos vizinhos, porque trem precisa de horário e rua precisa de janela. Vieram à superfície reclamar que a videira furou onze estações, com planta e carimbo, e acabaram contratados: ninguém mais no continente sabe por onde as raízes andam. Usam óculos escuros em salão e reclamam do teto alto.
 
 - **Mão de pá.** Cave uma passagem por ato, de qualquer lugar pra qualquer lugar vizinho.
 - **Nariz que enxerga.** No escuro, você vê tudo o que encosta no chão.
@@ -573,43 +787,13 @@ O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e um
 
 <div class="entrada povo">
 
-### Quitinos
-
-<img src="arte/quitino.png" alt="Quitino" align="right" height="150">
-
-**Da Fundura, por eleição.** Mandaram uma delegação de quarenta, votaram quem falaria e vieram todos assim mesmo. Têm quatro mãos, pontualidade e horror a rei. São os únicos embaixadores que não se curvam, e Amaro adora isso.
-
-- **Quatro mãos.** Segure quatro coisas e faça uma ação pequena a mais por rodada.
-- **Casca.** O primeiro Corte de cada cena não entra.
-- **O peso.** Frio forte: você age por último e perde 1 dado em Lâmina.
-
-*Peça a opinião da maioria. É o maior elogio.*
-
-</div>
-
-<div class="entrada povo">
-
-### Pálidos
-
-<img src="arte/palido.png" alt="Pálido" align="right" height="150">
-
-**Da Fundura, do silêncio.** Enxergam pelo som e acharam a corte ensurdecedora. Os que ficaram trabalham à noite: afinam cristal, vigiam, escutam atrás de parede. Um pálido sabe quantas pessoas há num salão antes de entrar, e quantas prenderam a respiração.
-
-- **Ver no estalo.** Escuro, fumaça e disfarce não o enganam. Você ouve o coração de quem mente: 1 dado a mais em Leitura.
-- **Pé de musgo.** Ninguém ouve você andar. Nunca.
-- **O peso.** Clarão ou grito: perca a próxima ação.
-
-*Sussurre. Ou nem isso.*
-
-</div>
-
-<div class="entrada povo">
-
 ### Alísios
 
 <img src="arte/alisio.png" alt="Alísio" align="right" height="150">
 
 **Das Varandas, onde a raiz não chegou.** As ilhas deles são o único lugar do mundo sem ponte. Descem de visita, com cachecol, e vão embora quando a conversa esquenta. Muita gente começou a perguntar se cabe mais um lá em cima.
+
+A perda do mundo chegou lá em cima como silêncio: paravam de responder às cantigas, uma praia por vez. Hoje guardam de cor as músicas de povos que não têm mais quem as cante. Se você pedir, cantam. Se você chorar, não perguntam.
 
 - **Osso oco.** Salte dez metros, plane e pouse sem ruído.
 - **Soprar.** Uma vez por ato, apague todas as velas ou empurre alguém três metros. De preferência numa piscina.
@@ -635,7 +819,7 @@ O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e um
 
 </div>
 
-**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de humano com eco não tem filhos. Em todas as outras misturas, é só questão de coragem.
+**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de enxertado com eco não tem filhos. Mistura não herda a mudança do banquete: filho de bugbear nasce goblin, e isso tem sido uma alegria nas maternidades. Em todas as outras misturas, é só questão de coragem.
 
 ## Os doze ofícios
 
@@ -1090,6 +1274,9 @@ A moeda do continente é a **rolha**, carimbada pelo Jardim. Dez rolhas pagam um
 | Pó de Mariposa | 60 | Meia colher, e a pessoa pensa em voz alta |
 | Espelho de bolso | 10 | Taceiros contam o que ele viu, se pedirem direito |
 | Saleiro de Vinagre | 15 | Um círculo de sal mantém planta do lado de fora |
+| Borra da coroação, um frasco | 200 | Não transforma ninguém. Quem compra sabe, e compra. Vale como Segredo sobre quem comprou |
+| Banco de ogro, dobrável | 18 | Aguenta qualquer um, e serve de escudo |
+| Lente de noitibó | 45 | Uma vez, olhe um canto escuro e veja quem esteve ali na noite passada |
 | Bilhete de ida, em raiz | 40 | Uma viagem de ponte sem pedágio |
 | Buquê | 2 | O significado depende da flor. Consulte antes |
 | Caixinha de música | 35 | Quem a ouve lembra da mesma pessoa que você |
@@ -1219,9 +1406,9 @@ As regras completas estão no Livro do Mestre. O que os convidados precisam sabe
 
 ### Doutora Onze
 
-<img src="arte/androide.png" alt="Androide" align="right" height="110">
+<img src="arte/enxertado_fabrica.png" alt="Enxertado de fábrica" align="right" height="110">
 
-**Androide, Médica de Corte.** Lâmina 1, Língua 2, Olho 2, Raiz 3.
+**Enxertado de fábrica, Médica de Corte.** Lâmina 1, Língua 2, Olho 2, Raiz 3.
 
 **Artes:** Fôlego 3, Leitura 2, Sangue-frio 2, Etiqueta 1, Lavoura 1, Segredos 1.
 

@@ -6,9 +6,11 @@
 
 ## O jogo
 
-Durante três anos, alguém passou pelo reino das fadas matando quem mandava nele. Morreram os príncipes, os conselheiros, a família real da Serra inteira. Depois ele sentou no trono e trancou a porta. Em 416, três cortes que não se falavam cercaram o palácio. Lutaram uma noite inteira. De manhã o tirano estava **morto em batalha**, junto com onze mil pessoas, e no meio do entulho havia um menino.
+Durante três anos, alguém passou pelo reino das fadas com uma lista. Primeiro morreu quem mandava. Depois, quem tinha visto. Depois, povos inteiros. A Corte de Prata e a do Espinho quase acabaram. A família real da Serra acabou. Então ele sentou no trono e trancou a porta. Em 416, três cortes que não se falavam juntaram o que lhes restava e cercaram o palácio. Lutaram uma noite inteira. De manhã o tirano estava **morto em batalha**, junto com onze mil pessoas, e no meio do entulho havia um menino.
 
-O menino se chama **Amaro Espinheiro**. É neto bastardo da nona princesa do Espinho, que teve um filho com um homem-lobo e nunca contou. Hoje existe uma corte só, o **Jardim Púrpura**, e ele senta no trono dela. A Serra dos ferrenhos virou estado vassalo. Uma videira que ninguém plantou cresceu no pátio, desceu por baixo do mar e ligou o mundo inteiro com **pontes de raiz**. De repente, todo mundo é vizinho. Todo mundo veio ver.
+O menino se chama **Amaro Espinheiro**. É neto bastardo da nona princesa do Espinho, que teve um filho com um homem-lobo e nunca contou. Hoje existe uma corte só, o **Jardim Púrpura**, e ele senta no trono dela. A Serra dos ferrenhos virou estado vassalo. Uma videira que ninguém plantou cresceu no pátio, desceu por baixo do mar e ligou o mundo inteiro com **pontes de raiz**. De repente, todo mundo que sobrou é vizinho.
+
+No dia da coroação houve um **banquete**, e serviu-se o primeiro vinho. Quem bebeu ali, naquele dia, **virou outra coisa**: fada virou púrpura, goblin virou bugbear, mascate virou árvore sagrada. Quem bebeu depois só ficou bêbado. Um ano mais tarde, o mundo ainda está se acostumando com o próprio rosto.
 
 Vocês foram convidados pro banquete.
 
@@ -38,7 +40,7 @@ De três a seis pessoas. Uma é o **mestre**: descreve o mundo, faz o papel de t
 
 ### Pacto da Mesa
 
-Fala-se aqui de morte de família, exílio, bebida e gente adulta manipulando um menino. Antes da primeira taça, cada um diz o que fica de fora, sem explicar. Combinem um gesto que para tudo na hora. Duas regras já vêm escritas: **nada de violência gráfica nem de romance com o imperador**, que tem treze anos, e **ninguém precisa beber de verdade**.
+Fala-se aqui de morte de família, de povos que acabaram, de exílio, de bebida e gente adulta manipulando um menino. Antes da primeira taça, cada um diz o que fica de fora, sem explicar. Combinem um gesto que para tudo na hora. Duas regras já vêm escritas: **nada de violência gráfica nem de romance com o imperador**, que tem treze anos, e **ninguém precisa beber de verdade**.
 
 {{FIG amaro|Amaro Espinheiro, imperador do Jardim Púrpura, treze anos|grande}}
 
@@ -98,7 +100,7 @@ Só os jogadores rolam. Quando uma criatura ataca, você rola a defesa. Quando a
 
 ## Faça seu convidado
 
-1. **Povo.** São vinte e nove. Vinte e um são os de sempre, e oito **a videira fez**. Cada um dá dois traços e um peso.
+1. **Povo.** São vinte e seis: oito que **a videira fez**, cinco que **o banquete mudou num dia só** e treze **que ficaram**. Cada um dá dois traços e um peso. Alguns têm **linhagens**: escolha uma.
 2. **Ofício.** São doze. Cada um dá 1 dom, 1 talento à escolha entre cinco, e +1 na Arte indicada.
 3. **Atributos.** Distribua **3, 2, 2 e 1** entre Lâmina, Língua, Olho e Raiz.
 4. **Artes.** Três em **2** e três em **1**. O ofício soma 1 na dele. As outras ficam em 0, e você rola só o Atributo.
@@ -132,17 +134,33 @@ Com **4 rolhas**, apague-as e escolha: +1 numa Arte (até 4), um talento do seu 
 
 ## Os povos da safra
 
-São oito, e nenhum existia deste jeito há um ano. A videira mudou todo mundo que tocou.
+São oito, e nenhum existia deste jeito há um ano. A videira mudou todo mundo que tocou. Juntos, são quase toda a gente do continente.
+
+**Linhagens.** Alguns povos têm mais de uma. Escolha a sua e siga o que ela muda. As **raras** têm uma habilidade que mais ninguém no mundo tem: **só uma por mesa**.
 
 {{ESPECIES safra}}
 
-## Os povos de sempre
+## Os povos do banquete
 
-O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e uma história nova pra contar. Muitos nem gostam de uva.
+{{FIG taca_da_coroacao|O Salão da Taça, no dia. Ninguém ali foi dormir com a cara com que chegou|media}}
+
+No dia da coroação havia três mil convidados e mais uns dois mil penetras. Todos beberam da mesma pipa. Os feéricos amanheceram púrpuros. Os outros **evoluíram**: o vinho procurou em cada um a coisa mais forte que aquele sangue podia ser, e a pôs de pé.
+
+Três coisas são certas, e muita gente já perdeu dinheiro duvidando:
+
+1. **Só valeu naquele dia.** O mesmo vinho, da mesma pipa, na manhã seguinte, era vinho.
+2. **Quem não bebeu não mudou.** Por isso ainda há goblins.
+3. **Ninguém volta.** Já tentaram.
+
+{{ESPECIES banquete}}
+
+## Os povos que ficaram
+
+Nem todos. Este livro não finge que estão todos aqui: o **Livro do Mundo** diz quem falta. Estes são os que atravessaram a lista, a batalha e o inverno e continuam sendo o que eram.
 
 {{ESPECIES antigo}}
 
-**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de humano com eco não tem filhos. Em todas as outras misturas, é só questão de coragem.
+**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de enxertado com eco não tem filhos. Mistura não herda a mudança do banquete: filho de bugbear nasce goblin, e isso tem sido uma alegria nas maternidades. Em todas as outras misturas, é só questão de coragem.
 
 ## Os doze ofícios
 
@@ -337,6 +355,9 @@ A moeda do continente é a **rolha**, carimbada pelo Jardim. Dez rolhas pagam um
 | Pó de Mariposa | 60 | Meia colher, e a pessoa pensa em voz alta |
 | Espelho de bolso | 10 | Taceiros contam o que ele viu, se pedirem direito |
 | Saleiro de Vinagre | 15 | Um círculo de sal mantém planta do lado de fora |
+| Borra da coroação, um frasco | 200 | Não transforma ninguém. Quem compra sabe, e compra. Vale como Segredo sobre quem comprou |
+| Banco de ogro, dobrável | 18 | Aguenta qualquer um, e serve de escudo |
+| Lente de noitibó | 45 | Uma vez, olhe um canto escuro e veja quem esteve ali na noite passada |
 | Bilhete de ida, em raiz | 40 | Uma viagem de ponte sem pedágio |
 | Buquê | 2 | O significado depende da flor. Consulte antes |
 | Caixinha de música | 35 | Quem a ouve lembra da mesma pessoa que você |

@@ -61,9 +61,15 @@ Chamavam-no **o Enjeitado**, ou Quebranto, ou coisa pior. Tinha garras nas duas 
 | **Está tudo bem, e nos esqueceram** | A outra metade | Já fizeram isso com muita gente | Alguém teria de dormir com isso |
 | **Estão vindo.** Leva tempo, é só isso | A gravação no rádio | A voz é calma | A voz é sempre a mesma, e tosse no mesmo lugar |
 | **Os barcos chegam.** Lá é tão bom que não escrevem | Quem está na fila do porto | Ninguém voltou pra desmentir | Ninguém voltou |
-| **O mundo mudou de lugar.** Só sobramos nós, flutuando | Um alísio com um lençol | Ele entende de coisas que flutuam | Ele chora quando diz |
+| **O mundo mudou de lugar.** Só sobramos nós, flutuando | Uma baloeira com um lençol | Ela entende de coisas que flutuam | Ela chora quando diz |
 
-Toda pessoa que veio de outra terra carrega uma pergunta: *e a minha casa?* O feral uiva pro sul. O teiú escreve relatórios endereçados. Os mareanos descem até onde dá e escutam. Quando um deles perguntar o que você acha, **cuidado com a resposta**.
+Toda pessoa que veio de outra terra carrega uma pergunta: *e a minha casa?* O feral uiva pro sul. O teiú escreve relatórios endereçados. O quitino vota, em voz alta, por parentes que não estão. Quando um deles perguntar o que você acha, **cuidado com a resposta**.
+
+### Quem falta
+
+Há povos de que ninguém vê um só rosto há mais de um ano. Existe uma lista deles na parede da Escola da Turma, feita pelas crianças, com a pergunta escrita em cima: *alguém viu?* Cada nome tem um espaço do lado. Todos os espaços estão vazios.
+
+Uns dizem que morreram na primeira semana. Outros, que foi antes, e que ninguém reparou. Outros, que estão bem, em algum lugar, com a porta fechada, fazendo uma lista igual com o nosso nome. **Não sabemos.** Se alguém lhe disser que sabe, pergunte como.
 
 ### A gravação
 
@@ -139,7 +145,7 @@ Abastecem doze abrigos, que sem eles teriam morrido no outono.
 
 ### Comitê da Saída
 
-Engenheiros, contrabandistas e um alísio com um lençol.
+Engenheiros, contrabandistas e uma baloeira com um lençol.
 
 **Rosto:** Doutora Fresta. **Querem:** um caminho pra fora, e a coragem de contar o que houver lá.
 
@@ -295,7 +301,7 @@ Eram oitenta mil lápides sem nome. No terceiro mês da guerra, os que alguém a
 
 Um muro de sal com quatrocentos quilômetros, levantado quando o mundo declarou guerra ao império das fadas. O material estava ali: é o velho deserto, empilhado. Já recuou três vezes. Na terceira, recuou depressa demais, e **Marco Zero ficou do lado de dentro**: três mil soldados de todas as terras, três generais e um portão que só abre por fora. Eles ainda fazem revista, rancho e chamada. O rádio não responde há cinco meses.
 
-A Liga se juntou em nove dias, o que nunca tinha acontecido: ferais, vértices, teiús, goblins e alísios no mesmo mapa. A guerra durou uma estação. Na última noite, tomaram o palácio, e o dono da festa caiu com a espada na mão. Festejaram por quatro minutos. Então repararam que os convidados continuavam de pé.
+A Liga se juntou em nove dias, o que nunca tinha acontecido: ferais, vértices, teiús, goblins e toupos no mesmo mapa. A guerra durou uma estação. Na última noite, tomaram o palácio, e o dono da festa caiu com a espada na mão. Festejaram por quatro minutos. Então repararam que os convidados continuavam de pé.
 
 **Capital:** Marco Zero. **Quem manda:** O Alto Comando da Liga: três generais de três terras, que não se falam. **Quem mora:** soldados de toda parte: ferais, goblins, ciborgues, enxames, teiús, quitinos e humanos.
 
@@ -323,7 +329,7 @@ A última saída por mar, é o que dizem. Quem chega fica quarenta dias num barc
 
 As Âncoras seguravam o mar no lugar, e seguram ainda, de má vontade. Quando a frota da Liga foi embora, levou os navios bons e deixou uma médica, um farol e a promessa de voltar na terça.
 
-**Capital:** Quarenta. **Quem manda:** Uma médica do porto com autoridade pra afundar navio. **Quem mora:** restantes, mareanos, goblins e contrabandistas.
+**Capital:** Quarenta. **Quem manda:** Uma médica do porto com autoridade pra afundar navio. **Quem mora:** restantes, goblins e contrabandistas.
 
 **Quer:** que alguém fique quarenta dias sem adoecer. **Costume:** ninguém aperta mão. Trocam-se nós de corda.
 
@@ -331,9 +337,9 @@ As Âncoras seguravam o mar no lugar, e seguram ainda, de má vontade. Quando a 
 - **Armazém Sete.** Troca-se tudo, menos a data de chegada.
 - **O Farol Coberto.** Só acende quando um barco é liberado.
 - **Ilha do Lazareto.** Pros que adoeceram na conta de trinta e nove.
-- **Mercado de Nós.** Cada nó de corda vale um favor. Os mareanos leem tudo o que você já deveu.
+- **Mercado de Nós.** Cada nó de corda vale um favor. As velhas do cais leem, no tato, tudo o que você já deveu.
 
-**Gente:** **Doutora Quarenta**, manda no porto e no farol, não dorme em terra: quer saber o que há no barco dezenove. **Irmã Boia**, mareana, mergulha pra ver se há passos: quer que os passos parem de ir só numa direção. **Lulu Peteca**, goblin, vende passagem pra barco que não existe: quer comprar uma de verdade pros oito sobrinhos.
+**Gente:** **Doutora Quarenta**, manda no porto e no farol, não dorme em terra: quer saber o que há no barco dezenove. **Irmã Boia**, mergulhadora, desce pra ver se há passos: quer que os passos parem de ir só numa direção. **Lulu Peteca**, goblin, vende passagem pra barco que não existe: quer comprar uma de verdade pros oito sobrinhos.
 
 **Dizem que:** *Os barcos soltos afundam na névoa. Todos.* *Os barcos soltos chegam, e lá é tão bom que ninguém lembra de escrever.* *No barco dezenove ninguém adoece porque já morreram.*
 
@@ -375,7 +381,7 @@ Embaixo do velho Bosque dos cogumelos, os toupos que cavavam metrô passaram a c
 
 Eram a Linha Verde do metrô. Quando os trens pararam, o turno da noite continuou cavando, por hábito, e abriu a primeira cova por engano. Puseram nela uma colega, com o nome no capacete. Foi a única de todo o turno que não levantou. Alguém reparou.
 
-**Capital:** Terceiro Buraco. **Quem manda:** Um sindicato de coveiros. Greve é assunto de vida e morte. **Quem mora:** coveiros, rebrotados, miceliais e restantes.
+**Capital:** Terceiro Buraco. **Quem manda:** Um sindicato de coveiros. Greve é assunto de vida e morte. **Quem mora:** coveiros, rebrotados e restantes.
 
 **Quer:** enterrar todo mundo direito. **Costume:** quem morre aqui ganha cova, nome e uma piada.
 
@@ -383,7 +389,7 @@ Eram a Linha Verde do metrô. Quando os trens pararam, o turno da noite continuo
 - **Dormitório de Terra Fofa.** O melhor sono da região.
 - **Túnel Comprido.** Passa por baixo da Cinta. Quase.
 - **Assembleia.** Um buraco redondo com ótima acústica. Vota-se com a pá.
-- **O Avesso do Bosque.** Raiz e fio de cogumelo no teto. Os miceliais ouvem por ali, quando conseguem.
+- **O Avesso do Bosque.** Raiz e fio de cogumelo no teto. Os rebrotados encostam a orelha e ouvem por ali, quando conseguem.
 
 **Gente:** **Mestre Sete-Palmos**, presidente do sindicato, toupeira velha: quer nomes. Quarenta mil. **Dona Samambaia**, rebrotada, cuida da terra fofa: quer enterrar o marido, quando o achar. **Pazinha**, aprendiz, quinze anos, conta piada ruim em enterro: quer acertar uma.
 
@@ -398,17 +404,17 @@ Não estão no mapa porque pediram. Cada um tem um sinal na porta, uma coisa pra
 | Abrigo | Quem mora | O sinal | Troca | O problema |
 |---|---|---|---|---|
 | **Teatro Aurora**, no porão | Onze pessoas de seis povos | Uma máscara triste virada pra parede | Fantasia, corda, risada | Sopa pra sete |
-| **Torre da Rádio**, no topo | Vinte e três urutaus e uma antena | Uma pena presa com fita | Aviso de quem vem, de onde e quantos | A antena só alcança se alguém subir, de noite |
-| **A barca *Sem Pressa***, no canal | Sessenta capivanos e convidados | Não tem. Ela passa | Hortaliça, calma | Roçou em alguma coisa grande no fundo, duas vezes |
-| **Estufa Quatro** | Miceliais e rebrotados | Musgo em forma de seta | Remendo de carne | Metade deles responde a uma voz que os outros não ouvem |
-| **Garagem do Terceiro Subsolo** | Ciborgues e nomeados | Um farol que pisca três vezes | Bateria, luz, elevador | A energia vem de um lugar que ninguém foi conferir |
+| **Torre da Rádio**, no topo | Vinte e três operadores da Liga e uma antena | Uma fita vermelha na escada | Aviso de quem vem, de onde e quantos | A antena só alcança se alguém subir, de noite |
+| **A barca *Sem Pressa***, no canal | Sessenta hortelãos que não descem dela | Não tem. Ela passa | Hortaliça, calma | Roçou em alguma coisa grande no fundo, duas vezes |
+| **Estufa Quatro** | Rebrotados | Musgo em forma de seta | Remendo de carne | Metade deles responde a uma voz que os outros não ouvem |
+| **Garagem do Terceiro Subsolo** | Ciborgues e um enxame com insônia | Um farol que pisca três vezes | Bateria, luz, elevador | A energia vem de um lugar que ninguém foi conferir |
 | **A Última Feira**, no estacionamento | Goblins, quarenta e poucos | Uma placa de *fechado* bem torta | Tudo | O dono do estoque vem buscar toda lua nova. Eles pagam |
 | **Ramal Sete** | Cento e doze quitinos | Trilho polido | Túnel limpo, comida votada | Estão decidindo se elegem uma rainha. Sentem falta |
 | **Escola da Turma** | Trinta e sete crianças | Amarelinha com um número faltando | Informação | Têm um conviva na última fileira |
 | **Lavanderia Bem-Estar** | Ecos | Cheiro de sabão | Um lugar pra dizer adeus | Um deles não sabe que morreu, e ninguém quer ser quem conta |
-| **Hotel Meridiano**, oitavo andar | Bis e androides | Plaquinha de *não perturbe* | Cama, banho morno, educação | Os originais batem à porta toda noite, às dez |
-| **Telhado do Mercado** | Trinta e um alísios | Um lençol | Vista, recado de telhado em telhado | De tanto olhar pra cima, um deles pulou |
-| **A Boca** | Pálidos e cinzarros | Fumaça sem fogo | Calor, escuro, os dois juntos | A escada de baixo está fechada, e alguém bate |
+| **Hotel Meridiano**, oitavo andar | Funcionários que não foram embora | Plaquinha de *não perturbe* | Cama, banho morno, educação | Os hóspedes do sétimo sobem toda noite, às dez, pra reclamar do barulho |
+| **Telhado do Mercado** | Trinta e uma pessoas e um balão furado | Um lençol | Vista, recado de telhado em telhado | De tanto olhar pra cima, um deles pulou |
+| **A Boca** | Carvoeiros | Fumaça sem fogo | Calor, escuro, os dois juntos | A escada de baixo está fechada, e alguém bate |
 
 ### Entre um e outro
 

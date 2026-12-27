@@ -1,6 +1,6 @@
 # Cemitério das Fadas: Bestiário
 
-*Vinte e uma visitas.*
+*Vinte e duas visitas.*
 
 > **Só pra quem vai mestrar.** As fraquezas estão aqui. Quase todas pedem um nome, um gesto ou uma coisa que ninguém quer fazer.
 
@@ -18,7 +18,7 @@
 | Família | O que são | Quem |
 |---|---|---|
 | **Convivas** | Gente com uma ordem dentro | Conviva e suas variantes, Matilha Fria, A Fila, Sineiro, O Banquete |
-| **Mutantes** | Convivas que não puderam cumprir a ordem, e mudaram até poder | Nó de Gente, Espia-Muro, Salgado, Encharcado, Gaioleiro, Aprendiz |
+| **Mutantes** | Convivas que não puderam cumprir a ordem, e mudaram até poder | Nó de Gente, Geminado, Espia-Muro, Salgado, Encharcado, Gaioleiro, Aprendiz |
 | **O resto** | O que já existia, ou o que a guerra deixou ligado | Revoada, Carroça, Corpo-Seco, Bradador, Cabra-Cabriola, Varal, Pergunta-Duas-Vezes, Rei dos Ratos, Vitrine, A Moça do Poço |
 
 ### Por Ruído
@@ -41,6 +41,8 @@
 | 6 | O bonde passa, vazio e iluminado. O condutor cumprimenta |
 | 7 | Todos os pássaros de papel de uma escola, no chão, virados pro mesmo lado |
 | 8 | Alguém tricotou um cachecol pra estátua. Está quente ainda |
+
+> Há uma vigésima terceira visita. Ela pede licença pra entrar, e por isso não está neste livro. Está no fim de *Aventuras*.
 
 ## As criaturas
 

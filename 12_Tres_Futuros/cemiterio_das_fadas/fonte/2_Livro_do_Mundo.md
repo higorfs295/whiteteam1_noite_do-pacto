@@ -59,9 +59,15 @@ Chamavam-no **o Enjeitado**, ou Quebranto, ou coisa pior. Tinha garras nas duas 
 | **Está tudo bem, e nos esqueceram** | A outra metade | Já fizeram isso com muita gente | Alguém teria de dormir com isso |
 | **Estão vindo.** Leva tempo, é só isso | A gravação no rádio | A voz é calma | A voz é sempre a mesma, e tosse no mesmo lugar |
 | **Os barcos chegam.** Lá é tão bom que não escrevem | Quem está na fila do porto | Ninguém voltou pra desmentir | Ninguém voltou |
-| **O mundo mudou de lugar.** Só sobramos nós, flutuando | Um alísio com um lençol | Ele entende de coisas que flutuam | Ele chora quando diz |
+| **O mundo mudou de lugar.** Só sobramos nós, flutuando | Uma baloeira com um lençol | Ela entende de coisas que flutuam | Ela chora quando diz |
 
-Toda pessoa que veio de outra terra carrega uma pergunta: *e a minha casa?* O feral uiva pro sul. O teiú escreve relatórios endereçados. Os mareanos descem até onde dá e escutam. Quando um deles perguntar o que você acha, **cuidado com a resposta**.
+Toda pessoa que veio de outra terra carrega uma pergunta: *e a minha casa?* O feral uiva pro sul. O teiú escreve relatórios endereçados. O quitino vota, em voz alta, por parentes que não estão. Quando um deles perguntar o que você acha, **cuidado com a resposta**.
+
+### Quem falta
+
+Há povos de que ninguém vê um só rosto há mais de um ano. Existe uma lista deles na parede da Escola da Turma, feita pelas crianças, com a pergunta escrita em cima: *alguém viu?* Cada nome tem um espaço do lado. Todos os espaços estão vazios.
+
+Uns dizem que morreram na primeira semana. Outros, que foi antes, e que ninguém reparou. Outros, que estão bem, em algum lugar, com a porta fechada, fazendo uma lista igual com o nosso nome. **Não sabemos.** Se alguém lhe disser que sabe, pergunte como.
 
 ### A gravação
 
@@ -88,17 +94,17 @@ Não estão no mapa porque pediram. Cada um tem um sinal na porta, uma coisa pra
 | Abrigo | Quem mora | O sinal | Troca | O problema |
 |---|---|---|---|---|
 | **Teatro Aurora**, no porão | Onze pessoas de seis povos | Uma máscara triste virada pra parede | Fantasia, corda, risada | Sopa pra sete |
-| **Torre da Rádio**, no topo | Vinte e três urutaus e uma antena | Uma pena presa com fita | Aviso de quem vem, de onde e quantos | A antena só alcança se alguém subir, de noite |
-| **A barca *Sem Pressa***, no canal | Sessenta capivanos e convidados | Não tem. Ela passa | Hortaliça, calma | Roçou em alguma coisa grande no fundo, duas vezes |
-| **Estufa Quatro** | Miceliais e rebrotados | Musgo em forma de seta | Remendo de carne | Metade deles responde a uma voz que os outros não ouvem |
-| **Garagem do Terceiro Subsolo** | Ciborgues e nomeados | Um farol que pisca três vezes | Bateria, luz, elevador | A energia vem de um lugar que ninguém foi conferir |
+| **Torre da Rádio**, no topo | Vinte e três operadores da Liga e uma antena | Uma fita vermelha na escada | Aviso de quem vem, de onde e quantos | A antena só alcança se alguém subir, de noite |
+| **A barca *Sem Pressa***, no canal | Sessenta hortelãos que não descem dela | Não tem. Ela passa | Hortaliça, calma | Roçou em alguma coisa grande no fundo, duas vezes |
+| **Estufa Quatro** | Rebrotados | Musgo em forma de seta | Remendo de carne | Metade deles responde a uma voz que os outros não ouvem |
+| **Garagem do Terceiro Subsolo** | Ciborgues e um enxame com insônia | Um farol que pisca três vezes | Bateria, luz, elevador | A energia vem de um lugar que ninguém foi conferir |
 | **A Última Feira**, no estacionamento | Goblins, quarenta e poucos | Uma placa de *fechado* bem torta | Tudo | O dono do estoque vem buscar toda lua nova. Eles pagam |
 | **Ramal Sete** | Cento e doze quitinos | Trilho polido | Túnel limpo, comida votada | Estão decidindo se elegem uma rainha. Sentem falta |
 | **Escola da Turma** | Trinta e sete crianças | Amarelinha com um número faltando | Informação | Têm um conviva na última fileira |
 | **Lavanderia Bem-Estar** | Ecos | Cheiro de sabão | Um lugar pra dizer adeus | Um deles não sabe que morreu, e ninguém quer ser quem conta |
-| **Hotel Meridiano**, oitavo andar | Bis e androides | Plaquinha de *não perturbe* | Cama, banho morno, educação | Os originais batem à porta toda noite, às dez |
-| **Telhado do Mercado** | Trinta e um alísios | Um lençol | Vista, recado de telhado em telhado | De tanto olhar pra cima, um deles pulou |
-| **A Boca** | Pálidos e cinzarros | Fumaça sem fogo | Calor, escuro, os dois juntos | A escada de baixo está fechada, e alguém bate |
+| **Hotel Meridiano**, oitavo andar | Funcionários que não foram embora | Plaquinha de *não perturbe* | Cama, banho morno, educação | Os hóspedes do sétimo sobem toda noite, às dez, pra reclamar do barulho |
+| **Telhado do Mercado** | Trinta e uma pessoas e um balão furado | Um lençol | Vista, recado de telhado em telhado | De tanto olhar pra cima, um deles pulou |
+| **A Boca** | Carvoeiros | Fumaça sem fogo | Calor, escuro, os dois juntos | A escada de baixo está fechada, e alguém bate |
 
 ### Entre um e outro
 

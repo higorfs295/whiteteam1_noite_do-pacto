@@ -2,7 +2,7 @@
 
 # Cemitério das Fadas: Bestiário
 
-*Vinte e uma visitas.*
+*Vinte e duas visitas.*
 
 > **Só pra quem vai mestrar.** As fraquezas estão aqui. Quase todas pedem um nome, um gesto ou uma coisa que ninguém quer fazer.
 
@@ -20,7 +20,7 @@
 | Família | O que são | Quem |
 |---|---|---|
 | **Convivas** | Gente com uma ordem dentro | Conviva e suas variantes, Matilha Fria, A Fila, Sineiro, O Banquete |
-| **Mutantes** | Convivas que não puderam cumprir a ordem, e mudaram até poder | Nó de Gente, Espia-Muro, Salgado, Encharcado, Gaioleiro, Aprendiz |
+| **Mutantes** | Convivas que não puderam cumprir a ordem, e mudaram até poder | Nó de Gente, Geminado, Espia-Muro, Salgado, Encharcado, Gaioleiro, Aprendiz |
 | **O resto** | O que já existia, ou o que a guerra deixou ligado | Revoada, Carroça, Corpo-Seco, Bradador, Cabra-Cabriola, Varal, Pergunta-Duas-Vezes, Rei dos Ratos, Vitrine, A Moça do Poço |
 
 ### Por Ruído
@@ -43,6 +43,8 @@
 | 6 | O bonde passa, vazio e iluminado. O condutor cumprimenta |
 | 7 | Todos os pássaros de papel de uma escola, no chão, virados pro mesmo lado |
 | 8 | Alguém tricotou um cachecol pra estátua. Está quente ainda |
+
+> Há uma vigésima terceira visita. Ela pede licença pra entrar, e por isso não está neste livro. Está no fim de *Aventuras*.
 
 ## As criaturas
 
@@ -125,7 +127,7 @@ Soldado da Liga, de capacete e colete. O primeiro 7 ou mais contra ele tira 1, e
 
 **Carne** 3 · **Golpe** 2 · **Vêm** 1d4 por vez · *variante de Conviva*
 
-Foi mareano, ou andou meses embaixo d'água. Coberto de alga e craca. Na água age duas vezes. Fora dela, deixa um rastro molhado que os outros seguem.
+Foi marujo, ou caiu num canal, e andou meses embaixo d'água. Coberto de alga e craca. Na água age duas vezes. Fora dela, deixa um rastro molhado que os outros seguem.
 
 </div>
 
@@ -162,6 +164,42 @@ Sete ou oito convivas que se agarraram na mesma porta, no mesmo dia, e ninguém 
 **Carne** 24 · **Golpe** 4 · **Vêm** um, onde houve multidão · *variante de Nó de Gente*
 
 Quarenta corpos. É da altura de um sobrado e é **chefe**: age duas vezes por rodada. Quando para, escuta. Dentro dele alguém ainda conta até dez, devagar, pra se acalmar.
+
+</div>
+
+<div class="entrada">
+
+### Geminado
+
+<img src="arte/geminado.png" alt="Geminado" align="right" height="150">
+
+**Carne** 10 · **Golpe** 3 · **Vêm** um, sempre dentro de casa · *mutante, dois em um*
+
+Duas pessoas que se abraçaram quando a porta cedeu. A mordida pegou as duas ao mesmo tempo, e o Contágio não soube onde uma acabava. Emendou. São duas cabeças, quatro braços de tamanhos diferentes e uma costura no meio que não fecha direito. **Uma quer cumprir a ordem. A outra ainda não quer.** Discutem sem parar, em voz baixa, com a boca cheia.
+
+**Sinal.** Uma briga de casal no andar de cima, em cochicho. As duas vozes vêm do mesmo lugar.
+
+- **De quem é a vez.** No começo de cada rodada, role 1d6. De 1 a 4, manda a cabeça que morde: ataca duas vezes. Com 5 ou 6, manda a outra: ela segura os próprios braços e diz *corre*.
+- **Abraço de quatro braços.** Quem ele agarrar só se solta com Força, 7 ou mais. Com ajuda, 4 ou mais.
+- **Nunca de costas.** Não dá pra surpreendê-lo. Um dos dois está sempre olhando.
+
+**Como age.** Anda de cômodo em cômodo, arrumando a casa e desarrumando atrás. Se ouvir alguém, vêm os dois, um puxando e o outro freando.
+
+**Fraqueza.** Fale só com a que não quer, pelo nome. Faça-lhe uma pergunta que ela precise pensar pra responder: *onde vocês se conheceram?* Enquanto ela conta, o corpo inteiro para pra ouvir.
+
+**Deixa.** Duas alianças soldadas. Quem as separar com cuidado ganha dois nomes, e os dois servem.
+
+</div>
+
+<div class="entrada variante">
+
+#### Geminado em Acordo
+
+<img src="arte/geminado_acordo.png" alt="Geminado em Acordo" align="right" height="100">
+
+**Carne** 14 · **Golpe** 4 · **Vêm** um, sempre dentro de casa · *variante de Geminado*
+
+O dia em que a segunda cabeça cansou de dizer não. Não discute mais, e é por isso que ninguém o ouve chegar. Age duas vezes por rodada, sem sorteio. A pergunta ainda funciona, uma vez, e quem responde chora.
 
 </div>
 
@@ -241,7 +279,7 @@ Dormiu num lugar que inundou e foi enchendo. É redondo, translúcido, e dá pra
 - **Afogar.** Se agarrar alguém, puxa pra dentro da própria barriga: 2 de Carne por rodada. Dá pra ver a pessoa lá.
 - **Pressão.** Quando morre, estoura. Quem estiver perto rola Pés ou perde o que tem nas mãos.
 
-**Como age.** Procura calor pra apagar. Fogueira, fogão, cinzarro. Depois procura quem estava em volta.
+**Como age.** Procura calor pra apagar. Fogueira, fogão, vela de reza. Depois procura quem estava em volta.
 
 **Fraqueza.** Um furo pequeno, embaixo. Leva dez minutos pra esvaziar, e enquanto esvazia ele anda atrás de você, cada vez mais devagar.
 

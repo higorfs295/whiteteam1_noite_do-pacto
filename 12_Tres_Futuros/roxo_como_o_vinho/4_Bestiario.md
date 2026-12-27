@@ -36,6 +36,8 @@
 | 5 | A sombra do lustre tem gente pendurada |
 | 6 | O gato do imperador rosna pra uma cadeira vazia. A cadeira recua |
 
+> A vigésima primeira criatura não está neste livro. Se alguém perguntar por ela, feche-o devagar e abra *Aventuras* no fim.
+
 ## As criaturas
 
 <div class="entrada">
@@ -171,7 +173,7 @@ Nascem na borra da vindima, bêbadas desde o ovo. Voam em curva e brigam entre s
 
 **Como age.** Seguem o doce. Atacam quem abana.
 
-**Fraqueza.** Açúcar num prato, em outra sala. Ou uma abelhuda falando com firmeza.
+**Fraqueza.** Açúcar num prato, em outra sala. Ou uma vespa de verdade, das abelhudas, falando com firmeza.
 
 **Deixa.** Mel de bagaço. Uma colher é uma taça.
 
@@ -473,7 +475,7 @@ O único que não quer o trono. Quer que os outros trinta parem. Luta melhor que
 
 **Corpo** 9 · **Nome** 4 · **Guarda** 2 · **Dano** 3 · *guardiã*
 
-Mora embaixo da ponte de raiz. É de raiz também, dos joelhos pra baixo, e usa a alfândega como avental. Já foi três trolls e uma solteirona. Cobra de todos o mesmo: alguma coisa que você vai sentir falta.
+Mora embaixo da ponte de raiz. É de raiz também, dos joelhos pra baixo, e usa a alfândega como avental. Já foi três pontes menores e uma solteirona. Cobra de todos o mesmo: alguma coisa que você vai sentir falta.
 
 **Sinal.** Um cofrinho do tamanho de um boi, no meio do caminho.
 

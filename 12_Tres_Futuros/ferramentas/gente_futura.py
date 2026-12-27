@@ -6,7 +6,6 @@ adereços novos. Assim quem migra de um jogo pro outro reconhece a mesma mão.
 """
 import feras_futuras                                    # noqa: F401  (põe a pasta 09 no caminho)
 from pixel import Sprite, tom
-from feras_abismo import jejuador
 import gente
 from gente import corpo, cauda, CABECAS
 
@@ -132,6 +131,25 @@ def _mordida(s, y, c, q):
     s.px("#7ac85a", (7, c + 8), (8, c + 9), (9, c + 7), (7, c + 6), (10, y + 9), (11, y + 8)).px("#f4f0e0", (16, c + 10), (14, c + 10))
 
 
+def _brotos(s, y, c, q):
+    s.lin([(9, y + 1), (5, y - 3), (4, y - 8)], "#4f8a4c", 2).px("#f4a8d8", (4, y - 9), (3, y - 8), (5, y - 8), (6, y - 3)).px("#f0d060", (4, y - 8)).px("#7ad070", (3, y - 5), (6, y - 5), (7, y + 1))
+
+
+def _cacto(s, y, c, q):
+    for i, (x, k) in enumerate(((5, c + 1), (4, c + 5), (4, y + 2), (4, y + 6), (8, c - 1), (18, y + 3))):
+        s.lin([(x + 2, k + 1), (x - 1, k - 2)], "#f0ead0")
+    s.px("#ffd84a", (9, c - 2), (10, c - 3), (11, c - 2), (10, c - 1)).px("#ff9a3a", (10, c - 2))
+
+
+def _maracuja(s, y, c, q):
+    s.lin([(8, y + 1), (14, y + 5), (9, y + 9)], "#3a6a32").px("#f0e8ff", (13, y + 3), (15, y + 3), (13, y + 5), (15, y + 5)).px("#8a4ad0", (14, y + 3), (14, y + 5), (13, y + 4), (15, y + 4)).px("#f0d060", (14, y + 4)).px("#8a4ad0", (9, c + 2), (8, c + 3), (10, c + 3)).px("#f0d060", (9, c + 3))
+
+
+def _pintas(s, y, c, q):
+    for x, k in ((8, 1), (14, 1), (7, 5), (11, 4), (15, 5), (9, 8), (13, 8)):
+        s.px("#120c0c", (x, y + k), (x + 1, y + k), (x, y + k + 1), (x + 1, y + k + 1))
+
+
 def _ferrao(s, y, c, q):
     for i in (2, 5, 8):
         s.lin([(8, y + i), (15, y + i)], "#2a1a10")
@@ -206,6 +224,16 @@ ROXO = {
     "abelhudo": dict(cabeca="abelha", baixo=2, pele="#e0a83a", roupa="#e8b84a", calca="#2a1a10", asas="#e8f0f4", asas2="#b8c8d0", extra=_ferrao),
     "taceiro": dict(cabeca="taca", baixo=2, pele="#cfe4ee", roupa="#a8c8d8", calca="#88a8bc", bota="#d8b45a", cinto="#d8b45a"),
 }
+# linhagens que mudam a silhueta; as outras usam o corpo do povo
+ROXO |= {
+    "enxertado_fabrica": dict(cabeca="androide", pele="#d8d0c8", cabelo="#4a7a4a", penteado="franja", roupa="#e0d4bc", calca="#5a6a7a", cinto="#4f8a4c", olho="#a8e08a", bota="#8a9aa8", extra=gente.dois(_flores, _brotos)),
+    "espinhado_queixada": dict(cabeca="lobo", pele="#6a7a5a", juba="#3a4a34", focinho=21, presao=True, roupa="#8a6a3a", calca="#3a3428", bota="#2e3428", larg=2, baixo=2, olho="#ffd84a", extra=_cacto),
+    "espinhado_sucuri": dict(cabeca="sucuri", pele="#6a8a5a", roupa="#5a3a6a", calca="#4a6a3a", bota="#4a6a3a", extra=gente.dois(cauda("#6a8a5a", 4), _maracuja)),
+    "abelhudo_vespa": dict(cabeca="abelha", pele="#e8d040", roupa="#1c1814", calca="#e8d040", bota="#1c1814", asas="#d8e4ec", asas2="#8a9aa8", extra=_ferrao),
+    "abelhudo_joaninha": dict(cabeca="abelha", baixo=4, larg=2, pele="#2a1c1c", roupa="#c8302a", calca="#1c1414", asas="#e05a4a", asas2="#1a1010", extra=_pintas),
+    "abelhudo_formiga": dict(cabeca="abelha", baixo=3, pele="#3a2a30", roupa="#2a1c22", calca="#1c1218", bota="#1c1218", cinto="#8a5a4a", extra=gente.quatro_bracos),
+    "feral_queixada": gente.LINHAGENS["feral_queixada"], "feral_sucuri": gente.LINHAGENS["feral_sucuri"], "goblin_hob": gente.LINHAGENS["hobgoblin"],
+}
 CEMITERIO = {
     "restante": dict(pele="#b08468", cabelo="#3a2c24", penteado="tranca", roupa="#5a5a48", calca="#3a3a34", capa="#4a4038", olho="#1a1a1a"),
     "meiomordido": dict(pele="#9aa888", cabelo="#2a2a24", penteado="curto", roupa="#6a5a4a", calca="#3a3630", olho="#5a8a2a", extra=_mordida),
@@ -235,7 +263,6 @@ INFERNO = {
     "candil": dict(cabeca="candil", baixo=5, pele="#2a2a38", roupa="#4a3a2a", calca="#2a2430"),
     "visgo": visgo,
     "larvo": dict(cabeca="larvo", baixo=3, larg=2, pele="#f0ece0", roupa="#8a9a8a", calca="#e0dccc", bota="#d0ccb8", gola="#ffffff"),
-    "jejuador": jejuador,
     "avulsa": avulsa,
     "humano": dict(pele="#9a6444", cabelo="#2a1a14", penteado="tranca", roupa="#7a6a58", calca="#4a4038", capa="#5a4a40", olho="#1a1010", extra=gente.lanterna),
     "feerico": dict(pele="#e8c0d0", cabelo="#c8c0e8", penteado="longo", roupa="#4a4a58", manto=True, asas="#e8f0f8", asas2="#c8d8f8", olho="#6a3ac0", extra=_capuz),

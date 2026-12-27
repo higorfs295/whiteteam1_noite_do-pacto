@@ -375,7 +375,7 @@
     150,
     46
    ],
-   "historia": "A Liga se juntou em nove dias, o que nunca tinha acontecido: ferais, vértices, teiús, goblins e alísios no mesmo mapa. A guerra durou uma estação. Na última noite, tomaram o palácio, e o dono da festa caiu com a espada na mão. Festejaram por quatro minutos. Então repararam que os convidados continuavam de pé.",
+   "historia": "A Liga se juntou em nove dias, o que nunca tinha acontecido: ferais, vértices, teiús, goblins e toupos no mesmo mapa. A guerra durou uma estação. Na última noite, tomaram o palácio, e o dono da festa caiu com a espada na mão. Festejaram por quatro minutos. Então repararam que os convidados continuavam de pé.",
    "gente": [
     [
      "General Terceira",
@@ -418,7 +418,7 @@
    ],
    "capital": "Quarenta",
    "governo": "Uma médica do porto com autoridade pra afundar navio.",
-   "povos": "restantes, mareanos, goblins e contrabandistas",
+   "povos": "restantes, goblins e contrabandistas",
    "quer": "Que alguém fique quarenta dias sem adoecer.",
    "costume": "Ninguém aperta mão. Trocam-se nós de corda.",
    "texto": "A última saída por mar, é o que dizem. Quem chega fica quarenta dias num barco ancorado, com comida, livro ruim e um sino. Quem não adoece é solto na névoa. **Nenhum barco solto mandou notícia até hoje.** O porto existe pra salvar gente. Também existe pra decidir quem.",
@@ -441,7 +441,7 @@
     ],
     [
      "Mercado de Nós",
-     "Cada nó de corda vale um favor. Os mareanos leem tudo o que você já deveu."
+     "Cada nó de corda vale um favor. As velhas do cais leem, no tato, tudo o que você já deveu."
     ]
    ],
    "esconde": "Cinquenta e oito dos sessenta e um barcos soltos **chegaram**. As pessoas estão vivas, num acampamento no norte de Urrana, e escrevem toda semana. A Liga recolhe as cartas: tem medo de que, sabendo que dá certo, venham todos. E no barco dezenove ninguém adoece mesmo. A médica não sabe por quê, e tem uma fila de gente querendo o sangue deles.",
@@ -463,7 +463,7 @@
     ],
     [
      "Irmã Boia",
-     "mareana, mergulha pra ver se há passos",
+     "mergulhadora, desce pra ver se há passos",
      "que os passos parem de ir só numa direção"
     ],
     [
@@ -571,7 +571,7 @@
    ],
    "capital": "Terceiro Buraco",
    "governo": "Um sindicato de coveiros. Greve é assunto de vida e morte.",
-   "povos": "coveiros, rebrotados, miceliais e restantes",
+   "povos": "coveiros, rebrotados e restantes",
    "quer": "Enterrar todo mundo direito.",
    "costume": "Quem morre aqui ganha cova, nome e uma piada.",
    "texto": "Embaixo do velho Bosque dos cogumelos, os toupos que cavavam metrô passaram a cavar cova. Têm um plano: enterrar cada conviva, um por um, com o nome certo. São quarenta mil. Já fizeram trezentos e doze.",
@@ -594,7 +594,7 @@
     ],
     [
      "O Avesso do Bosque",
-     "Raiz e fio de cogumelo no teto. Os miceliais ouvem por ali, quando conseguem."
+     "Raiz e fio de cogumelo no teto. Os rebrotados encostam a orelha e ouvem por ali, quando conseguem."
     ]
    ],
    "esconde": "Enterrar com o nome certo funciona: aquele conviva não levanta mais. É a única cura em larga escala que existe, e ninguém acredita no sindicato.",
@@ -815,34 +815,12 @@
    "grupo": "restou"
   },
   {
-   "id": "geminado",
-   "grupo": "mutante",
-   "nome": "Geminado",
-   "plural": "Geminados",
-   "origem": "Dois que foram mordidos no mesmo abraço",
-   "texto": "O Contágio entrou em duas pessoas ao mesmo tempo, não soube qual levar e parou, confuso. Quando a febre passou, eram um corpo largo com dois rostos, quatro braços de tamanhos diferentes e uma discussão em andamento. Foram os primeiros mutantes que pediram pra entrar em vez de arrombar.",
-   "vive": "Há uns sessenta em todo o Domínio. Alguns eram casados, e melhorou. Alguns eram ladrão e guarda. Assinam com dois nomes e votam duas vezes, o que já derrubou um conselho em Galeria Nove.",
-   "nomes": "Ana-e-Elias, Os Pereira, Dito-e-Feito, Lia-mais-Uma, Irmãos Cunha",
-   "tracos": [
-    [
-     "Um dorme, outro vigia",
-     "Você nunca é pego de surpresa e pode fazer a guarda da noite sem perder o descanso."
-    ],
-    [
-     "Consenso",
-     "Uma vez por saída, role a mesma coisa duas vezes e fique com a melhor. Vocês discutem em voz alta: o Ruído sobe 1."
-    ]
-   ],
-   "peso": "Tudo o que é feito pra um precisa servir em dois: você come por dois, e porta estreita rola um passo abaixo.",
-   "trato": "Cumprimente os dois rostos. Na mesma ordem, sempre."
-  },
-  {
    "id": "rebrotado",
-   "grupo": "mutante",
+   "grupo": "restou",
    "nome": "Rebrotado",
    "plural": "Rebrotados",
-   "origem": "Mordidos que um cogumelo salvou, sem perguntar",
-   "texto": "No Bosque de Baixo, os miceliais taparam garra no peito com o que tinham: eles mesmos. Em metade dos casos deu certo. Onde faltava carne cresceu musgo, orelha-de-pau e um ramo ou outro que dá flor em hora errada. O Contágio continua lá, plantado, e não vai a lugar nenhum.",
+   "origem": "Mordidos que a terra do Bosque de Baixo salvou, sem perguntar",
+   "texto": "Caíram feridos num pedaço do Bosque onde ninguém pisava, e o chão tapou o buraco no peito com o que tinha. Em metade dos casos deu certo. Onde faltava carne cresceu musgo, orelha-de-pau e um ramo ou outro que dá flor em hora errada. O Contágio continua lá, plantado, e não vai a lugar nenhum. São raros, são mutantes, e nenhum guichê sabe em que fila eles entram.",
    "vive": "Tomam sol de manhã, em fila, sem camisa e sem conversa. Podam-se uns aos outros, o que é a maior intimidade que existe. Trabalham com os coveiros, porque a terra os reconhece.",
    "nomes": "Broto, Dona Samambaia, Orelha-de-Pau, Hera, Seu Musgo Novo",
    "tracos": [
@@ -879,106 +857,6 @@
    "trato": "Bata dois dedos na mesa, sem som, e espere ele bater de volta."
   },
   {
-   "id": "mareano",
-   "grupo": "antigo",
-   "nome": "Mareano",
-   "plural": "Mareanos",
-   "origem": "Do porto, dos canais e de uma cidade afundada que não responde",
-   "texto": "Conversavam por luz com os parentes do fundo, até a noite em que o fundo se encheu de passos. Hoje tapam as guelras com pano e fazem turno olhando a água. São a razão de ainda haver peixe, e barco.",
-   "tracos": [
-    [
-     "Embaixo d'água",
-     "Você respira, enxerga e luta no fundo sem descer dado nenhum."
-    ],
-    [
-     "Falar por luz",
-     "Quem estiver vendo você entende tudo o que disser, sem som. Combinar coisas nunca custa Ruído."
-    ]
-   ],
-   "peso": "Dois dias sem entrar na água e todos os seus dados caem um passo. E na água há gente andando.",
-   "trato": "Molhe a mão antes de apertar a dele."
-  },
-  {
-   "id": "nomeado",
-   "grupo": "antigo",
-   "nome": "Nomeado",
-   "plural": "Nomeados",
-   "origem": "Máquinas que ficaram ligadas quando a cidade apagou",
-   "texto": "Eram caixa de banco, poste, elevador. Alguém lhes deu nome, elas acordaram, e depois esse alguém foi mordido. Muitas continuam no lugar, esperando que a pessoa volte pra dizer o nome outra vez. As que andam andam por isso.",
-   "tracos": [
-    [
-     "Modo de espera",
-     "Desligue-se. Pra qualquer criatura, você é um objeto até alguém tocar em você."
-    ],
-    [
-     "Função de origem",
-     "Escolha o aparelho que você foi. Fazer aquilo nunca pede rolagem."
-    ]
-   ],
-   "peso": "Remédio e sopa não recuperam a sua Carne. Só peça, e cada peça custa 2 rações.",
-   "trato": "Pergunte quem lhe deu o nome. Depois ouça."
-  },
-  {
-   "id": "urutau",
-   "grupo": "antigo",
-   "nome": "Urutau",
-   "plural": "Urutaus",
-   "origem": "Da Torre da Rádio, vinte e três ao todo",
-   "texto": "Ficam no alto, imóveis, de olho fechado, e contam quantos passam. Foram os primeiros a ver o que vinha. Gritaram a noite inteira, e o grito chamou o resto. Nenhum deles gosta de falar dessa parte.",
-   "tracos": [
-    [
-     "Olho fechado",
-     "Escuro, fumaça e neblina não descem os seus dados."
-    ],
-    [
-     "Galho",
-     "Imóvel e encostado em alguma coisa, você não é visto por nada que não esteja procurando você pelo nome."
-    ]
-   ],
-   "peso": "Quando você perde 3 de Carne de uma vez, o lamento escapa: o Ruído sobe 2.",
-   "trato": "Não elogie a voz."
-  },
-  {
-   "id": "micelial",
-   "grupo": "antigo",
-   "nome": "Micelial",
-   "plural": "Miceliais",
-   "origem": "Do Bosque de Baixo, o que sobrou da conversa",
-   "texto": "Pensavam juntos num fio de quatrocentos quilômetros. A guerra salgou a metade dele. Cada um ainda diz *nós*, mas às vezes para no meio da frase, à procura de alguém que respondia dali. Tapam ferida dos outros com pedaço de si e não acham isso generoso.",
-   "tracos": [
-    [
-     "Fio no chão",
-     "Com o pé na terra, você sabe quantos estão andando num raio de um quarteirão, e pra onde."
-    ],
-    [
-     "Remendo",
-     "Uma vez por dia, passe 2 da sua Carne pra outra pessoa."
-    ]
-   ],
-   "peso": "Fogo tira o dobro de Carne de você, e o seu cheiro de queimado sobe o Ruído em 1.",
-   "trato": "Fale com ele no plural. Ele vai agradecer no plural."
-  },
-  {
-   "id": "cinzarro",
-   "grupo": "antigo",
-   "nome": "Cinzarro",
-   "plural": "Cinzarros",
-   "origem": "Das velhas Crateras, onde ainda há brasa embaixo da neve",
-   "texto": "Herdeiros da Corte da Brasa. Apagam e reacendem, e a cada vez esquecem alguma coisa. Nesta guerra alguns reacenderam tanto que já não sabem de que lado estavam, e ajudam todo mundo por via das dúvidas.",
-   "tracos": [
-    [
-     "Reacender",
-     "Com 0 de Carne, você apaga. Uma hora depois volta com 2, e o grupo escolhe uma lembrança sua que se perdeu."
-    ],
-    [
-     "Lareira",
-     "Um cômodo com você dentro está quente. Quem dormir ali recupera 1 de Carne a mais."
-    ]
-   ],
-   "peso": "Você é a coisa mais quente do quarteirão. À noite, ao ar livre, os convivas chegam uma marca de Ruído mais cedo.",
-   "trato": "Conte-lhe uma história que vocês viveram juntos. Ele talvez precise dela."
-  },
-  {
    "id": "eco",
    "grupo": "antigo",
    "nome": "Eco",
@@ -997,26 +875,6 @@
    ],
    "peso": "Se alguém gritar o seu nome completo, você responde, alto, onde estiver.",
    "trato": "Convide-o pra sentar. Ele não precisa, e nota."
-  },
-  {
-   "id": "capivano",
-   "grupo": "antigo",
-   "nome": "Capivano",
-   "plural": "Capivanos",
-   "origem": "De uma barca que não encosta",
-   "texto": "Os canais pararam, eles não. A barca *Sem Pressa* anda em círculos há catorze meses com sessenta capivanos, uma horta e qualquer um que peça com calma. Nunca foi atacada. Ninguém entende por quê, e eles acham a pergunta agitada.",
-   "tracos": [
-    [
-     "Bicho senta perto",
-     "Nenhum animal ataca primeiro um grupo em que você esteja, nem a Revoada."
-    ],
-    [
-     "Respira",
-     "Uma vez por saída, diga alguma coisa sensata: o Ruído cai 2."
-    ]
-   ],
-   "peso": "Você não corre. Na fuga, o seu dado de Pés cai um passo.",
-   "trato": "Sente-se antes de falar."
   },
   {
    "id": "feral",
@@ -1079,26 +937,6 @@
    "trato": "Não pergunte quanto custou."
   },
   {
-   "id": "androide",
-   "grupo": "antigo",
-   "nome": "Androide",
-   "plural": "Androides",
-   "origem": "Pessoas de fábrica, ainda de crachá",
-   "texto": "Já saíram da caixa dando bom-dia, e continuam dando. Trabalhavam em recepção, hospital, creche. Quando a cidade caiu, muitos terminaram o turno, limparam o balcão e só depois perguntaram pra onde ir. Lembram do rosto de todos os clientes. Muitos agora têm presas.",
-   "tracos": [
-    [
-     "Em que posso ajudar",
-     "Enquanto você estiver servindo alguma coisa a alguém, os convivas tratam você como mobília."
-    ],
-    [
-     "Cadastro",
-     "Você sabe o nome de quem já atendeu. Uma vez por saída, um conviva é um deles."
-    ]
-   ],
-   "peso": "Pedido com *por favor* pede uma rolagem de Peito pra recusar. Todo mundo no abrigo já descobriu.",
-   "trato": "Diga obrigado. Eles contam."
-  },
-  {
    "id": "enxame",
    "grupo": "antigo",
    "nome": "Enxame",
@@ -1119,26 +957,6 @@
    "trato": "Dirija-se ao rosto que ele montou. Deu trabalho."
   },
   {
-   "id": "bis",
-   "grupo": "antigo",
-   "nome": "Bis",
-   "plural": "Bis",
-   "origem": "Segundas vias, com o original à solta",
-   "texto": "Foram cultivados pra substituir alguém. A maioria desses alguéns está lá fora, cinza-esverdeada, repetindo a rotina, e anda sempre um pouco na direção do seu bis. Eles sabem a hora em que o original passa pela janela. Alguns acenam.",
-   "tracos": [
-    [
-     "Caber no lugar",
-     "Você tem as lembranças do original até a véspera da guerra. Diga um lugar da cidade: você sabe entrar nele."
-    ],
-    [
-     "Mesmo sangue",
-     "Uma vez por sessão, uma transfusão sua tira 1 marca de Contágio de alguém. Você perde 2 de Carne."
-    ]
-   ],
-   "peso": "O seu original é um conviva e está vindo. O mestre sabe onde ele está hoje.",
-   "trato": "Pergunte do que *ele* gosta, e não o outro."
-  },
-  {
    "id": "quitino",
    "grupo": "antigo",
    "nome": "Quitino",
@@ -1157,46 +975,6 @@
    ],
    "peso": "Sozinho, sem ninguém à vista, o seu dado de Peito cai dois passos.",
    "trato": "Vote em alguma coisa com ele. Qualquer coisa."
-  },
-  {
-   "id": "palido",
-   "grupo": "antigo",
-   "nome": "Pálido",
-   "plural": "Pálidos",
-   "origem": "De muito embaixo, subiram pra ver o que era o barulho",
-   "texto": "Desceram há quatro séculos e fecharam a porta. Subiram agora porque alguém batia do lado de baixo, e acharam este lado pior. Andam cobertos, falam pouco e são os únicos que não estranham o silêncio.",
-   "tracos": [
-    [
-     "Sem luz",
-     "Você não precisa dela. No escuro completo, o seu dado de Pés sobe um passo."
-    ],
-    [
-     "Ouvir pedra",
-     "Com o ouvido no chão, você sabe o que há embaixo: oco, água, gente ou coisa."
-    ]
-   ],
-   "peso": "De dia, a céu aberto, tudo o que você rola cai um passo, a menos que esteja coberto dos pés à cabeça.",
-   "trato": "Baixe a lanterna. Baixe mais."
-  },
-  {
-   "id": "alisio",
-   "grupo": "antigo",
-   "nome": "Alísio",
-   "plural": "Alísios",
-   "origem": "Do vento, numa manhã em que a escada subiu sem eles",
-   "texto": "Estavam de visita quando as Varandas recolheram as escadas. São trinta e um. Vivem em telhado, amarram-se ao dormir e, toda manhã clara, sobem até o ponto mais alto e agitam um lençol. Nunca viram resposta. Continuam lavando o lençol.",
-   "tracos": [
-    [
-     "Leve",
-     "Queda não machuca você. Fio, varal e galho fino aguentam o seu peso."
-    ],
-    [
-     "Mudar o vento",
-     "Uma vez por saída, o cheiro do grupo vai pra outro lado. Os convivas também."
-    ]
-   ],
-   "peso": "Você pesa o que pesa um gato. Se for agarrado, solte-se com o dado de Força um passo abaixo.",
-   "trato": "Fale do céu de lá. Ele sabe que você está sendo gentil."
   },
   {
    "id": "teiu",
@@ -1659,7 +1437,7 @@
      "nome": "Conviva do Fundo",
      "carne": 3,
      "golpe": 2,
-     "muda": "Foi mareano, ou andou meses embaixo d'água. Coberto de alga e craca. Na água age duas vezes. Fora dela, deixa um rastro molhado que os outros seguem."
+     "muda": "Foi marujo, ou caiu num canal, e andou meses embaixo d'água. Coberto de alga e craca. Na água age duas vezes. Fora dela, deixa um rastro molhado que os outros seguem."
     }
    ],
    "sinal": "Um barulho doméstico no lugar errado: gaveta, colher, chinelo.",
@@ -1700,6 +1478,43 @@
      "carne": 24,
      "golpe": 4,
      "muda": "Quarenta corpos. É da altura de um sobrado e é **chefe**: age duas vezes por rodada. Quando para, escuta. Dentro dele alguém ainda conta até dez, devagar, pra se acalmar."
+    }
+   ]
+  },
+  {
+   "id": "geminado",
+   "nome": "Geminado",
+   "papel": "mutante, dois em um",
+   "carne": 10,
+   "golpe": 3,
+   "vem": "um, sempre dentro de casa",
+   "familia": "mutante",
+   "texto": "Duas pessoas que se abraçaram quando a porta cedeu. A mordida pegou as duas ao mesmo tempo, e o Contágio não soube onde uma acabava. Emendou. São duas cabeças, quatro braços de tamanhos diferentes e uma costura no meio que não fecha direito. **Uma quer cumprir a ordem. A outra ainda não quer.** Discutem sem parar, em voz baixa, com a boca cheia.",
+   "hab": [
+    [
+     "De quem é a vez",
+     "No começo de cada rodada, role 1d6. De 1 a 4, manda a cabeça que morde: ataca duas vezes. Com 5 ou 6, manda a outra: ela segura os próprios braços e diz *corre*."
+    ],
+    [
+     "Abraço de quatro braços",
+     "Quem ele agarrar só se solta com Força, 7 ou mais. Com ajuda, 4 ou mais."
+    ],
+    [
+     "Nunca de costas",
+     "Não dá pra surpreendê-lo. Um dos dois está sempre olhando."
+    ]
+   ],
+   "fraq": "Fale só com a que não quer, pelo nome. Faça-lhe uma pergunta que ela precise pensar pra responder: *onde vocês se conheceram?* Enquanto ela conta, o corpo inteiro para pra ouvir.",
+   "sinal": "Uma briga de casal no andar de cima, em cochicho. As duas vozes vêm do mesmo lugar.",
+   "como": "Anda de cômodo em cômodo, arrumando a casa e desarrumando atrás. Se ouvir alguém, vêm os dois, um puxando e o outro freando.",
+   "deixa": "Duas alianças soldadas. Quem as separar com cuidado ganha dois nomes, e os dois servem.",
+   "var": [
+    {
+     "id": "geminado_acordo",
+     "nome": "Geminado em Acordo",
+     "carne": 14,
+     "golpe": 4,
+     "muda": "O dia em que a segunda cabeça cansou de dizer não. Não discute mais, e é por isso que ninguém o ouve chegar. Age duas vezes por rodada, sem sorteio. A pergunta ainda funciona, uma vez, e quem responde chora."
     }
    ]
   },
@@ -1792,7 +1607,7 @@
    ],
    "fraq": "Um furo pequeno, embaixo. Leva dez minutos pra esvaziar, e enquanto esvazia ele anda atrás de você, cada vez mais devagar.",
    "sinal": "O chão está molhado, e não choveu. As lâmpadas estalam.",
-   "como": "Procura calor pra apagar. Fogueira, fogão, cinzarro. Depois procura quem estava em volta.",
+   "como": "Procura calor pra apagar. Fogueira, fogão, vela de reza. Depois procura quem estava em volta.",
    "deixa": "Um peixe vivo. E alguém, às vezes, também.",
    "familia": "mutante"
   },
@@ -2269,8 +2084,8 @@
    ]
   },
   {
-   "nome": "Ana-e-Elias",
-   "especie": "Geminado",
+   "nome": "Acanto Segundo",
+   "especie": "Segunda via",
    "oficio": "Varredor",
    "dados": [
     "d10",
@@ -2278,9 +2093,9 @@
     "d6",
     "d8"
    ],
-   "meios": "Varrer d8, Discutir d6, Vassoura d6",
+   "meios": "Varrer d8, Etiqueta d6, Vassoura d6",
    "talento": "De costas pra parede",
-   "segredo": "Estavam se separando naquela tarde. Ainda não decidiram quem fica com a casa.",
+   "segredo": "É a segunda via do príncipe herdeiro do Espinho. Varre porque ninguém nunca pediu isso ao original, e é a primeira coisa que faz melhor do que ele.",
    "poderes": [
     "Fio vermelho"
    ]
@@ -2558,7 +2373,7 @@
   },
   {
    "nome": "Comitê da Saída",
-   "quem": "Engenheiros, contrabandistas e um alísio com um lençol.",
+   "quem": "Engenheiros, contrabandistas e uma baloeira com um lençol.",
    "rosto": "Doutora Fresta",
    "quer": "Um caminho pra fora, e a coragem de contar o que houver lá",
    "faz": "Cavam, mergulham, soltam balão",
@@ -2586,7 +2401,7 @@
    "nome": "Urrana",
    "antes": "A terra dos ferais. Perdeu uma praia e ganhou um muro de fogo",
    "texto": "Vivíssima. As matilhas recuaram duas léguas do litoral norte e acenderam uma linha de fogueira que não se apaga há sete meses. Ao sul dela, a vida é quase a de sempre: feira, briga de família, rio cheio. Quem chega nos barcos do porto fica num acampamento limpo, com escola e cerca. Podem sair quando quiserem, desde que assinem que nunca saíram de lugar nenhum.",
-   "quem": "Ferais, humanos, capivanos e cinquenta e oito barcos de gente que você talvez conheça",
+   "quem": "Ferais, gente de fronteira e cinquenta e oito barcos de gente que você talvez conheça",
    "quer": "Que o mar pare de trazer visita",
    "lugares": [
     [
@@ -2623,7 +2438,7 @@
    "nome": "Vértice",
    "antes": "A terra das máquinas. É a sede da Liga e escreve as notícias",
    "texto": "Funciona. As luzes piscam, o café é quente e o jornal diz que a situação nas Cortes está *estável*. Há convivas na Ponta Sul, atrás de uma cerca com anúncio. O governo fala em exercício de segurança. As empresas falam em oportunidade: três delas já registraram a palavra *conviva*.",
-   "quem": "Androides, ciborgues, enxames, bis e humanos de crachá",
+   "quem": "Ciborgues, enxames e gente de crachá",
    "quer": "Que ninguém pergunte dos três mil soldados do lado de dentro",
    "lugares": [
     [
@@ -2733,8 +2548,8 @@
   {
    "nome": "As Varandas",
    "antes": "A terra do vento. Recolheram as escadas e não desceram mais",
-   "texto": "Do alto se vê tudo: o Domínio verde-escuro, o muro branco, as fogueiras. Os alísios foram os primeiros a entender o tamanho da coisa e os primeiros a puxar a corda. Têm vergonha disso. Há uma sala onde alguém anota, toda manhã clara, os lençóis que se agitam lá embaixo. São trinta e um. O nome da sala é Culpa.",
-   "quem": "Alísios, urutaus e gente que subiu na última corda",
+   "texto": "Do alto se vê tudo: o Domínio verde-escuro, o muro branco, as fogueiras. Quem estava lá em cima foi o primeiro a entender o tamanho da coisa e o primeiro a puxar a corda. Têm vergonha disso. Há uma sala onde alguém anota, toda manhã clara, os lençóis que se agitam lá embaixo. São trinta e um. O nome da sala é Culpa.",
+   "quem": "Gente das Cortes que subiu na última corda, e quem a puxou",
    "quer": "Coragem pra jogar a escada de volta",
    "lugares": [
     [
@@ -2771,7 +2586,7 @@
    "nome": "A Fundura",
    "antes": "A terra de baixo. Fechou os túneis e continua votando",
    "texto": "Os toupos selaram onze túneis na primeira semana. O décimo segundo, não: a placa dizia *Linha Verde*, e do lado de lá havia parente. Cavam de volta desde então, devagar, com escora boa. Estão a quatrocentos metros. Batem no trilho todos os dias, às cinco, e escutam.",
-   "quem": "Toupos, quitinos, pálidos e trem no horário",
+   "quem": "Toupos, quitinos e trem no horário",
    "quer": "Abrir o túnel. Metade da assembleia tem medo do que vai sair",
    "lugares": [
     [
@@ -2783,7 +2598,7 @@
      "Discute o túnel há seis meses. O voto está empatado."
     ],
     [
-     "Porta dos Pálidos",
+     "Porta do Escuro",
      "Alguém a abriu, por dentro, pra subir e olhar."
     ]
    ],
@@ -2803,6 +2618,79 @@
     "Um dos lados bate três vezes. O outro responde duas. Cada um acha que é eco."
    ],
    "esconde": "Faltam **quarenta dias** pro encontro das duas frentes. É a mesma conta do sal, e é por acaso."
+  }
+ ],
+ "especies_unicas": [
+  {
+   "id": "acanto",
+   "nome": "Segunda via",
+   "plural": "Segundas vias",
+   "origem": "A única cópia de gente em todo o Domínio",
+   "texto": "Foi encomendada em 409, pela Corte do Espinho, pra uma emergência que ninguém quis descrever: uma cópia do príncipe herdeiro, com as mesmas mãos, a mesma cicatriz de esgrima e a mesma tosse. Ficou cinco anos numa gaveta. Acordou no escuro, com alguém gritando o nome dele lá fora, e abriu por dentro.",
+   "tracos": [
+    [
+     "A cara do príncipe",
+     "Convivas que serviram à Corte do Espinho param uma rodada ao vê-lo, e se curvam. Apagados também, e depois choram."
+    ],
+    [
+     "Lembrança emprestada",
+     "Uma vez por saída, saiba uma coisa que o príncipe sabia: uma passagem, uma senha, o nome de um cavalo."
+    ]
+   ],
+   "peso": "O original está sentado à mesa comprida, na Praça do Sino. Quando você sonha, vê o que ele vê. Às vezes ele vira a cabeça.",
+   "trato": "Pergunte do que ele gosta. Ele, não o outro."
+  }
+ ],
+ "secretos": [
+  {
+   "id": "lupercio",
+   "nome": "Lupércio Duas-Mortes",
+   "papel": "chefe",
+   "carne": 26,
+   "golpe": 5,
+   "vem": "um só",
+   "texto": "Três metros, de pé. A pele é cinza-esverdeada como a dos convivas, e por cima dela o pelo cresceu em falhas, preto, duro, até os olhos. O focinho não terminou de sair, e por isso ele ainda consegue falar. No peito há **duas mãos abertas, impressas em verde, que brilham devagar**: é por ali que entraram. No pulso, um resto de corrente. Na cintura, amarrado com capricho, o avental de enfermeiro da Liga.",
+   "hab": [
+    [
+     "Duas mortes",
+     "É preciso derrubá-lo **duas vezes na mesma noite**. Na primeira vez que a Carne chegar a 0, ele cai como homem, pede desculpas e, na rodada seguinte, levanta com 13. Se amanhecer antes da segunda, tudo volta."
+    ],
+    [
+     "Uivo",
+     "Uma vez por luta: todos os convivas que ouvirem obedecem a ele até a noite acabar. E toda pessoa com marca de Contágio rola Peito: 3 ou menos, dá um passo na direção dele."
+    ],
+    [
+     "Mordida e garra",
+     "Cada golpe que entrar inteiro põe 1 marca de Contágio, sem precisar agarrar. O relógio que ele começa anda de 6 em 6 horas."
+    ],
+    [
+     "Cuidar",
+     "Se alguém cair a 0 de Carne perto dele, ele para de lutar por uma rodada e estanca o sangue. Não consegue evitar. Depois continua."
+    ]
+   ],
+   "fraq": "As duas doenças têm cura, e cada uma tem a sua. O **Contágio** para com o Chá de Nome: alguém acordado, a noite inteira, dizendo quem ele é. A **Mordida** para com companhia: alguém que fique perto, sem arma e sem medo, até o sol nascer. Ninguém nunca lhe deu as duas na mesma noite. Fora isso, sal o faz recuar como conviva, e teto entre ele e a lua o enfraquece como lobo: Golpe 3.",
+   "sinal": "Uma noite de lua em que nenhum conviva bate à porta. De manhã, pegadas em volta do abrigo inteiro, ombro a ombro, viradas pra fora.",
+   "como": "De dia é um homem gentil e cansado. De noite conversa primeiro, e oferece. Luta com pena, e bem. Protege os que mordeu com o próprio corpo.",
+   "deixa": "Uma maleta de enfermeiro com tudo dentro, em ordem. E treze corações desenhados a lápis na parede de uma cela, um por mês, com a data.",
+   "var": [
+    {
+     "id": "lupercio_dia",
+     "nome": "Lupércio Candeia, de dia",
+     "papel": "enfermeiro",
+     "carne": 6,
+     "golpe": 2,
+     "muda": "Cinquenta e dois anos, magro, óculos remendados, mãos que não tremem. Fecha uma ferida em metade do tempo e canta baixinho enquanto costura. Come de costas. **Se perguntarem direto, não mente.** Ninguém pergunta, porque ele é bom."
+    },
+    {
+     "id": "uivado",
+     "nome": "Uivado",
+     "papel": "lacaio",
+     "carne": 4,
+     "golpe": 3,
+     "vem": "três a seis, em formação",
+     "muda": "Conviva que ouviu o uivo. Não vem reto: cerca, espera, corta a saída. **Abre porta que abre puxando.** Enquanto ele estiver de pé, um Uivado nunca ataca quem está deitado ou de mãos vazias."
+    }
+   ]
   }
  ]
 }

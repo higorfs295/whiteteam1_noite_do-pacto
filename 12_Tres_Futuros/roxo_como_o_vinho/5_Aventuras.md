@@ -2,7 +2,7 @@
 
 # Roxo como o Vinho: Aventuras
 
-*Quatro banquetes, na ordem. Cada um pode dar errado de um jeito diferente.*
+*Quatro banquetes, na ordem, e uma porta trancada no fim.*
 
 > **Só pra quem vai mestrar.** Leia o banquete inteiro uma vez antes da sessão. As caixas são pra ler em voz alta, ou pra roubar.
 
@@ -14,6 +14,7 @@
 | **2. Casamento por Procuração** | 2 | 1 ou 2 | Sabiam que havia uma criança lá dentro |
 | **3. Sete Minutos** | 3 | 2 | Quem matou o tirano |
 | **4. O Julgamento da Duquesa** | 4 | 2 | De quem era a lança, e qual era o nome |
+| **Evento secreto: O Último Armário** | Qualquer uma, da 3 em diante | 3 | Quem não bebeu |
 
 **Como se conhecem.** Se ninguém tiver ideia melhor: todos receberam o mesmo convite, com o mesmo erro de ortografia, e foram barrados juntos na porta.
 
@@ -31,7 +32,7 @@ Cada jogador chega com alguém. Pergunte com quem, e se foi de propósito. Depoi
 
 - **Dom Serafim** recebe na porta com a lista. Um dos jogadores não está nela. "Curioso. O seu lugar está. O seu nome, não."
 - **Dois vindimadores** revistam as mangas com educação de galho.
-- **A Menina Prego** está embaixo da mesa, comendo pão. A governadora Ilda finge não ver.
+- **Uma menina ferrenha** está embaixo da mesa, comendo pão, com um gorro enfiado até as sobrancelhas. É a **Menina Prego**, e o gorro esconde a falta do lacre. A governadora Ilda finge não ver.
 - **Amaro** cumprimenta todo mundo pelo nome. Decorou trezentos.
 
 | Se fizerem | Descobrem | Cachos |
@@ -81,9 +82,9 @@ Trinta pessoas viram Ysolde conhecer o tirano. **O segredo mais caro do continen
 
 Três coisas, e ninguém sabe das três:
 
-1. **O noivo não está morto.** É **Tenório Aro**, que fugiu do Vale dos Quatro Mil e trabalha como cozinheiro na própria festa. Desertou da batalha. Viu a catapulta ser carregada, ouviu alguém dizer *"há um menino na ala leste"*, ouviu a resposta e largou a arma.
-2. **A noiva existe e está vindo.** Chama-se **Moscatela Sal**, sobrinha da almirante. Descobriu do casamento pelo jornal.
-3. **A Menina Prego** quer ir à festa. Tem sete anos, um martelo pequeno e o direito ao trono daquela montanha.
+1. **O noivo não está morto.** É **Tenório Aro**, que fugiu do Vale dos Quatro Mil, jurou no inverno com nome trocado e trabalha como cozinheiro na própria festa. O lacre dele saiu torto. Desertou da batalha. Viu a catapulta ser carregada, ouviu alguém dizer *"há um menino na ala leste"*, ouviu a resposta e largou a arma.
+2. **A noiva existe e está vindo.** Chama-se **Moscatela Sal**, sobrinha da almirante e uma das cento e doze feéricas antigas. Não consegue mentir, nem por educação. Descobriu do casamento pelo jornal.
+3. **A Menina Prego** quer ir à festa. Tem sete anos, um martelo pequeno, a testa lisa e o direito ao trono daquela montanha.
 
 ### Entrada: Sala dos Martelos Parados
 
@@ -95,7 +96,8 @@ Três coisas, e ninguém sabe das três:
 | Conversar com o retrato | É a Tia-Avó da família Sal. Está posando de sobrinha e adorando | 1 |
 | Reparar na nona cadeira | Tem um banquinho na frente, novo, da altura de uma criança | 2 |
 | Ouvir as forjas | Param quando alguém de fora entra | 2 |
-| Contar os ferrenhos armados | Todos | 0 |
+| Reparar nas mãos | Conversam por gestos, sem parar, e ninguém se coça | 2 |
+| Contar os juramentados armados | Todos | 0 |
 
 **Corredor.** Uma cena por jogador. Garanta que um deles dê de cara com uma menina embaixo de uma toalha, com a boca cheia. "Se você contar, eu mordo."
 
@@ -108,9 +110,9 @@ O celebrante é um testamenteiro. Faz a pergunta de praxe. **Pigarreia.** E ent�
 - **O irmão** desmaia. O véu do retrato pega fogo numa vela.
 - **Tenório** sai da cozinha com a travessa. O **Javali de Banquete** se levanta.
 
-São **a Tia-Avó, o Javali** e uma sala com cem ferrenhos armados procurando motivo. Não é luta de vida ou morte. É luta de tratado: **se um ferrenho e um homem do Jardim se ferirem, a farinha não vem no inverno.** Marque na mesa. Três feridos acabam com o acordo.
+São **a Tia-Avó, o Javali** e uma sala com cem juramentados armados procurando motivo. Não é luta de vida ou morte. É luta de tratado: **se um deles e alguém do Jardim se ferirem, a farinha não vem no inverno.** Marque na mesa. Três feridos acabam com o acordo.
 
-**Saídas boas:** casar outra pessoa ali mesmo. Fazer Moscatela gostar do cozinheiro (é possível, ele cozinha muito bem). Pedir à menina que mande todo mundo sentar. Ela manda. **Eles sentam.** E o salão inteiro percebe o que acabou de acontecer.
+**Saídas boas:** casar outra pessoa ali mesmo. Fazer Moscatela gostar do cozinheiro (é possível, ele cozinha muito bem). Pedir à menina que mande todo mundo sentar. Ela manda, o gorro cai, e não há lacre nenhum ali. **Eles sentam.** Cem mãos vão à testa ao mesmo tempo, porque pela primeira vez em dois anos ela parou de coçar. O salão inteiro percebe o que acabou de acontecer.
 
 ### Sobremesa: o que ouviu o cozinheiro
 
@@ -137,7 +139,9 @@ Se ganharem a confiança de Tenório, ele conta na cozinha, de costas, lavando a
 
 > Doze mil barracas, e cada uma tem uma coisa que já foi de alguém que você conhece. Um goblin lhe oferece o seu próprio guarda-chuva. No fim da rua, num campo com vacas, há uma porta de carvalho de quatro metros. Não há parede.
 
-**Bicha-Papona Zilda** é dona da Porta. Quer, de entrada, um **medo verdadeiro**, dito em voz alta. Um por pessoa. Ela saboreia. Não aceita aranha.
+**Zilda** é dona da Porta. É ogra, tem três metros e um avental com bolsos do tamanho de travesseiros. Foi bicha-papona até a coroação. Quer, de entrada, um **medo verdadeiro**, dito em voz alta. Um por pessoa. Já não se alimenta disso, mas sente falta do gosto. Não aceita aranha.
+
+> "O meu primo é que era bom nisso", ela diz, mexendo uma panela. "Não bebeu. Disse que criança não se coroa." Abaixa o fogo. "Vocês queriam o quê, mesmo?"
 
 **Outros interessados:**
 
@@ -225,7 +229,7 @@ A duquesa pede pra lê-la ela mesma. Parece ter cento e poucos anos. Tinha vinte
 Na hora em que o nome é dito, três coisas acontecem, e só dá tempo de cuidar de duas:
 
 1. **A videira acorda.** Ouviu metade do que esperava. As raízes apertam as colunas do tribunal. Alguém precisa ir ao pátio e dizer *o outro* nome. Ainda não vai fazê-la dormir de vez, porque ela está confusa. Vai fazê-la parar.
-2. **O Espelho mostra a lança.** Sessenta mil pessoas a veem. As matilhas de Urrana viram a cabeça, todas juntas, na direção da bancada da Maré.
+2. **O Espelho mostra a lança.** Sessenta mil pessoas a veem. As três matilhas de Urrana viram a cabeça, todas juntas, na direção da bancada da Maré.
 3. **Irmã Pena foge** com a ordem de ataque original, assinada pelos quatro. Vai queimá-la, ou publicá-la. Ela mesma não decidiu. Está no telhado, com um fósforo e um manuscrito.
 
 **Nívea Sal** se levanta sozinha, tira a insígnia e a põe no chão, diante do Velho Trovão. Ele é cego. Cheira a mão dela por muito tempo.
@@ -247,6 +251,204 @@ Na hora em que o nome é dito, três coisas acontecem, e só dá tempo de cuidar
 **Última cena.** Quando a sala esvazia, a duquesa, algemada por cortesia, estende a taça vazia a Amaro. É a mesma que devolveu cheia, na coroação.
 
 > "Agora eu aceito", ela diz. "Se for suco."
+
+## Evento secreto: O Último Armário
+
+<div class="quadro grande">
+
+<img src="arte/kooka.png" alt="Kooka. A metade de ferrugem do rosto não é dela" height="260">
+
+*Kooka. A metade de ferrugem do rosto não é dela.*
+
+</div>
+
+**Pra 3 a 5 convidados com pelo menos três estações de estrada. Três sessões. É difícil de propósito.** Não ofereça esta aventura. Espere que perguntem.
+
+### O que aconteceu com ele
+
+O último bicho-papão chamava-se **Armando**. Era do tamanho de um guarda-roupa, usava pantufas e levava o ofício a sério. O ofício é este, e quase ninguém entende: *a criança tem um medo sem forma. O papão lhe dá uma forma, com pelo e garra, faz um barulho e vai embora. A criança grita, alguém vem, há colo. No dia seguinte o medo está menor.* Fez isso por cento e quarenta anos. Tinha uma lista de afilhados.
+
+No dia da coroação foi à fila, como todos. Quando chegou a vez dele, olhou o imperador, olhou a taça e disse, alto demais:
+
+> "Não. Criança não se coroa. Criança se assusta um pouquinho e se cobre."
+
+Riram. O menino não riu. Armando pôs a taça no chão, pegou a mala e foi embora. Atrás dele, um por um, os primos bebiam.
+
+Voltou ao trabalho, e **não havia mais trabalho**. Naquele ano nenhuma criança do continente tinha medo do que está embaixo da cama. Já tinha acontecido coisa pior, em cima dela, de dia. Ele aparecia, fazia o barulho, e elas o olhavam com pena. Uma lhe ofereceu pão.
+
+Desceu. Foi descendo por onde o tirano tinha subido, pela Fundura vazia, até um lugar onde não morasse ninguém. Achou um quarto.
+
+### O que estava no quarto
+
+Debaixo da Raiz do Mundo há um quarto com um berço, uma porta pintada na parede e trinta e cinco anos de riscos de garra contando os dias. Foi ali que o Enjeitado cumpriu o exílio. O homem saiu, em 412. **O que ele sentia ali não coube na mala.** Ficou, ecoando.
+
+O eco não sabe da sopa. Não sabe que o homem poupou um menino, que sentava do lado de fora da porta, que perguntou *você veio buscar?* e morreu quase em paz. Tem só o pior: o corredor, a balança, o portão se fechando. E não tinha mãos.
+
+Fizeram um pacto, os dois últimos de alguma coisa.
+
+> **O eco:** "Você sabe onde elas dormem."
+> **Armando:** "Eu não machuco criança."
+> **O eco:** "Eu também não. Eu quero que ninguém mais machuque. Você já viu o que elas viram quando crescem."
+> **Armando:** *(muito tempo depois)* "E como é que se faz?"
+> **O eco:** "A gente guarda. Antes."
+
+O papão deu o corpo. O eco deu a fome. O que subiu era maior que os dois, e o primeiro nome que lhe deram, num berçário de Azedo, foi o que um menino conseguiu dizer antes de dormir: **Kooka**.
+
+### O que Kooka quer
+
+Guardar todas as crianças do mundo, dormindo, dentro da barriga, onde é sempre noite e há estrelas de papel. Lá não crescem. Lá ninguém as esquece num corredor nem as senta num trono. **Ela acha que está salvando.** Já guardou trezentas e onze. A última da lista é a que ela mais quer proteger, e tem um berço vazio esperando por ele: Amaro.
+
+### Primeira sessão: ela não acorda
+
+Comece longe. Uma família conhecida dos jogadores, a filha de um aliado, um sobrinho da Benta. A criança dorme há dois dias. Está quente, corada, sorrindo. Não acorda. No terceiro dia, a cama está vazia e feita.
+
+| Se fizerem | Descobrem | Cachos |
+|---|---|---|
+| Olhar embaixo da cama | Está varrido. Um círculo limpo, do tamanho de uma mala | 1 |
+| Perguntar às outras crianças | "Foi a Kooka. Ela pergunta se você está cansado." | 1 |
+| Juntar os casos num mapa | Uma casa por noite. A espiral se fecha no palácio, no solstício | 2 |
+| Chamar um noitibó | O disco de prata mostra uma sombra sentada na beira da cama, cantando. A mão esquerda dela brilha, e não combina com a direita | 2 |
+| Mostrar o desenho da mão a quem viu os Sete Minutos | É a garra dele. *Dele.* | 0 |
+| Perguntar ao Senhor Musgo | "São dois corações. Um está com fome, e o outro com pena." | 0 |
+
+**Os primos.** Os ogros sabem quem é. Não vão dizer, porque têm vergonha: beberam, e deixaram que ele fosse sozinho. Zilda conta, se alguém ficar pra lavar a louça.
+
+> "Ele pediu que a gente esperasse. Só isso. *Esperem um pouquinho, eu já volto.* Tinha ido buscar o casaco. E a fila andou, e a pipa estava acabando." Ela esfrega a mesma travessa. "Quando voltou, eu já estava deste tamanho. Ele teve que olhar pra cima. Nunca tinha olhado pra cima na vida."
+
+**A oficina.** Arruela e Parafuseta têm a chave do armário trancado da rua. Trancaram por fora porque, toda noite, alguma coisa batia do lado de dentro com muita educação.
+
+**Fim da sessão.** De noite, no salão dos jogadores, alguém apaga uma vela. Uma voz grave e doce, embaixo do sofá, pergunta a um deles, pelo apelido de infância: *"Você está cansado?"* Se alguém responder que sim, dorme até o meio-dia, e acorda chorando de saudade. Se ninguém responder, ela suspira. *"Eu volto."*
+
+### Segunda sessão: embaixo da cama
+
+Só há um caminho até ela, e é o de sempre. **Cada um precisa entrar embaixo da cama onde dormia quando era criança**, ou de uma igual. Fechem os olhos. Quando abrirem, o teto é muito mais alto.
+
+Lá embaixo todos têm seis anos: **Lâmina vale 1, e Raiz vale 1 a mais do que valia.** As armas são de madeira. O que era ofício virou brincadeira, e continua funcionando.
+
+**Três quartos.** Peça a cada jogador, antes da sessão, por escrito: *do que seu personagem tinha medo, e quem vinha quando ele chamava?* Use três das respostas. Em cada quarto, o medo está ali, do tamanho certo, e **a pessoa que vinha não vem**. Alguém do grupo precisa fazer o papel dela. Não há dado. Há uma cena.
+
+| Se | Então |
+|---|---|
+| Alguém dá o colo | O quarto se abre, e o medo vira um bicho de pelúcia que alguém leva. Vale uma vela na última sessão |
+| Resolvem na força | O quarto também se abre. Todos ganham 1 de Medo, e ele fica |
+| Riem do medo de alguém | Aquele quarto não abre. Achem outro caminho, mais comprido, com seis Colchas |
+
+**O Quarto de Baixo.** O berço. A porta pintada, com a maçaneta gasta de tanto alguém tentar girá-la. Doze mil setecentos e oitenta e quatro riscos na parede. E uma voz sem corpo, na cadeira.
+
+> "Mais visita." A cadeira range. "O outro também entrou sem bater. É a segunda vez em trinta e cinco anos. Ou em trinta e nove. Eu me perdi depois do dez mil."
+
+Este é o **Eco do Exílio**. Dá pra enfrentá-lo aqui, só com palavras (Nome 10), ou dá pra contar a ele. **Há três verdades que ele não conhece**, e cada uma racha a máscara que Kooka usa:
+
+| A verdade | O que ele responde |
+|---|---|
+| **Você poupou um menino.** Pôs um berço no quarto dele e sentava do lado de fora | "Eu não faria isso." *(Um risco some da parede.)* "Sentava? Fazendo o quê?" |
+| **Alguém veio buscar.** Um pai entrou com uma lança nas costas, e você perguntou | "Não era por mim." *(Longo.)* "Ele disse que sim? Quando eu perguntei? Ele *disse que sim*?" |
+| **A sua mãe escolheu um nome** | Só vale se disserem qual. Se o Julgamento da Duquesa ainda não aconteceu, procurem no Arquivo Frio. *"Diz de novo."* |
+
+Ele não some. Não consegue: está preso ao pacto, e o pacto está lá em cima, com fome, a caminho do palácio. Mas o que souber aqui, saberá lá. **Marque quantas verdades foram ditas.**
+
+**Fim da sessão.** A porta pintada se abre pela primeira vez. Do outro lado, o corredor do palácio novo, o que tem curva. É a noite mais longa do ano. Todas as luzes estão se apagando, uma por uma, na direção do quarto de Amaro.
+
+### Terceira sessão: a noite mais longa
+
+> Ela está sentada na beira da cama dele, dobrada em três pra caber. As portas da barriga estão entreabertas, e de dentro vem um cheiro de lençol limpo e o barulho de trezentas e onze pessoas respirando devagar. O gato está no meio do quarto, com o dobro do tamanho, e não sabe em quem avançar. Conhece uma das duas vozes.
+>
+> "Shh", diz Kooka. "Ele quase dormiu."
+
+Amaro está acordado, de olho arregalado. **Conhece a mão.** Não grita. Pergunta: "Dói lá dentro?" "Não." "E a gente acorda?" "Não." "Nunca?" E ela, muito gentil: "Você queria?"
+
+Dê aos jogadores **uma rodada antes de ele responder**. Se ninguém disser nada, ele diz que está cansado.
+
+**A luta.** São cinco velas no quarto, mais uma por colo da segunda sessão. Cada uma que ela apagar soma 1 de Guarda. Acender custa uma ação e uma lembrança boa, dita em voz alta.
+
+1. **O acalanto.** Ela não quer lutar. Nina. Agarra um por vez e tenta guardar, e pede desculpa. Seis Colchas ajudam. Dura até ela perder 6 de Corpo.
+2. **A outra mão.** A garra de ferrugem age sozinha, e a voz muda. "*Ninguém veio. Ninguém vai vir. Fecha a porta.*" O papão, dentro, puxa pro outro lado: uma vez por rodada, role 1d6. No 6, a mão direita segura a esquerda. Cada verdade dita na sessão anterior soma 1 a esse dado.
+3. **As portas.** Com 5 de Corpo ou menos, ela tenta se fechar com todos dentro. Quem estiver do lado de fora tem uma ação antes do trinco. Quem estiver dentro vê as crianças, e **pode acordá-las**: basta fazer um barulho engraçado. Trezentas e onze crianças acordando de bom humor é a única coisa no mundo mais forte que ela.
+
+**O obrigado.** Funciona a qualquer momento, e só uma vez. Alguém que lhe deva um susto de infância diz quando foi, quem veio e *obrigado*. Precisa ser verdade. O melhor é que seja **Amaro**: ele se lembra de um guarda-roupa, na casa da estrada, que rosnou uma noite. O pai veio correndo. Foi a última vez que dormiu no colo dele.
+
+### Como pode terminar
+
+| Se | Então |
+|---|---|
+| **Desfizeram o pacto** (três verdades e um obrigado) | A máscara cai em duas. O eco diz o próprio nome, muito baixo, atravessa a parede e entra na videira, que floresce no pátio em pleno solstício. No chão sobra Armando, de pantufas, com vergonha. As portas da barriga são só um colete |
+| **Venceram na força** | Ela cai. As crianças acordam assustadas, mas inteiras. O papão morre com o eco, e nenhum ogro do continente cozinha por três dias. De vez em quando, uma criança diz que sente falta de ter medo de alguma coisa pequena |
+| **Acordaram as crianças** | Trezentas e onze saem correndo por entre as pernas dela. Uma volta e lhe devolve uma estrela de papel. Kooka se senta. A luta acaba, e o que acontece depois é conversa |
+| **Alguém ficou no lugar de Amaro** | Ela aceita. Fecha as portas e vai embora, satisfeita, pra debaixo do mundo. O personagem dorme e não envelhece. **Dá pra buscar**, e é outra campanha |
+| **Perderam** | De manhã a cama do imperador está feita. O continente acorda sem nenhuma criança, e muito, muito quieto. O gato arranha uma porta pintada na parede |
+
+**Se Armando sobreviver**, ofereça-lhe a cadeira vazia. Ele recusa. Aceita, em vez disso, um armário no quarto de Amaro, com a porta encostada. Uma vez por mês ele rosna. Amaro grita, e **vem gente**.
+
+### O que se ganha
+
+- **A Lamparina do Último Papão:** nunca apaga. Uma vez por estação, mostra o que há de verdade embaixo da cama, isto é, o que uma pessoa mais teme e nunca disse.
+- **Metade de uma máscara de ferrugem:** quem a vestir não pode ser enganado sobre abandono. Pesa mais do que parece.
+- **Trezentas e onze famílias**, em oito reinos, que abrem a porta pra vocês a qualquer hora.
+- Uma Arte sobe 1 pra todos, e quem deu colo na segunda sessão apaga uma cicatriz.
+
+### As criaturas do Último Armário
+
+<div class="entrada">
+
+### Kooka
+
+<img src="arte/kooka.png" alt="Kooka" align="right" height="150">
+
+**Corpo** 18 · **Nome** 9 · **Guarda** 3 · **Dano** 5 · *chefe*
+
+Cinco metros, curvada, porque nenhum teto lhe basta. O corpo é pelo preto e colcha de retalho, e não se vê onde um vira o outro. Os chifres são quatro colunas de cama, quebradas. A boca é comprida como a de um jacaré e sorri antes de abrir. Metade do rosto está coberta por uma máscara de ferrugem que não é dela. Na barriga há duas portas de armário, e pela fresta vê-se um céu com estrelinhas de papel, e **gente pequena dormindo**.
+
+**Sinal.** Uma criança que não acorda, e que está sorrindo. Embaixo da cama, a poeira foi varrida.
+
+- **Três sustos por rodada.** Age três vezes: agarra, apaga uma luz ou fala no ouvido de alguém.
+- **Eu sei do que é.** Sabe o maior medo de cada um. Quando o disser em voz alta, a pessoa ganha 1 de **Medo** (Raiz, 3, resiste). O Medo é uma pilha: com 3, você perde 1 dado em tudo; com 5, volta a ter seis anos, e alguém precisa lhe dar a mão.
+- **Garras do outro.** A mão esquerda é ferrugem e prata. Quem levar 3 Cortes ou mais de uma vez também fica Preso.
+- **Portas da barriga.** Uma vez por luta, abre as duas. Quem estiver na frente faz Raiz (3) ou entra. Lá dentro ninguém se fere. Lá dentro ninguém cresce.
+- **Mais escuro.** Cada luz apagada na sala lhe dá 1 de Guarda, até 5. A última vela é sempre a mais difícil.
+
+**Como age.** Vem à noite, uma casa por noite, sempre a mesma hora: a do segundo medo, depois que a mãe já foi embora do quarto. Não persegue quem foge. Senta na beira da cama vazia e espera.
+
+**Fraqueza.** São dois, num corpo só, e querem coisas diferentes. Conte ao **eco** o que ele não sabe, e a máscara racha: −1 de Guarda por verdade, até três. Agradeça ao **papão**, a sério, pelo susto que o fez pedir colo um dia, e ele segura a própria mão por uma rodada. Com as três verdades ditas e um obrigado, o pacto se desfaz.
+
+**Deixa.** Uma lamparina de cabeceira que nunca apaga e que, uma vez por estação, mostra o que há de verdade embaixo da cama. Quase sempre são meias.
+
+</div>
+
+<div class="entrada variante">
+
+#### O Último Papão
+
+<img src="arte/kooka_papao.png" alt="O Último Papão" align="right" height="100">
+
+**Corpo** 8 · **Nome** 6 · **Guarda** 2 · **Dano** 3 · *variante de Kooka*
+
+Chamava-se **Armando**. É peludo, corcunda, do tamanho de um guarda-roupa, com pantufas. Se o pacto se desfizer, é ele que sobra, sentado no chão, com vergonha. Não luta contra quem lhe oferecer a ponta do cobertor.
+
+</div>
+
+<div class="entrada variante">
+
+#### O Eco do Exílio
+
+<img src="arte/kooka_eco.png" alt="O Eco do Exílio" align="right" height="100">
+
+**Corpo** 0 · **Nome** 10 · **Guarda** 2 · **Dano** 3 · *variante de Kooka*
+
+Não tem Corpo: lâmina passa. Tem a voz do tirano aos quarenta anos, no pior ano. **Não é o homem que morreu no salão.** É o que ficou pra trás, embaixo, antes da sopa, do menino e do fim. Só leva Mancha, e o Dano dele também é em Manchas.
+
+</div>
+
+<div class="entrada variante">
+
+#### Colcha
+
+<img src="arte/kooka_colcha.png" alt="Colcha" align="right" height="100">
+
+**Corpo** 3 · **Nome** 0 · **Guarda** 1 · **Dano** 1 · *variante de Kooka*
+
+Um cobertor que anda. Vêm seis. Enrolam alguém e apertam até dar sono: Raiz (2), ou perde a próxima ação bocejando. Basta puxá-las pela ponta e dobrar. Dobradas, ficam quietas.
+
+</div>
 
 ## Se faltar banquete
 
