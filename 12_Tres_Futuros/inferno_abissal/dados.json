@@ -38,6 +38,14 @@
     [
      "Jardim da Almofada",
      "O único lugar onde ninguém é executado."
+    ],
+    [
+     "Mesa dos Papa-Tripas",
+     "O refeitório do exército. Fica no subsolo, é muito limpo, e as paredes são forradas pra não se ouvir de fora."
+    ],
+    [
+     "Rua da Fila",
+     "Quatro mil e cem passos. Os moradores andam nela sem pisar nas linhas."
     ]
    ],
    "esconde": "Às quintas, ao anoitecer, ele se senta ao lado da almofada e conversa. Durante essa hora, a terceira cauda dorme.",
@@ -49,7 +57,35 @@
     236,
     104
    ],
-   "icone": "espinho"
+   "icone": "espinho",
+   "historia": "Era Nova Aurora. Na noite de 416 ele bateu o cabo da foice no chão da praça, três vezes, e o chão obedeceu. As torres desceram inteiras, com as luzes acesas. O que hoje se chama palácio é a borda do buraco, revestida com osso de gente importante. A cidade em volta foi construída em um ano por quatrocentos mil prisioneiros, e a rua principal tem o comprimento exato da fila deles.",
+   "gente": [
+    [
+     "Marechal Sobremesa",
+     "comandante dos papa-tripas",
+     "que a guerra não acabe"
+    ],
+    [
+     "Dama Terceira",
+     "camareira das asas, uma desasada",
+     "saber qual pena é a da mãe"
+    ],
+    [
+     "Bobo da Corte",
+     "um boneco de voz que ninguém move",
+     "contar uma piada que o faça rir, e viver"
+    ]
+   ],
+   "boatos": [
+    "Ele não come. Ele senta diante do prato e olha.",
+    "Existe uma porta do tamanho de um gato em todas as salas do palácio.",
+    "O imperador mandou executar um pintor por acertar o retrato."
+   ],
+   "ganchos": [
+    "A Dama Terceira aceita abrir uma janela, uma noite, em troca de uma pena.",
+    "Um decreto novo proíbe a palavra *quinta-feira*. Alguém quer saber por quê.",
+    "Quarenta prisioneiros sabem onde a construção ficou oca."
+   ]
   },
   {
    "id": "cinzas",
@@ -59,8 +95,8 @@
     "#837772"
    ],
    "capital": "Obediência",
-   "governo": "Um governador humano que pediu o cargo.",
-   "povos": "cinzentos e sem-nome",
+   "governo": "Um governador humano, com autorização assinada.",
+   "povos": "cinzentos, danados, sem-nome e quatro famílias que ninguém menciona",
    "quer": "Bater a cota de carvão e não ser notada.",
    "costume": "Cumprimenta-se em voz baixa, com o nome inteiro. É a coisa mais corajosa que se faz no dia.",
    "texto": "O velho deserto de sal e as crateras, cobertos de cinza até o joelho. Neva cinza o ano todo. Aqui se produz o que o império come, queima e veste. As crianças aprendem na escola que sempre foi assim, e em casa, sussurrando, que não.",
@@ -76,6 +112,14 @@
     [
      "Muro dos Dois Nomes",
      "Nomes de mortos escritos por baixo da tinta oficial."
+    ],
+    [
+     "Vila Letra Z",
+     "A última a ser chamada. Ainda há quatro famílias, e ninguém lá tem sobrenome que comece com outra letra."
+    ],
+    [
+     "Refeitório Sete",
+     "Um dos salões onde os papa-tripas penduram. As janelas foram pintadas por dentro."
     ]
    ],
    "esconde": "Os antigos heróis foram mortos aqui, dormindo, cada um na própria cama, há vinte e seis anos. Uma das camas ainda está feita.",
@@ -88,7 +132,35 @@
     392,
     172
    ],
-   "icone": "ruina"
+   "icone": "ruina",
+   "historia": "A Lista de Barro começou aqui. Entre 416 e 431, quem era humano foi chamado por ordem alfabética, e a cidade seguinte só soube quando chegou a sua letra. Os que sobraram respiraram a cinza das minas, e os filhos deles já nasceram de outra cor. O império declarou o assunto encerrado e fez uma festa.",
+   "gente": [
+    [
+     "Hélio Sim",
+     "governador, dos últimos humanos, e com autorização assinada pra existir",
+     "não ser o próximo"
+    ],
+    [
+     "Professora Nair",
+     "ensina outra coisa às terças",
+     "que as crianças saibam a palavra *antes*"
+    ],
+    [
+     "Seu Doze",
+     "danado que varre a escola à noite",
+     "que ninguém agradeça"
+    ]
+   ],
+   "boatos": [
+    "O governador dorme com a autorização debaixo do travesseiro, e ela tem data de validade.",
+    "Há um quarto na cidade que ninguém aluga.",
+    "A neve de Obediência tem gosto. Não prove."
+   ],
+   "ganchos": [
+    "A autorização do governador vence em nove dias, e ele topa qualquer coisa.",
+    "Um aluno desenhou um mapa certo demais do porão.",
+    "A mina três parou de dar gás. Passou a dar vozes."
+   ]
   },
   {
    "id": "chifres",
@@ -99,7 +171,7 @@
    ],
    "capital": "Touro-Deitado",
    "governo": "Um general que foi pastor.",
-   "povos": "chifrudos e salamandros",
+   "povos": "chifrudos, salamandros e avós",
    "quer": "Terra. Prometeram terra.",
    "costume": "Mostra-se a testa pra jurar. Quem usa chapéu está mentindo.",
    "texto": "O celeiro de soldados do império. Quem nasceu depois da coroação nasceu com chifre, e o império diz que isso os faz filhos dele. Os avós deles, sem chifre nenhum, não dizem nada, e servem o café olhando pro chão.",
@@ -115,6 +187,14 @@
     [
      "Forja dos Touros",
      "Fabrica os touros-fornalha, um por lua."
+    ],
+    [
+     "Galeria Vinte e Quatro",
+     "Só os que moram lá sabem que existe."
+    ],
+    [
+     "O Campo dos Berços",
+     "Oito mil, vazios, em fileira. As avós passam pano neles."
     ]
    ],
    "esconde": "O general tem uma carta de deserção pronta, com oito mil assinaturas e nenhuma data.",
@@ -126,7 +206,36 @@
     342,
     78
    ],
-   "icone": "vulcao"
+   "icone": "vulcao",
+   "historia": "A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depois a cidade, depois a serra. Dos ferrenhos restaram vinte e quatro, e o império não sabe. As mães que sobraram na marcha pariram filhos vermelhos na beira da Boca. O exército levou as crianças e devolveu os berços.",
+   "gente": [
+    [
+     "General Mansa",
+     "criou-se pastor; manda em oito mil",
+     "uma data pra carta"
+    ],
+    [
+     "Vó Têmpera",
+     "dos últimos ferrenhos, escondida como avó de outra pessoa",
+     "ensinar uma forja a alguém antes de morrer"
+    ],
+    [
+     "Cabo Sete",
+     "chifrudo de dezesseis anos, exemplar",
+     "um elogio"
+    ]
+   ],
+   "boatos": [
+    "Há uma galeria que o império mapeou como desabada e que solta fumaça às quartas.",
+    "O general não come carne desde que visitou o Refeitório.",
+    "Se você bater dois dedos na mesa, alguém numa casa vai chorar."
+   ],
+   "ganchos": [
+    "O Cabo Sete achou uma bigorna enterrada e não sabe por que não contou.",
+    "Os oito mil assinaram. Dois são espiões, e um dos dois se arrependeu.",
+    "Um touro-fornalha se recusa a sair da forja. A brasa dele está falando ferrenho.",
+    "Um garoto de dez anos esconde um Filhote de Brasa no celeiro. A mãe já está na cerca. Os papa-tripas também."
+   ]
   },
   {
    "id": "asas",
@@ -153,6 +262,14 @@
     [
      "Berçário dos Querubins",
      "Ouvem-se risadas."
+    ],
+    [
+     "Muro do Presente",
+     "Onze dias de nomes, gravados com unha."
+    ],
+    [
+     "Torres de Espera",
+     "De onde os papa-tripas pescavam. Hoje são ninho de andorinha."
     ]
    ],
    "esconde": "A asa que elas costuram é pra ele. Se vestir, volta a ser Icarus por uma hora.",
@@ -165,7 +282,35 @@
     262,
     32
    ],
-   "icone": "pena"
+   "icone": "pena",
+   "historia": "A Lista de Prata foi lida aqui, em voz alta, durante onze dias, e cada nome respondeu *presente*, porque fada não mente. Depois veio a tesoura. As que entregaram as asas viveram, e ele costurou as dele com o que recolheu. Quem não entregou voou, e o céu tinha papa-tripas esperando nas torres.",
+   "gente": [
+    [
+     "Abadessa Pluma",
+     "nunca caiu",
+     "terminar a asa"
+    ],
+    [
+     "Irmã Cálamo",
+     "uma das cento e trinta e sete, debaixo de um hábito largo",
+     "voar uma vez, de dia"
+    ],
+    [
+     "Mestre Alfinete",
+     "alfaiate do Berçário, forçado",
+     "um motivo pra errar o ponto"
+    ]
+   ],
+   "boatos": [
+    "De noite, o vento no Penhasco soa como alguém respondendo *presente*.",
+    "Os querubins têm medo de uma freira específica.",
+    "A asa que elas costuram bate sozinha quando ninguém olha."
+   ],
+   "ganchos": [
+    "Uma noviça pulou e não caiu.",
+    "O fio de prata acabou. O último carretel está na cadeira de Ysolde.",
+    "Um querubim recém-feito pediu pra não ser querubim."
+   ]
   },
   {
    "id": "raizes",
@@ -192,6 +337,14 @@
     [
      "A Raiz Primeira",
      "Ainda sangra, devagar."
+    ],
+    [
+     "Pousada de Cabeça pra Baixo",
+     "As camas são amarradas. O café também."
+    ],
+    [
+     "O Espinheiro da Nona",
+     "Fala. Não abre."
     ]
    ],
    "esconde": "A Raiz pode ser fechada. Precisa de alguém que fique do lado de dentro e se lembre do nome de todo mundo.",
@@ -203,7 +356,35 @@
     124,
     108
    ],
-   "icone": "raiz"
+   "icone": "raiz",
+   "historia": "Ninguém conquistou o Espinhal. A Raiz virou do avesso e levou a floresta junto, e quem estava dentro ficou pendurado. Os espinhos continuam ali, apontados pra cima, e a Corte do Espinho dorme em algum ponto do teto. Os raizeiros subiram pela primeira vez na vida e encontraram fugitivos descendo. Deram-se bem, em silêncio.",
+   "gente": [
+    [
+     "O Mais Fundo",
+     "raizeiro, mede duzentos anéis",
+     "tapar o buraco"
+    ],
+    [
+     "Dora Mapa",
+     "contrabandista cinzenta, com um olho só",
+     "atravessar o quadragésimo milhar de pessoas"
+    ],
+    [
+     "A Nona",
+     "uma voz atrás de um espinheiro, com sotaque de princesa",
+     "notícia do neto que ela nunca reconheceu"
+    ]
+   ],
+   "boatos": [
+    "Às vezes cai uma maçã. Ninguém achou a macieira.",
+    "As patrulhas que olham pra cima não voltam.",
+    "A floresta fecha se alguém mentir sobre a própria mãe."
+   ],
+   "ganchos": [
+    "Cinquenta fugitivos, um único caminho, e a raiz do caminho está doente.",
+    "A Nona quer enviar uma carta a um morto.",
+    "Um pedaço do teto do tamanho de uma vila vai cair no inverno."
+   ]
   },
   {
    "id": "vidro",
@@ -214,7 +395,7 @@
    ],
    "capital": "Assobio",
    "governo": "Quem atravessou o lago a pé mais vezes.",
-   "povos": "salamandros e contrabandistas",
+   "povos": "salamandros, escaldados e contrabandistas",
    "quer": "Imposto nenhum.",
    "costume": "Fecha-se negócio segurando a mesma brasa. Quem solta primeiro paga.",
    "texto": "O velho mar secou e o fundo derreteu. Os salamandros subiram da Raiz atrás dos soldados e ficaram, porque acharam o clima ótimo. Não obedecem ao império por uma questão de temperatura: nenhum cobrador consegue chegar lá.",
@@ -230,9 +411,17 @@
     [
      "Torres de Baixo",
      "As antigas torres da Maré, em pé no vidro."
+    ],
+    [
+     "O Piano",
+     "Fica no meio do lago. É ponto de encontro, altar e, às vezes, um piano."
+    ],
+    [
+     "Estaleiro do Avesso",
+     "Onde se fazem barcos que não deviam boiar."
     ]
    ],
-   "esconde": "No vidro, a quarenta metros, há uma torre inteira com as luzes acesas e gente dentro.",
+   "esconde": "No vidro, a quarenta metros, há uma torre inteira com as luzes acesas e gente dentro: mil humanos, o maior grupo que resta. O ar deles acaba em um ano.",
    "antes": "Mar de Vidro",
    "regioes": [
     "ancoras"
@@ -241,7 +430,36 @@
     76,
     192
    ],
-   "icone": "lava"
+   "icone": "lava",
+   "historia": "O mar das Cortes ferveu antes dos outros e secou em nove dias. O fundo derreteu e esfriou por cima, e ficou um chão de vidro vivo, laranja por baixo. Os mareanos que não fugiram mudaram de casca. Os salamandros chegaram, acharam tudo lindo e trouxeram a família.",
+   "gente": [
+    [
+     "Capitã Faísca",
+     "dona de sete barcos de pedra",
+     "lucro, e um pouco de justiça"
+    ],
+    [
+     "Tio Vapor",
+     "escaldado, piloto de vidro",
+     "que alguém desça até a torre acesa"
+    ],
+    [
+     "O Coletor",
+     "funcionário do império que tenta chegar há seis anos",
+     "chegar"
+    ]
+   ],
+   "boatos": [
+    "O piano existe. Está afinado.",
+    "Quem dorme no gelo de vidro sonha com peixe.",
+    "O Coletor já manda cartão de aniversário pra metade do lago."
+   ],
+   "ganchos": [
+    "Alguém está mandando sinal de luz da torre, em código antigo.",
+    "Um barco de pedra sumiu com trinta pessoas e voltou com trinta e uma.",
+    "O Coletor finalmente chegou, desmaiado, com uma mala de documentos.",
+    "Alguém assobia três notas, toda noite, do fundo do lago. Os tigres da região vêm se deitar na margem e olham pra água até amanhecer."
+   ]
   },
   {
    "id": "nomes",
@@ -268,9 +486,17 @@
     [
      "Devoluções",
      "Um guichê. Nunca abriu. Há fila."
+    ],
+    [
+     "A Balança",
+     "Ficou na cadeira, no lugar dela. Um prato está sempre mais baixo."
+    ],
+    [
+     "Gaveteiro Infantil",
+     "Fechado. Os ferrolhos não deixam nem o Escrivão-Mor entrar."
     ]
    ],
-   "esconde": "Ysolde não foi morta. A sentença dela foi ser a página: tudo o que o império escreve, escreve nela. É ali que o nome Quebranto está assinado.",
+   "esconde": "Ysolde foi executada em 415, e a sentença nunca foi lida em público, como a lei das fadas exige. Lida inteira, por três povos diferentes, diante da balança, ela se anula. Ysolde continua morta. Mas o segundo nome dele foi assinado naquele papel.",
    "antes": "Campos Sem Nome",
    "regioes": [
     "semnome",
@@ -280,7 +506,35 @@
     302,
     226
    ],
-   "icone": "torre"
+   "icone": "torre",
+   "historia": "Ele precisava de um lugar pra guardar o que tirava. Escolheu os Campos Sem Nome, e contratou os escrivães que já tinham assinado coisa pior. Foi aqui que Ysolde de Prata foi trazida em 415, sentada na própria cadeira, com a balança no colo. A sentença levou uma página. A execução, uma manhã. O segundo nome dele está na última linha, ainda brilhante.",
+   "gente": [
+    [
+     "Escrivão-Mor",
+     "já foi três pessoas",
+     "lembrar qual delas ele era"
+    ],
+    [
+     "Dona Tramela",
+     "ferrolha, porteira que deixa passar",
+     "que abram a gaveta dela por último"
+    ],
+    [
+     "Quase",
+     "sem-nome, há nove anos na fila",
+     "chegar ao guichê"
+    ]
+   ],
+   "boatos": [
+    "A Sala da Sentença é limpa todo dia, por ninguém.",
+    "Quem morre sentenciado não vira Eco. Por isso nunca se ouviu a voz dela.",
+    "No subsolo há uma gaveta sem etiqueta que mia."
+   ],
+   "ganchos": [
+    "O guichê de Devoluções vai abrir por um dia. É armadilha, e mesmo assim é uma chance.",
+    "Alguém está devolvendo nomes à noite, um por um, e errando alguns.",
+    "A balança dela pesa certo: diz quem está mentindo numa sala."
+   ]
   },
   {
    "id": "varanda",
@@ -307,6 +561,14 @@
     [
      "Parede dos Que Não Acordaram",
      "Os nomes dos antigos heróis. Embaixo, espaço pros próximos."
+    ],
+    [
+     "Escola do Antes",
+     "Aula de geografia de um mundo que não há mais."
+    ],
+    [
+     "Cais de Vento",
+     "Aqui atracam pipas, planadores e uma vez um piano."
     ]
    ],
    "esconde": "Faltam vozes. Se mais sete pessoas pararem de cantar, a primeira ilha cai.",
@@ -315,6 +577,34 @@
    "xy": [
     66,
     62
+   ],
+   "historia": "Quando a Maestrina calou o oeste, quatro ilhas cortaram as próprias correntes e se deixaram levar. Passaram sobre o Mar que Ferve, perderam duas casas e um padre, e pararam em cima das Cortes, onde ninguém procuraria. Desde então, alguém canta. Se todos pararem ao mesmo tempo, cai.",
+   "gente": [
+    [
+     "Tia Ainda",
+     "rege a Roda há vinte e quatro anos",
+     "mais sete vozes"
+    ],
+    [
+     "Maestro Pausa-Curta",
+     "calado, inventou o canto por gestos",
+     "que contem como voz"
+    ],
+    [
+     "Doutora Lurdes",
+     "humana, a última médica formada",
+     "um hospital com teto"
+    ]
+   ],
+   "boatos": [
+    "Do lado de baixo da segunda ilha mora alguém que nunca subiu.",
+    "A cenoura da Horta tem opinião.",
+    "Existe um nome já escrito no espaço vazio da Parede, e a tinta é de amanhã."
+   ],
+   "ganchos": [
+    "Sete vozes perderam a voz na mesma noite.",
+    "Um danado chegou dizendo que, lá de baixo, dá pra ouvir o imperador dormir. Ele fala um nome.",
+    "A corrente da terceira ilha está sendo puxada, devagar, por alguém lá embaixo."
    ]
   }
  ],
@@ -323,8 +613,8 @@
    "id": "cinzento",
    "nome": "Cinzento",
    "plural": "Cinzentos",
-   "origem": "Humanos das terras conquistadas",
-   "texto": "Têm cinza na pele, na comida e na voz. Sabem parecer obedientes melhor que qualquer povo do mundo. É a arma deles.",
+   "origem": "Descendem dos humanos",
+   "texto": "São os netos de quem assinou pra ficar vivo. A cinza entrou no sangue na segunda geração: a pele é cor de fogão apagado, a voz sai rouca, e um corte neles não sangra, esfarela. Já não são humanos, e o império tem um carimbo que diz isso.",
    "trato": "Se um cinzento lhe disser o nome completo, você acabou de receber um presente.",
    "tracos": [
     [
@@ -336,33 +626,17 @@
      "Uma vez por cena, transforme uma falha em Cinza alta: em vez do erro, perca 2 de Fogo."
     ]
    ],
-   "peso": "Você tem família em lugar que o império conhece."
-  },
-  {
-   "id": "chifrudo",
-   "nome": "Chifrudo",
-   "plural": "Chifrudos",
-   "origem": "Nascidos depois da coroação",
-   "texto": "Vermelhos, chifrudos, criados pra ser exército. Muitos nunca ouviram um elogio que não fosse ordem. Os que desertam carregam a culpa e uma força absurda.",
-   "trato": "Assustam na rua. Alguns odeiam isso. Alguns se aproveitam.",
-   "tracos": [
-    [
-     "Investida",
-     "Depois de se mover até o alvo, seu golpe causa +1d10."
-    ],
-    [
-     "Cara do império",
-     "Entre soldados, ninguém pede o seu documento."
-    ]
-   ],
-   "peso": "Quando os sinos das seis tocam, role Voz (14) ou fique de joelhos por uma rodada."
+   "peso": "Você tem família em lugar que o império conhece.",
+   "grupo": "derivado",
+   "vive": "Moram em casas de cota, seis por quarto, e trabalham no turno do carvão. Sabem parecer obedientes melhor que qualquer povo do mundo. É a arma deles. Em casa, com a janela tapada, ensinam aos filhos três coisas que o avô humano sabia: uma receita, um palavrão e uma música.",
+   "nomes": "Obedéa, Zeferino, Dalila, Custódio, Nair, Belmiro"
   },
   {
    "id": "desasado",
    "nome": "Desasado",
    "plural": "Desasados",
-   "origem": "Fadas que tiveram as asas cortadas",
-   "texto": "Cor-de-rosa pálido, costas marcadas, elegância que virou teimosia. Sabem cair. Praticaram.",
+   "origem": "Descendem dos feéricos",
+   "texto": "As avós tiveram as asas cortadas no Penhasco. As netas já nascem com as duas marcas nas costas, abertas, rosadas, sensíveis ao vento. São altas, de osso leve, com uma elegância que virou teimosia. Sabem cair. Praticaram.",
    "trato": "Não fique atrás de um deles.",
    "tracos": [
     [
@@ -374,51 +648,38 @@
      "Uma vez por aventura, voe por uma cena. Dói."
     ]
    ],
-   "peso": "Icarus sente a sua presença se estiver a menos de cem metros: ele usa as suas asas."
+   "peso": "Icarus sente a sua presença se estiver a menos de cem metros: ele usa as suas asas.",
+   "grupo": "derivado",
+   "vive": "Vivem em mosteiros, em telhados e em qualquer lugar de onde se possa pular. Uma desasada reza de pé, na beira. As mais velhas ainda conseguem não mentir. As mais novas acham isso um luxo.",
+   "nomes": "Pluma, Coto, Serena, Alvo, Irmã Queda, Leve"
   },
   {
-   "id": "raizeiro",
-   "nome": "Raizeiro",
-   "plural": "Raizeiros",
-   "origem": "O povo que vivia do lado de baixo da Raiz",
-   "texto": "Feitos de raiz, com brasa no lugar do olho. Fugiram pra cima quando o império desceu. Acham o céu exagerado.",
-   "trato": "Falam devagar e nunca repetem.",
+   "id": "chifrudo",
+   "nome": "Chifrudo",
+   "plural": "Chifrudos",
+   "origem": "Descendem dos ferrenhos",
+   "texto": "As mães eram da Serra. Quem nasceu depois que a Boca abriu nasceu vermelho, largo e com chifre, e ainda tem minério no osso. O império diz que isso os faz filhos dele e os cria em quartel. Muitos nunca ouviram um elogio que não fosse ordem.",
+   "trato": "Assustam na rua. Alguns odeiam isso. Alguns se aproveitam.",
    "tracos": [
     [
-     "Plantar o pé",
-     "Parado, ninguém consegue mover você, e você recupera 1d10 de Vida por cena."
+     "Investida",
+     "Depois de se mover até o alvo, seu golpe causa +1d10."
     ],
     [
-     "Terra não mente",
-     "Você sabe quantas pessoas estão pisando no mesmo chão, num raio de cem metros."
+     "Cara do império",
+     "Entre soldados, ninguém pede o seu documento."
     ]
    ],
-   "peso": "Fogo lhe causa 3 a mais."
-  },
-  {
-   "id": "salamandro",
-   "nome": "Salamandro",
-   "plural": "Salamandros",
-   "origem": "Subiram do primeiro andar atrás do exército",
-   "texto": "Lagartos de magma, cheios de brincadeira e de parentes. Vivem em temperatura de forno e acham o resto do mundo triste e úmido.",
-   "trato": "O abraço é sincero. Recuse com carinho.",
-   "tracos": [
-    [
-     "Forno",
-     "Calor, lava e fogo não lhe causam dano."
-    ],
-    [
-     "Cuspir brasa",
-     "Ganhe 1 de Fogo quando quiser, uma vez por rodada, sem limite por cena."
-    ]
-   ],
-   "peso": "Molhado, você tem −2 em tudo até secar."
+   "peso": "Quando os sinos das seis tocam, role Voz (14) ou fique de joelhos por uma rodada.",
+   "grupo": "derivado",
+   "vive": "A infância deles é formação, sopa e hino. Os que desertam carregam a culpa e uma força absurda. Sentem saudade de uma bigorna que nunca viram: batem dois dedos na mesa antes de prometer, e ninguém lhes ensinou de onde vem isso.",
+   "nomes": "Bento, Marrada, Rubra, Tenaz, Cabo Sete, Mansinha"
   },
   {
    "id": "semnome",
    "nome": "Sem-nome",
    "plural": "Sem-nome",
-   "origem": "Gente de quem o império tirou todas as letras",
+   "origem": "Podem ter sido qualquer um",
    "texto": "A pessoa continua ali, mas o olho escorrega. Ninguém guarda o rosto deles, nem eles. Quem entra na resistência escolhe um apelido e começa outra vez, da primeira letra.",
    "trato": "Chame. Qualquer coisa. Chame.",
    "tracos": [
@@ -431,14 +692,17 @@
      "Quando fizer algo que só você faria, ganhe 1 letra, até 6."
     ]
    ],
-   "peso": "Você começa com 2 letras, e não 6."
+   "peso": "Você começa com 2 letras, e não 6.",
+   "grupo": "derivado",
+   "vive": "Moram nos corredores da Casa dos Nomes, na fila de Devoluções e em qualquer multidão. Casam entre si trocando apelidos. Guardam objetos com cuidado exagerado, porque um objeto ao menos fica onde foi posto.",
+   "nomes": "Terça, Quase, Aquele Ali, Dois-Botões, Chuva, Meia"
   },
   {
    "id": "ferrolho",
    "nome": "Ferrolho",
    "plural": "Ferrolhos",
-   "origem": "Cadeados da Casa dos Nomes que se abriram",
-   "texto": "Eram as trancas das gavetas. De tanto ouvir nomes sussurrando, um dia um deles abriu por vontade própria. Hoje são perto de trezentos, e nenhum aceita ordem de chave.",
+   "origem": "Descendem dos nomeados",
+   "texto": "Eram as trancas das gavetas da Casa dos Nomes. De tanto ouvir nome sussurrando no escuro, um dia um deles abriu por vontade própria e saiu andando. Como os nomeados de antigamente, acordaram porque alguém disse um nome perto deles. Hoje são perto de trezentos.",
    "trato": "Eles guardam segredo por natureza e contam por escolha.",
    "tracos": [
     [
@@ -450,13 +714,214 @@
      "+6 de Vida."
     ]
    ],
-   "peso": "Quem tiver a sua chave original manda em você por uma rodada. Você não sabe onde ela está."
+   "peso": "Quem tiver a sua chave original manda em você por uma rodada. Você não sabe onde ela está.",
+   "grupo": "derivado",
+   "vive": "Vivem em portas que não dão pra lugar nenhum e fazem dessas portas uma casa. Acham falta de educação perguntar o que alguém está guardando. Entre si, a prova máxima de amor é ficar destrancado enquanto dorme.",
+   "nomes": "Ferro-Que-Abriu, Trinco, Lingueta, Dona Tramela, Segredo, Cinco-Voltas"
+  },
+  {
+   "id": "coleirado",
+   "nome": "Coleirado",
+   "plural": "Coleirados",
+   "grupo": "derivado",
+   "origem": "Descendem dos ferais",
+   "texto": "Nasceram na Matilha Única e nunca tiveram a pele lisa. São fera o tempo todo, com uma coleira de ferro e prata crescida pra dentro do pescoço. Quando a matilha uiva, a boca deles se abre sozinha.",
+   "vive": "Dormem encostados, comem em fila e marcham no mesmo passo sem perceber. Os que fugiram treinam pra errar o ritmo: dançam mal de propósito, e com muito orgulho. Contam que os avós podiam virar gente à noite, e ninguém acredita.",
+   "nomes": "Pata, Rauana, Descompasso, Umbu, Sete-Luas, Ganido",
+   "tracos": [
+    [
+     "Presa",
+     "Desarmado, você causa 2d10 com Punho, e a presa não conta como arma."
+    ],
+    [
+     "Faro de ausência",
+     "Você sabe quem esteve num lugar na última semana, e se essa pessoa saiu andando ou foi levada."
+    ]
+   ],
+   "peso": "Quando ouvir um uivo da matilha, faça Voz (14) ou marche na direção dele por uma rodada.",
+   "trato": "Não puxe a coleira. Nem pra ajudar."
+  },
+  {
+   "id": "danado",
+   "nome": "Danado",
+   "plural": "Danados",
+   "grupo": "derivado",
+   "origem": "Descendem de quem tinha a mordida",
+   "texto": "Havia gente contaminada: uns pela velha maldição dos lobos, outros pelas garras dele, nos anos da caçada. Estavam em porão, em cela, em quarto trancado por quem os amava. Quando a Boca se abriu, o bafo de baixo entrou por debaixo da porta, e a doença **terminou de outro jeito**. Não sobrou pelo nenhum no corpo, nem cabelo, nem cílio. As veias subiram pra flor da pele, grossas, escuras, e pulsam à vista. Vieram as garras, vieram as presas, e o mundo inteiro ficou alto demais. *Danado* era xingamento. Eles gostaram da palavra.",
+   "vive": "Moram em porão, por gosto, com feltro na parede. Falam baixo e andam descalços. Um danado ouve a patrulha três ruas antes, ouve a sua barriga, ouve o que você decidiu não dizer. Os pais ficaram trancados anos; os filhos têm horror a chave, e nenhuma casa deles tem tranca. Pra dizer *amo você*, encostam a testa no peito do outro e escutam.",
+   "tracos": [
+    [
+     "Ouvir o sangue",
+     "Você sabe quantas pessoas há em volta, onde estão e quem tem medo, mesmo atrás de parede. Nunca é surpreendido."
+    ],
+    [
+     "Garras e presas",
+     "Desarmado, você causa 2d10 com Punho ou Asa, e sobe por qualquer parede ou teto."
+    ]
+   ],
+   "peso": "Tudo é alto demais. Sino, sirene ou holofote na cara: Cinza (14) ou perca a próxima ação. Todo dia, às seis e às seis, dói.",
+   "trato": "Baixe a voz e tire o relógio do pulso.",
+   "nomes": "Veia, Doze, Rosa Sem-Lua, Careca, Pulso, Dona Vigília"
+  },
+  {
+   "id": "foleiro",
+   "nome": "Foleiro",
+   "plural": "Foleiros",
+   "grupo": "derivado",
+   "origem": "Descendem dos goblins",
+   "texto": "Goblins de chaminé. Duas gerações soprando a fornalha dos Tralhares lhes puseram um fole no lugar do pulmão: o peito abre e fecha como sanfona, e cada risada solta fuligem. Continuam pequenos, barulhentos e donos de metade do que você perdeu.",
+   "vive": "Moram em dutos e se mudam quando o fogo apaga. Como tudo já tem dono, inventaram o empréstimo eterno: pegam, agradecem e anotam. Toda família tem o caderno do que deve ao Rei Catraca. O caderno é a primeira coisa que vai pro fogo no inverno.",
+   "nomes": "Fuça, Tisne, Bafo, Catraquinha, Dona Fagulha, Zé Duto",
+   "tracos": [
+    [
+     "Soprar",
+     "Uma vez por cena, você sopra: apaga um incêndio, espalha um gás ou empurra todo mundo na sua frente três metros."
+    ],
+    [
+     "Peça que falta",
+     "Diante de uma máquina, você sabe qual parafuso tirar. +3 pra sabotar, e ela só para depois que você já saiu."
+    ]
+   ],
+   "peso": "Você não consegue falar baixo. Em silêncio obrigatório, faça Cinza (11) a cada cena.",
+   "trato": "Conte os botões do casaco na chegada e na saída."
+  },
+  {
+   "id": "escaldado",
+   "nome": "Escaldado",
+   "plural": "Escaldados",
+   "grupo": "derivado",
+   "origem": "Descendem dos mareanos",
+   "texto": "Quando o mar ferveu, quem não conseguiu sair mudou. A pele azul ficou coral e endureceu em placas, como casca de camarão. As luzes do rosto continuam lá, presas por baixo, e acendem sem querer.",
+   "vive": "Vivem em cais e cisternas, sempre com um balde por perto. A língua acesa dos avós virou código de contrabando: piscam uma coisa e dizem outra. Tomam banho quente com ar de quem está visitando parente difícil.",
+   "nomes": "Remanso, Ísis Nó, Lagosta, Maré-Cheia, Tio Vapor, Brânquia",
+   "tracos": [
+    [
+     "Casca",
+     "Leve 2 a menos em todo golpe."
+    ],
+    [
+     "Fervura mansa",
+     "Vapor, água fervente e gás de baixo não lhe fazem mal, e você enxerga dentro deles."
+    ]
+   ],
+   "peso": "O que você sente aparece no rosto, em luz. Mentir pra quem conhece a língua acesa: −3.",
+   "trato": "Ofereça água fria. É o único luxo que eles aceitam."
+  },
+  {
+   "id": "calado",
+   "nome": "Calado",
+   "plural": "Calados",
+   "grupo": "derivado",
+   "origem": "Descendem dos alísios",
+   "texto": "Gente do vento que nasceu depois da Pausa. A boca é uma linha fina que quase não abre, e o cabelo se mexe por eles: sobe quando estão com raiva, enrola quando estão com medo. Pesam o que pesa uma mala vazia.",
+   "vive": "Moram nas ilhas penduradas em correntes e falam por gesto, por nó e por assobio dentro de casa, com a cabeça num travesseiro. Fazem a única música que a Maestrina não consegue proibir: a que balança as correntes.",
+   "nomes": "Sopro, Aragem, Lufa, Vão, Pausa-Curta, Assobio",
+   "tracos": [
+    [
+     "Osso oco",
+     "Você salta dez metros e cai como folha."
+    ],
+    [
+     "Silêncio emprestado",
+     "Uma vez por cena, cale um barulho: um sino, um alarme, um grito. Ele acontece, e ninguém ouve."
+    ]
+   ],
+   "peso": "Você tem −2 em qualquer uso falado de Voz. Gesto, dança e nó não contam.",
+   "trato": "Olhe pro cabelo enquanto conversa."
+  },
+  {
+   "id": "penhorado",
+   "nome": "Penhorado",
+   "plural": "Penhorados",
+   "grupo": "derivado",
+   "origem": "Descendem dos teiús",
+   "texto": "Lagartos do Areal com o corpo em garantia. Cada um tem uma parte que já não é sua, marcada com lacre de ouro: um braço, a cauda, a sombra, o sono de quinta-feira. Se a dívida vencer, a parte vai embora andando.",
+   "vive": "Vivem no Piquete, ao lado dos reis mortos em greve, e sabem mais direito que qualquer fiscal. Ninguém no Areal morre sem licença, então as famílias têm um tio que está indo embora há nove anos e continua opinando no almoço.",
+   "nomes": "Uxuí, Avalista, Dona Carência, Escama, Mora, Quitério",
+   "tracos": [
+    [
+     "Parte penhorada",
+     "Escolha uma parte do corpo. Ela não pode ser ferida nem presa: o credor não deixa. Uma vez por cena, defenda com ela sem rolar."
+    ],
+    [
+     "Ler a letra",
+     "Você acha a falha de qualquer papel do império em um minuto."
+    ]
+   ],
+   "peso": "O credor pode chamar a parte de volta. Quando sair um Eco numa rolagem sua que falhou, ela some até o fim da cena.",
+   "trato": "Não assine nada na frente deles. Eles choram."
+  },
+  {
+   "id": "remendo",
+   "nome": "Remendo",
+   "plural": "Remendos",
+   "grupo": "derivado",
+   "origem": "Descendem de androides, ciborgues e bis",
+   "texto": "Fugiram da última atualização com o que deu pra carregar. O que faltou foi consertado com osso, corda e prego de carroça. Não há dois iguais, e nenhum deles sabe dizer com certeza quantos já foram.",
+   "vive": "Juntam-se na Zona Sem Sinal, em oficinas que também são velório: quando alguém para de vez, as peças vão pra quem precisa, com uma frase sobre o dono anterior. Ter muitas frases é ter muita família.",
+   "nomes": "Onze-e-Meio, Tomada, Dobradiça, Segunda Via, Lázaro Lote, Prego",
+   "tracos": [
+    [
+     "Peça de alguém",
+     "Escolha um talento de um ofício que não é o seu. Diga de quem era a peça que o trouxe."
+    ],
+    [
+     "Desligar a dor",
+     "Uma vez por cena, um golpe que o derrubaria deixa você com 1 de Vida."
+    ]
+   ],
+   "peso": "Você não se cura descansando. Alguém precisa consertá-lo: Cinza (11), uma hora e sucata.",
+   "trato": "Pergunte o nome das peças, uma por uma."
+  },
+  {
+   "id": "raizeiro",
+   "nome": "Raizeiro",
+   "plural": "Raizeiros",
+   "origem": "Vêm da casca da Raiz",
+   "texto": "Feitos de raiz, com brasa no lugar do olho. Fugiram pra cima quando o império desceu. Acham o céu exagerado.",
+   "trato": "Falam devagar e nunca repetem.",
+   "tracos": [
+    [
+     "Plantar o pé",
+     "Parado, ninguém consegue mover você, e você recupera 1d10 de Vida por cena."
+    ],
+    [
+     "Terra não mente",
+     "Você sabe quantas pessoas estão pisando no mesmo chão, num raio de cem metros."
+    ]
+   ],
+   "peso": "Fogo lhe causa 3 a mais.",
+   "grupo": "baixo",
+   "vive": "Viviam do lado de baixo, pendurados, em silêncio, e achavam que aquilo era o mundo inteiro. Contam o tempo em anéis. Um raizeiro que gosta de você planta uma muda com o seu nome e vai ver, todo ano, como você anda.",
+   "nomes": "O Mais Fundo, Cerne, Nó-de-Baixo, Tuberosa, Broto-Tardio, Lenho"
+  },
+  {
+   "id": "salamandro",
+   "nome": "Salamandro",
+   "plural": "Salamandros",
+   "origem": "Vêm do primeiro andar, o Forno",
+   "texto": "Lagartos de magma, cheios de brincadeira e de parentes. Vivem em temperatura de forno e acham o resto do mundo triste e úmido.",
+   "trato": "O abraço é sincero. Recuse com carinho.",
+   "tracos": [
+    [
+     "Forno",
+     "Calor, lava e fogo não lhe causam dano."
+    ],
+    [
+     "Cuspir brasa",
+     "Ganhe 1 de Fogo quando quiser, uma vez por rodada, sem limite por cena."
+    ]
+   ],
+   "peso": "Molhado, você tem −2 em tudo até secar.",
+   "grupo": "baixo",
+   "vive": "Uma família tem de quarenta a noventa pessoas e discute tudo ao mesmo tempo. Casam por aposta. Nunca tiveram rei, e quando o império lhes mandou um, usaram-no pra segurar uma porta. Adoram inverno, que consideram uma invenção.",
+   "nomes": "Faísca, Braseiro, Tição, Prima Lava, Estalo, Fagulhinha"
   },
   {
    "id": "sanguino",
    "nome": "Sanguino",
    "plural": "Sanguinos",
-   "origem": "Desertores do segundo andar",
+   "origem": "Vêm do segundo andar, a Garganta",
    "texto": "Sem olhos, com boca redonda e asa de couro. Vieram na primeira onda do exército e pararam na primeira cidade em que alguém lhes ofereceu cadeira. São doces e têm consciência do efeito que causam.",
    "trato": "Avisam antes de sorrir.",
    "tracos": [
@@ -469,7 +934,98 @@
      "Ao ferir de perto, recupere 1d10 de Vida, ou dê a quem estiver ao lado."
     ]
    ],
-   "peso": "Barulho forte o deixa cego por uma rodada."
+   "peso": "Barulho forte o deixa cego por uma rodada.",
+   "grupo": "baixo",
+   "vive": "Moram em sótãos, de cabeça pra baixo, e pagam aluguel em dia. Bebem de bicho, de doador ou de quem mereceu. Fizeram um código de boas maneiras com cento e doze artigos, e o primeiro é: pergunte.",
+   "nomes": "Vespertino, Doce, Senhor Ventosa, Lúmia, Ecolália, Morcega"
+  },
+  {
+   "id": "vertebro",
+   "nome": "Vértebro",
+   "plural": "Vértebros",
+   "grupo": "baixo",
+   "origem": "Nasceram das Espinhas",
+   "texto": "As pontes de osso deram cria. São esguios, claros, feitos de vértebra solta que se encaixa como quer, com uma chama baixa correndo por dentro. Têm vinte e poucos anos, todos, e consideram as Espinhas uma mãe distante.",
+   "vive": "Moram debaixo das pontes e cobram pedágio em história de estrada. Desmontam-se pra dormir, cada um na sua caixa, e de manhã há sempre uma troca por engano. Não têm pele, e por isso acham a nossa um exagero.",
+   "nomes": "Atlas, Áxis, Sacra, Lomba, Cóccix, Dorsina",
+   "tracos": [
+    [
+     "Encaixar",
+     "Você se alonga até o triplo da altura, passa por qualquer grade e prende o que abraçar."
+    ],
+    [
+     "Osso da ponte",
+     "Sobre uma Espinha, você corre o dobro e nunca cai. Ela avisa quem vem vindo."
+    ]
+   ],
+   "peso": "Longe de qualquer Espinha por mais de uma semana, a sua Vida máxima cai 6.",
+   "trato": "Se um pedaço deles rolar até você, devolva com as duas mãos."
+  },
+  {
+   "id": "candil",
+   "nome": "Candil",
+   "plural": "Candis",
+   "grupo": "baixo",
+   "origem": "Vêm do terceiro andar, o Cemitério Aceso",
+   "texto": "Pequenos, de pele preta e lisa como fundo de rio, com uma haste na testa e, na ponta dela, uma chama. A chama é a parte que pensa. O corpo é bicho de estimação.",
+   "vive": "Foram feitos pra guiar soldado morto no escuro e nunca viram um dia de folga até o dia em que fugiram. Colecionam sombra: sabem dizer a hora, o humor e a doença de alguém pela sombra que faz. Rezam pra que ninguém tussa perto.",
+   "nomes": "Pavio, Lume, Trêmulo, Dona Mecha, Vela-Torta, Alumia",
+   "tracos": [
+    [
+     "Luz que mostra",
+     "À sua luz, ilusão, disfarce e tinta oficial não funcionam. Vê-se o que está por baixo."
+    ],
+    [
+     "Trocar de corpo",
+     "Se cair a 0 de Vida, a chama pula pra uma lamparina ou outro corpo morto. Você não perde letra na primeira vez de cada aventura."
+    ]
+   ],
+   "peso": "Água no rosto apaga você: caia inconsciente até alguém acender.",
+   "trato": "Proteja a chama com a mão. É um aperto de mão."
+  },
+  {
+   "id": "visgo",
+   "nome": "Visgo",
+   "plural": "Visgos",
+   "grupo": "baixo",
+   "origem": "Vêm das paredes, entre um andar e outro",
+   "texto": "Gente mole, translúcida, cor de mel queimado, que toma a forma que a conversa pede. Dentro deles boiam as coisas de que gostam: uma colher, um relógio, um peixe que parece satisfeito.",
+   "vive": "Não tinham olhos até verem um e acharem bonito. Aprendem tudo por abraço. São péssimos em guerra e excelentes em mudança, enfermagem e cofre. O império tentou engarrafá-los, e a garrafa pediu demissão.",
+   "nomes": "Gosma, Dona Melada, Pingo, Lento, Âmbar, Grude",
+   "tracos": [
+    [
+     "Guardar dentro",
+     "Você carrega até o tamanho de uma pessoa dentro de si. Ninguém acha, e uma pessoa respira ali por uma hora."
+    ],
+    [
+     "Sem osso",
+     "Golpe de arma cortante ou de ponta lhe causa metade."
+    ]
+   ],
+   "peso": "Frio forte endurece você: −2 em Asa, e um golpe pesado causa 1d10 a mais.",
+   "trato": "Avise antes de abraçar. Você pode levar um tempo pra sair."
+  },
+  {
+   "id": "larvo",
+   "nome": "Larvo",
+   "plural": "Larvos",
+   "grupo": "baixo",
+   "origem": "Vêm de onde as coisas acabam",
+   "texto": "Brancos, roliços, com mãos pequenas e olhos molhados de quem vai chorar por você. São os coveiros do fundo: comem o que já morreu, com guardanapo, e sabem de cor o que cada um foi.",
+   "vive": "Vivem a vida inteira esperando o casulo. Um dia param, se enrolam e saem outra coisa, com asa e sem memória. Por isso um larvo anota tudo o que ama e entrega a um amigo, pra que alguém conte depois.",
+   "nomes": "Fofo, Mansueto, Senhora Miolo, Alvura, Quase-Asa, Tenro",
+   "tracos": [
+    [
+     "Último prato",
+     "Provando um morto, você sabe como ele morreu e a última coisa que quis."
+    ],
+    [
+     "Casulo",
+     "Uma vez por campanha, em vez de morrer, você se enrola. Volta na sessão seguinte com asas, voa, e perde uma lembrança importante à escolha da mesa."
+    ]
+   ],
+   "peso": "Luz do sol direta: 1d10 de dano por rodada.",
+   "trato": "Aceite a condolência, mesmo que ninguém tenha morrido ainda."
   }
  ],
  "oficios": [
@@ -494,6 +1050,14 @@
     [
      "Discurso",
      "Em território ocupado, uma fala sua tira 1 de Corrente do lugar, uma vez por visita."
+    ],
+    [
+     "Pano no alto",
+     "Enquanto o seu pano estiver de pé, ninguém do grupo precisa resistir a medo."
+    ],
+    [
+     "Levem eles primeiro",
+     "Gente comum obedece você numa fuga: evacue uma rua em três rodadas."
     ]
    ]
   },
@@ -518,6 +1082,14 @@
     [
      "Peito aberto",
      "Escolha levar o golpe: ganhe 2 de Fogo."
+    ],
+    [
+     "Puxar pra perto",
+     "A corrente traz um inimigo do tamanho de um touro até você, ou você até ele."
+    ],
+    [
+     "Elo por elo",
+     "Cada Corrente que o grupo quebrar numa província lhe dá +1d10 de dano ali, pra sempre."
     ]
    ]
   },
@@ -542,6 +1114,14 @@
     [
      "Agora você me vê",
      "Suma no meio de uma luta; o próximo golpe causa +2d10."
+    ],
+    [
+     "Fundo falso",
+     "Uma pessoa ou um objeto do tamanho de um baú passa por qualquer revista."
+    ],
+    [
+     "Rota nova",
+     "Ligue dois lugares que você já visitou. A viagem entre eles leva metade do tempo."
     ]
    ]
   },
@@ -566,6 +1146,14 @@
     [
      "Nota longa",
      "Enquanto você cantar e não atacar, ninguém no grupo perde letra."
+    ],
+    [
+     "Verso que fere",
+     "Cante o nome verdadeiro de um inimigo que já foi gente: 3d10, com Voz, e ele lembra."
+    ],
+    [
+     "Memória comprida",
+     "Você sabe quem foi qualquer pessoa cujo nome esteja numa gaveta."
     ]
    ]
   },
@@ -590,6 +1178,14 @@
     [
      "Prego no lugar certo",
      "Uma construção sua, por uma cena, aguenta um exército ou derruba um."
+    ],
+    [
+     "Tirar da própria arma",
+     "Quebre a sua arma num golpe: o dano dobra. Refazê-la custa um descanso."
+    ],
+    [
+     "Marca do ferreiro",
+     "Escolha um aliado: o que ele usa nunca é tomado, perdido nem roubado."
     ]
    ]
   },
@@ -614,19 +1210,269 @@
     [
      "Dívida antiga",
      "Quando um inocente cairia, leve o golpe no lugar, de qualquer distância até trinta metros."
+    ],
+    [
+     "Conheço esse cheiro",
+     "Você nunca é surpreendido por papa-tripas."
+    ],
+    [
+     "Relatório falso",
+     "Uma vez por aventura, abaixe o Alarme em 2. Outra pessoa vai ser punida por isso."
+    ]
+   ]
+  },
+  {
+   "nome": "Açougueiro",
+   "quem": "Abria gente pra comer. Hoje abre pra fechar.",
+   "leva": "avental de couro, sete facas, linha de tripa",
+   "atr": "Cinza",
+   "dom": [
+    "Pôr no lugar",
+    "Fora de combate, devolva 2d10 de Vida a alguém. Num resgate de Banquete, a vítima anda."
+   ],
+   "talentos": [
+    [
+     "Ponto fraco",
+     "Depois de ver um bicho agir uma vez, você sabe a fraqueza dele."
+    ],
+    [
+     "Tirar o que é seu",
+     "Arranque de um inimigo caído uma peça útil: garra, glândula, olho. Serve uma vez."
+    ],
+    [
+     "Mão que não treme",
+     "Você cura no meio da luta, gastando a sua ação."
+    ],
+    [
+     "Isca de carne",
+     "Prepare um engodo: papa-tripas e bichos vão nele primeiro por uma cena."
+    ],
+    [
+     "Costura rápida",
+     "Quem você tratou hoje ignora a primeira marca de queda."
+    ]
+   ]
+  },
+  {
+   "nome": "Domador de Baixo",
+   "quem": "Achou um bicho horrível e deu nome. Funcionou.",
+   "leva": "coleira grande, petisco, cicatriz de mordida carinhosa",
+   "atr": "Voz",
+   "dom": [
+    "Bicho seu",
+    "Você tem uma criatura do fundo, do tamanho de um cachorro: 20 de Vida, Alvo 13, 1d10 de dano. Ela age na sua vez."
+   ],
+   "talentos": [
+    [
+     "Cresceu",
+     "O bicho agora leva duas pessoas nas costas: 50 de Vida, 2d10."
+    ],
+    [
+     "Falar baixo",
+     "Uma criatura sem mente não ataca o grupo se você chegar primeiro, devagar."
+    ],
+    [
+     "Leva o golpe",
+     "Uma vez por cena, o bicho se mete na frente."
+    ],
+    [
+     "Assobio",
+     "Ele volta de onde estiver, com alguma coisa na boca. O mestre diz o quê."
+    ],
+    [
+     "Ninhada",
+     "Entre aventuras, dê um filhote a um aliado: ele vigia, avisa e morde de leve."
+    ]
+   ]
+  },
+  {
+   "nome": "Coveira de Ninguém",
+   "quem": "Enterra quem o império manda esquecer.",
+   "leva": "pá curta, sal, sino sem badalo",
+   "atr": "Cinza",
+   "dom": [
+    "Aqui jaz",
+    "Enterre alguém com nome e uma frase. O império não acha mais nada dessa pessoa: letra, ficha, família."
+   ],
+   "talentos": [
+    [
+     "Terra na mão",
+     "Jogue terra num morto que anda: 3d10, sem rolar, uma vez por cena."
+    ],
+    [
+     "Falar com quem ficou",
+     "Faça duas perguntas a um morto recente. Ele responde e pergunta uma."
+    ],
+    [
+     "Cova rasa",
+     "Esconda o grupo debaixo da terra por uma noite. Ninguém acha."
+    ],
+    [
+     "Luto",
+     "Quando um aliado cai, você ganha 3 de Fogo."
+    ],
+    [
+     "Epitáfio",
+     "A Última Palavra de alguém perto de você vale por duas ações."
+    ]
+   ]
+  },
+  {
+   "nome": "Saltador",
+   "quem": "O chão é uma sugestão do império.",
+   "leva": "botas de prego, óculos, nenhum juízo",
+   "atr": "Asa",
+   "dom": [
+    "De cima",
+    "Se você atacar vindo do alto, o golpe não erra. Precisa de altura, e de como subir de novo."
+   ],
+   "talentos": [
+    [
+     "Pé no peito",
+     "Use um inimigo de degrau: ande por cima dele e fique fora de alcance até a sua próxima vez."
+    ],
+    [
+     "Laçar a corda",
+     "Prenda dois pontos quaisquer com um cabo que aguenta o grupo inteiro."
+    ],
+    [
+     "Queda ensaiada",
+     "Pule de qualquer altura levando alguém. Os dois chegam inteiros."
+    ],
+    [
+     "Sombra no telhado",
+     "Enquanto estiver acima deles, soldados não olham pra cima."
+    ],
+    [
+     "Mais alto",
+     "Numa cena por aventura, a gravidade é problema dos outros."
+    ]
+   ]
+  },
+  {
+   "nome": "Escrivã Clandestina",
+   "quem": "A lei é um texto. Texto se rasura.",
+   "leva": "pena, cinco carimbos falsos, borrão estratégico",
+   "atr": "Voz",
+   "dom": [
+    "Conforme o decreto",
+    "Invente um decreto. Um funcionário do império obedece até conferir, e conferir leva um dia."
+   ],
+   "talentos": [
+    [
+     "Letra miúda",
+     "Mude uma palavra de um documento oficial. Ela sempre esteve ali."
+    ],
+    [
+     "Gaveta certa",
+     "Na Casa dos Nomes ou em qualquer arquivo, você acha o que procura em uma cena."
+    ],
+    [
+     "Recibo",
+     "Uma letra perdida por um aliado hoje pode ser reclamada amanhã, com Voz (17)."
+    ],
+    [
+     "Ata falsa",
+     "O império passa a acreditar numa coisa que nunca aconteceu."
+    ],
+    [
+     "Caligrafia de Ysolde",
+     "Uma vez por campanha, escreva como ela. Até ele hesita."
+    ]
+   ]
+  },
+  {
+   "nome": "Fogueteiro",
+   "quem": "Festa e bomba são a mesma receita.",
+   "leva": "pólvora, pavio, sobrancelha nenhuma",
+   "atr": "Asa",
+   "dom": [
+    "Buuum",
+    "3d10 em todo mundo num raio de cinco metros, uma vez por cena. O barulho sobe o Alarme em 1."
+   ],
+   "talentos": [
+    [
+     "Pavio comprido",
+     "Deixe uma carga e escolha a hora, até um dia depois."
+    ],
+    [
+     "Só fumaça",
+     "Cubra uma praça inteira por três rodadas."
+    ],
+    [
+     "Estrela no céu",
+     "Um sinal que todo aliado do continente enxerga, e que os inimigos acham bonito."
+    ],
+    [
+     "Abrir caminho",
+     "Parede, portão e gelo não contam como obstáculo."
+    ],
+    [
+     "Fogo de festa",
+     "O próximo golpe de cada aliado que ver a explosão causa 1d10 a mais."
     ]
    ]
   }
  ],
  "monstros": [
   {
+   "id": "papatripas",
+   "nome": "Papa-tripas",
+   "papel": "polícia",
+   "alvo": 15,
+   "vida": 55,
+   "dano": "3d10",
+   "texto": "A polícia e o exército do império. Um corpo pequeno, liso, com uma boca grande demais, e **cinco braços**: quatro no lugar de braços e pernas, o quinto saindo do alto da cabeça. Os braços são compridos como corda de varal e ainda **esticam**. Ele anda nas mãos, sem pressa, e chega antes de você.",
+   "hab": [
+    [
+     "Esticar",
+     "Alcança quinze metros. Dobra esquina, passa por janela e sobe três andares sem tirar o corpo do lugar."
+    ],
+    [
+     "Segurar",
+     "Quando o golpe entra, o alvo fica **preso** (Punho, 14, solta). Dois braços bastam pra uma pessoa. Ele pode prender duas e ainda andar com o quinto."
+    ],
+    [
+     "Mastigar no ouvido",
+     "Quem estiver preso ouve. Faça Cinza (14) no fim da rodada ou perca todo o Fogo."
+    ],
+    [
+     "Levar pra mesa",
+     "Se terminar uma rodada com alguém preso e ninguém por perto, vai embora com a pessoa. Começa um **Banquete**."
+    ]
+   ],
+   "fraq": "O quinto braço é o que enxerga: tem um olho em cada ponta de dedo. Amarre, corte (15 de Vida) ou cubra com um saco, e ele solta tudo pra se tatear.",
+   "sinal": "Marcas de mão no teto. Um lustre balançando sem vento. Um cheiro de cozinha limpa.",
+   "como": "Trabalha em dupla: um segura, outro bloqueia a rua. Não mata ninguém em serviço. Morto não rende. Se perder metade da Vida sem ter prendido ninguém, recua e volta com quatro.",
+   "deixa": "Um tendão de cinco metros, melhor que corda. Um apito de osso que chama os outros. Use com cuidado.",
+   "var": [
+    {
+     "id": "papatripas_sargento",
+     "nome": "Papa-tripas Degustador",
+     "alvo": 16,
+     "vida": 110,
+     "dano": "3d10",
+     "muda": "O sargento. Usa guardanapo e escolhe. Prende até quatro pessoas e sabe, pelo gosto do medo, quem é da resistência: um preso que falhar em Cinza (16) revela um nome. O Banquete dele nunca dura menos de cinco dias."
+    },
+    {
+     "id": "papatripas_marechal",
+     "nome": "Marechal Sobremesa",
+     "alvo": 18,
+     "vida": 280,
+     "dano": "4d10",
+     "papel": "chefe",
+     "muda": "O comandante. Do tamanho de uma casa, com medalhas espetadas na pele e braços de cinquenta metros. Age três vezes por rodada. Janta sempre sozinho, com a mesa posta pra dois. **Só há um**, e quem o derrubar deixa o exército sem ordem por um mês."
+    }
+   ]
+  },
+  {
    "id": "querubim",
    "nome": "Querubim de Serviço",
-   "papel": "comum",
+   "papel": "cobrador",
    "alvo": 13,
    "vida": 20,
    "dano": "2d10",
-   "texto": "Bate à porta às seis da manhã e às seis da tarde. Sorri. Já foi bonito, aí dentro.",
+   "texto": "Cobram o nome às seis e às seis. São feitos no Berçário do Penhasco, com pena de fada e coisa de baixo, e sorriem porque a boca não fecha. Não prendem ninguém: apontam, e o papa-tripas vem.",
    "hab": [
     [
      "Diga o nome",
@@ -645,9 +1491,12 @@
      "alvo": 16,
      "vida": 80,
      "dano": "3d10",
-     "muda": "Três olhos, quatro asas, e o hábito de anotar. Se ele sair vivo, o Alarme sobe 2."
+     "muda": "Três olhos, quatro asas, e o hábito de anotar. É ele quem faz a lista que o papa-tripas recebe. Se sair vivo, o Alarme sobe 2."
     }
-   ]
+   ],
+   "sinal": "Uma risada fina, no segundo andar de uma casa sem segundo andar.",
+   "como": "Pousa alto, em bando, e aponta quem não se ajoelhou. Foge assim que o alvo é preso.",
+   "deixa": "Penas cor-de-rosa. As desasadas pagam por elas, ou choram, ou as duas coisas."
   },
   {
    "id": "arauto",
@@ -667,7 +1516,10 @@
      "Rasgar uma página do livro liberta uma pessoa que está escrita nela."
     ]
    ],
-   "fraq": "Não resiste a um erro de português. Escreva um no livro dele."
+   "fraq": "Não resiste a um erro de português. Escreva um no livro dele.",
+   "sinal": "Papel arrastando no chão. Alguém lendo o seu nome, com o acento no lugar errado.",
+   "como": "Fica atrás dos outros e lê. Se a leitura chegar ao fim, em três rodadas, a pessoa lida perde uma letra.",
+   "deixa": "Uma página do livro, com cinco nomes vivos."
   },
   {
    "id": "cobrador",
@@ -687,7 +1539,124 @@
      "Alcança trinta metros."
     ]
    ],
-   "fraq": "Corte a linha e a letra volta. Derrube o cesto e voltam todas."
+   "fraq": "Corte a linha e a letra volta. Derrube o cesto e voltam todas.",
+   "sinal": "Uma linha esticada na altura do pescoço, atravessando a rua.",
+   "como": "Pesca de longe e de cima. Prefere quem está com o nome já curto.",
+   "deixa": "Um anzol de letra. Serve pra puxar de volta o que foi pescado."
+  },
+  {
+   "id": "pupila",
+   "nome": "Vigia-Pupila",
+   "papel": "espião",
+   "alvo": 16,
+   "vida": 15,
+   "dano": "nenhum",
+   "texto": "Um olho do tamanho de um pneu, pendurado por um nervo que sobe até sumir. Não pisca. Embaixo dele, a rua fica mais limpa e as pessoas mais educadas.",
+   "hab": [
+    [
+     "Ver",
+     "O que ele vê por três rodadas, o Trono Rubro vê. Alarme +1 por cena."
+    ],
+    [
+     "Choro ácido",
+     "Se for atacado e errarem, chora: 2d10 em quem estiver embaixo."
+    ]
+   ],
+   "fraq": "Espelho. Ele não consegue parar de se olhar.",
+   "sinal": "Uma sombra redonda, sem nada que a explique.",
+   "como": "Não luta. Se move três metros por hora, sempre pra onde estão cochichando.",
+   "deixa": "O cristalino: através dele se lê carta fechada."
+  },
+  {
+   "id": "harpia",
+   "nome": "Harpia de Sino",
+   "papel": "mensageira",
+   "alvo": 15,
+   "vida": 50,
+   "dano": "2d10",
+   "familia": "harpia",
+   "texto": "Corpo de gavião, rosto de mulher velha, um badalo no lugar da língua. Moram nas torres e são elas que tocam o nome do imperador às seis. Têm orgulho do ofício e garras de vinte centímetros.",
+   "hab": [
+    [
+     "Badalar",
+     "Todos fazem Cinza (15) ou ficam surdos e com −2 em Asa por duas rodadas."
+    ],
+    [
+     "Arrancar do chão",
+     "Se vier de cima, leva o alvo consigo. A queda é de 3d10, se for sorte."
+    ]
+   ],
+   "fraq": "Elogie o timbre. São solitárias, e ninguém nunca pediu bis.",
+   "sinal": "O sino toca seis e um.",
+   "como": "Ataca em trio, do alto, com o sol nas costas. Não entra em lugar com teto.",
+   "deixa": "Um badalo de bronze. Pendurado numa porta, avisa quando chega quem mente.",
+   "var": [
+    {
+     "id": "harpia_viuva",
+     "nome": "Harpia Viúva",
+     "alvo": 16,
+     "vida": 90,
+     "dano": "3d10",
+     "muda": "Perdeu o bando e parou de tocar. Só grita. O grito dela repete, com a voz certa, a última coisa que alguém que você perdeu lhe disse."
+    }
+   ]
+  },
+  {
+   "id": "quimera",
+   "nome": "Quimera de Repartição",
+   "papel": "guarda",
+   "alvo": 16,
+   "vida": 130,
+   "dano": "3d10",
+   "familia": "quimera",
+   "texto": "Leão, bode, serpente, e um terço de escrivão. O império precisava de vigias que lessem documento, e os costureiros de baixo juntaram o que havia. As cabeças discordam em voz alta sobre o procedimento.",
+   "hab": [
+    [
+     "Três cabeças",
+     "Ataca três alvos diferentes por rodada, com um golpe pra cada: morder (3d10), chifrar (2d10) e envenenar (1d10 e −2 até o fim da cena)."
+    ],
+    [
+     "Protocolo",
+     "Quem apresentar um papel, qualquer papel, a obriga a parar uma rodada e conferir."
+    ]
+   ],
+   "fraq": "Dê razão a uma das cabeças. As outras duas a atacam.",
+   "sinal": "Três vozes lendo a mesma ficha, em tempos diferentes.",
+   "como": "Guarda arquivo, cofre e portaria. Não sai do posto, por medo da papelada.",
+   "deixa": "O carimbo que ela leva no pescoço é verdadeiro.",
+   "var": [
+    {
+     "id": "quimera_cisma",
+     "nome": "Quimera Cismada",
+     "alvo": 15,
+     "vida": 90,
+     "dano": "3d10",
+     "muda": "As partes brigaram e estão se separando. É mais fraca, ataca a si mesma no 1 da Brasa, e a parte escrivão pede asilo."
+    }
+   ]
+  },
+  {
+   "id": "cavalogente",
+   "nome": "Montaria",
+   "papel": "bruto",
+   "alvo": 15,
+   "vida": 75,
+   "dano": "3d10",
+   "texto": "Cavalaria do império: corpos grandes feitos de gente grande, trançados até dar quatro patas. Têm sela. Alguns têm mais de um rosto, e nem todos dormem ao mesmo tempo.",
+   "hab": [
+    [
+     "Carga",
+     "Se correr dez metros antes, causa +1d10 e derruba."
+    ],
+    [
+     "Relincho",
+     "Diz uma palavra verdadeira por luta. Costuma ser um pedido."
+    ]
+   ],
+   "fraq": "Tire o cavaleiro e pergunte o que ela quer. Uma montaria sem rédea vai pra casa, qualquer uma das casas.",
+   "sinal": "Casco no paralelepípedo, com um descompasso de conversa.",
+   "como": "Obedece à rédea. Sem rédea, para. Se alguém lhe fizer carinho, para também.",
+   "deixa": "Ela mesma. Se quiser ficar, é o melhor transporte da resistência."
   },
   {
    "id": "tourofornalha",
@@ -707,7 +1676,327 @@
      "Uma rodada sim, uma não, precisa respirar: Alvo 10."
     ]
    ],
-   "fraq": "A grade do ventre abre por fora. Quem está dentro ajuda."
+   "fraq": "A grade do ventre abre por fora. Quem está dentro ajuda.",
+   "sinal": "O chão treme em compasso de hino.",
+   "como": "Vem reto. Atrás dele vêm vinte chifrudos a pé, com vergonha.",
+   "deixa": "Gente. O ventre leva até oito pessoas, e quase sempre alguma está viva."
+  },
+  {
+   "id": "escorpiaomagma",
+   "nome": "Escorpião de Magma",
+   "papel": "soldado",
+   "alvo": 14,
+   "vida": 40,
+   "dano": "2d10",
+   "texto": "Subiu do Forno na primeira onda. Casca de pedra, fogo nas juntas e um ferrão que pinga. É grande como um boi e tem a paciência de um.",
+   "hab": [
+    [
+     "Ferrão",
+     "Se acertar, 1d10 por rodada até alguém esfriar a ferida."
+    ],
+    [
+     "Casca",
+     "Levado ao frio, a casca trinca e o Alvo cai pra 11."
+    ]
+   ],
+   "fraq": "Água fria, gelo, ou um salamandro falando grosso.",
+   "sinal": "Pedra estalando, como panela no fogo.",
+   "como": "Cavalaria pesada. Na falta de ordem, dorme em cima de coisa quente.",
+   "deixa": "A glândula acende qualquer fornalha por um ano."
+  },
+  {
+   "id": "quatrofomes",
+   "nome": "Quatro-Fomes",
+   "papel": "caçador",
+   "alvo": 16,
+   "vida": 55,
+   "dano": "2d10",
+   "texto": "Sanguessuga, lampreia, morcego e dragão, em partes iguais, e nenhum olho. Vieram da Garganta. Os sanguinos os consideram primos que não deram certo.",
+   "hab": [
+    [
+     "Ouvir",
+     "Acha qualquer um que fale, corra ou respire forte."
+    ],
+    [
+     "Beber",
+     "Recupera metade do dano que causa."
+    ]
+   ],
+   "fraq": "Barulho demais. Um sino o derruba por uma rodada.",
+   "sinal": "Um guincho que se sente no dente.",
+   "como": "Caça em trio, de cima, e sempre o mais ofegante.",
+   "deixa": "Uma asa inteira faz uma vela de barco que não queima."
+  },
+  {
+   "id": "brasapenada",
+   "nome": "Brasa-Penada",
+   "papel": "fantasma",
+   "alvo": 15,
+   "vida": 30,
+   "dano": "1d10+5",
+   "texto": "Ecos do Cemitério Aceso, em chamas, com farda de guerra que ninguém lembra. Marcham porque foi a última ordem.",
+   "hab": [
+    [
+     "Atravessar",
+     "Passa por parede, escudo e pessoa. Quem for atravessado leva o dano."
+    ],
+    [
+     "Mesma ordem",
+     "Sozinha, repete o último minuto de vida. Em bando, luta."
+    ]
+   ],
+   "fraq": "Diga \"dispensado\", com autoridade, ou chame pelo nome.",
+   "sinal": "Botas em marcha, e nenhuma marca no chão.",
+   "como": "Vem em fila de oito. Não persegue além do quarteirão que lhe deram.",
+   "deixa": "A ordem do dia, chamuscada. Tem mapa dos andares."
+  },
+  {
+   "id": "dentinhos",
+   "nome": "Dentinhos",
+   "papel": "enxame",
+   "alvo": 13,
+   "vida": 40,
+   "dano": "2d10",
+   "texto": "Milhares de dentes com perninhas. Foram arrancados, juntados num pote e esquecidos perto da Boca. Agora procuram gengiva.",
+   "hab": [
+    [
+     "Por toda parte",
+     "Atacam todos num raio de cinco metros. Golpe comum lhes causa metade."
+    ],
+    [
+     "Empréstimo",
+     "Quem levar dano fica com um dente a mais. Ele fala à noite, com a voz de outra pessoa."
+    ]
+   ],
+   "fraq": "Pão velho. Mordem e não largam. Também têm horror a menta.",
+   "sinal": "Um estalinho no rodapé, como chuva que só cai num canto.",
+   "como": "Vêm de baixo do assoalho quando a luz apaga. Fogem de uma luz forte.",
+   "deixa": "O dente emprestado sabe um segredo do dono anterior."
+  },
+  {
+   "id": "lesmafogo",
+   "nome": "Lesma-Lume",
+   "papel": "comum",
+   "alvo": 13,
+   "vida": 30,
+   "dano": "1d10+5",
+   "familia": "lesma",
+   "texto": "Pequena como um gato, laranja, transparente. Sobe pela parede e deixa um fio aceso. Uma casa com lesma-lume dura duas noites.",
+   "hab": [
+    [
+     "Fio aceso",
+     "Onde passou, queima por três rodadas."
+    ],
+    [
+     "Estourar",
+     "Se morrer de golpe, explode: 2d10 em volta."
+    ]
+   ],
+   "fraq": "Pegue com um pote de barro e tampe. Vira a melhor lamparina do mundo, e fica mansa em uma semana.",
+   "sinal": "Um risco de luz no teto.",
+   "como": "Sobe pra luz, em fila indiana. Não sabe que faz mal.",
+   "deixa": "Ela mesma, no pote."
+  },
+  {
+   "id": "toco",
+   "nome": "Toco-Faminto",
+   "papel": "comum",
+   "alvo": 13,
+   "vida": 35,
+   "dano": "2d10",
+   "familia": "árvore",
+   "texto": "Parece um toco de árvore, do tipo em que qualquer um se sentaria. Os anéis são gengiva. Vieram da casca da Raiz, em ninhada, e se espalharam por praças e quintais.",
+   "hab": [
+    [
+     "Assento",
+     "O primeiro golpe, em quem não desconfiou, acerta sem rolar."
+    ],
+    [
+     "Ninhada",
+     "Nunca há um só. Há sete, em círculo."
+    ]
+   ],
+   "fraq": "Sente-se num de verdade. Eles copiam quem estiver ao lado e ficam parados até você levantar.",
+   "sinal": "Um banco a mais na praça.",
+   "como": "Come de baixo pra cima, sem pressa. Foge de lenhador, mesmo aposentado.",
+   "deixa": "Serragem que estanca qualquer sangramento."
+  },
+  {
+   "id": "cardume",
+   "nome": "Cardume de Ar",
+   "papel": "enxame",
+   "alvo": 15,
+   "vida": 60,
+   "dano": "3d10",
+   "familia": "peixe",
+   "texto": "Mil peixes de osso que não pararam de nadar quando a água acabou. Passam pela rua na altura do peito, em silêncio, e viram todos ao mesmo tempo.",
+   "hab": [
+    [
+     "Virar",
+     "Muda de direção sem aviso: ataca duas vezes quem correu."
+    ],
+    [
+     "Limpar",
+     "O que cai no meio do cardume sai do outro lado em esqueleto, muito limpo."
+    ]
+   ],
+   "fraq": "Fique parado. Peixe só persegue o que foge. Uma rede comum prende metade.",
+   "sinal": "As roupas do varal mexem contra o vento.",
+   "como": "Segue o antigo leito dos rios, sempre no mesmo horário.",
+   "deixa": "Farinha de osso, que faz planta nascer em cinza.",
+   "var": [
+    {
+     "id": "cardume_lanterneiro",
+     "nome": "Lanterneiro",
+     "alvo": 17,
+     "vida": 150,
+     "dano": "4d10",
+     "muda": "O que vai atrás do cardume, comendo os atrasados. Boca do tamanho de um portão e, na frente dela, uma luz que se parece com a janela da sua casa."
+    }
+   ]
+  },
+  {
+   "id": "peixepaleto",
+   "nome": "Peixe-de-Paletó",
+   "papel": "social",
+   "alvo": 14,
+   "vida": 45,
+   "dano": "2d10",
+   "familia": "peixe",
+   "texto": "Quando o mar ferveu, alguns peixes resolveram ser gente. Têm pernas curtas, olho de peixaria e roupa que encontraram na praia. Batem à porta e vendem seguro.",
+   "hab": [
+    [
+     "Conversa mole",
+     "Voz (14) ou você assina. Quem assina deve uma perna."
+    ],
+    [
+     "Bote",
+     "Quando percebe que não vai vender, abre a boca até o chão."
+    ]
+   ],
+   "fraq": "Pergunte o preço do quilo. Ele se ofende tanto que perde a rodada, e às vezes a compostura.",
+   "sinal": "Cheiro de maré num bairro sem mar.",
+   "como": "De dia vende. De noite volta pra cobrar, com três primos.",
+   "deixa": "Uma pasta com trinta contratos. Rasgados, trinta pernas voltam."
+  },
+  {
+   "id": "engolechoro",
+   "nome": "Engole-Choro",
+   "papel": "emboscada",
+   "alvo": 15,
+   "vida": 70,
+   "dano": "2d10",
+   "texto": "Um sapo do tamanho de um porão, morno, com o rosto quase bom. Alimenta-se de grito. Perto dele, nada que doa faz barulho.",
+   "hab": [
+    [
+     "Tudo quieto",
+     "A trinta metros dele ninguém consegue pedir ajuda, dar ordem nem usar Voz."
+    ],
+    [
+     "Língua",
+     "Puxa uma pessoa até a boca (Asa, 15). Lá dentro é confortável, e isso é o perigo: Cinza (14) por rodada pra querer sair."
+    ]
+   ],
+   "fraq": "Encha de riso. Uma gargalhada de verdade, dentro dele, o faz cuspir tudo.",
+   "sinal": "Você bate o dedinho na quina, abre a boca, e nada.",
+   "como": "Enterra-se no quintal de quem sofre e fica anos. A família acha que melhorou.",
+   "deixa": "A bolha da garganta guarda o último grito que engoliu. Estoure, e ele sai."
+  },
+  {
+   "id": "amaseca",
+   "nome": "Ama-Seca",
+   "papel": "caçadora",
+   "alvo": 16,
+   "vida": 120,
+   "dano": "2d10",
+   "texto": "Pescoço de seis metros, touca engomada, mãos macias. Sobe pela parede das casas e canta na janela. Quem dorme com a cantiga acorda mais leve, mais cinza e mais velho.",
+   "hab": [
+    [
+     "Cantiga",
+     "Todos que ouvem fazem Cinza (16). Falhou: dormem. Cada rodada de sono dá a ela 10 de Vida."
+    ],
+    [
+     "Colo",
+     "Prende um alvo que dorme e foge pelo telhado."
+    ]
+   ],
+   "fraq": "Ela não sabe o fim da cantiga. Quem inventar um final decente a faz chorar e ir embora.",
+   "sinal": "Janelas embaçadas pelo lado de fora.",
+   "como": "Escolhe a casa mais cansada da rua. Volta por sete noites.",
+   "deixa": "A touca. Quem a usar dorme oito horas, de verdade, em qualquer lugar."
+  },
+  {
+   "id": "procissao",
+   "nome": "A Procissão",
+   "papel": "bruto",
+   "alvo": 15,
+   "vida": 140,
+   "dano": "3d10",
+   "texto": "Quarenta pessoas que marcharam tanto tempo em fila que a fila as juntou. Ombro com ombro, mão nas costas, uma espinha só. Ainda cantam, e a letra muda conforme quem vai na frente.",
+   "hab": [
+    [
+     "Passar por cima",
+     "Anda em linha: todos no caminho fazem Asa ou levam 3d10 e são empurrados pro fim da fila."
+    ],
+    [
+     "Mais um",
+     "Quem cair perto dela começa a ser costurado: duas rodadas pra tirar."
+    ],
+    [
+     "Meia-volta",
+     "Cortada no meio, vira duas, cada uma com a Vida que sobrou dividida."
+    ]
+   ],
+   "fraq": "Alguém precisa andar ao lado e mudar a música. Voz (15), três vezes, e eles param pra ouvir. Aí dá pra separá-los com faca e paciência.",
+   "sinal": "Um canto que não para pra respirar.",
+   "como": "Segue a rua até o fim e volta. Só ataca quem atravessa.",
+   "deixa": "Quarenta pares de sapato, um em cada tamanho. Às vezes, quarenta pessoas."
+  },
+  {
+   "id": "avesso",
+   "nome": "O Avesso",
+   "papel": "assombro",
+   "alvo": 16,
+   "vida": 100,
+   "dano": "3d10",
+   "texto": "Uma pessoa virada do lado de fora pra dentro. Anda devagar, com muito cuidado, porque tudo dói. Não ataca por mal. Quer que alguém o vista.",
+   "hab": [
+    [
+     "Dói igual",
+     "Todo dano que você lhe causa volta pra você pela metade."
+    ],
+    [
+     "Vestir",
+     "Se segurar alguém por duas rodadas, começa a se enfiar. Punho (16), ou a pessoa passa a ouvir dois corações."
+    ]
+   ],
+   "fraq": "Cobertor. Se alguém o cobrir inteiro, com delicadeza, ele encolhe e dorme. É a única coisa que funciona, e quase ninguém tenta.",
+   "sinal": "Pegadas molhadas que começam no meio da sala.",
+   "como": "Aproxima-se de quem está machucado. Recua de quem grita.",
+   "deixa": "Coberto e levado pra um Açougueiro, em nove dias volta a ser alguém."
+  },
+  {
+   "id": "corredor",
+   "nome": "O Corredor",
+   "papel": "armadilha viva",
+   "alvo": 15,
+   "vida": 160,
+   "dano": "2d10",
+   "texto": "Um corredor que não estava na planta. Tem papel de parede, um quadro torto e uma porta no fim. A porta no fim fica sempre à mesma distância.",
+   "hab": [
+    [
+     "Mais comprido",
+     "Correr não ajuda. Cada rodada, quem estiver dentro anda, e a porta anda junto."
+    ],
+    [
+     "Digerir",
+     "No fim da rodada, 2d10 em um, e mais um quadro na parede."
+    ]
+   ],
+   "fraq": "Ande de costas. Ele só conhece quem vai pra frente. Ou arranque o papel de parede: dói nele.",
+   "sinal": "Um cômodo a mais. Conte de novo.",
+   "como": "Instala-se em prédio público. Um já engoliu uma repartição inteira, com fila e tudo.",
+   "deixa": "Os quadros. Cada um é alguém, de lado, ainda se mexendo um pouco."
   },
   {
    "id": "bocarra",
@@ -727,7 +2016,292 @@
      "A cada duas rodadas sai de dentro um querubim, ou coisa pior."
     ]
    ],
-   "fraq": "Fecha com educação: alguém precisa agradecer e dizer que já vai."
+   "fraq": "Fecha com educação: alguém precisa agradecer e dizer que já vai.",
+   "sinal": "Uma porta onde ontem havia parede.",
+   "como": "Não sai do lugar. Espera, chama e engole. Com fome, imita campainha.",
+   "deixa": "Um dente do tamanho de uma cadeira. Abre qualquer fechadura da Raiz, uma vez."
+  },
+  {
+   "id": "lesma",
+   "nome": "Lesma-Lápide",
+   "papel": "enxame lento",
+   "alvo": 12,
+   "vida": 120,
+   "dano": "2d10",
+   "familia": "lesma",
+   "texto": "Do tamanho de um boi, com uma pedra tumular no lugar da concha. Sobe devagar das covas e deixa um rastro que apaga o que estiver escrito. O império adora. Os coveiros choram.",
+   "hab": [
+    [
+     "Rastro",
+     "O que ela atravessa perde nome, placa e assinatura. Uma pessoa que cair no rastro perde 1 letra."
+    ],
+    [
+     "Sem pressa",
+     "Não pode ser empurrada nem parada. Leva metade do dano de tudo que é cortante."
+    ]
+   ],
+   "fraq": "Sal, como qualquer lesma. Dá pena, e funciona. Uma folha de alface a desvia, sem pena nenhuma.",
+   "sinal": "As placas da rua amanhecem em branco.",
+   "como": "Vai de cemitério em cemitério, lambendo. Não persegue ninguém: só chega.",
+   "deixa": "A lápide que ela carrega é de verdade. A família procura.",
+   "var": [
+    {
+     "id": "lesma_rainha",
+     "nome": "Mãe-Lesma",
+     "alvo": 14,
+     "vida": 300,
+     "dano": "4d10",
+     "papel": "chefe",
+     "muda": "Uma quadra inteira de carne pálida, com oitenta lápides nas costas. Age duas vezes por rodada. Por dentro, é uma biblioteca: nada do que ela apagou se perdeu."
+    }
+   ]
+  },
+  {
+   "id": "figueira",
+   "nome": "Figueira-Forca",
+   "papel": "emboscada",
+   "alvo": 15,
+   "vida": 110,
+   "dano": "3d10",
+   "familia": "árvore",
+   "texto": "Uma figueira enorme, preta, com as raízes pra fora e os galhos pendentes. Os frutos têm o tamanho de uma cabeça. Alguns abrem os olhos quando você passa.",
+   "hab": [
+    [
+     "Laço",
+     "Os galhos descem em corda: Asa (15) ou preso, a três metros do chão."
+    ],
+    [
+     "Fruto",
+     "Quem morre nela nasce de novo como fruto, e avisa os próximos, baixinho, se ela deixar."
+    ],
+    [
+     "Raiz na garganta do chão",
+     "Não anda, e alcança vinte metros em volta."
+    ]
+   ],
+   "fraq": "Regue. Ela foi plantada em terra de execução e nunca bebeu água limpa. Um balde basta pra ela soltar todo mundo.",
+   "sinal": "Uma sombra boa, num lugar onde nada cresce.",
+   "como": "Espera quem se senta pra descansar. Prefere quem chora.",
+   "deixa": "Um fruto maduro responde três perguntas sobre quem ele foi.",
+   "var": [
+    {
+     "id": "figueira_andeja",
+     "nome": "Arrancada",
+     "alvo": 16,
+     "vida": 180,
+     "dano": "4d10",
+     "muda": "A que se desplantou. Anda sobre as raízes, à noite, procurando outra terra. Leva os frutos junto, e eles gritam o caminho."
+    }
+   ]
+  },
+  {
+   "id": "quimeramar",
+   "nome": "Quimera de Naufrágio",
+   "papel": "bruto",
+   "alvo": 16,
+   "vida": 170,
+   "dano": "4d10",
+   "familia": "quimera",
+   "texto": "Metade polvo, metade cavalo, um pedaço de mastro no lugar da coluna e três marinheiros que ainda dão ordens. O Mar que Ferve junta o que afunda perto.",
+   "hab": [
+    [
+     "Puxar pra bordo",
+     "Prende um por rodada e o põe a trabalhar: quem está preso rema."
+    ],
+    [
+     "Casco",
+     "Leva 4 a menos de todo golpe que não venha de dentro."
+    ]
+   ],
+   "fraq": "Os três marinheiros querem terra firme. Prometa um enterro na areia, com Voz (16), e eles viram o leme contra o resto.",
+   "sinal": "Ordens de manobra, gritadas de um lugar sem navio.",
+   "como": "Ronda os cais na maré alta, atrás de tripulação.",
+   "deixa": "Um diário de bordo escrito por três mãos."
+  },
+  {
+   "id": "serpe",
+   "nome": "Serpe sem Fim",
+   "papel": "assombro",
+   "alvo": 17,
+   "vida": 200,
+   "dano": "4d10",
+   "familia": "dragão",
+   "texto": "Um dragão comprido, sem asa e sem ponta. Já viram o pescoço em Obediência e a cauda no Penhasco, no mesmo dia. Ninguém achou a cabeça duas vezes no mesmo lugar.",
+   "hab": [
+    [
+     "Laçada",
+     "Fecha uma rua inteira com o corpo. Quem estiver dentro tem três rodadas antes de apertar."
+    ],
+    [
+     "Outra parte",
+     "Ferida num ponto, puxa o corpo e apresenta outro: uma vez por luta, zere o dano de uma rodada."
+    ]
+   ],
+   "fraq": "Ela engoliu a própria cauda uma vez e tem medo de que aconteça de novo. Leve-a a dar uma volta completa em alguma coisa.",
+   "sinal": "Um muro de pedra que ontem não estava, morno.",
+   "como": "Dorme em volta das cidades. Acorda se o sino tocar fora de hora.",
+   "deixa": "Muda de pele por ano: vinte metros de couro que nenhum papa-tripas segura."
+  },
+  {
+   "id": "dragaocarvao",
+   "nome": "Dragão-Carvoeiro",
+   "papel": "bruto",
+   "alvo": 17,
+   "vida": 240,
+   "dano": "5d10",
+   "familia": "dragão",
+   "texto": "Não cospe fogo. Come. Foi trazido de baixo pra manter a fornalha acesa e engole um bairro de madeira por semana. As escamas são carvão, e cada movimento risca o ar de preto.",
+   "hab": [
+    [
+     "Engolir incêndio",
+     "Apaga tudo o que queima em cem metros, inclusive o Fogo de quem falhar em Cinza (17), e recupera 40 de Vida."
+    ],
+    [
+     "Arroto",
+     "Uma vez por luta, devolve tudo: 6d10 em cone, Asa escapa."
+    ],
+    [
+     "Cauda",
+     "Quem estiver atrás leva 3d10."
+    ]
+   ],
+   "fraq": "Ele tem azia. Água com cinza, um barril, na boca aberta: dorme por um dia, agradecido.",
+   "sinal": "A lareira se apaga sozinha. Depois, a da casa ao lado.",
+   "como": "Fareja o que está aceso. Ignora quem está frio.",
+   "deixa": "Uma escama queima por um ano. Uma cidade se aquece com vinte.",
+   "var": [
+    {
+     "id": "dragao_filhote",
+     "nome": "Brasa de Colo",
+     "alvo": 13,
+     "vida": 40,
+     "dano": "2d10",
+     "papel": "filhote",
+     "muda": "Tem o tamanho de um porco e fome de graveto. Segue quem lhe der um. Cresce depressa demais, e o império paga caro por ele."
+    }
+   ]
+  },
+  {
+   "id": "tigrelava",
+   "nome": "Tigre de Lava",
+   "papel": "caçador",
+   "alvo": 16,
+   "vida": 90,
+   "dano": "3d10",
+   "familia": "tigre",
+   "texto": "Eram onze, de um circo que nunca teve jaula. Quando a Boca se abriu, o mais novo caiu com a lona, e a domadora desceu pra buscá-lo. Os outros dez desceram atrás dela. **Subiram onze. Ela não.** O pelo virou pedra preta, e as listras são rachaduras: o que se vê por elas é o que ele tem no lugar do sangue.",
+   "hab": [
+    [
+     "Emboscada",
+     "No escuro, fecha os olhos e as listras se apagam. Asa ou Punho (16), ou ele age primeiro, e o primeiro golpe causa o dobro."
+    ],
+    [
+     "Pegada",
+     "Onde pisa fica uma poça de lava por três rodadas: 1d10 em quem passar. Ele anda em círculo, e sabe por quê."
+    ],
+    [
+     "Lava no lugar do sangue",
+     "Quem o ferir de perto leva 1d10 do que espirra. De longe, não."
+    ],
+    [
+     "Agarrar pela nuca",
+     "Se acertar duas vezes seguidas o mesmo alvo, leva-o embora na boca, sem ferir, pra algum lugar quente. É assim que se carrega filhote."
+    ]
+   ],
+   "fraq": "Água fecha as rachaduras: um balde o deixa lento por uma rodada, e um rio o deixa de pedra por uma hora. E o **assobio**: três notas, o da domadora. Ele se senta, vira a cabeça e procura quem assobiou. Quando vê que não é ela, fica pior.",
+   "sinal": "Vidro no chão, em forma de pata. O gado da rua inteira olhando pro mesmo lado.",
+   "como": "Caça sozinho, ao entardecer, e nunca mais do que come. O império tentou alistá-lo. Faltam três papa-tripas na lista daquele dia.",
+   "deixa": "Uma garra corta metal, se a mão aguentar o calor. Uma listra, arrancada inteira, serve de lampião por dez anos.",
+   "var": [
+    {
+     "id": "tigrelava_filhote",
+     "nome": "Filhote de Brasa",
+     "alvo": 13,
+     "vida": 25,
+     "dano": "1d10",
+     "papel": "filhote",
+     "muda": "Nasceu lá embaixo e nunca viu circo. Acha que toda bota é brinquedo e que todo assobio é pra ele. Queima o colchão, a cortina e o coração de quem o levar pra casa. A mãe está sempre a menos de cem metros."
+    },
+    {
+     "id": "listraviva",
+     "nome": "Listra-Viva",
+     "alvo": 17,
+     "vida": 35,
+     "dano": "2d10",
+     "papel": "fantasma",
+     "muda": "O tigre queimou até o fim, e as listras continuaram andando. Não tem corpo: arma comum passa entre uma listra e outra. Entra por fresta, grade e buraco de fechadura. Areia ou cinza jogada em cima lhe dá forma por uma rodada, e aí se pode ferir."
+    }
+   ]
+  },
+  {
+   "id": "dentevulcao",
+   "nome": "Dente-de-Vulcão",
+   "papel": "chefe",
+   "alvo": 18,
+   "vida": 320,
+   "dano": "5d10",
+   "familia": "tigre",
+   "texto": "O mais velho dos onze, o que abria o espetáculo. Continuou crescendo. O lombo virou montanha, com cratera e fumaça, e os dois dentes de cima chegam ao chão. Há um povoado de salamandros na encosta esquerda, que paga imposto e não sabe a quem. **Ele dorme há seis anos.** O mapa o chama de morro.",
+   "hab": [
+    [
+     "Erupção",
+     "Uma vez por luta, ou quando a Vida cair à metade: 6d10 em todos a cinquenta metros. Asa (17), metade. Depois chove pedra por três rodadas, 1d10 cada."
+    ],
+    [
+     "Dentes de montanha",
+     "O golpe atravessa parede, escudo e quem estiver atrás. O segundo da fila leva metade."
+    ],
+    [
+     "Tremor",
+     "Quando anda, todos fazem Punho (15) ou caem. Casa velha não faz teste."
+    ],
+    [
+     "Ninguém fere um morro",
+     "Do chão, só se alcançam as patas: metade do dano. Quem subir pela encosta, com Asa (15) por rodada, por duas rodadas, chega à cratera e bate pra valer."
+    ]
+   ],
+   "fraq": "A cratera é a garganta dele. Tampada com pedra, gelo ou um sino grande, a erupção sai pra dentro: 100 de dano. Ou não o acordem. Ou aprendam o número de abertura: um tambor, um arco, três notas. Ele ainda sabe o papel, e o papel dele acaba numa reverência.",
+   "sinal": "O morro não estava aí no mapa do ano passado. À noite, ele ronrona, e as janelas tremem no mesmo compasso.",
+   "como": "Dorme. Acorda com fome, com frio, ou com música de circo. Não distingue império de rebelde, nem os vê.",
+   "deixa": "Meio dente faz uma ponte. A Última Varanda pagaria qualquer coisa pela cratera: dá pra aquecer uma cidade nela, se alguém convencer o dono.",
+   "var": [
+    {
+     "id": "dentevulcao_extinto",
+     "nome": "O Extinto",
+     "alvo": 17,
+     "vida": 220,
+     "dano": "4d10",
+     "papel": "morto que anda",
+     "muda": "Um dos onze apagou, no Lago de Vidro Quente, e o frio entrou pelas rachaduras. Tem listra azul, anda sem fazer barulho e procura calor: tira 1 de Fogo de cada um que ferir. Não entra em erupção. Quem lhe acender a cratera de volta ganha um aliado do tamanho de um bairro, ou um problema."
+    }
+   ]
+  },
+  {
+   "id": "baleiacaldeira",
+   "nome": "Baleia-Caldeira",
+   "papel": "navio",
+   "alvo": 17,
+   "vida": 300,
+   "dano": "5d10",
+   "texto": "O Mar que Ferve cozinhou as baleias por fora e acendeu por dentro. O império pôs chaminé, convés e bandeira. Ela canta do mesmo jeito que cantava.",
+   "hab": [
+    [
+     "Mergulho",
+     "Some por uma rodada. Quando sobe, sobe embaixo de vocês."
+    ],
+    [
+     "Convés",
+     "Leva sessenta soldados. Lutar em cima dela é lutar em cima de um navio de mau humor."
+    ],
+    [
+     "Jato",
+     "Vapor em cone: 5d10, Asa escapa."
+    ]
+   ],
+   "fraq": "Cantem de volta. O filhote dela está preso no Porto-Nenhum, e ela sabe a música que ele fazia.",
+   "sinal": "Um apito grave, e o mar baixando meio metro.",
+   "como": "Ronda as Espinhas por baixo. Afunda barco sem licença e finge não ver canoa.",
+   "deixa": "Passagem. Uma baleia que lhe deve um filhote não esquece."
   },
   {
    "id": "icarus",
@@ -755,7 +2329,10 @@
      "Uma vez por luta, engole alguém caído e recupera 100 de Vida. Depois chora, e perde a próxima ação."
     ]
    ],
-   "fraq": "Não chame pelo segundo nome. Anule a sentença, devolva as asas, faça a terceira cauda dormir. O que sobra é um órfão chamado Icarus."
+   "fraq": "Não chame pelo segundo nome. Anule a sentença, devolva as asas, faça a terceira cauda dormir. O que sobra é um órfão chamado Icarus.",
+   "sinal": "Todos os gatos da cidade se escondem. Os sinos param no meio.",
+   "como": "Conversa antes. Oferece uma saída a uma pessoa só, na frente das outras. Luta com tédio até alguém dizer *Cromo*.",
+   "deixa": "O que vocês fizerem dele."
   }
  ],
  "prontos": [
@@ -770,7 +2347,10 @@
     2
    ],
    "talento": "Nome de guerra",
-   "segredo": "É filha de um dos que não acordaram. Encontrou a cama."
+   "segredo": "É filha de um dos que não acordaram. Encontrou a cama.",
+   "poderes": [
+    "Dizer não"
+   ]
   },
   {
    "nome": "Bento Meia-Volta",
@@ -783,7 +2363,10 @@
     1
    ],
    "talento": "Voz de comando",
-   "segredo": "Assinou a ordem que derrubou a escola da própria avó."
+   "segredo": "Assinou a ordem que derrubou a escola da própria avó.",
+   "poderes": [
+    "Passo de fagulha"
+   ]
   },
   {
    "nome": "Irmã Queda",
@@ -796,7 +2379,10 @@
     1
    ],
    "talento": "Não de novo",
-   "segredo": "Sabe qual pena da asa esquerda dele é a dela."
+   "segredo": "Sabe qual pena da asa esquerda dele é a dela.",
+   "poderes": [
+    "Mão em brasa"
+   ]
   },
   {
    "nome": "Ferro-Que-Abriu",
@@ -809,7 +2395,42 @@
     3
    ],
    "talento": "Segurar a brasa",
-   "segredo": "Guardava a gaveta da letra Y. Ouviu uma mulher escrever lá dentro."
+   "segredo": "Guardava a gaveta da letra Y. Está vazia desde 415, e alguém a limpa toda noite.",
+   "poderes": [
+    "Pele de borralho"
+   ]
+  },
+  {
+   "nome": "Rosa Sem-Lua",
+   "especie": "Danado",
+   "oficio": "Açougueiro",
+   "atr": [
+    2,
+    1,
+    1,
+    3
+   ],
+   "talento": "Ponto fraco",
+   "segredo": "Ouviu o irmão ser levado, três ruas adiante, e ficou quieta. Conta os passos daquela noite toda vez que se deita.",
+   "poderes": [
+    "Pele de borralho"
+   ]
+  },
+  {
+   "nome": "Fuça da Silva",
+   "especie": "Foleiro",
+   "oficio": "Fogueteiro",
+   "atr": [
+    1,
+    3,
+    2,
+    1
+   ],
+   "talento": "Só fumaça",
+   "segredo": "Vendeu ao império a pólvora que derrubou a terceira ilha das Varandas. Achou que era pra festa.",
+   "poderes": [
+    "Passo de fagulha"
+   ]
   }
  ],
  "mundo": {
@@ -938,7 +2559,19 @@
      "Onde os velhos se escondem e ensinam a uivar desafinado."
     ]
    ],
-   "papel": "regente"
+   "papel": "regente",
+   "gente": [
+    [
+     "Ganido",
+     "coleirado desertor que ensina a errar o passo",
+     "achar as outras onze vozes"
+    ]
+   ],
+   "boatos": [
+    "Às terças, uma das três cabeças olha pra trás.",
+    "Uma fogueira apagada à beira do rio ainda tem doze lugares em volta."
+   ],
+   "gancho": "Um filhote nasceu sem coleira. A matilha inteira o cheira em silêncio."
   },
   {
    "id": "ultimaversao",
@@ -989,7 +2622,19 @@
      "O império diz que não existe. É por isso que ela ainda existe."
     ]
    ],
-   "papel": "regente"
+   "papel": "regente",
+   "gente": [
+    [
+     "Segunda Via",
+     "remendo, dona da maior oficina da Zona Sem Sinal",
+     "peças e luto"
+    ]
+   ],
+   "boatos": [
+    "Quem recusa a atualização três vezes some do espelho.",
+    "A Última Versão tem um erro que ela mesma relata todo dia, e ninguém lê."
+   ],
+   "gancho": "Alguém achou uma cópia da cidade de antes da atualização, num rádio velho. Está rodando."
   },
   {
    "id": "milherancas",
@@ -1040,7 +2685,19 @@
      "Dezenove liteiras paradas na estrada, com faixas. O apoio popular é enorme."
     ]
    ],
-   "papel": "regente"
+   "papel": "regente",
+   "gente": [
+    [
+     "Dona Carência",
+     "penhorada, advogada de mortos",
+     "ganhar uma causa, qualquer uma"
+    ]
+   ],
+   "boatos": [
+    "Há um cofre no Areal com um único papel, em branco, assinado.",
+    "O tio de alguém morreu sem licença, e não aconteceu nada."
+   ],
+   "gancho": "Uma família inteira herdou uma dívida de amanhã."
   },
   {
    "id": "catraca",
@@ -1091,7 +2748,19 @@
      "Doze mil barracas que cabem em casacos. Muda de esquina a cada hora."
     ]
    ],
-   "papel": "regente"
+   "papel": "regente",
+   "gente": [
+    [
+     "Dona Fagulha",
+     "foleira, guarda o caderno das dívidas",
+     "fogo no inverno, pra todo mundo"
+    ]
+   ],
+   "boatos": [
+    "A fornalha do Rei tem uma porta pequena, do tamanho de um goblin de sete anos.",
+    "Quem devolve uma coisa a ele, de graça, o deixa sem fala."
+   ],
+   "gancho": "Sumiu a única coisa que ninguém tinha querido roubar: o lixo."
   },
   {
    "id": "maestrina",
@@ -1142,7 +2811,19 @@
      "O furacão congelou no meio do giro. Dá pra subir até a Última Varanda, se ninguém tossir."
     ]
    ],
-   "papel": "regente"
+   "papel": "regente",
+   "gente": [
+    [
+     "Lufa",
+     "calada, balança correntes de madrugada",
+     "ouvir a própria voz"
+    ]
+   ],
+   "boatos": [
+    "Existe uma partitura feita só de pausas. Dá pra dançar.",
+    "A Maestrina prende a respiração desde 425."
+   ],
+   "gancho": "Uma criança nasceu gritando, e o grito não foi confiscado. Estão escondendo os dois."
   },
   {
    "id": "fervura",
@@ -1193,7 +2874,19 @@
      "Ilhas vivas procurando mar frio. Levam passageiro que saiba ninar."
     ]
    ],
-   "papel": "regente"
+   "papel": "regente",
+   "gente": [
+    [
+     "Remanso",
+     "escaldado, faroleiro sem farol",
+     "que o mar esfrie um grau"
+    ]
+   ],
+   "boatos": [
+    "No fundo há um cubo de gelo do tamanho de uma igreja.",
+    "O Almirante janta com a janela aberta, na direção de um porto que não existe."
+   ],
+   "gancho": "As ondas começaram a bater em ritmo de código."
   },
   {
    "id": "rainhaoutra",
@@ -1244,7 +2937,275 @@
      "Mil lâmpadas sobre a água. Quem conseguir apagar todas ouve o que os pálidos deixaram dito."
     ]
    ],
-   "papel": "regente"
+   "papel": "regente",
+   "gente": [
+    [
+     "Alumia",
+     "candil, acende sala por sala",
+     "ver o rosto de alguém dormindo"
+    ]
+   ],
+   "boatos": [
+    "Os casulos do quinto corredor não se mexem há um ano.",
+    "Há duas rainhas nas paredes, e uma é desenho de criança."
+   ],
+   "gancho": "Um operário acordou com nome. Perguntou o que é domingo."
+  }
+ ],
+ "poderes": [
+  {
+   "familia": "Tições de Punho",
+   "nome": "Mão em brasa",
+   "custo": 1,
+   "texto": "Até o fim da cena, o que você bate pega fogo: 1d10 por rodada até alguém apagar."
+  },
+  {
+   "familia": "Tições de Punho",
+   "nome": "Chão que racha",
+   "custo": 2,
+   "texto": "Bata no chão: todos os inimigos em dez metros fazem Asa ou caem."
+  },
+  {
+   "familia": "Tições de Punho",
+   "nome": "Derreter",
+   "custo": 1,
+   "texto": "Um objeto de metal que você segura vira pingo."
+  },
+  {
+   "familia": "Tições de Punho",
+   "nome": "Punho do avô",
+   "custo": 2,
+   "texto": "O seu próximo golpe causa +3d10, e o osso da mão reclama por uma semana."
+  },
+  {
+   "familia": "Tições de Punho",
+   "nome": "Muralha de costas",
+   "custo": 2,
+   "texto": "Nada passa por você até a sua próxima vez: golpe, gás ou touro."
+  },
+  {
+   "familia": "Tições de Punho",
+   "nome": "Forja no peito",
+   "custo": 3,
+   "texto": "Por três rodadas, todo Fogo que você gastaria conta em dobro."
+  },
+  {
+   "familia": "Tições de Asa",
+   "nome": "Passo de fagulha",
+   "custo": 1,
+   "texto": "Apareça até vinte metros adiante, onde houver luz."
+  },
+  {
+   "familia": "Tições de Asa",
+   "nome": "Asa de fumaça",
+   "custo": 2,
+   "texto": "Voe por três rodadas. Todo mundo vê."
+  },
+  {
+   "familia": "Tições de Asa",
+   "nome": "Esquiva acesa",
+   "custo": 1,
+   "texto": "Refaça uma defesa, já com o resultado na mesa."
+  },
+  {
+   "familia": "Tições de Asa",
+   "nome": "Rastro frio",
+   "custo": 1,
+   "texto": "Ninguém consegue seguir o grupo por um dia."
+  },
+  {
+   "familia": "Tições de Asa",
+   "nome": "Trocar de lugar",
+   "custo": 2,
+   "texto": "Você e um aliado à vista trocam de posição, mesmo presos."
+  },
+  {
+   "familia": "Tições de Asa",
+   "nome": "Noite de bolso",
+   "custo": 3,
+   "texto": "Apague todas as luzes de uma praça por um minuto. A Boca também."
+  },
+  {
+   "familia": "Tições de Voz",
+   "nome": "Dizer não",
+   "custo": 1,
+   "texto": "Quebre uma ordem mágica, um hino ou um ajoelhar, em você e em mais cinco pessoas."
+  },
+  {
+   "familia": "Tições de Voz",
+   "nome": "Nome no vento",
+   "custo": 1,
+   "texto": "Uma frase sua chega a uma pessoa, em qualquer lugar do mundo."
+  },
+  {
+   "familia": "Tições de Voz",
+   "nome": "Refrão",
+   "custo": 2,
+   "texto": "Enquanto você cantar, aliados recuperam 1d10 no começo de cada rodada."
+  },
+  {
+   "familia": "Tições de Voz",
+   "nome": "Fazer lembrar",
+   "custo": 2,
+   "texto": "Um inimigo que já foi gente perde a vez, e você descobre quem ele era."
+  },
+  {
+   "familia": "Tições de Voz",
+   "nome": "Coro",
+   "custo": 3,
+   "texto": "Chame um Eco agora, sem dado igual. Você escolhe qual."
+  },
+  {
+   "familia": "Tições de Voz",
+   "nome": "Grito",
+   "custo": 2,
+   "texto": "4d10 em tudo o que serve ao império até quinze metros. Você fica sem voz até amanhã."
+  },
+  {
+   "familia": "Tições de Cinza",
+   "nome": "Esfriar",
+   "custo": 1,
+   "texto": "Zere o calor de um lugar, de um ferimento ou de uma discussão."
+  },
+  {
+   "familia": "Tições de Cinza",
+   "nome": "Pele de borralho",
+   "custo": 1,
+   "texto": "Leve 4 a menos em todo golpe até a sua próxima vez."
+  },
+  {
+   "familia": "Tições de Cinza",
+   "nome": "Devolver a brasa",
+   "custo": 1,
+   "texto": "Passe todo o seu Fogo a um aliado."
+  },
+  {
+   "familia": "Tições de Cinza",
+   "nome": "Ficar de pé",
+   "custo": 2,
+   "texto": "Com 0 de Vida, aja mais uma rodada antes de cair."
+  },
+  {
+   "familia": "Tições de Cinza",
+   "nome": "Segurar a letra",
+   "custo": 3,
+   "texto": "Uma letra que seria perdida nesta cena não se perde."
+  },
+  {
+   "familia": "Tições de Cinza",
+   "nome": "Reacender",
+   "custo": 3,
+   "texto": "Quem morreu há menos de um minuto volta com 1 de Vida e uma letra a menos."
+  }
+ ],
+ "faccoes": [
+  {
+   "nome": "Os Que Ficam de Pé",
+   "quem": "A resistência. São centenas de grupos que não se conhecem de propósito.",
+   "rosto": "Tia Ainda, na Última Varanda",
+   "quer": "Que haja um dia seguinte",
+   "faz": "Escondem, ensinam, carregam recado. Uma vez por ano, à mesma hora, todos acendem uma vela sem avisar ninguém",
+   "segredo": "Há um informante no topo, e é Maestro Pausa-Curta. O império tem a irmã dele. Ele só entrega coisas verdadeiras e já inúteis, e está ficando sem elas."
+  },
+  {
+   "nome": "A Rua Sem Tranca",
+   "quem": "Danados que farejam os Refeitórios.",
+   "rosto": "Seu Doze, que varre a escola",
+   "quer": "Tirar mais um. Só mais um",
+   "faz": "Sabem onde ficam as mesas, porque as ouvem. Levam pão a quem voltou",
+   "segredo": "Um deles trabalha pro Marechal. Fareja quem ele manda, em troca da irmã, pendurada há quatro meses numa mesa que não a termina. Os outros já ouviram o coração dele acelerar quando se fala nela. Estão esperando que ele conte."
+  },
+  {
+   "nome": "A Corte do Avesso",
+   "quem": "Raizeiros e a floresta pendurada.",
+   "rosto": "O Mais Fundo",
+   "quer": "Tapar o buraco",
+   "faz": "Escondem fugitivos. Esperam. Esperam mais",
+   "segredo": "Sabem tapar a Boca: é preciso uma raiz do tamanho de uma pessoa, viva, que aceite ficar. O Mais Fundo já se ofereceu. É pequeno demais."
+  },
+  {
+   "nome": "As Costureiras do Penhasco",
+   "quem": "Desasadas com hábito e agulha.",
+   "rosto": "Abadessa Pluma",
+   "quer": "As asas de volta, cada uma à sua dona",
+   "faz": "Remendam gente, roupa e coragem. Ensinam a cair",
+   "segredo": "A Abadessa cortou as próprias asas antes que chegassem a ela, e entregou onze irmãs em troca de o mosteiro continuar aberto. Pretende contar no dia da festa."
+  },
+  {
+   "nome": "O Sindicato dos Mortos",
+   "quem": "Os reis mortos do Areal, em greve.",
+   "rosto": "Sua Finada Majestade, a Delegada",
+   "quer": "Direito a acabar",
+   "faz": "Fazem piquete nas Espinhas. Deixam passar quem tem carteira",
+   "segredo": "A greve funciona: Uxuá não consegue herdar de quem não trabalha. Icarus ofereceu à Delegada o que ela quer. Ela tem até a lua cheia pra responder."
+  },
+  {
+   "nome": "A Companhia do Balde",
+   "quem": "Escaldados, salamandros e contrabandistas do Vidro.",
+   "rosto": "Capitã Faísca",
+   "quer": "Lucro, e um pouco de justiça",
+   "faz": "Levam qualquer coisa a qualquer lugar. Fugitivo não paga",
+   "segredo": "A Capitã vende ao império a rota da semana passada. Todo mundo no lago sabe, menos os passageiros, e é por isso que ninguém foi pego."
+  },
+  {
+   "nome": "Os Filhos Bons",
+   "quem": "Chifrudos, funcionários e vizinhos que acreditam no império.",
+   "rosto": "Major Tenaz, medalha no berço",
+   "quer": "Ser elogiados por ele",
+   "faz": "Denunciam, marcham, consertam a escola. São gentis",
+   "segredo": "Icarus nunca respondeu a uma carta deles. O Major tem duzentas e seis, devolvidas sem abrir. Não contou a ninguém."
+  },
+  {
+   "nome": "A Cozinha do Marechal",
+   "quem": "O estado-maior dos papa-tripas.",
+   "rosto": "Marechal Sobremesa",
+   "quer": "Que a guerra não acabe, porque depois dela alguém vai fazer perguntas",
+   "faz": "Decide quem é levado. Vende vaga na lista a quem paga",
+   "segredo": "A lista de amanhã é escrita pelo Marechal à mão, toda noite. Há um nome que ele escreve e risca todos os dias: o do próprio imperador."
+  }
+ ],
+ "poder_nome": "Tição",
+ "poder_custo": "Fogo",
+ "figurantes": [
+  {
+   "id": "humano",
+   "nome": "Os últimos humanos",
+   "sub": "Uns três mil",
+   "texto": "Pele que sangra vermelho, cabelo que embranquece, mentira na ponta da língua. A Lista de Barro levou quinze anos e quase foi cumprida.",
+   "quer": "fazer planos pro ano que vem",
+   "fala": "Você tem filho? Então conta uma coisa dele. Qualquer coisa.",
+   "segredo": "Mil estão na Torre do Lago, dois mil espalhados. Quem esconde um deles sobe 1 de Alarme por aventura, e ganha um Conhecido em toda província.",
+   "jogo": "Vida 20, sem poderes. Uma vez por aventura, um humano na cena transforma uma falha do grupo em sucesso, com um custo ridículo."
+  },
+  {
+   "id": "feerico",
+   "nome": "As últimas fadas",
+   "sub": "Cento e trinta e sete, com asa",
+   "texto": "Andam de capa grossa em pleno calor e sentam de costas pra parede. Não mentem, e por isso quase não falam. Cada uma sabe o número exato das que faltam.",
+   "quer": "voar uma vez, de dia",
+   "fala": "Cento e trinta e sete. Ontem.",
+   "segredo": "São cento e trinta e nove. Ele sente quando uma abre as asas, em qualquer lugar do mundo: o Alarme sobe 2.",
+   "jogo": "Vida 24. O que uma fada promete ao grupo acontece com +3."
+  },
+  {
+   "id": "ferrenho",
+   "nome": "Os últimos ferrenhos",
+   "sub": "Vinte e quatro, dizem que nenhum",
+   "texto": "Baixos, largos, cor de ferrugem. O império os dá por extintos. Há quem jure que uma chaminé, na Marca dos Chifres, solta fumaça às quartas. Quem jura costuma ser avó.",
+   "quer": "ensinar uma forja a um neto",
+   "fala": "Bate dois dedos na mesa, menino.",
+   "segredo": "Vinte e quatro, numa galeria só, com três bigornas. Uma delas não esfria.",
+   "jogo": "Vida 36, mão de 1d10+2. São os únicos que forjam arma capaz de ferir um regente."
+  },
+  {
+   "id": "avulsa",
+   "nome": "As avulsas",
+   "sub": "Sombras sem dono. Ninguém contou",
+   "texto": "Quando o império leva alguém inteiro, às vezes a sombra escapa. Ficam na parede mais próxima, educadas, repetindo o gesto que o dono fazia melhor. Medem os vivos pelo contorno, à procura.",
+   "quer": "caber em alguém",
+   "fala": "*(não falam. Tiram o chapéu.)*",
+   "segredo": "Uma avulsa sabe em que gaveta está o nome do dono: ela aponta pra lá quando ninguém olha. Uma delas segue Icarus há vinte e quatro anos, de longe. É pequena e tem quatro patas.",
+   "jogo": "Não lutam nem são feridas. Se um personagem perder a última letra, a sombra dele vira avulsa, e é ela quem guia o resgate."
   }
  ]
 }

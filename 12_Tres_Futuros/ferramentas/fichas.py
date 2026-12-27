@@ -1,7 +1,7 @@
 """
 Fichas preenchíveis dos três jogos. Uso: python3 fichas.py
 
-  <jogo>/pdf/<Título>_Ficha.pdf     página 1 em branco, depois os quatro personagens prontos
+  <jogo>/pdf/<Título>_Ficha.pdf     página 1 em branco, depois os seis personagens prontos
 
 Usa a classe Ficha de 10_RPG_de_Mesa/ferramentas/gerar_fichas.py (coordenadas em mm a
 partir do canto de cima, campos de formulário de verdade). A mesma folha serve pra
@@ -15,7 +15,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ.parent / "10_RPG_de_Mesa/ferramentas"))
 import gerar_fichas as GF
 from gerar_fichas import Ficha, HexColor, white, mm, A4, A, L, canvas, Image, ImageReader
-from livros import COR, ATR
+from livros import COR, ATR, povo_de, figura_de
 import contas
 
 ARTES = {"Lâmina": ("Duelo", "Acrobacia", "Caça"), "Língua": ("Encanto", "Etiqueta", "Blefe"), "Olho": ("Leitura", "Segredos", "Furtividade"), "Raiz": ("Fôlego", "Lavoura", "Sangue-frio")}
@@ -76,7 +76,7 @@ def roxo(s, png):
     for i in range(3):
         s.campo(f"seg{i}", 12 + i * 63, 203, 60, 22, "", 8.5 if not s.d.get(f"seg{i}") else min(8.5, s.cabe(f"seg{i}", 60, 22)), True, dica=f"Segredo {i + 1}")
     s.txt(12, 228.8, "Insinuar: 3 dados a mais. Contar: 3 Manchas, e o papel acaba.", "Ti", 7)
-    s.bloco("equip", 12, 233, 91, 36, "O que você leva")
+    s.bloco("equip", 12, 233, 91, 10.5, "O que você leva"), s.bloco("poder", 12, 252, 91, 17, "Brindes")
     s.titulo(107, 233, 91, "Casas, de −3 a +3")
     for i, r in enumerate(("Jardim", "Serra", "Vinagre", "Urrana", "Rótulo", "Testam.", "Colmeia", "Cristal")):
         s.campo(f"casa{i}", 107 + i % 4 * 23, 240 + i // 4 * 15, 20, 8, r, 11, centro=True, dica=f"Relação com {r}")
@@ -104,7 +104,7 @@ def cemiterio(s, png):
         s.caixa(f"cont{i}", 128 + i * 12, 125, 5, f"Contágio, até {12 * (i + 1)} horas"), s.txt(130.5 + i * 12, 133.8, f"{12 * (i + 1)} h", "Ti", 7, GF.SUAVE, "c")
     s.campo("promessa", 107, 136, 91, 7, "Quem prometeu fazer o que for preciso", 9)
     s.bloco("tracos", 12, 151, 91, 34, "Traços e peso do povo"), s.bloco("dom", 107, 151, 91, 34, "Dom e talentos")
-    s.bloco("ficou", 12, 196, 91, 20, "O que ficou"), s.titulo(107, 196, 91, "Seis coisas, e só seis")
+    s.bloco("ficou", 12, 196, 91, 7.5, "O que ficou"), s.bloco("poder", 12, 212, 91, 7.5, "Ritos"), s.titulo(107, 196, 91, "Seis coisas, e só seis")
     for i in range(6):
         s.campo(f"c{i}", 107 + i % 2 * 47, 203 + i // 2 * 7.2, 44, 6.2, "", 8, dica=f"Coisa {i + 1}")
     s.titulo(12, 228, 186, "O abrigo (uma folha pro grupo)")
@@ -140,7 +140,7 @@ def inferno(s, png):
     for i in range(3):
         s.campo(f"arma{i}", 12 + i * 63, 141, 40, 7, "Arma" if i < 2 else "Proteção", 9, dica="Arma ou proteção"), s.campo(f"dano{i}", 54 + i * 63, 141, 18, 7, "Dano" if i < 2 else "Leva a menos", 9, centro=True)
     s.bloco("tracos", 12, 156, 91, 34, "Traços e peso do povo"), s.bloco("dom", 107, 156, 91, 34, "Dom e talentos")
-    s.bloco("porquem", 12, 201, 91, 22, "Por quem"), s.bloco("marcas", 107, 201, 91, 22, "Marcas de cada queda")
+    s.bloco("porquem", 12, 201, 91, 22, "Por quem"), s.bloco("poder", 107, 201, 91, 11, "Tições"), s.campo("marcas", 107, 222, 91, 6, "Marcas de cada queda", 8.5)
     s.titulo(12, 234, 186, "A resistência (uma folha pro grupo)")
     s.txt(12, 245.5, "Alarme", "TiB", 9.5, HexColor("#18222D"))
     for i in range(10):
@@ -152,10 +152,11 @@ def inferno(s, png):
 
 
 def dados(j, D, p):
-    e = next(x for x in D["especies"] if x["nome"] == p["especie"])
+    e = povo_de(D, p)
     o = next(x for x in D["oficios"] if x["nome"] == p["oficio"])
     tal = next(t for t in o["talentos"] if t[0] == p["talento"])
-    d = dict(nome=p["nome"], povo=p["especie"], oficio=p["oficio"], tracos="\n".join([f"{a}: {b}" for a, b in e["tracos"]] + ["Peso: " + e["peso"]]), dom=f"{o['dom'][0]}: {o['dom'][1]}\n{tal[0]}: {tal[1]}")
+    pod = {x["nome"]: x for x in D["poderes"]}
+    d = dict(poder="\n".join(f"{n} ({pod[n]['custo']}): {pod[n]['texto']}" for n in p["poderes"]), nome=p["nome"], povo=p["especie"] + (f" {p['linhagem']}" if p.get("linhagem") else ""), oficio=p["oficio"], tracos="\n".join([f"{a}: {b}" for a, b in e["tracos"]] + ["Peso: " + e["peso"]]), dom=f"{o['dom'][0]}: {o['dom'][1]}\n{tal[0]}: {tal[1]}")
     if j.startswith("roxo"):
         d.update({"a_" + a: v for a, v in zip(ATR[j], p["atr"])}, seg0="Meu: " + p["segredo"], equip=o["leva"][0].upper() + o["leva"][1:] + ".")
         d.update({"r_" + x.rsplit(" ", 1)[0]: x.rsplit(" ", 1)[1] for x in p["artes"].split(", ")})
@@ -166,7 +167,7 @@ def dados(j, D, p):
         for i, x in enumerate(o["leva"].split(", ")):
             d[f"c{i}"] = x[0].upper() + x[1:]
     else:
-        v = 20 + 4 * p["atr"][3] + 4 + 6 * (p["especie"] == "Ferrolho")
+        v = 20 + 4 * p["atr"][3] + 4 + contas.VIDA.get(p["especie"], 0)
         d.update({"a_" + a: x for a, x in zip(ATR[j], p["atr"])}, vida=v, vidamax=v, grau=1, porquem=p["segredo"], marcas="")
         d.update({f"l{i}": x for i, x in enumerate([c for c in p["nome"].upper() if c.isalpha()][:6])})
     return d
@@ -179,7 +180,7 @@ def main():
         c = canvas.Canvas(str(RAIZ / j / f"pdf/{D['titulo'].replace(' ', '_')}_Ficha.pdf"), pagesize=A4, invariant=1)
         c.setTitle(f"Ficha · {D['titulo']}"), c.setAuthor("White Team 1")
         for i, p in enumerate([None] + D["prontos"]):
-            esp = p and next(e["id"] for e in D["especies"] if e["nome"] == p["especie"])
+            esp = p and figura_de(D, p)
             c.bookmarkPage(f"p{i}"), c.addOutlineEntry(p["nome"] if p else "Em branco", f"p{i}")
             f(Folha(c, f"p{i}_" if p else "", dados(j, D, p) if p else {}), RAIZ / j / f"arte/{esp}.png" if p else None)
             c.showPage()

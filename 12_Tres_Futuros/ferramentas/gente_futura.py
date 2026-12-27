@@ -5,7 +5,7 @@ O corpo é o de 09_Universo_Expandido/ferramentas/gente.py; aqui só entram cabe
 adereços novos. Assim quem migra de um jogo pro outro reconhece a mesma mão.
 """
 import feras_futuras                                    # noqa: F401  (põe a pasta 09 no caminho)
-from pixel import tom
+from pixel import Sprite, tom
 import gente
 from gente import corpo, cauda, CABECAS
 
@@ -89,6 +89,37 @@ def cb_sangue(s, p, c, q):
     s.lin([(10, c + 3), (13, c + 3)], tom(p["pele"], -.4))                 # onde ficariam os olhos
 
 
+def cb_escaldado(s, p, c, q):
+    s.el(6, c, 17, c + 11, p["pele"])
+    for i, x in enumerate((6, 9, 12, 15)):
+        s.pol([(x, c + 2), (x + 1, c - 3 + abs(i - 1)), (x + 4, c + 2)], tom(p["pele"], -.15))
+    s.lin([(16, c + 1), (21, c - 4), (22, c - 6)], tom(p["pele"], .2)).lin([(14, c), (17, c - 6)], tom(p["pele"], .2)).olho(14, c + 5, "#101018", "#fff0d8").luz("#8ff0ff", (8, c + 4), (9, c + 7), (11, c + 9), (16, c + 9), (7, c + 6))
+
+
+def cb_calado(s, p, c, q):
+    s.pol([(7, c + 3), (3, c - 5 - q % 2), (8, c - 1), (10, c - 8), (13, c - 1), (17, c - 7 - q % 2), (17, c + 3)], p["cabelo"]).el(6, c, 17, c + 11, p["pele"]).olho(14, c + 5, "#2a4a7a")
+    s.lin([(12, c + 9), (16, c + 9)], "#3a4a6a").px("#3a4a6a", (12, c + 8), (14, c + 10), (16, c + 8)).pol([(6, c + 5), (6, c + 1), (10, c - 1), (15, c), (16, c + 2), (9, c + 3)], p["cabelo"])
+
+
+def cb_remendo(s, p, c, q):
+    s.el(6, c, 17, c + 11, p["pele"]).pol([(11, c - 1), (17, c + 2), (17, c + 7), (11, c + 6)], "#9aa6b0").px("#5a646e", (12, c + 1), (16, c + 3), (12, c + 5)).luz("#ff8a3a", (14, c + 4), (15, c + 4))
+    s.lin([(11, c - 1), (11, c + 7)], "#5a3a22").px("#1a1a20", (8, c + 5), (9, c + 5)).pol([(13, c + 7), (17, c + 7), (15, c + 11), (12, c + 10)], "#e8dcc0").px("#5a4a3a", (13, c + 9), (15, c + 9)).lin([(9, c), (9, c - 5)], "#8d969e").luz("#30c0ff", (9, c - 6))
+
+
+def cb_vertebro(s, p, c, q):
+    s.el(7, c + 2, 17, c + 11, p["pele"]).pol([(9, c + 3), (5, c - 1), (8, c - 3), (12, c + 2)], p["pele"]).pol([(14, c + 2), (17, c - 4), (20, c - 2), (17, c + 4)], p["pele"]).el(9, c + 5, 11, c + 8, "#2a1410", False).el(13, c + 5, 15, c + 8, "#2a1410", False)
+    s.luz("#ff8a2a", (10, c + 6), (14, c + 6), (12, c + 10), (12, c - 1)).luz("#ffe08a", (12, c - 3 - q % 2))
+
+
+def cb_candil(s, p, c, q):
+    s.el(6, c + 1, 17, c + 12, p["pele"]).lin([(10, c + 1), (11, c - 5), (17, c - 8), (20, c - 5)], tom(p["pele"], .25), 1).luz("#ffe9b0", (20, c - 5), (20, c - 4), (20, c - 3)).luz("#ff9a2a", (19, c - 4), (21, c - 4), (20, c - 2), (20, c - 6 - q % 2))
+    s.el(11, c + 5, 15, c + 8, "#e8f0f0", False).px("#101018", (13, c + 6), (14, c + 6)).lin([(12, c + 10), (16, c + 10)], tom(p["pele"], .4))
+
+
+def cb_larvo(s, p, c, q):
+    s.el(5, c, 18, c + 13, p["pele"]).lin([(6, c + 3), (12, c + 1), (17, c + 3)], tom(p["pele"], -.16)).el(9, c + 4, 12, c + 8, "#1a1a24", False).el(14, c + 4, 17, c + 8, "#1a1a24", False).luz("#ffffff", (10, c + 5), (15, c + 5)).luz("#a8d8f0", (10, c + 9), (15, c + 9)).px("#a86a6a", (12, c + 10), (13, c + 10))
+
+
 CABECAS.update({k[3:]: v for k, v in globals().items() if k.startswith("cb_")})
 
 
@@ -98,6 +129,25 @@ def _flores(s, y, c, q):
 
 def _mordida(s, y, c, q):
     s.px("#7ac85a", (7, c + 8), (8, c + 9), (9, c + 7), (7, c + 6), (10, y + 9), (11, y + 8)).px("#f4f0e0", (16, c + 10), (14, c + 10))
+
+
+def _brotos(s, y, c, q):
+    s.lin([(9, y + 1), (5, y - 3), (4, y - 8)], "#4f8a4c", 2).px("#f4a8d8", (4, y - 9), (3, y - 8), (5, y - 8), (6, y - 3)).px("#f0d060", (4, y - 8)).px("#7ad070", (3, y - 5), (6, y - 5), (7, y + 1))
+
+
+def _cacto(s, y, c, q):
+    for i, (x, k) in enumerate(((5, c + 1), (4, c + 5), (4, y + 2), (4, y + 6), (8, c - 1), (18, y + 3))):
+        s.lin([(x + 2, k + 1), (x - 1, k - 2)], "#f0ead0")
+    s.px("#ffd84a", (9, c - 2), (10, c - 3), (11, c - 2), (10, c - 1)).px("#ff9a3a", (10, c - 2))
+
+
+def _maracuja(s, y, c, q):
+    s.lin([(8, y + 1), (14, y + 5), (9, y + 9)], "#3a6a32").px("#f0e8ff", (13, y + 3), (15, y + 3), (13, y + 5), (15, y + 5)).px("#8a4ad0", (14, y + 3), (14, y + 5), (13, y + 4), (15, y + 4)).px("#f0d060", (14, y + 4)).px("#8a4ad0", (9, c + 2), (8, c + 3), (10, c + 3)).px("#f0d060", (9, c + 3))
+
+
+def _pintas(s, y, c, q):
+    for x, k in ((8, 1), (14, 1), (7, 5), (11, 4), (15, 5), (9, 8), (13, 8)):
+        s.px("#120c0c", (x, y + k), (x + 1, y + k), (x, y + k + 1), (x + 1, y + k + 1))
 
 
 def _ferrao(s, y, c, q):
@@ -119,6 +169,51 @@ def _pa(s, y, c, q):
     s.lin([(18, y - 4), (18, y + 14)], "#6a4a30", 2).pol([(16, y + 14), (20, y + 14), (20, y + 18), (18, y + 19), (16, y + 18)], "#9aa4ac")
 
 
+def _coleira(s, y, c, q):
+    s.ret(8, y - 1, 16, y + 1, "#8d969e").px("#e8eef4", (9, y), (12, y), (15, y)).luz("#ff5a4a", (13, y + 2)).lin([(13, y + 2), (11, y + 8)], "#8d969e")
+
+
+def _fole(s, y, c, q):
+    for i in range(4):
+        s.lin([(9, y + 2 + i * 2), (15, y + 2 + i * 2)], "#e8c08a" if i % 2 else "#5a2a1a")
+    s.luz("#ff9a3a", (17, c + 10), (19, c + 9 - q % 2))
+
+
+def _lacre(s, y, c, q):
+    s.ret(16, y + 3, 19, y + 8, "#e8c050").px("#a8323a", (17, y + 5), (18, y + 5), (17, y + 6))
+
+
+def _ossos(s, y, c, q):
+    for i in range(4):
+        s.lin([(9, y + 1 + i * 2), (15, y + 1 + i * 2)], "#e8dcc4").luz("#ff8a2a", (12, y + 2 + i * 2))
+
+
+def _capuz(s, y, c, q):
+    s.pol([(5, c + 11), (4, c + 2), (10, c - 3), (16, c - 2), (18, c + 2), (11, c + 2), (8, c + 10)], "#4a4a58")
+
+
+def visgo(q=0):
+    """Um povo sem osso: a silhueta é a da conversa em que ele estava."""
+    s = Sprite(34, 36)
+    p = "#d8963a"
+    s.pol(feras_futuras._curva([(3, 34), (6, 26), (9, 14), (11, 5), (18, 2), (24, 6), (26, 15), (29, 26), (32, 34)], 6), p).pol(feras_futuras._curva([(9, 32), (12, 16), (15, 7), (20, 7), (23, 18), (26, 32)], 6), "#f0bc5a", False)
+    s.lin([(9, 18), (3, 22), (2, 27 + q)], p, 4, True).lin([(26, 18), (31, 16), (32, 11 - q)], p, 4, True).el(13, 8, 17, 12, "#fff8e0", False).el(20, 8, 24, 12, "#fff8e0", False).px("#2a1a10", (15, 10), (16, 10), (22, 10), (23, 10)).lin([(17, 15), (20, 15)], "#8a4a1a")
+    s.lin([(13, 20), (13, 27)], "#c8d0d8").el(12, 18, 15, 21, "#c8d0d8", False).el(19, 21, 24, 26, "#f8f0d8", False).lin([(21, 22), (21, 24), (23, 24)], "#2a1a10").pol([(16, 29), (20, 28), (23, 30), (20, 32)], "#e86a4a", False).luz("#ffffff", (12, 7), (11, 9), (12, 8))
+    return s.fim()
+
+
+def avulsa(q=0):
+    """Sombra sem dono, na parede: chapada de propósito, sem luz e sem volume."""
+    s = Sprite(34, 38)
+    s.ret(0, 0, 33, 37, "#b8a088", False)
+    for y in range(4, 38, 8):
+        s.lin([(0, y), (33, y)], "#a08870").lin([(8 + (y // 8 % 2) * 10, y), (8 + (y // 8 % 2) * 10, y + 7)], "#a08870").lin([(26 - (y // 8 % 2) * 6, y), (26 - (y // 8 % 2) * 6, y + 7)], "#a08870")
+    n = "#241c30"
+    s.el(12, 4, 22, 15, n, False).pol([(10, 16), (24, 16), (25, 28), (22, 37), (18, 37), (17, 28), (15, 37), (11, 37), (9, 27)], n, False).lin([(11, 17), (5, 24), (8, 30)], n, 3).lin([(23, 17), (29, 13), (28, 6 + q)], n, 3).pol([(11, 6), (24, 6), (21, 1), (14, 1)], n, False)
+    s.px("#f0e8d8", (18, 9), (20, 9))
+    return s.img
+
+
 ROXO = {
     "purpuro": dict(pele="#c08ac8", cabelo="#3a1a4a", penteado="longo", roupa="#6a2a72", calca="#3a1c40", asas="#e0b0f0", asas2="#f0d060", olho="#4a1060", cinto="#d8b45a"),
     "espinhado": dict(cabeca="lobo", pele="#8a7a9a", juba="#4a7a4a", roupa="#4a3a5a", calca="#2e2a3a", olho="#f0a0e0", extra=gente.dois(cauda("#7a6a8a", 3), _flores)),
@@ -128,6 +223,16 @@ ROXO = {
     "vinagre": dict(pele="#d8d0a8", cabelo="#f0ecd8", penteado="franja", roupa="#7a7a3a", calca="#4a4a2a", asas="#c8c088", asas2="#8a7a30", olho="#7a6a10"),
     "abelhudo": dict(cabeca="abelha", baixo=2, pele="#e0a83a", roupa="#e8b84a", calca="#2a1a10", asas="#e8f0f4", asas2="#b8c8d0", extra=_ferrao),
     "taceiro": dict(cabeca="taca", baixo=2, pele="#cfe4ee", roupa="#a8c8d8", calca="#88a8bc", bota="#d8b45a", cinto="#d8b45a"),
+}
+# linhagens que mudam a silhueta; as outras usam o corpo do povo
+ROXO |= {
+    "enxertado_fabrica": dict(cabeca="androide", pele="#d8d0c8", cabelo="#4a7a4a", penteado="franja", roupa="#e0d4bc", calca="#5a6a7a", cinto="#4f8a4c", olho="#a8e08a", bota="#8a9aa8", extra=gente.dois(_flores, _brotos)),
+    "espinhado_queixada": dict(cabeca="lobo", pele="#6a7a5a", juba="#3a4a34", focinho=21, presao=True, roupa="#8a6a3a", calca="#3a3428", bota="#2e3428", larg=2, baixo=2, olho="#ffd84a", extra=_cacto),
+    "espinhado_sucuri": dict(cabeca="sucuri", pele="#6a8a5a", roupa="#5a3a6a", calca="#4a6a3a", bota="#4a6a3a", extra=gente.dois(cauda("#6a8a5a", 4), _maracuja)),
+    "abelhudo_vespa": dict(cabeca="abelha", pele="#e8d040", roupa="#1c1814", calca="#e8d040", bota="#1c1814", asas="#d8e4ec", asas2="#8a9aa8", extra=_ferrao),
+    "abelhudo_joaninha": dict(cabeca="abelha", baixo=4, larg=2, pele="#2a1c1c", roupa="#c8302a", calca="#1c1414", asas="#e05a4a", asas2="#1a1010", extra=_pintas),
+    "abelhudo_formiga": dict(cabeca="abelha", baixo=3, pele="#3a2a30", roupa="#2a1c22", calca="#1c1218", bota="#1c1218", cinto="#8a5a4a", extra=gente.quatro_bracos),
+    "feral_queixada": gente.LINHAGENS["feral_queixada"], "feral_sucuri": gente.LINHAGENS["feral_sucuri"], "goblin_hob": gente.LINHAGENS["hobgoblin"],
 }
 CEMITERIO = {
     "restante": dict(pele="#b08468", cabelo="#3a2c24", penteado="tranca", roupa="#5a5a48", calca="#3a3a34", capa="#4a4038", olho="#1a1a1a"),
@@ -148,4 +253,18 @@ INFERNO = {
     "semnome": dict(cabeca="semrosto", pele="#d8d4d8", cabelo="#a8a4b0", roupa="#8a8894", calca="#6a6874"),
     "ferrolho": dict(cabeca="cadeado", baixo=2, pele="#8a6a4a", roupa="#5a5e68", calca="#3a3e48", larg=1, extra=_corrente),
     "sanguino": dict(cabeca="sangue", baixo=2, pele="#8a5a6a", roupa="#3a2030", calca="#2a1824", asas="#5a2a3a", asas2="#a04a5a"),
+    "coleirado": dict(cabeca="lobo", pele="#5a5054", juba="#3a3034", roupa="#5a4a3a", calca="#3a3230", bota="#3a3034", larg=1, olho="#ff8a3a", extra=gente.dois(cauda("#3a3034", 3), _coleira)),
+    "foleiro": dict(cabeca="goblin", pele="#7a7a3a", roupa="#8a4a2a", calca="#3a2a24", baixo=5, oculos_solda=True, extra=_fole),
+    "escaldado": dict(cabeca="escaldado", baixo=2, pele="#e0705a", roupa="#3a5a6a", calca="#2a3e4a", cinto="#e8c08a"),
+    "calado": dict(cabeca="calado", baixo=3, pele="#a8b8d0", cabelo="#e8f0f8", roupa="#5a6a8a", calca="#3a4a6a", bota="#c8a060", extra=gente.cachecol),
+    "penhorado": dict(cabeca="teiu", pele="#c0985a", roupa="#7a4a3a", calca="#5a3a2a", gola="#e8c050", extra=gente.dois(cauda("#c0985a", 3), _lacre)),
+    "remendo": dict(cabeca="remendo", baixo=2, pele="#c8c0bc", roupa="#6a5a4a", calca="#4a5058", cinto="#c8803a", extra=gente.braco_metal),
+    "vertebro": dict(cabeca="vertebro", pele="#f0e4cc", roupa="#5a2a24", calca="#e0d0b4", bota="#d8c4a4", extra=_ossos),
+    "candil": dict(cabeca="candil", baixo=5, pele="#2a2a38", roupa="#4a3a2a", calca="#2a2430"),
+    "visgo": visgo,
+    "larvo": dict(cabeca="larvo", baixo=3, larg=2, pele="#f0ece0", roupa="#8a9a8a", calca="#e0dccc", bota="#d0ccb8", gola="#ffffff"),
+    "avulsa": avulsa,
+    "humano": dict(pele="#9a6444", cabelo="#2a1a14", penteado="tranca", roupa="#7a6a58", calca="#4a4038", capa="#5a4a40", olho="#1a1010", extra=gente.lanterna),
+    "feerico": dict(pele="#e8c0d0", cabelo="#c8c0e8", penteado="longo", roupa="#4a4a58", manto=True, asas="#e8f0f8", asas2="#c8d8f8", olho="#6a3ac0", extra=_capuz),
+    "ferrenho": dict(cabeca="ferrenho", pele="#a85a34", cabelo="#c8c0b8", roupa="#4a3a34", calca="#2e2824", larg=2, baixo=3, cinto="#ff8a3a"),
 }

@@ -822,7 +822,7 @@ No fim de cada rota há um mundo diferente, e cada um é **outro jogo**, com sis
 | **1ª** | Feéricos importantes aparecem mortos. Vários, em lugares sem ligação | Em cada cena de crime há uma mesa posta e uma tigela lavada. Quem comeu daquela sopa reconhece o cheiro |
 | **2ª** | **Ysolde é assassinada.** Na mesma noite, a família real ferrenha inteira | Um personagem recebe o sonho, uma noite antes. Leia abaixo |
 | **3ª** | O império das fadas fecha as fronteiras. Lá dentro há uma ditadura, sem nome no cartaz | Cartas voltam com o carimbo "destinatário corrigido". Quem foge conta que ele pergunta o nome de cada um, na fila, e anota |
-| **4ª** | Contido. Quebranto está morto, e o palácio em obras. As cortes viraram uma só, o **Jardim Púrpura** | A coroação chega por convite. O imperador tem treze anos |
+| **4ª** | As três cortes e a Serra tomam o palácio numa noite. **Quebranto morre em batalha.** As cortes viram uma só, o **Jardim Púrpura** | A coroação chega por convite, com o palácio em obras. O imperador tem treze anos. Ninguém concorda sobre quem deu o golpe |
 
 **O sonho.** Sorteie, ou escolha quem foi mais gentil com ela. Chame a pessoa de lado, ou leia pra todos e deixe a mesa sofrer junto:
 
@@ -836,7 +836,7 @@ Quem acordar e correr na hora se salva, com quem conseguir avisar em uma hora. F
 
 **O novo imperador.** A nona princesa da Corte do Espinho teve um filho fora do casamento, com um feral, e nunca contou. Esse filho, uma **fera-de-espinho**, foi viver longe e formou família com uma mulher humana de quem ninguém sabe o nome. Só sobrou o menino deles. **Amaro** é quase todo humano: a pele levemente roxa, as presas, a cauda de lobo e umas vinhas que florescem no braço são o quarto de fada e o quarto de feral. Ele assume o trono, a Serra vira estado vassalo, e a ordem do mundo muda de lugar.
 
-**O que muda nas suas campanhas.** Não há mais três cortes pra jogar uma contra a outra: há uma, com regentes. Contrato feito com corte antiga precisa de carimbo novo. A Serra não assina nada sozinha. **O jogo desta rota é *Pacto & Brecha: Roxo como o Vinho*.**
+**O que muda nas suas campanhas.** Não há mais três cortes pra jogar uma contra a outra: há uma, com regentes. O ano de ditadura custou caro: urutaus, quitinos, androides e bis se foram, quase não há mareano nem fada antiga, e os ferrenhos vivos juraram todos ao trono. Na coroação serviram um vinho novo, e **quem bebeu naquele dia acordou de outra raça**. Uma videira nascida no pátio da batalha liga os continentes por pontes de raiz. Contrato feito com corte antiga precisa de carimbo novo. A Serra não assina nada sozinha. **O jogo desta rota é *Pacto & Brecha: Roxo como o Vinho*.**
 
 #### Rota do Cemitério: lutaram e fugiram no meio
 
@@ -858,9 +858,9 @@ Quem acordar e correr na hora se salva, com quem conseguir avisar em uma hora. F
 | **1ª** | Gente morre, e **gente cinza ataca gente** nas estradas | O grupo reconhece um deles. Pode ser o barqueiro da aventura passada. Ainda está com o chapéu |
 | **2ª** | O império das fadas é isolado. Começa uma **guerra civil**, no meio do começo do fim | Metade das cortes quer se render. Ele aceita todas as rendições, com jantar |
 | **3ª** | **O mundo declara guerra** ao império, pra conter aquilo | Vértice, Urrana e o Areal no mesmo lado. O grupo é convocado como testemunha, e alguém pergunta por que fugiram |
-| **4ª** | Todo o território das fadas é ruína, com mortos-vivos **sem mestre**, que devoram sem escolher. É o **Domínio dos Mortos**, e ele cresce | Ninguém sabe onde Quebranto está. O gato foi visto |
+| **4ª** | Na última noite da guerra, **Quebranto e Cromo morrem no pátio do palácio**. Os mortos-vivos ficam **sem mestre** e devoram sem escolher. Quase todo o território das fadas vira o **Domínio dos Mortos** | O mundo comemora por quatro minutos. Depois ergue um muro, com gente viva do lado de dentro, e para de falar no assunto |
 
-**O que muda nas suas campanhas.** As Cortes deixam de existir no mapa. Nova Aurora é uma mesa comprida que ninguém recolhe. Sal vale mais que ouro, e no verão seguinte os primeiros convivas saem do mar, andando, em outras terras. **O jogo desta rota é *Pacto & Brecha: Cemitério das Fadas*.**
+**O que muda nas suas campanhas.** As Cortes deixam de existir no mapa. Nova Aurora é uma mesa comprida que ninguém recolhe. Sal vale mais que ouro, e no verão seguinte alguns convivas saem do mar, andando, em quatro praias de outras terras. São contidos. Os outros reinos seguem vivos, e quem ficou preso no Domínio não sabe disso. **O jogo desta rota é *Pacto & Brecha: Cemitério das Fadas*.**
 
 #### Rota do Abismo: Cromo morreu e todos fugiram
 
@@ -891,6 +891,8 @@ Quem acordar e correr na hora se salva, com quem conseguir avisar em uma hora. F
 - **Quase três metros,** pele vermelha, chifres de touro, asas rosas de anjo e as três caudas brancas do Cromo.
 - **A espada também.** Berço-de-Garras come as costelas do antigo dono e vira **Cova-de-Garras**, foice e cetro, preta, laranja e roxa. Como foice, arranca. Como cetro, manda.
 - Assume o trono, abre a Raiz do Mundo e invade as outras terras. Em cada uma escolhe um **regente** do próprio povo de lá, e o transforma.
+- **As Listas.** Depois de Ysolde, vão os povos dela e os dele. Em quinze anos quase não há mais feéricos, ferrenhos nem humanos.
+- **O que sobe pela escada** ocupa o lugar deles: povos novos, bichos novos e a polícia do império, os **papa-tripas**, com cinco braços e muita paciência.
 
 | Campanha | O que se sabe | O que acontece |
 |---|---|---|
@@ -908,11 +910,11 @@ Quem acordar e correr na hora se salva, com quem conseguir avisar em uma hora. F
 
 | | Vinho | Cemitério | Abismo |
 |---|---|---|---|
-| **Quem sobra no poder** | Um menino e cinco regentes | Ninguém | Ele |
-| **O mundo** | Reorganizado, em paz armada | Cercado, e o cerco vaza | Conquistado |
-| **O que aconteceu com Quebranto** | Morreu | Sumiu | Ganhou dois nomes |
-| **E o Cromo** | Vivo. Dorme no pé do trono | Vivo. Atravessa os mortos todo dia | Três caudas, e uma ainda ronrona |
-| **Tom do jogo** | Intriga, duelo e comédia de salão | Sobrevivência e luto | Rebelião |
+| **Quem sobra no poder** | Um menino e quatro regentes | Ninguém | Ele |
+| **O mundo** | Emendado por pontes, em paz armada | Vivo, do outro lado de um muro | Conquistado |
+| **O que aconteceu com Quebranto** | Morreu em batalha | Morreu na guerra | Ganhou dois nomes |
+| **E o Cromo** | Vivo. Dorme no pé do trono | Morreu na mesma noite que o dono | Três caudas, e uma ainda ronrona |
+| **Tom do jogo** | Intriga, duelo e comédia de salão | Sobrevivência e luto, sem notícia de fora | Rebelião e horror |
 
 ### Depois
 

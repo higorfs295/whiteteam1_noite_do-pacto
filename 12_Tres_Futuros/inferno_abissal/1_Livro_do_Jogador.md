@@ -8,17 +8,17 @@
 
 ## O jogo
 
-O imperador tem quase três metros, pele vermelha, chifres de touro e asas que não são dele. Tem dois nomes, e obriga o mundo a dizer os dois. Governa de uma cidade de osso, na borda do buraco que já foi a Raiz do Mundo, e do buraco saem os exércitos.
+O imperador tem quase três metros, pele vermelha, chifres de touro e asas que não são dele. Tem dois nomes, e obriga o mundo a dizer os dois. Governa de uma cidade de osso, na borda do buraco que já foi a Raiz do Mundo.
 
-Faz vinte e quatro anos. Quem nasceu depois nasceu com chifre. As fadas não têm asa. Os rebeldes não têm nome: o império arranca, letra por letra, guarda numa gaveta, e o que fica varre a rua.
+Faz vinte e quatro anos. Nos quinze primeiros, ele cumpriu três listas: a de **Prata**, com as fadas; a de **Ferro**, com os ferrenhos; a de **Barro**, com os humanos. Dos três povos que mandavam no mundo quase não resta ninguém. Quem anda na rua agora são os netos deles, que nasceram diferentes, e a gente que subiu de baixo quando o buraco abriu.
+
+A ordem é mantida pelos **papa-tripas**. Têm cinco braços e nenhuma perna. Você não quer saber o resto antes do jantar, e vai precisar saber mesmo assim: está em *Captura e Banquete*.
 
 Houve heróis, antes. Uma noite foram todos dormir, e **ninguém acordou**.
 
-**Vocês jogam com** quem veio depois: a filha de um deles, o soldado que desertou, o cadeado que se abriu sozinho. Têm um esconderijo, um caminho clandestino e uma lista de nomes. Não têm exército nenhum.
+**Vocês jogam com** quem veio depois: a neta de um deles, o soldado que desertou, o cadeado que se abriu sozinho, a danada que ouve a patrulha três ruas antes. Têm um esconderijo, um caminho clandestino e uma lista de nomes. Não têm exército nenhum.
 
 **Este jogo é sobre** ficar de pé. É barulhento, heroico e exagerado. Vocês vão pular de penhasco, atravessar lava num barco de pedra e gritar o próprio nome na cara de um querubim. Vão perder pedaços pelo caminho. O jogo é escolher quais.
-
-**É outro jogo.** Não usa as regras de *Pacto & Brecha*. Você precisa de **dois dados de dez faces, um vermelho e um cinza**, alguns outros d10 pro dano, fichas pro Fogo e a folha de personagem.
 
 <div class="quadro grande">
 
@@ -28,25 +28,60 @@ Houve heróis, antes. Uma noite foram todos dormir, e **ninguém acordou**.
 
 </div>
 
+### O que é preciso
+
+De três a seis pessoas. Uma é o **mestre**: descreve o mundo, faz o papel de todos os outros e aplica as regras. As demais criam um rebelde cada. Uma sessão dura umas três horas. Vocês vão precisar de:
+
+- **dois dados de dez faces de cores diferentes** por pessoa, de preferência um vermelho e um cinza;
+- mais alguns d10 pro dano;
+- fichas, moedas ou feijões, pro **Fogo**;
+- a folha de personagem, lápis e borracha. A borracha vai ser usada.
+
+É outro jogo. Não usa as regras de *Pacto & Brecha*, e ninguém precisa conhecer aquele pra jogar este.
+
+### Os cinco livros
+
+| Livro | Quem lê |
+|---|---|
+| **Livro do Jogador**: regras, povos, ofícios, equipamento, poderes | Todos |
+| **Livro do Mundo**: o império por dentro, província por província | Todos |
+| **Livro do Mestre**: a verdade, os regentes, a campanha, as tabelas | Só quem mestra |
+| **Bestiário**: trinta e duas criaturas, com variantes | Só quem mestra |
+| **Aventuras**: quatro prontas, em ordem | Só quem mestra |
+
+### Antes de começar: o Pacto da Mesa
+
+Este jogo tem tirania, povos exterminados, corpos deformados, captura e tortura. É horror. Conversem antes:
+
+1. **O que não entra.** Cada um diz, sem precisar explicar. Some da história.
+2. **O que acontece de porta fechada.** O Banquete, por exemplo, nunca precisa ser descrito. As regras funcionam com a cena apagada.
+3. **O sinal.** Combinem um gesto que para tudo na hora. Quem usa não se justifica.
+
+O que fica depois disso é o que vale a pena: gente ridícula e teimosa, fazendo planos pro ano que vem.
+
 ## Como se joga
+
+O mestre descreve uma situação e pergunta: **o que vocês fazem?** Vocês respondem em voz alta. Se a ação for fácil, acontece. Se for impossível, conversem até deixar de ser. Se for perigosa e importar, role.
 
 ### Brasa e Cinza
 
-Quando for perigoso e importar, role os dois d10 juntos: o vermelho é a **Brasa**, o cinza é a **Cinza**. Some os dois, mais o **Atributo**, mais **2** se for coisa do seu ofício.
+Role os dois d10 juntos: o vermelho é a **Brasa**, o cinza é a **Cinza**. Some os dois, mais o **Atributo**, mais **2** se for coisa do seu ofício. O mestre diz o **Alvo** antes.
 
-| Alvo | Dificuldade |
-|---|---|
-| **11** | Arriscado |
-| **14** | Difícil |
-| **17** | Loucura |
-| **20** | O tipo de coisa que vira música |
+| Alvo | Dificuldade | Exemplo |
+|---|---|---|
+| **11** | Arriscado | Passar por uma patrulha distraída |
+| **14** | Difícil | Soltar quatro presos sem acordar o quinto braço |
+| **17** | Loucura | Pular de uma Espinha pra outra, com vento |
+| **20** | Vira música | Convencer um regente de que ele ainda é gente |
+
+Alcançou o Alvo: você conseguiu. Não alcançou: não conseguiu, e **alguma coisa muda pra pior**. Nunca "nada acontece".
 
 Depois compare os dois dados, **tenha dado certo ou não**:
 
 | Se | Então |
 |---|---|
 | **Brasa maior** | Ganhe **1 de Fogo** |
-| **Cinza maior** | Perca **1 de Fogo**, ou respire: recupere 2 de Vida se já não tinha nenhum |
+| **Cinza maior** | Perca **1 de Fogo**. Se não tinha nenhum, respire: recupere 2 de Vida |
 | **Iguais** | **Eco.** Um dos que não acordaram responde |
 
 | Some aos dados | Alvo 11 | Alvo 14 | Alvo 17 | Alvo 20 |
@@ -59,6 +94,17 @@ Depois compare os dois dados, **tenha dado certo ou não**:
 | +5 | 90% | 72% | 45% | 21% |
 | +6 | 94% | 79% | 55% | 28% |
 
+### Vantagem do lugar
+
+O mestre pode somar ou tirar do Alvo conforme a situação. Não acumule mais de um de cada:
+
+- **Boa posição** (altura, surpresa, plano que deu certo): Alvo −2.
+- **Má posição** (escuro, ferido, cercado, gás): Alvo +2.
+
+**Ajuda.** Se um aliado explica como ajuda, ele gasta 1 de Fogo dele e você soma 3. Se der errado, dá errado pros dois.
+
+**Todos juntos.** Quando o grupo inteiro faz a mesma coisa (se esconder, correr, remar), todos rolam. Se metade ou mais conseguir, o grupo consegue. Os que falharam dizem o que deu errado com eles.
+
 ### Fogo
 
 É raiva, coragem, desespero. Você guarda até **5**. Gaste quando quiser, mesmo depois de ver os dados:
@@ -67,47 +113,58 @@ Depois compare os dois dados, **tenha dado certo ou não**:
 - **1 de Fogo:** +1d10 de dano num golpe.
 - **2 de Fogo:** aja de novo, agora.
 - **3 de Fogo:** faça uma coisa impossível que caiba no seu ofício. Uma vez por cena.
+- **Tições** também gastam Fogo. Estão mais adiante.
 
 **Queimar.** Se terminar o seu turno com **5**, leve 1d10 de dano e fique com 3. O império gosta de gente que queima sozinha.
 
+**Entre cenas** o Fogo cai pra 1, a menos que a cena seguinte comece correndo.
+
 ### Eco
 
-Os dados iguais chamam os mortos. Se você **conseguiu**, um herói antigo ajuda: diga o que se ouve, e o grupo inteiro recupera 1d10 de Vida ou ganha 1 de Fogo. Se **falhou**, o eco foi ouvido por mais alguém: o **Alarme** sobe 1.
+Os dados iguais chamam os mortos. Se você **conseguiu**, um herói antigo ajuda: diga o que se ouve, e o grupo inteiro recupera 1d10 de Vida ou ganha 1 de Fogo. Se **falhou**, o Eco foi ouvido por mais alguém: o **Alarme** sobe 1.
 
 Se vocês jogaram *Pacto & Brecha* antes disto, os mortos têm nome, ofício e voz. **São os seus personagens antigos.** Deixe que o dono de cada um responda.
 
+Quem morre **sentenciado** não ecoa. É por isso que ninguém nunca ouviu Ysolde de Prata, e é por isso que ainda há quem procure.
+
 ### Um minuto de jogo
 
-**Mestre:** O querubim sorri. "Diga o nome." A fila inteira olha pro chão.
+**Mestre:** O querubim sorri. "Diga o nome." A fila inteira olha pro chão. No beiral, do outro lado da rua, uma mão muito comprida acabou de se acomodar.
 **Obedéa:** Digo. O meu.
 **Mestre:** Voz. Alvo 14.
 **Obedéa:** Brasa 8, Cinza 3, mais 3 de Voz, mais 2 porque nome é o meu ofício. Dezesseis.
 **Mestre:** "Obedéa Cruz." Alguém na fila repete. Depois outro. O querubim tapa os ouvidos. E você ganhou 1 de Fogo.
-**Bento:** Eu gasto 2 e ajo agora. Tiro o quepe dele.
+**Bento:** Eu gasto 2 e ajo agora. Jogo o casaco naquela mão.
+**Mestre:** Na do beiral? É o quinto braço. Ele enxerga por ali.
+**Bento:** Por isso.
 
 ## Faça seu rebelde
 
-1. **Povo.** Oito opções: dois traços e um peso.
-2. **Ofício.** Seis opções: um dom, um talento à escolha, e +2 em tudo o que for a cara dele.
+1. **Povo.** Dezenove, em dois grupos: doze **derivados** dos povos de antes e sete que vieram **de baixo**. Cada um dá dois traços e um peso.
+2. **Ofício.** Doze. Cada um dá um dom, um talento à escolha entre cinco, e +2 em tudo o que for a cara dele.
 3. **Atributos.** Distribua **3, 2, 1 e 1**.
 4. **Nome.** Escreva **seis letras** nos quadrados. Se o seu nome for maior, use as que mais doeria perder. Se for menor, complete com o sobrenome.
 5. **Vida:** 20, mais 4 vezes a sua Cinza, mais 4 por **Grau**. Vocês começam no Grau 1.
-6. **Por quem.** Você entrou nisso por alguém. Diga o nome, enquanto ele tem um.
+6. **Tição.** Escolha **um** poder da família do seu Atributo mais alto.
+7. **Equipamento.** O que o ofício leva, uma arma de até 2d10, uma proteção se quiser, e **três coisas** da lista de objetos comuns.
+8. **Por quem.** Você entrou nisso por alguém. Diga o nome, enquanto ele tem um.
+9. **O laço.** Olhe pra pessoa à sua esquerda. Responda uma: *o que ela me viu fazer? O que eu devo a ela? Por que eu a levaria na frente?*
 
 | Atributo | Pra quê |
 |---|---|
-| **Punho** | Bater, quebrar, erguer |
-| **Asa** | Pular, desviar, se esconder, pilotar |
-| **Voz** | Liderar, mentir, cantar, enfrentar |
-| **Cinza** | Aguentar, consertar, esperar, não quebrar |
+| **Punho** | Bater, quebrar, erguer, segurar |
+| **Asa** | Pular, desviar, se esconder, pilotar, mirar |
+| **Voz** | Liderar, mentir, cantar, enfrentar, convencer |
+| **Cinza** | Aguentar, consertar, curar, esperar, não quebrar |
 
 ### As letras
 
 O nome é a sua última linha. Você perde **1 letra** quando:
 
-- **Cai a 0 de Vida.** Risque uma letra, levante com metade da Vida e escolha uma marca: uma cicatriz, um medo, um cabelo branco.
-- **Um Pescador fisga você.**
+- **Cai a 0 de Vida.** Risque uma letra, levante com metade da Vida e escolha uma **marca**.
+- **Um Pescador fisga você**, ou um Arauto lê o seu nome até o fim.
 - **Obedece, de joelhos,** a algo que jurou nunca obedecer.
+- **Passa um dia inteiro num Banquete.**
 
 | Restam | Acontece |
 |---|---|
@@ -118,26 +175,43 @@ O nome é a sua última linha. Você perde **1 letra** quando:
 
 **Recuperar** é possível: um Cantador chama de volta, uma gaveta é aberta, ou alguém que você salvou põe o seu nome num filho.
 
+### Marcas de queda
+
+Cada vez que levantar de 0, escolha uma marca que ainda não tem, ou role 1d10. Ela fica.
+
+| d10 | Marca | Em jogo |
+|---|---|---|
+| 1 | Mão que treme | Uma vez por sessão, o mestre pode dizer "agora" |
+| 2 | Cabelo branco | Crianças confiam em você |
+| 3 | Sem um olho | +2 no Alvo de mirar. Você passa a sonhar com o que ele vê |
+| 4 | Medo de um som | Diga qual. Com ele, comece a cena com 0 de Fogo |
+| 5 | Cicatriz em forma de letra | É a que você perdeu |
+| 6 | Riso fora de hora | +1 em Voz com quem já desistiu |
+| 7 | Manqueira | Você chega por último, e nunca cai |
+| 8 | Não sente gosto | Imune a veneno de comida |
+| 9 | Um Eco particular | Um morto fala só com você. Nem sempre ajuda |
+| 10 | Nada visível | Isso preocupa mais os outros |
+
 ### Última Palavra
 
 Com a Vida em 0, você pode **não** riscar a letra. Em vez disso, morre com o nome inteiro que lhe resta. Faça uma ação agora, sem rolar, com efeito total, e **distribua as letras que ainda tinha** entre os aliados. É a jogada mais forte do jogo. Só se usa uma vez.
 
 ### Graus
 
-Vocês sobem de Grau juntos, quando **a primeira Corrente da campanha se quebra** e, depois, cada vez que uma província inteira se levanta ou acontece algo desse tamanho. O máximo é o Grau 6.
+Vocês sobem de Grau juntos, quando **a primeira Corrente da campanha se quebra** e, depois, cada vez que uma província inteira se levanta, um regente cai ou acontece algo desse tamanho. O máximo é o Grau 6.
 
 | Grau | Todos ganham |
 |---|---|
-| 1 | O dom e um talento |
-| 2 | +1 num Atributo |
-| 3 | +1d10 de dano em todo golpe |
-| 4 | Mais um talento |
+| 1 | O dom, um talento e um Tição |
+| 2 | +1 num Atributo, e mais um Tição |
+| 3 | +1d10 de dano em todo golpe, e mais um talento |
+| 4 | Mais um talento e mais um Tição, de qualquer família |
 | 5 | +1 num Atributo, e mais +1d10 de dano |
-| 6 | O último talento, e uma linha na Parede enquanto ainda está vivo |
+| 6 | Mais um talento, dois Tições, e uma linha na Parede enquanto ainda está vivo |
 
-## Os oito povos
+## Os povos derivados
 
-O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizendo não.
+São os netos do mundo de antes. O império os trata como raça nova, criada por ele. Eles têm, cada um, um gesto ou uma receita que prova o contrário.
 
 <div class="entrada povo">
 
@@ -145,29 +219,15 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 
 <img src="arte/cinzento.png" alt="Cinzento" align="right" height="150">
 
-**Humanos das terras conquistadas.** Têm cinza na pele, na comida e na voz. Sabem parecer obedientes melhor que qualquer povo do mundo. É a arma deles.
+**Descendem dos humanos.** São os netos de quem assinou pra ficar vivo. A cinza entrou no sangue na segunda geração: a pele é cor de fogão apagado, a voz sai rouca, e um corte neles não sangra, esfarela. Já não são humanos, e o império tem um carimbo que diz isso.
+
+Moram em casas de cota, seis por quarto, e trabalham no turno do carvão. Sabem parecer obedientes melhor que qualquer povo do mundo. É a arma deles. Em casa, com a janela tapada, ensinam aos filhos três coisas que o avô humano sabia: uma receita, um palavrão e uma música.
 
 - **Baixar a cabeça.** Enquanto você não atacar, nenhum inimigo o escolhe se houver outro alvo.
 - **Vinte e quatro anos disso.** Uma vez por cena, transforme uma falha em Cinza alta: em vez do erro, perca 2 de Fogo.
 - **O peso.** Você tem família em lugar que o império conhece.
 
-*Se um cinzento lhe disser o nome completo, você acabou de receber um presente.*
-
-</div>
-
-<div class="entrada povo">
-
-### Chifrudos
-
-<img src="arte/chifrudo.png" alt="Chifrudo" align="right" height="150">
-
-**Nascidos depois da coroação.** Vermelhos, chifrudos, criados pra ser exército. Muitos nunca ouviram um elogio que não fosse ordem. Os que desertam carregam a culpa e uma força absurda.
-
-- **Investida.** Depois de se mover até o alvo, seu golpe causa +1d10.
-- **Cara do império.** Entre soldados, ninguém pede o seu documento.
-- **O peso.** Quando os sinos das seis tocam, role Voz (14) ou fique de joelhos por uma rodada.
-
-*Assustam na rua. Alguns odeiam isso. Alguns se aproveitam.*
+*Se um cinzento lhe disser o nome completo, você acabou de receber um presente.* **Nomes:** Obedéa, Zeferino, Dalila, Custódio, Nair, Belmiro.
 
 </div>
 
@@ -177,45 +237,33 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 
 <img src="arte/desasado.png" alt="Desasado" align="right" height="150">
 
-**Fadas que tiveram as asas cortadas.** Cor-de-rosa pálido, costas marcadas, elegância que virou teimosia. Sabem cair. Praticaram.
+**Descendem dos feéricos.** As avós tiveram as asas cortadas no Penhasco. As netas já nascem com as duas marcas nas costas, abertas, rosadas, sensíveis ao vento. São altas, de osso leve, com uma elegância que virou teimosia. Sabem cair. Praticaram.
+
+Vivem em mosteiros, em telhados e em qualquer lugar de onde se possa pular. Uma desasada reza de pé, na beira. As mais velhas ainda conseguem não mentir. As mais novas acham isso um luxo.
 
 - **Sei cair.** Queda nunca lhe causa dano, e você leva mais uma pessoa junto.
 - **Pena que sobrou.** Uma vez por aventura, voe por uma cena. Dói.
 - **O peso.** Icarus sente a sua presença se estiver a menos de cem metros: ele usa as suas asas.
 
-*Não fique atrás de um deles.*
+*Não fique atrás de um deles.* **Nomes:** Pluma, Coto, Serena, Alvo, Irmã Queda, Leve.
 
 </div>
 
 <div class="entrada povo">
 
-### Raizeiros
+### Chifrudos
 
-<img src="arte/raizeiro.png" alt="Raizeiro" align="right" height="150">
+<img src="arte/chifrudo.png" alt="Chifrudo" align="right" height="150">
 
-**O povo que vivia do lado de baixo da Raiz.** Feitos de raiz, com brasa no lugar do olho. Fugiram pra cima quando o império desceu. Acham o céu exagerado.
+**Descendem dos ferrenhos.** As mães eram da Serra. Quem nasceu depois que a Boca abriu nasceu vermelho, largo e com chifre, e ainda tem minério no osso. O império diz que isso os faz filhos dele e os cria em quartel. Muitos nunca ouviram um elogio que não fosse ordem.
 
-- **Plantar o pé.** Parado, ninguém consegue mover você, e você recupera 1d10 de Vida por cena.
-- **Terra não mente.** Você sabe quantas pessoas estão pisando no mesmo chão, num raio de cem metros.
-- **O peso.** Fogo lhe causa 3 a mais.
+A infância deles é formação, sopa e hino. Os que desertam carregam a culpa e uma força absurda. Sentem saudade de uma bigorna que nunca viram: batem dois dedos na mesa antes de prometer, e ninguém lhes ensinou de onde vem isso.
 
-*Falam devagar e nunca repetem.*
+- **Investida.** Depois de se mover até o alvo, seu golpe causa +1d10.
+- **Cara do império.** Entre soldados, ninguém pede o seu documento.
+- **O peso.** Quando os sinos das seis tocam, role Voz (14) ou fique de joelhos por uma rodada.
 
-</div>
-
-<div class="entrada povo">
-
-### Salamandros
-
-<img src="arte/salamandro.png" alt="Salamandro" align="right" height="150">
-
-**Subiram do primeiro andar atrás do exército.** Lagartos de magma, cheios de brincadeira e de parentes. Vivem em temperatura de forno e acham o resto do mundo triste e úmido.
-
-- **Forno.** Calor, lava e fogo não lhe causam dano.
-- **Cuspir brasa.** Ganhe 1 de Fogo quando quiser, uma vez por rodada, sem limite por cena.
-- **O peso.** Molhado, você tem −2 em tudo até secar.
-
-*O abraço é sincero. Recuse com carinho.*
+*Assustam na rua. Alguns odeiam isso. Alguns se aproveitam.* **Nomes:** Bento, Marrada, Rubra, Tenaz, Cabo Sete, Mansinha.
 
 </div>
 
@@ -225,13 +273,15 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 
 <img src="arte/semnome.png" alt="Sem-nome" align="right" height="150">
 
-**Gente de quem o império tirou todas as letras.** A pessoa continua ali, mas o olho escorrega. Ninguém guarda o rosto deles, nem eles. Quem entra na resistência escolhe um apelido e começa outra vez, da primeira letra.
+**Podem ter sido qualquer um.** A pessoa continua ali, mas o olho escorrega. Ninguém guarda o rosto deles, nem eles. Quem entra na resistência escolhe um apelido e começa outra vez, da primeira letra.
+
+Moram nos corredores da Casa dos Nomes, na fila de Devoluções e em qualquer multidão. Casam entre si trocando apelidos. Guardam objetos com cuidado exagerado, porque um objeto ao menos fica onde foi posto.
 
 - **Quem?.** Você não pode ser descrito, seguido nem denunciado. Some de qualquer lista.
 - **Letra nova.** Quando fizer algo que só você faria, ganhe 1 letra, até 6.
 - **O peso.** Você começa com 2 letras, e não 6.
 
-*Chame. Qualquer coisa. Chame.*
+*Chame. Qualquer coisa. Chame.* **Nomes:** Terça, Quase, Aquele Ali, Dois-Botões, Chuva, Meia.
 
 </div>
 
@@ -241,13 +291,181 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 
 <img src="arte/ferrolho.png" alt="Ferrolho" align="right" height="150">
 
-**Cadeados da Casa dos Nomes que se abriram.** Eram as trancas das gavetas. De tanto ouvir nomes sussurrando, um dia um deles abriu por vontade própria. Hoje são perto de trezentos, e nenhum aceita ordem de chave.
+**Descendem dos nomeados.** Eram as trancas das gavetas da Casa dos Nomes. De tanto ouvir nome sussurrando no escuro, um dia um deles abriu por vontade própria e saiu andando. Como os nomeados de antigamente, acordaram porque alguém disse um nome perto deles. Hoje são perto de trezentos.
+
+Vivem em portas que não dão pra lugar nenhum e fazem dessas portas uma casa. Acham falta de educação perguntar o que alguém está guardando. Entre si, a prova máxima de amor é ficar destrancado enquanto dorme.
 
 - **Trancar.** Prenda uma coisa em você. Ninguém tira sem lhe destruir.
 - **Corpo de ferro.** +6 de Vida.
 - **O peso.** Quem tiver a sua chave original manda em você por uma rodada. Você não sabe onde ela está.
 
-*Eles guardam segredo por natureza e contam por escolha.*
+*Eles guardam segredo por natureza e contam por escolha.* **Nomes:** Ferro-Que-Abriu, Trinco, Lingueta, Dona Tramela, Segredo, Cinco-Voltas.
+
+</div>
+
+<div class="entrada povo">
+
+### Coleirados
+
+<img src="arte/coleirado.png" alt="Coleirado" align="right" height="150">
+
+**Descendem dos ferais.** Nasceram na Matilha Única e nunca tiveram a pele lisa. São fera o tempo todo, com uma coleira de ferro e prata crescida pra dentro do pescoço. Quando a matilha uiva, a boca deles se abre sozinha.
+
+Dormem encostados, comem em fila e marcham no mesmo passo sem perceber. Os que fugiram treinam pra errar o ritmo: dançam mal de propósito, e com muito orgulho. Contam que os avós podiam virar gente à noite, e ninguém acredita.
+
+- **Presa.** Desarmado, você causa 2d10 com Punho, e a presa não conta como arma.
+- **Faro de ausência.** Você sabe quem esteve num lugar na última semana, e se essa pessoa saiu andando ou foi levada.
+- **O peso.** Quando ouvir um uivo da matilha, faça Voz (14) ou marche na direção dele por uma rodada.
+
+*Não puxe a coleira. Nem pra ajudar.* **Nomes:** Pata, Rauana, Descompasso, Umbu, Sete-Luas, Ganido.
+
+</div>
+
+<div class="entrada povo">
+
+### Danados
+
+<img src="arte/danado.png" alt="Danado" align="right" height="150">
+
+**Descendem de quem tinha a mordida.** Havia gente contaminada: uns pela velha maldição dos lobos, outros pelas garras dele, nos anos da caçada. Estavam em porão, em cela, em quarto trancado por quem os amava. Quando a Boca se abriu, o bafo de baixo entrou por debaixo da porta, e a doença **terminou de outro jeito**. Não sobrou pelo nenhum no corpo, nem cabelo, nem cílio. As veias subiram pra flor da pele, grossas, escuras, e pulsam à vista. Vieram as garras, vieram as presas, e o mundo inteiro ficou alto demais. *Danado* era xingamento. Eles gostaram da palavra.
+
+Moram em porão, por gosto, com feltro na parede. Falam baixo e andam descalços. Um danado ouve a patrulha três ruas antes, ouve a sua barriga, ouve o que você decidiu não dizer. Os pais ficaram trancados anos; os filhos têm horror a chave, e nenhuma casa deles tem tranca. Pra dizer *amo você*, encostam a testa no peito do outro e escutam.
+
+- **Ouvir o sangue.** Você sabe quantas pessoas há em volta, onde estão e quem tem medo, mesmo atrás de parede. Nunca é surpreendido.
+- **Garras e presas.** Desarmado, você causa 2d10 com Punho ou Asa, e sobe por qualquer parede ou teto.
+- **O peso.** Tudo é alto demais. Sino, sirene ou holofote na cara: Cinza (14) ou perca a próxima ação. Todo dia, às seis e às seis, dói.
+
+*Baixe a voz e tire o relógio do pulso.* **Nomes:** Veia, Doze, Rosa Sem-Lua, Careca, Pulso, Dona Vigília.
+
+</div>
+
+<div class="entrada povo">
+
+### Foleiros
+
+<img src="arte/foleiro.png" alt="Foleiro" align="right" height="150">
+
+**Descendem dos goblins.** Goblins de chaminé. Duas gerações soprando a fornalha dos Tralhares lhes puseram um fole no lugar do pulmão: o peito abre e fecha como sanfona, e cada risada solta fuligem. Continuam pequenos, barulhentos e donos de metade do que você perdeu.
+
+Moram em dutos e se mudam quando o fogo apaga. Como tudo já tem dono, inventaram o empréstimo eterno: pegam, agradecem e anotam. Toda família tem o caderno do que deve ao Rei Catraca. O caderno é a primeira coisa que vai pro fogo no inverno.
+
+- **Soprar.** Uma vez por cena, você sopra: apaga um incêndio, espalha um gás ou empurra todo mundo na sua frente três metros.
+- **Peça que falta.** Diante de uma máquina, você sabe qual parafuso tirar. +3 pra sabotar, e ela só para depois que você já saiu.
+- **O peso.** Você não consegue falar baixo. Em silêncio obrigatório, faça Cinza (11) a cada cena.
+
+*Conte os botões do casaco na chegada e na saída.* **Nomes:** Fuça, Tisne, Bafo, Catraquinha, Dona Fagulha, Zé Duto.
+
+</div>
+
+<div class="entrada povo">
+
+### Escaldados
+
+<img src="arte/escaldado.png" alt="Escaldado" align="right" height="150">
+
+**Descendem dos mareanos.** Quando o mar ferveu, quem não conseguiu sair mudou. A pele azul ficou coral e endureceu em placas, como casca de camarão. As luzes do rosto continuam lá, presas por baixo, e acendem sem querer.
+
+Vivem em cais e cisternas, sempre com um balde por perto. A língua acesa dos avós virou código de contrabando: piscam uma coisa e dizem outra. Tomam banho quente com ar de quem está visitando parente difícil.
+
+- **Casca.** Leve 2 a menos em todo golpe.
+- **Fervura mansa.** Vapor, água fervente e gás de baixo não lhe fazem mal, e você enxerga dentro deles.
+- **O peso.** O que você sente aparece no rosto, em luz. Mentir pra quem conhece a língua acesa: −3.
+
+*Ofereça água fria. É o único luxo que eles aceitam.* **Nomes:** Remanso, Ísis Nó, Lagosta, Maré-Cheia, Tio Vapor, Brânquia.
+
+</div>
+
+<div class="entrada povo">
+
+### Calados
+
+<img src="arte/calado.png" alt="Calado" align="right" height="150">
+
+**Descendem dos alísios.** Gente do vento que nasceu depois da Pausa. A boca é uma linha fina que quase não abre, e o cabelo se mexe por eles: sobe quando estão com raiva, enrola quando estão com medo. Pesam o que pesa uma mala vazia.
+
+Moram nas ilhas penduradas em correntes e falam por gesto, por nó e por assobio dentro de casa, com a cabeça num travesseiro. Fazem a única música que a Maestrina não consegue proibir: a que balança as correntes.
+
+- **Osso oco.** Você salta dez metros e cai como folha.
+- **Silêncio emprestado.** Uma vez por cena, cale um barulho: um sino, um alarme, um grito. Ele acontece, e ninguém ouve.
+- **O peso.** Você tem −2 em qualquer uso falado de Voz. Gesto, dança e nó não contam.
+
+*Olhe pro cabelo enquanto conversa.* **Nomes:** Sopro, Aragem, Lufa, Vão, Pausa-Curta, Assobio.
+
+</div>
+
+<div class="entrada povo">
+
+### Penhorados
+
+<img src="arte/penhorado.png" alt="Penhorado" align="right" height="150">
+
+**Descendem dos teiús.** Lagartos do Areal com o corpo em garantia. Cada um tem uma parte que já não é sua, marcada com lacre de ouro: um braço, a cauda, a sombra, o sono de quinta-feira. Se a dívida vencer, a parte vai embora andando.
+
+Vivem no Piquete, ao lado dos reis mortos em greve, e sabem mais direito que qualquer fiscal. Ninguém no Areal morre sem licença, então as famílias têm um tio que está indo embora há nove anos e continua opinando no almoço.
+
+- **Parte penhorada.** Escolha uma parte do corpo. Ela não pode ser ferida nem presa: o credor não deixa. Uma vez por cena, defenda com ela sem rolar.
+- **Ler a letra.** Você acha a falha de qualquer papel do império em um minuto.
+- **O peso.** O credor pode chamar a parte de volta. Quando sair um Eco numa rolagem sua que falhou, ela some até o fim da cena.
+
+*Não assine nada na frente deles. Eles choram.* **Nomes:** Uxuí, Avalista, Dona Carência, Escama, Mora, Quitério.
+
+</div>
+
+<div class="entrada povo">
+
+### Remendos
+
+<img src="arte/remendo.png" alt="Remendo" align="right" height="150">
+
+**Descendem de androides, ciborgues e bis.** Fugiram da última atualização com o que deu pra carregar. O que faltou foi consertado com osso, corda e prego de carroça. Não há dois iguais, e nenhum deles sabe dizer com certeza quantos já foram.
+
+Juntam-se na Zona Sem Sinal, em oficinas que também são velório: quando alguém para de vez, as peças vão pra quem precisa, com uma frase sobre o dono anterior. Ter muitas frases é ter muita família.
+
+- **Peça de alguém.** Escolha um talento de um ofício que não é o seu. Diga de quem era a peça que o trouxe.
+- **Desligar a dor.** Uma vez por cena, um golpe que o derrubaria deixa você com 1 de Vida.
+- **O peso.** Você não se cura descansando. Alguém precisa consertá-lo: Cinza (11), uma hora e sucata.
+
+*Pergunte o nome das peças, uma por uma.* **Nomes:** Onze-e-Meio, Tomada, Dobradiça, Segunda Via, Lázaro Lote, Prego.
+
+</div>
+
+## Os povos de baixo
+
+Moravam sob a Raiz do Mundo. Uns vieram com o exército e desertaram, outros só estavam no caminho quando o teto se abriu. Nenhum deles pediu pra conhecer o céu.
+
+<div class="entrada povo">
+
+### Raizeiros
+
+<img src="arte/raizeiro.png" alt="Raizeiro" align="right" height="150">
+
+**Vêm da casca da Raiz.** Feitos de raiz, com brasa no lugar do olho. Fugiram pra cima quando o império desceu. Acham o céu exagerado.
+
+Viviam do lado de baixo, pendurados, em silêncio, e achavam que aquilo era o mundo inteiro. Contam o tempo em anéis. Um raizeiro que gosta de você planta uma muda com o seu nome e vai ver, todo ano, como você anda.
+
+- **Plantar o pé.** Parado, ninguém consegue mover você, e você recupera 1d10 de Vida por cena.
+- **Terra não mente.** Você sabe quantas pessoas estão pisando no mesmo chão, num raio de cem metros.
+- **O peso.** Fogo lhe causa 3 a mais.
+
+*Falam devagar e nunca repetem.* **Nomes:** O Mais Fundo, Cerne, Nó-de-Baixo, Tuberosa, Broto-Tardio, Lenho.
+
+</div>
+
+<div class="entrada povo">
+
+### Salamandros
+
+<img src="arte/salamandro.png" alt="Salamandro" align="right" height="150">
+
+**Vêm do primeiro andar, o Forno.** Lagartos de magma, cheios de brincadeira e de parentes. Vivem em temperatura de forno e acham o resto do mundo triste e úmido.
+
+Uma família tem de quarenta a noventa pessoas e discute tudo ao mesmo tempo. Casam por aposta. Nunca tiveram rei, e quando o império lhes mandou um, usaram-no pra segurar uma porta. Adoram inverno, que consideram uma invenção.
+
+- **Forno.** Calor, lava e fogo não lhe causam dano.
+- **Cuspir brasa.** Ganhe 1 de Fogo quando quiser, uma vez por rodada, sem limite por cena.
+- **O peso.** Molhado, você tem −2 em tudo até secar.
+
+*O abraço é sincero. Recuse com carinho.* **Nomes:** Faísca, Braseiro, Tição, Prima Lava, Estalo, Fagulhinha.
 
 </div>
 
@@ -257,17 +475,95 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 
 <img src="arte/sanguino.png" alt="Sanguino" align="right" height="150">
 
-**Desertores do segundo andar.** Sem olhos, com boca redonda e asa de couro. Vieram na primeira onda do exército e pararam na primeira cidade em que alguém lhes ofereceu cadeira. São doces e têm consciência do efeito que causam.
+**Vêm do segundo andar, a Garganta.** Sem olhos, com boca redonda e asa de couro. Vieram na primeira onda do exército e pararam na primeira cidade em que alguém lhes ofereceu cadeira. São doces e têm consciência do efeito que causam.
+
+Moram em sótãos, de cabeça pra baixo, e pagam aluguel em dia. Bebem de bicho, de doador ou de quem mereceu. Fizeram um código de boas maneiras com cento e doze artigos, e o primeiro é: pergunte.
 
 - **Ver com o ouvido.** Escuridão, fumaça e ilusão não o atrapalham.
 - **Sede partilhada.** Ao ferir de perto, recupere 1d10 de Vida, ou dê a quem estiver ao lado.
 - **O peso.** Barulho forte o deixa cego por uma rodada.
 
-*Avisam antes de sorrir.*
+*Avisam antes de sorrir.* **Nomes:** Vespertino, Doce, Senhor Ventosa, Lúmia, Ecolália, Morcega.
 
 </div>
 
-## Os seis ofícios
+<div class="entrada povo">
+
+### Vértebros
+
+<img src="arte/vertebro.png" alt="Vértebro" align="right" height="150">
+
+**Nasceram das Espinhas.** As pontes de osso deram cria. São esguios, claros, feitos de vértebra solta que se encaixa como quer, com uma chama baixa correndo por dentro. Têm vinte e poucos anos, todos, e consideram as Espinhas uma mãe distante.
+
+Moram debaixo das pontes e cobram pedágio em história de estrada. Desmontam-se pra dormir, cada um na sua caixa, e de manhã há sempre uma troca por engano. Não têm pele, e por isso acham a nossa um exagero.
+
+- **Encaixar.** Você se alonga até o triplo da altura, passa por qualquer grade e prende o que abraçar.
+- **Osso da ponte.** Sobre uma Espinha, você corre o dobro e nunca cai. Ela avisa quem vem vindo.
+- **O peso.** Longe de qualquer Espinha por mais de uma semana, a sua Vida máxima cai 6.
+
+*Se um pedaço deles rolar até você, devolva com as duas mãos.* **Nomes:** Atlas, Áxis, Sacra, Lomba, Cóccix, Dorsina.
+
+</div>
+
+<div class="entrada povo">
+
+### Candis
+
+<img src="arte/candil.png" alt="Candil" align="right" height="150">
+
+**Vêm do terceiro andar, o Cemitério Aceso.** Pequenos, de pele preta e lisa como fundo de rio, com uma haste na testa e, na ponta dela, uma chama. A chama é a parte que pensa. O corpo é bicho de estimação.
+
+Foram feitos pra guiar soldado morto no escuro e nunca viram um dia de folga até o dia em que fugiram. Colecionam sombra: sabem dizer a hora, o humor e a doença de alguém pela sombra que faz. Rezam pra que ninguém tussa perto.
+
+- **Luz que mostra.** À sua luz, ilusão, disfarce e tinta oficial não funcionam. Vê-se o que está por baixo.
+- **Trocar de corpo.** Se cair a 0 de Vida, a chama pula pra uma lamparina ou outro corpo morto. Você não perde letra na primeira vez de cada aventura.
+- **O peso.** Água no rosto apaga você: caia inconsciente até alguém acender.
+
+*Proteja a chama com a mão. É um aperto de mão.* **Nomes:** Pavio, Lume, Trêmulo, Dona Mecha, Vela-Torta, Alumia.
+
+</div>
+
+<div class="entrada povo">
+
+### Visgos
+
+<img src="arte/visgo.png" alt="Visgo" align="right" height="150">
+
+**Vêm das paredes, entre um andar e outro.** Gente mole, translúcida, cor de mel queimado, que toma a forma que a conversa pede. Dentro deles boiam as coisas de que gostam: uma colher, um relógio, um peixe que parece satisfeito.
+
+Não tinham olhos até verem um e acharem bonito. Aprendem tudo por abraço. São péssimos em guerra e excelentes em mudança, enfermagem e cofre. O império tentou engarrafá-los, e a garrafa pediu demissão.
+
+- **Guardar dentro.** Você carrega até o tamanho de uma pessoa dentro de si. Ninguém acha, e uma pessoa respira ali por uma hora.
+- **Sem osso.** Golpe de arma cortante ou de ponta lhe causa metade.
+- **O peso.** Frio forte endurece você: −2 em Asa, e um golpe pesado causa 1d10 a mais.
+
+*Avise antes de abraçar. Você pode levar um tempo pra sair.* **Nomes:** Gosma, Dona Melada, Pingo, Lento, Âmbar, Grude.
+
+</div>
+
+<div class="entrada povo">
+
+### Larvos
+
+<img src="arte/larvo.png" alt="Larvo" align="right" height="150">
+
+**Vêm de onde as coisas acabam.** Brancos, roliços, com mãos pequenas e olhos molhados de quem vai chorar por você. São os coveiros do fundo: comem o que já morreu, com guardanapo, e sabem de cor o que cada um foi.
+
+Vivem a vida inteira esperando o casulo. Um dia param, se enrolam e saem outra coisa, com asa e sem memória. Por isso um larvo anota tudo o que ama e entrega a um amigo, pra que alguém conte depois.
+
+- **Último prato.** Provando um morto, você sabe como ele morreu e a última coisa que quis.
+- **Casulo.** Uma vez por campanha, em vez de morrer, você se enrola. Volta na sessão seguinte com asas, voa, e perde uma lembrança importante à escolha da mesa.
+- **O peso.** Luz do sol direta: 1d10 de dano por rodada.
+
+*Aceite a condolência, mesmo que ninguém tenha morrido ainda.* **Nomes:** Fofo, Mansueto, Senhora Miolo, Alvura, Quase-Asa, Tenro.
+
+</div>
+
+**E os humanos, as fadas, os ferrenhos?** Ninguém joga com eles. São tão poucos que cada um é um acontecimento, e um acontecimento pertence ao mestre. O mesmo vale pras sombras avulsas. Estão no *Livro do Mundo*.
+
+## Os doze ofícios
+
+O ofício é o que você faz pela resistência. Soma **2** em qualquer rolagem que seja a cara dele, seja qual for o Atributo. Se houver dúvida, o jogador argumenta uma vez, o mestre decide, e ninguém perde a noite com isso.
 
 <div class="grade">
 
@@ -284,6 +580,8 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 - **Ombro a ombro.** Aliados ao seu lado somam +1 pra se defender.
 - **Ordem absurda.** Um aliado age agora, fora da vez. Você ganha 1 de Fogo.
 - **Discurso.** Em território ocupado, uma fala sua tira 1 de Corrente do lugar, uma vez por visita.
+- **Pano no alto.** Enquanto o seu pano estiver de pé, ninguém do grupo precisa resistir a medo.
+- **Levem eles primeiro.** Gente comum obedece você numa fuga: evacue uma rua em três rodadas.
 
 </div>
 
@@ -300,6 +598,8 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 - **Rodar a corrente.** Um golpe seu acerta todos os inimigos em volta.
 - **Não de novo.** Imune a ficar preso, agarrado ou ajoelhado.
 - **Peito aberto.** Escolha levar o golpe: ganhe 2 de Fogo.
+- **Puxar pra perto.** A corrente traz um inimigo do tamanho de um touro até você, ou você até ele.
+- **Elo por elo.** Cada Corrente que o grupo quebrar numa província lhe dá +1d10 de dano ali, pra sempre.
 
 </div>
 
@@ -316,6 +616,8 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 - **Caminho de trás.** O grupo entra e sai de uma província sem aumentar o Alarme, uma vez por missão.
 - **Preço de amigo.** Alguém nesta cidade lhe deve. Diga quem.
 - **Agora você me vê.** Suma no meio de uma luta; o próximo golpe causa +2d10.
+- **Fundo falso.** Uma pessoa ou um objeto do tamanho de um baú passa por qualquer revista.
+- **Rota nova.** Ligue dois lugares que você já visitou. A viagem entre eles leva metade do tempo.
 
 </div>
 
@@ -332,6 +634,8 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 - **Nome de guerra.** Dê um apelido a um inimigo: até o fim da cena, ele tem −2 de Alvo.
 - **Coro dos mortos.** Quando sair um Eco, você escolhe quem responde.
 - **Nota longa.** Enquanto você cantar e não atacar, ninguém no grupo perde letra.
+- **Verso que fere.** Cante o nome verdadeiro de um inimigo que já foi gente: 3d10, com Voz, e ele lembra.
+- **Memória comprida.** Você sabe quem foi qualquer pessoa cujo nome esteja numa gaveta.
 
 </div>
 
@@ -348,6 +652,8 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 - **Segurar a brasa.** Você aguenta 7 de Fogo antes de queimar.
 - **Desmontar.** Contra máquinas e portões, cause +2d10.
 - **Prego no lugar certo.** Uma construção sua, por uma cena, aguenta um exército ou derruba um.
+- **Tirar da própria arma.** Quebre a sua arma num golpe: o dano dobra. Refazê-la custa um descanso.
+- **Marca do ferreiro.** Escolha um aliado: o que ele usa nunca é tomado, perdido nem roubado.
 
 </div>
 
@@ -364,10 +670,172 @@ O império misturou, cortou, queimou e trancou. Estes são os que sobraram dizen
 - **Voz de comando.** Soldados comuns obedecem a uma ordem sua antes de pensar.
 - **Ponto cego.** Você ignora a armadura e as defesas especiais de tropas do império.
 - **Dívida antiga.** Quando um inocente cairia, leve o golpe no lugar, de qualquer distância até trinta metros.
+- **Conheço esse cheiro.** Você nunca é surpreendido por papa-tripas.
+- **Relatório falso.** Uma vez por aventura, abaixe o Alarme em 2. Outra pessoa vai ser punida por isso.
+
+</div>
+
+<div class="item">
+
+### Açougueiro
+
+*Abria gente pra comer. Hoje abre pra fechar.*
+
+**+2 em Cinza.** Leva avental de couro, sete facas, linha de tripa.
+
+**Dom: Pôr no lugar.** Fora de combate, devolva 2d10 de Vida a alguém. Num resgate de Banquete, a vítima anda.
+
+- **Ponto fraco.** Depois de ver um bicho agir uma vez, você sabe a fraqueza dele.
+- **Tirar o que é seu.** Arranque de um inimigo caído uma peça útil: garra, glândula, olho. Serve uma vez.
+- **Mão que não treme.** Você cura no meio da luta, gastando a sua ação.
+- **Isca de carne.** Prepare um engodo: papa-tripas e bichos vão nele primeiro por uma cena.
+- **Costura rápida.** Quem você tratou hoje ignora a primeira marca de queda.
+
+</div>
+
+<div class="item">
+
+### Domador de Baixo
+
+*Achou um bicho horrível e deu nome. Funcionou.*
+
+**+2 em Voz.** Leva coleira grande, petisco, cicatriz de mordida carinhosa.
+
+**Dom: Bicho seu.** Você tem uma criatura do fundo, do tamanho de um cachorro: 20 de Vida, Alvo 13, 1d10 de dano. Ela age na sua vez.
+
+- **Cresceu.** O bicho agora leva duas pessoas nas costas: 50 de Vida, 2d10.
+- **Falar baixo.** Uma criatura sem mente não ataca o grupo se você chegar primeiro, devagar.
+- **Leva o golpe.** Uma vez por cena, o bicho se mete na frente.
+- **Assobio.** Ele volta de onde estiver, com alguma coisa na boca. O mestre diz o quê.
+- **Ninhada.** Entre aventuras, dê um filhote a um aliado: ele vigia, avisa e morde de leve.
+
+</div>
+
+<div class="item">
+
+### Coveira de Ninguém
+
+*Enterra quem o império manda esquecer.*
+
+**+2 em Cinza.** Leva pá curta, sal, sino sem badalo.
+
+**Dom: Aqui jaz.** Enterre alguém com nome e uma frase. O império não acha mais nada dessa pessoa: letra, ficha, família.
+
+- **Terra na mão.** Jogue terra num morto que anda: 3d10, sem rolar, uma vez por cena.
+- **Falar com quem ficou.** Faça duas perguntas a um morto recente. Ele responde e pergunta uma.
+- **Cova rasa.** Esconda o grupo debaixo da terra por uma noite. Ninguém acha.
+- **Luto.** Quando um aliado cai, você ganha 3 de Fogo.
+- **Epitáfio.** A Última Palavra de alguém perto de você vale por duas ações.
+
+</div>
+
+<div class="item">
+
+### Saltador
+
+*O chão é uma sugestão do império.*
+
+**+2 em Asa.** Leva botas de prego, óculos, nenhum juízo.
+
+**Dom: De cima.** Se você atacar vindo do alto, o golpe não erra. Precisa de altura, e de como subir de novo.
+
+- **Pé no peito.** Use um inimigo de degrau: ande por cima dele e fique fora de alcance até a sua próxima vez.
+- **Laçar a corda.** Prenda dois pontos quaisquer com um cabo que aguenta o grupo inteiro.
+- **Queda ensaiada.** Pule de qualquer altura levando alguém. Os dois chegam inteiros.
+- **Sombra no telhado.** Enquanto estiver acima deles, soldados não olham pra cima.
+- **Mais alto.** Numa cena por aventura, a gravidade é problema dos outros.
+
+</div>
+
+<div class="item">
+
+### Escrivã Clandestina
+
+*A lei é um texto. Texto se rasura.*
+
+**+2 em Voz.** Leva pena, cinco carimbos falsos, borrão estratégico.
+
+**Dom: Conforme o decreto.** Invente um decreto. Um funcionário do império obedece até conferir, e conferir leva um dia.
+
+- **Letra miúda.** Mude uma palavra de um documento oficial. Ela sempre esteve ali.
+- **Gaveta certa.** Na Casa dos Nomes ou em qualquer arquivo, você acha o que procura em uma cena.
+- **Recibo.** Uma letra perdida por um aliado hoje pode ser reclamada amanhã, com Voz (17).
+- **Ata falsa.** O império passa a acreditar numa coisa que nunca aconteceu.
+- **Caligrafia de Ysolde.** Uma vez por campanha, escreva como ela. Até ele hesita.
+
+</div>
+
+<div class="item">
+
+### Fogueteiro
+
+*Festa e bomba são a mesma receita.*
+
+**+2 em Asa.** Leva pólvora, pavio, sobrancelha nenhuma.
+
+**Dom: Buuum.** 3d10 em todo mundo num raio de cinco metros, uma vez por cena. O barulho sobe o Alarme em 1.
+
+- **Pavio comprido.** Deixe uma carga e escolha a hora, até um dia depois.
+- **Só fumaça.** Cubra uma praça inteira por três rodadas.
+- **Estrela no céu.** Um sinal que todo aliado do continente enxerga, e que os inimigos acham bonito.
+- **Abrir caminho.** Parede, portão e gelo não contam como obstáculo.
+- **Fogo de festa.** O próximo golpe de cada aliado que ver a explosão causa 1d10 a mais.
 
 </div>
 
 </div>
+
+## Tições
+
+Quando a Boca abriu, subiu calor, e um pouco dele ficou em quem respirou fundo. Um **Tição** é um pedaço desse fogo que você aprendeu a usar contra o dono. Custa Fogo e não exige rolagem, a menos que o texto diga. Quem o usa fica com os olhos acesos por um minuto. É bonito, e denuncia.
+
+### Tições de Punho
+
+| Tição | Fogo | O que faz |
+|---|---|---|
+| **Mão em brasa** | 1 | Até o fim da cena, o que você bate pega fogo: 1d10 por rodada até alguém apagar. |
+| **Chão que racha** | 2 | Bata no chão: todos os inimigos em dez metros fazem Asa ou caem. |
+| **Derreter** | 1 | Um objeto de metal que você segura vira pingo. |
+| **Punho do avô** | 2 | O seu próximo golpe causa +3d10, e o osso da mão reclama por uma semana. |
+| **Muralha de costas** | 2 | Nada passa por você até a sua próxima vez: golpe, gás ou touro. |
+| **Forja no peito** | 3 | Por três rodadas, todo Fogo que você gastaria conta em dobro. |
+
+### Tições de Asa
+
+| Tição | Fogo | O que faz |
+|---|---|---|
+| **Passo de fagulha** | 1 | Apareça até vinte metros adiante, onde houver luz. |
+| **Asa de fumaça** | 2 | Voe por três rodadas. Todo mundo vê. |
+| **Esquiva acesa** | 1 | Refaça uma defesa, já com o resultado na mesa. |
+| **Rastro frio** | 1 | Ninguém consegue seguir o grupo por um dia. |
+| **Trocar de lugar** | 2 | Você e um aliado à vista trocam de posição, mesmo presos. |
+| **Noite de bolso** | 3 | Apague todas as luzes de uma praça por um minuto. A Boca também. |
+
+### Tições de Voz
+
+| Tição | Fogo | O que faz |
+|---|---|---|
+| **Dizer não** | 1 | Quebre uma ordem mágica, um hino ou um ajoelhar, em você e em mais cinco pessoas. |
+| **Nome no vento** | 1 | Uma frase sua chega a uma pessoa, em qualquer lugar do mundo. |
+| **Refrão** | 2 | Enquanto você cantar, aliados recuperam 1d10 no começo de cada rodada. |
+| **Fazer lembrar** | 2 | Um inimigo que já foi gente perde a vez, e você descobre quem ele era. |
+| **Coro** | 3 | Chame um Eco agora, sem dado igual. Você escolhe qual. |
+| **Grito** | 2 | 4d10 em tudo o que serve ao império até quinze metros. Você fica sem voz até amanhã. |
+
+### Tições de Cinza
+
+| Tição | Fogo | O que faz |
+|---|---|---|
+| **Esfriar** | 1 | Zere o calor de um lugar, de um ferimento ou de uma discussão. |
+| **Pele de borralho** | 1 | Leve 4 a menos em todo golpe até a sua próxima vez. |
+| **Devolver a brasa** | 1 | Passe todo o seu Fogo a um aliado. |
+| **Ficar de pé** | 2 | Com 0 de Vida, aja mais uma rodada antes de cair. |
+| **Segurar a letra** | 3 | Uma letra que seria perdida nesta cena não se perde. |
+| **Reacender** | 3 | Quem morreu há menos de um minuto volta com 1 de Vida e uma letra a menos. |
+
+**Forçar.** Sem Fogo bastante, você ainda pode acender um Tição: pague a diferença em Vida, 1d10 por ponto. Cinzento velho chama isso de *queimar os móveis*.
+
+**Brasa Negra.** Se numa rolagem de Tição a Cinza der **10**, ele percebe. Em algum lugar, uma cabeça grande vira na sua direção. Alarme +1.
 
 ## Lutar
 
@@ -376,8 +844,75 @@ Cada um age uma vez por rodada, na ordem que vocês quiserem. Depois agem os ini
 - **Atacar:** alcance o Alvo do inimigo com Punho, Asa ou Voz, conforme a arma. Cause o dano.
 - **Defender:** quando ele atacar, alcance o mesmo Alvo com Asa, pra desviar, ou Cinza, pra aguentar. Se conseguir, não leva nada. Se falhar, leva tudo.
 - **Fazer outra coisa:** derrubar o lustre, soltar os presos, abrir a comporta. Em geral vale mais que bater. O mestre diz o Alvo e o que muda.
+- **Mover-se** até dez metros é de graça.
 
-**Descanso.** Uma hora com porta fechada recupera 1d10 e 1 por Grau. Uma noite no esconderijo recupera tudo.
+### Manobras
+
+Qualquer um pode tentar. Alcance o Alvo do inimigo, e no lugar do dano acontece isto:
+
+| Manobra | Efeito |
+|---|---|
+| **Agarrar** | Ele não sai do lugar enquanto você também não sair |
+| **Cobrir** | O próximo golpe contra um aliado vem em você |
+| **Provocar** | Ele ataca você na próxima rodada, e não outro |
+| **Abrir a guarda** | O próximo ataque do grupo contra ele causa o dobro |
+| **Tirar da mão** | O que ele segura cai. Isso inclui pessoas |
+| **Fechar a porta** | Ninguém mais entra na luta por duas rodadas |
+
+### Estados
+
+| Estado | O que faz | Como sai |
+|---|---|---|
+| **Preso** | Só pode tentar se soltar, falar ou usar Tição | Punho contra o Alvo de quem segura |
+| **Caído** | Alvo +2 pra se defender | Gaste o movimento |
+| **Surdo** | Voz não serve, e ninguém o avisa de nada | Fim da cena |
+| **Queimando** | 1d10 por rodada | Uma ação sua, ou de um amigo com cobertor |
+| **De joelhos** | Perde a vez. Perto do imperador, perde 1 letra | Voz (14), ou alguém o levanta |
+| **Gaseado** | −2 em tudo, e você vê quem já morreu | Ar limpo por dez minutos |
+
+### Descanso
+
+- **Dez minutos com porta fechada:** o Fogo cai pra 1, e um aliado com as mãos livres devolve 1d10 de Vida a alguém.
+- **Uma hora:** 1d10, mais 1 por Grau, pra cada um.
+- **Uma noite no esconderijo:** tudo.
+
+## Captura e Banquete
+
+Os papa-tripas não matam na rua. Eles **levam**. Se um termina a rodada com alguém preso e ninguém por perto pra impedir, a pessoa some pela janela mais alta. Chama-se **Banquete**, dura de três a sete dias e é a pior coisa que o império faz.
+
+Eles penduram a vítima e comem o que há dentro dela, devagar, mastigando no ouvido dela pra que escute. Por um tempo, o que foi comido **volta a crescer**. Volta porque o papa-tripas quer: ele se alimenta do sofrimento mais que da carne, e enquanto não estiver satisfeito ninguém morre. Quando se satisfaz, para de querer.
+
+> **Regra da porta fechada.** Nada do que acontece lá dentro é descrito à mesa. Joga-se o que está em volta: a contagem, a escolha de cada dia e quem está vindo buscar.
+
+### A contagem
+
+O mestre rola **1d5 + 2** e escreve o número no meio da mesa, à vista. É quantos dias o papa-tripas leva pra se satisfazer.
+
+Em cada dia, quem foi levado escolhe:
+
+| Escolha | Como | O que acontece |
+|---|---|---|
+| **Calar** | Cinza (14) | Ele se frustra. A contagem **ganha 1 dia**, até o máximo de sete ao todo. Falhou: a contagem anda normalmente |
+| **Falar** | Sem rolar | Você conta uma coisa verdadeira. A contagem não anda hoje, e o Alarme sobe 1 |
+| **Marcar** | Asa (14) | Você deixa um sinal: um ruído, uma pena, uma letra riscada. Quem vem buscar tem Alvo −2 |
+
+Cada dia que passa custa **1 letra**. Se a contagem acabar, acaba. A pessoa pode dizer a Última Palavra, e o quarto inteiro ouve.
+
+### Buscar
+
+Enquanto isso, o grupo joga o resgate. Um **Refeitório** tem sempre três coisas: a **porta** que ninguém usa, os **outros** pendurados (de quatro a vinte), e o **dono da mesa**, que não gosta de ser interrompido. Quem é tirado dali não anda, a menos que haja um Açougueiro no grupo, e passa **1d10 dias** até conseguir comer sentado.
+
+Jogadores capturados continuam jogando: além das escolhas do dia, conduzem um dos outros presos, um Eco, ou o próprio papa-tripas, se tiverem estômago.
+
+## Perseguição
+
+O império é grande, e correr é metade do jogo. Marque **distância** de 0 a 6. Comecem em **2**. Em **6**, escaparam. Em **0**, pegaram vocês.
+
+A cada rodada, uma pessoa diferente conta como lidera a fuga e rola contra o Alvo de quem persegue:
+
+- **Conseguiu:** distância +1, ou +2 se foi uma ideia que fez a mesa rir.
+- **Falhou:** distância −1, e escolham: alguém larga uma coisa importante, ou alguém fica um passo pra trás.
+- **Papa-tripas** alcançam quinze metros: com distância 1, eles já podem agarrar.
 
 ## A resistência
 
@@ -392,7 +927,9 @@ O mestre tem uma trilha de **0 a 10** pra resistência toda.
 | Alarme | O império |
 |---|---|
 | 3 | Dobra as rondas. Os Alvos de se esconder sobem 1 |
+| 5 | Papa-tripas passam a andar em quatro |
 | 6 | Manda um Pescador atrás de alguém que vocês amam |
+| 8 | Um Degustador é destacado só pra vocês |
 | 9 | Descobre o esconderijo |
 | 10 | **Ele vem.** Pessoalmente. Fujam |
 
@@ -400,34 +937,96 @@ Cai 1 por semana quieta, ou 2 se outra pessoa levar a culpa.
 
 ### O esconderijo
 
-Diga onde fica, o que tem de ridículo e quem cozinha. Ele começa com **duas** destas coisas, e ganha mais uma a cada província livre: enfermaria, forja, rádio, horta, escola, coral, túnel, alguém que sabe ler o arquivo.
+Diga onde fica, o que tem de ridículo e quem cozinha. Ele começa com **duas** instalações e ganha mais uma a cada província livre, ou quando uma aventura der motivo.
+
+| Instalação | O que faz |
+|---|---|
+| **Enfermaria** | Uma marca de queda por aventura deixa de doer: risque o efeito, guarde a história |
+| **Forja** | Cada um melhora uma arma: +2 de dano |
+| **Rádio** | Antes de cada missão, façam duas perguntas ao mestre |
+| **Horta** | Ninguém passa fome, e dez refugiados cabem a mais |
+| **Escola** | Entre aventuras, alguém troca um talento por outro |
+| **Coral** | Uma vez por aventura, um Eco vem sem dado igual |
+| **Túnel** | Vocês sempre têm uma saída. Quem a usa por último precisa fechá-la |
+| **Arquivo** | Devolva 1 letra a alguém por aventura |
+| **Estrebaria** | Montarias, bichos do Domador e um dragão que não devia estar ali |
+| **Altar da Tigela** | Uma tigela limpa, uma vela. Quem passa a noite ali começa o dia com 2 de Fogo |
+| **Oficina de Farda** | Seis uniformes por missão. Um deles sempre fica curto |
+| **Cela** | Um inimigo preso. Ele fala, com o tempo |
+
+### Entre aventuras
+
+Cada pessoa escolhe **uma** coisa pra fazer na semana quieta: baixar o Alarme, procurar notícia de alguém, forjar, treinar um recruta, plantar, ou ir ver a família. Quem vai ver a família conta a cena. As outras coisas se resolvem com uma rolagem (11 ou 14).
+
+### Batalha
+
+Quando uma província se levanta, a briga é de centenas. Não role por soldado. Cada lado tem **Linha**, de 1 a 10.
+
+1. O mestre descreve **três frentes**: o portão, o muro, o hospital, por exemplo.
+2. Cada jogador escolhe uma e joga ali uma cena curta, com uma rolagem decisiva, Alvo 14 ou 17.
+3. **Conseguiu:** a Linha deles cai 2. **Falhou:** a de vocês cai 2, e alguém com nome morre ou é levado.
+4. Uma frente sem ninguém perde 1 de Linha sozinha.
+5. Em **0**, a linha rompe. Quem rompeu primeiro foge, se rende ou queima tudo.
+
+São no máximo três rodadas. Depois disso, a cidade é de alguém.
 
 ## O que se leva
 
-O império paga em **cinza** e proíbe o resto. A resistência troca favor.
+O império paga em **cinza** e proíbe o resto. A resistência troca favor. O preço abaixo é em **favores**: um favor é uma tarde do seu tempo ou o risco de uma pessoa. Você carrega o que couber sem virar piada.
 
-| Arma | Dano | Usa | Nota |
-|---|---|---|---|
-| Faca de ração | 1d10 | Punho ou Asa | Escondida em qualquer lugar |
-| Martelo de mina | 2d10 | Punho | −1 pra atacar |
-| Corrente | 1d10 | Punho | Alcança cinco metros, e puxa |
-| Besta de guarda-chuva | 1d10+2 | Asa | Longe. Recarregar custa a vez |
-| Lança de querubim | 2d10 | Asa | −1 pra atacar. Carregar uma é crime |
-| Tambor | 1d10 | Voz | Só fere quem serve ao império |
+| Arma | Dano | Usa | Favor | Nota |
+|---|---|---|---|---|
+| Faca de ração | 1d10 | Punho ou Asa | 0 | Escondida em qualquer lugar |
+| Porrete de cama | 1d10+1 | Punho | 0 | Todo mundo tem um em casa |
+| Martelo de mina | 2d10 | Punho | 1 | −1 pra atacar |
+| Corrente | 1d10 | Punho | 1 | Alcança cinco metros, e puxa |
+| Pá de coveiro | 1d10+2 | Punho | 1 | Contra morto que anda, 2d10 |
+| Tesoura do Penhasco | 2d10 | Asa | 2 | Corta corda, asa e quinto braço sem erro no dano |
+| Estilingue de vidro quente | 1d10 | Asa | 1 | Longe. O alvo queima |
+| Besta de guarda-chuva | 1d10+2 | Asa | 2 | Longe. Recarregar custa a vez |
+| Lança de querubim | 2d10 | Asa | 3 | −1 pra atacar. Carregar uma é crime |
+| Arpão de baleeiro | 2d10+2 | Punho | 3 | Preso a vinte metros de corda |
+| Tambor | 1d10 | Voz | 1 | Só fere quem serve ao império |
+| Megafone roubado | 2d10 | Voz | 3 | Uma vez por cena. Alarme +1 |
+| Chifre de avô | 1d10+1 | Voz | 2 | Quem o ouve sabe onde vocês estão. Amigos também |
+| Luva de brasa | 2d10 | Punho | 3 | Queima você no 1 da Cinza |
+| Fio de prata | 1d10 | Asa | 2 | Prende um braço de papa-tripas por uma rodada |
 
-| Proteção | Efeito |
-|---|---|
-| Casaco de couro de touro | Leve 2 a menos por golpe |
-| Placa de porta | Leve 4 a menos. −1 em Asa |
-| Farda | Nenhum. Ninguém olha duas vezes |
+| Proteção | Efeito | Favor |
+|---|---|---|
+| Casaco de couro de touro | Leve 2 a menos por golpe | 1 |
+| Avental de forja | Leve 1 a menos. Fogo e lava, metade | 1 |
+| Placa de porta | Leve 4 a menos. −1 em Asa | 2 |
+| Colete de osso de Espinha | Leve 3 a menos. Estala quando você respira | 3 |
+| Farda | Nenhum. Ninguém olha duas vezes | 1 |
+| Pele de Serpe | Leve 2 a menos, e papa-tripas não conseguem segurar você | 5 |
 
-| Objeto | O que faz |
+| Objeto comum | O que faz |
 |---|---|
 | Frasco de ar de cima | Anula o gás de uma sala |
-| Letra solta | Uma letra de alguém. Devolva ou use: +3 em Voz, uma vez |
+| Saco de pano | Cega um quinto braço, se acertar |
+| Sal grosso | Lesma, sopa e superstição |
 | Pão de cinza | Alimenta. Só isso, e já é muito |
-| Mapa clandestino | Um atalho por província, até alguém falar |
-| Carimbo de Devoluções | Funcionaria, se o guichê abrisse |
+| Corda de tendão | Vinte metros, não arrebenta, e às vezes se encolhe |
+| Apito mudo | Só bicho ouve |
+| Giz | Marca parede. Os contrabandistas têm um alfabeto |
+| Cobertor de lã | Apaga fogo, esconde criança, acalma o Avesso |
+| Pote de barro com tampa | Pra lesma-lume |
+| Espelho de bolso | Um Vigia-Pupila não resiste |
+| Lata de graxa | Escorrega, protege, ilumina mal |
+| Caderno em branco | Pro que não pode ser esquecido |
+| Bilhete de ração | Dez mil iguais. Um abre porta de cozinha |
+| Alface | Desvia lesma-lápide |
+
+| Objeto raro | O que faz | Favor |
+|---|---|---|
+| Letra solta | Uma letra de alguém. Devolva, ou use: +3 em Voz, uma vez | 3 |
+| Mapa clandestino | Um atalho por província, até alguém falar | 2 |
+| Lesma-lume mansa | Luz que não se apaga na água | 2 |
+| Cinza de Refeitório | Papa-tripas não farejam quem a passa no rosto. Você sonha | 3 |
+| Pedra de forno | Aquece uma casa, ferve um rio pequeno, uma vez | 3 |
+| Osso de recado | Quebre: a outra metade, longe, quebra também | 2 |
+| Autorização de existir | Falsa, muito boa. Dura um mês | 4 |
 
 | Raridade | O que faz | O defeito |
 |---|---|---|
@@ -435,330 +1034,12 @@ O império paga em **cinza** e proíbe o resto. A resistência troca favor.
 | **Bigorna que Não Esfria** | Forja uma arma capaz de feri-lo | Leva sete noites, e brilha |
 | **Página em Branco de Prata** | O que se escrever nela vira lei por um dia | A tinta é a sua memória |
 | **Coleira de Cobre e Prata** | A terceira cauda hesita | Você vai chorar também |
-
-## O Império de Icarus
-
-<div class="mapona">
-
-![O Coração do Império. As antigas Cortes, ano 440 depois da Quebra](Mapa_das_Cortes.png)
-
-</div>
-
-A costa é a mesma. O mar é que não é mais água. Onde ficava Nova Aurora está a **Boca**, e dela saem as rachaduras. Os velhos ainda chamam os lugares pelos nomes antigos, em voz baixa, e os mapas proibidos trazem os dois.
-
-<div class="mapona">
-
-![O Império de Icarus. O mesmo mundo, vinte e oito anos depois](Mapa_do_Mundo.png)
-
-</div>
-
-Entre os continentes há **as Espinhas**: pontes de vértebra, largas como avenidas, com um fio de lava no meio. Ninguém as construiu. Elas cresceram pra fora da Boca na noite em que ela abriu, e pararam só quando encostaram em terra. Por elas marcham os exércitos. Por baixo, agarrados às costelas, passam os contrabandistas.
-
-**Três regras valem em todo lugar:**
-
-1. **Às seis e às seis.** Os sinos tocam, e todos dizem o nome do imperador. Os dois.
-2. **Nome é posse.** Quem tem o seu escrito numa página manda em você enquanto a segurar.
-3. **O que cai na Boca não some.** Volta diferente.
-
-<div class="entrada">
-
-### Trono Rubro
-
-*Antes: Nova Aurora.*
-
-Uma cidade de osso e cobre em volta de um buraco sem fundo, que já foi a Raiz do Mundo. O palácio não tem quarto de hóspedes. No meio da sala do trono há uma almofada velha, de gato, e quem olha muito pra ela some.
-
-**Capital:** Duas-Vezes-Chamado, na borda da Boca. **Quem manda:** Icarus Quebranto, imperador de cima e de baixo. **Quem mora:** chifrudos, desasados e corte de querubins.
-
-**Quer:** que o mundo inteiro diga o nome dele, duas vezes por dia, ajoelhado. **Costume:** os sinos tocam às seis e às seis. Quem não disser o nome perde uma letra do próprio.
-
-- **A Boca.** O buraco. Dele saem os exércitos, o calor e às vezes música.
-- **Avenida das Asas.** Pavimentada com penas cor-de-rosa. Não são dele.
-- **Jardim da Almofada.** O único lugar onde ninguém é executado.
-
-</div>
-
-<div class="entrada">
-
-### Província das Cinzas
-
-*Antes: Deserto de Sal-Estático e as Crateras da Brasa.*
-
-O velho deserto de sal e as crateras, cobertos de cinza até o joelho. Neva cinza o ano todo. Aqui se produz o que o império come, queima e veste. As crianças aprendem na escola que sempre foi assim, e em casa, sussurrando, que não.
-
-**Capital:** Obediência. **Quem manda:** Um governador humano que pediu o cargo. **Quem mora:** cinzentos e sem-nome.
-
-**Quer:** bater a cota de carvão e não ser notada. **Costume:** cumprimenta-se em voz baixa, com o nome inteiro. É a coisa mais corajosa que se faz no dia.
-
-- **A Escola da Resposta Única.** Há uma professora que ensina outra coisa às terças.
-- **Minas de Ar.** O gás de baixo é engarrafado aqui.
-- **Muro dos Dois Nomes.** Nomes de mortos escritos por baixo da tinta oficial.
-
-</div>
-
-<div class="entrada">
-
-### Marca dos Chifres
-
-*Antes: Serra do Ferro-Velho.*
-
-O celeiro de soldados do império. Quem nasceu depois da coroação nasceu com chifre, e o império diz que isso os faz filhos dele. Os avós deles, sem chifre nenhum, não dizem nada, e servem o café olhando pro chão.
-
-**Capital:** Touro-Deitado. **Quem manda:** Um general que foi pastor. **Quem mora:** chifrudos e salamandros.
-
-**Quer:** terra. Prometeram terra. **Costume:** mostra-se a testa pra jurar. Quem usa chapéu está mentindo.
-
-- **Curral de Gente.** O quartel. O nome é oficial.
-- **Vila dos Avós.** Ninguém ali tem chifre. Todos têm história.
-- **Forja dos Touros.** Fabrica os touros-fornalha, um por lua.
-
-</div>
-
-<div class="entrada">
-
-### Penhasco das Asas
-
-*Antes: Planalto de Prata e a Geleira da Memória.*
-
-Era o Planalto de Prata. As fadas que se renderam entregaram as asas, e ele fez com elas as próprias. As que sobraram vivem num mosteiro na beira do nada e costuram, todo dia, uma asa que não fica pronta.
-
-**Capital:** Coto. **Quem manda:** Uma abadessa que nunca caiu, e por isso ninguém confia nela. **Quem mora:** desasados e querubins em treinamento.
-
-**Quer:** as asas de volta. **Costume:** não se toca nas costas de ninguém. Nunca.
-
-- **A Sala de Costura.** Uma asa de seis metros, no décimo ano de trabalho.
-- **O Pulo.** Teste de noviça. Metade volta andando.
-- **Berçário dos Querubins.** Ouvem-se risadas.
-
-</div>
-
-<div class="entrada">
-
-### As Raízes de Fora
-
-*Antes: O Espinhal.*
-
-Quando a Raiz foi aberta, ela virou do avesso, e as raízes agora crescem pro céu. Onde era o Espinhal há uma floresta de cabeça pra baixo, com a terra pendurada em cima. O império manda patrulhas. As patrulhas mandam lembranças.
-
-**Capital:** Nenhuma que alguém confirme. **Quem manda:** Os mais fundos falam primeiro. **Quem mora:** raizeiros e fugitivos.
-
-**Quer:** que tapem o buraco. **Costume:** não se pisa em raiz. Pede-se pra passar.
-
-- **O Céu de Terra.** Cai um torrão de vez em quando. E um passarinho, uma vez.
-- **Clareira dos Ancoradouros.** Ali começa a estrada clandestina.
-- **A Raiz Primeira.** Ainda sangra, devagar.
-
-</div>
-
-<div class="entrada">
-
-### Lago de Vidro Quente
-
-*Antes: Mar de Vidro.*
-
-O velho mar secou e o fundo derreteu. Os salamandros subiram da Raiz atrás dos soldados e ficaram, porque acharam o clima ótimo. Não obedecem ao império por uma questão de temperatura: nenhum cobrador consegue chegar lá.
-
-**Capital:** Assobio. **Quem manda:** Quem atravessou o lago a pé mais vezes. **Quem mora:** salamandros e contrabandistas.
-
-**Quer:** imposto nenhum. **Costume:** fecha-se negócio segurando a mesma brasa. Quem solta primeiro paga.
-
-- **Os Barcos de Pedra.** Flutuam. Não pergunte.
-- **Mercado da Brasa.** Tudo o que o império proibiu, com desconto.
-- **Torres de Baixo.** As antigas torres da Maré, em pé no vidro.
-
-</div>
-
-<div class="entrada">
-
-### Casa dos Nomes
-
-*Antes: Campos Sem Nome.*
-
-Todo nome tirado vem parar aqui, numa gaveta. Escolheram os antigos Campos Sem Nome, e alguém achou graça. O prédio cresceu mais que a cidade e continua a subir. À noite as gavetas sussurram, cada uma a sua palavra, e o som é o de uma multidão tentando lembrar.
-
-**Capital:** O Índice. **Quem manda:** O Escrivão-Mor, que já foi três pessoas. **Quem mora:** sem-nome, arautos e ferrolhos.
-
-**Quer:** o seu. **Costume:** fala-se "ei". É proibido chamar.
-
-- **Corredor das Vogais.** O A vai até perder de vista.
-- **A Sala da Sentença.** Uma cadeira de prata, virada pra uma página enorme.
-- **Devoluções.** Um guichê. Nunca abriu. Há fila.
-
-</div>
-
-<div class="entrada">
-
-### A Última Varanda
-
-*Antes: As Varandas, muito mais a oeste.*
-
-Quatro ilhas que vieram do oeste, no vento, e ainda flutuam porque ainda há quem cante. É o único lugar livre do mapa e cabe em dois dias de caminhada. Tem horta, escola, hospital e uma lista de músicas que não podem ser esquecidas.
-
-**Capital:** Ainda. **Quem manda:** Uma roda: fala quem estiver segurando a nota. **Quem mora:** todo mundo que conseguiu chegar.
-
-**Quer:** mais um dia. **Costume:** quem chega canta o próprio nome inteiro, e os outros repetem.
-
-- **A Roda.** Canta-se por turnos, há vinte e quatro anos.
-- **Horta dos Seis Povos.** A cenoura saiu estranha, mas saiu.
-- **Parede dos Que Não Acordaram.** Os nomes dos antigos heróis. Embaixo, espaço pros próximos.
-
-</div>
-
-### Os sete regentes
-
-Icarus não governa o mundo inteiro sozinho. Em cada terra conquistada ele escolheu alguém do próprio povo dali, perguntou o que a pessoa mais queria e **deu**. Ninguém saiu dessa conversa do mesmo tamanho. Todos têm o aro de ferro e prata na testa e uma costura vermelha no peito. Obedecem a ele. E cada um virou a lei antiga da sua terra pelo avesso.
-
-<div class="entrada">
-
-### Urrana das Cinzas
-
-<img src="arte/triluas.png" alt="Rauá Três-Luas" align="right" height="150">
-
-*Antes: Urrana.* **Regente de Urrana, a Matilha Única: Rauá Três-Luas** (feral, lobo).
-
-Uma loba do tamanho de uma capela, com três cabeças e uma lua vermelha acorrentada nas costas. As três concordam em tudo. Quem cresceu em matilha sabe que isso não existe.
-
-Há uma matilha só, e ela marcha. O capim virou cinza, a lua não sai do lugar, e as fogueiras são proibidas porque fogueira junta gente que conversa.
-
-**A lei, pelo avesso.** Antes, promessa ficava no cheiro. Agora, **discordar** fica no cheiro.
-
-- **Savana dos Passos.** Quarenta mil patas no mesmo ritmo, dia e noite. Dá pra marcar compasso, e dá pra errar de propósito.
-- **Mata sem Nome.** As onças-gente ainda cobram pedágio em história. É a única estrada livre.
-- **Costela Treze.** Onde os velhos se escondem e ensinam a uivar desafinado.
-
-</div>
-
-<div class="entrada">
-
-### Vértice
-
-<img src="arte/ultimaversao.png" alt="A Última Versão" align="right" height="150">
-
-*Antes: Vértice.* **Regente de Vértice, Presidente de Tudo: A Última Versão** (androide).
-
-Uma torre com rosto. Quatro braços, seis pernas de cabo e quarenta milhões de janelas, cada uma com alguém que clicou em aceito. Sorri com cinco luzes. É sempre o mesmo sorriso.
-
-O contrato chegou ao ar. Respirar é aceitar. Os andares de baixo foram entregues à fornalha, e o Cinturão das Fábricas só faz coroa, corrente e sino.
-
-**A lei, pelo avesso.** Antes, aceitar sem ler custava caro. Agora **ninguém pode ler**.
-
-- **Andar 40.** A recepção está vazia, com a luz acesa e um desenho de criança colado no balcão.
-- **Cinturão das Correntes.** Mil quilômetros de linha de montagem. Ninguém sabe desligar. Um goblin acha que sabe.
-- **Zona Sem Sinal.** O império diz que não existe. É por isso que ela ainda existe.
-
-</div>
-
-<div class="entrada">
-
-### O Areal
-
-<img src="arte/milherancas.png" alt="Uxuá Mil-Heranças" align="right" height="150">
-
-*Antes: O Areal dos Testamentos.* **Regente do Areal, Herdeiro Universal: Uxuá Mil-Heranças** (teiú).
-
-Um teiú de ouro do tamanho de um templo, enfaixado como múmia, com a crista pegando fogo. Traz nas costas as máscaras dos dezenove reis. Elas sussurram o tempo todo, e nenhuma está contente.
-
-Todo mundo morre devendo, e a dívida vai pro mesmo herdeiro. As pirâmides foram viradas de ponta-cabeça pra servir de funil. Os dezenove reis mortos pararam de trabalhar em protesto.
-
-**A lei, pelo avesso.** Antes, a última vontade obrigava quem ouvia. Agora **obriga o império**: é a única lei que ele não conseguiu virar, e por isso proibiu morrer sem licença.
-
-- **O Funil de Pedra.** Dezenove pirâmides de cabeça pra baixo. O ouro escorre, e ninguém vê o fundo.
-- **Oásis do Inventário.** Os livros verdadeiros estão aqui, escritos em casca de tâmara.
-- **O Piquete dos Reis.** Dezenove liteiras paradas na estrada, com faixas. O apoio popular é enorme.
-
-</div>
-
-<div class="entrada">
-
-### Os Tralhares
-
-<img src="arte/catraca.png" alt="Rei Catraca" align="right" height="150">
-
-*Antes: Os Tralhares.* **Regente dos Tralhares, Dono: Rei Catraca** (goblin).
-
-Um goblin dentro de uma armadura feita de tudo que já foi de alguém. Dois guindastes nas costas, uma fornalha na barriga, meio sorriso de ouro. Quando encosta numa coisa, ela gruda. Ele parou de encostar nas pessoas de quem gosta.
-
-A feira fechou. Trocar é crime, porque tudo já tem dono. As ilhas foram pregadas umas nas outras, e o Funil corre pra trás: cospe o que o império joga fora, e com frequência é gente.
-
-**A lei, pelo avesso.** Antes, nada era de graça. Agora **nada é de ninguém**, menos dele.
-
-- **Barraca 8.114.** Vazia, varrida, com um botão no balcão. Ninguém tem coragem de pegar.
-- **O Funil ao Contrário.** Pescadores salvam quem ele cospe. Precisam de barco e de sopa.
-- **Feira de Bolso.** Doze mil barracas que cabem em casacos. Muda de esquina a cada hora.
-
-</div>
-
-<div class="entrada">
-
-### As Varandas Caídas
-
-<img src="arte/maestrina.png" alt="Maestrina Sem-Ar" align="right" height="150">
-
-*Antes: As Varandas.* **Regente das Varandas Caídas: Maestrina Sem-Ar** (alísia).
-
-Seis asas, um corpo que termina em funil de vento e a boca costurada com linha vermelha. Rege com um osso fino. Quando ela abaixa a mão, não se ouve nem o próprio coração.
-
-As ilhas que caíram foram penduradas em correntes, como candelabros. Mora gente nelas. Fala-se por gestos. O vento passa sem fazer barulho, e isso é o pior.
-
-**A lei, pelo avesso.** Antes, cantar protegia. Agora **cantar é crime**, e protege do mesmo jeito.
-
-- **O Coro de Correntes.** Trinta ilhas penduradas. Se uma balançar no ritmo certo, as outras respondem.
-- **Ninho dos Grifos.** Eles não obedecem a pausa nenhuma. Aceitam carona pra quem levar peixe.
-- **A Escada Parada.** O furacão congelou no meio do giro. Dá pra subir até a Última Varanda, se ninguém tossir.
-
-</div>
-
-<div class="entrada">
-
-### O Mar que Ferve
-
-<img src="arte/fervura.png" alt="Almirante Fervura" align="right" height="150">
-
-*Antes: O Mar-sem-Dono.* **Regente do Mar que Ferve: Almirante Fervura** (mareano).
-
-Farda de gala, dragonas de ouro, uma âncora no lugar da espada e seis braços a mais do que qualquer mareano devia ter. A água em volta ferve. Os peixes aprenderam a pular pra terra.
-
-O mar tem um dono, e ferve. Só navega quem tem casco de pedra. As Ilhas do Dorso não aguentaram o calor e estão andando pra longe, bem devagar, com as aldeias em cima.
-
-**A lei, pelo avesso.** Antes, o nó escolhia o capitão. Agora **o capitão escolhe quem é nó**, e amarra no mastro.
-
-- **Porto-Nenhum.** Ainda há um cozinheiro, e ninguém briga com ele, nem o almirante. A sopa sai sozinha, com a água do cais.
-- **A Calmaria Cozida.** Navios de todas as épocas, com tripulação de vapor. Sabem segredos navais.
-- **O Dorso em Fuga.** Ilhas vivas procurando mar frio. Levam passageiro que saiba ninar.
-
-</div>
-
-<div class="entrada">
-
-### A Fundura
-
-<img src="arte/rainhaoutra.png" alt="A Rainha Outra Vez" align="right" height="150">
-
-*Antes: A Fundura.* **Regente da Fundura: A Rainha Outra Vez** (quitina).
-
-Uma quitina do tamanho de um salão, com o ventre cheio de ovos acesos e uma coroa que cresceu pra dentro. Dois milhões de vozes saem da mesma boca. De vez em quando, uma delas diz "não", e ela se assusta.
-
-A Raiz do Mundo ficou aberta, e a Fundura virou quartel. Os trens dos toupos levam soldado pra cima e nome pra baixo. O Lago Cego foi iluminado de propósito, e os pálidos tiveram que ir embora.
-
-**A lei, pelo avesso.** Antes, dito no escuro era verdade. Agora **não há escuro**. Quem quiser dizer a verdade precisa apagar uma luz antes, e isso dá cadeia.
-
-- **Teto-Baixo.** O metrô ainda sai no horário. Os toupos atrasam os trens do império em exatos quatro minutos, todo dia, e chamam isso de guerra.
-- **A Urna.** O último favo de votar, escondido num berçário. Está pela metade.
-- **Lago Aceso.** Mil lâmpadas sobre a água. Quem conseguir apagar todas ouve o que os pálidos deixaram dito.
-
-</div>
-
-### O que todo mundo sabe
-
-| Ano | O que aconteceu |
-|---|---|
-| 412 | Um grupo de heróis enfrenta alguma coisa num bosque, e foge |
-| 413 | Nada. O melhor ano de que se tem memória |
-| 414 | Os heróis vão dormir. Nenhum acorda |
-| 415 | Anunciam a morte do imperador das fadas, que andava indisposto. Ysolde de Prata é sentenciada. Alguém ganha o segundo nome |
-| 416 | A Boca é aberta. Coroação. Contam-se os anos do Trono Rubro a partir daqui |
-| 416 a 430 | Caem a Serra, Urrana, Vértice, o Areal, a Fundura. As Varandas caem quase todas. Em cada terra, um regente |
-| 440 | Agora. Ainda há quem cante |
+| **Guardanapo do Marechal** | Um papa-tripas obedece a quem o usa no pescoço | Você sente fome |
+| **Sétima Bigorna** | O que for prometido sobre ela não pode ser descumprido | Nem por você |
+| **Lanterna do Lanterneiro** | Mostra a cada um a janela da própria casa | Todo mundo anda até ela |
+| **Tigela Limpa** | Ninguém que coma nela pode ser morto dormindo | Era dele |
+| **Martelo do Primeiro da Lista** | Contra regentes, 5d10 | Diz o nome de quem morreu por ele, em voz alta |
+| **Agulha de Ama-Seca** | Costura uma letra de volta, uma vez | O ponto fica torto. O nome também |
 
 ## Rebeldes prontos
 
@@ -772,7 +1053,7 @@ A Raiz do Mundo ficou aberta, e a Fundura virou quartel. Os trens dos toupos lev
 
 **Cinzento, Cantador de Nomes.** Punho 1, Asa 1, Voz 3, Cinza 2.
 
-**Talento:** Nome de guerra.
+**Talento:** Nome de guerra. **Tição:** Dizer não.
 
 *É filha de um dos que não acordaram. Encontrou a cama.*
 
@@ -786,7 +1067,7 @@ A Raiz do Mundo ficou aberta, e a Fundura virou quartel. Os trens dos toupos lev
 
 **Chifrudo, Desertor.** Punho 2, Asa 3, Voz 1, Cinza 1.
 
-**Talento:** Voz de comando.
+**Talento:** Voz de comando. **Tição:** Passo de fagulha.
 
 *Assinou a ordem que derrubou a escola da própria avó.*
 
@@ -800,7 +1081,7 @@ A Raiz do Mundo ficou aberta, e a Fundura virou quartel. Os trens dos toupos lev
 
 **Desasado, Quebra-correntes.** Punho 3, Asa 2, Voz 1, Cinza 1.
 
-**Talento:** Não de novo.
+**Talento:** Não de novo. **Tição:** Mão em brasa.
 
 *Sabe qual pena da asa esquerda dele é a dela.*
 
@@ -814,9 +1095,37 @@ A Raiz do Mundo ficou aberta, e a Fundura virou quartel. Os trens dos toupos lev
 
 **Ferrolho, Ferreiro de Cinza.** Punho 2, Asa 1, Voz 1, Cinza 3.
 
-**Talento:** Segurar a brasa.
+**Talento:** Segurar a brasa. **Tição:** Pele de borralho.
 
-*Guardava a gaveta da letra Y. Ouviu uma mulher escrever lá dentro.*
+*Guardava a gaveta da letra Y. Está vazia desde 415, e alguém a limpa toda noite.*
+
+</div>
+
+<div class="item">
+
+### Rosa Sem-Lua
+
+<img src="arte/danado.png" alt="Danado" align="right" height="110">
+
+**Danado, Açougueiro.** Punho 2, Asa 1, Voz 1, Cinza 3.
+
+**Talento:** Ponto fraco. **Tição:** Pele de borralho.
+
+*Ouviu o irmão ser levado, três ruas adiante, e ficou quieta. Conta os passos daquela noite toda vez que se deita.*
+
+</div>
+
+<div class="item">
+
+### Fuça da Silva
+
+<img src="arte/foleiro.png" alt="Foleiro" align="right" height="110">
+
+**Foleiro, Fogueteiro.** Punho 1, Asa 3, Voz 2, Cinza 1.
+
+**Talento:** Só fumaça. **Tição:** Passo de fagulha.
+
+*Vendeu ao império a pólvora que derrubou a terceira ilha das Varandas. Achou que era pra festa.*
 
 </div>
 
@@ -827,6 +1136,9 @@ A Raiz do Mundo ficou aberta, e a Fundura virou quartel. Os trens dos toupos lev
 - **Rolar:** 2d10 + Atributo, +2 se for do ofício. Alvos 11, 14, 17 e 20.
 - **Brasa maior:** +1 de Fogo. **Cinza maior:** −1 de Fogo. **Iguais:** Eco.
 - **Fogo:** 1 dá +3 ou +1d10. 2 dá outra ação. 3 faz o impossível. Terminar com 5 queima.
-- **Vida 0:** perca uma letra e levante com metade, ou diga a Última Palavra.
+- **Tição:** paga em Fogo, ou em 1d10 de Vida por ponto que faltar.
+- **Vida 0:** perca uma letra, ganhe uma marca e levante com metade. Ou diga a Última Palavra.
 - **Defender:** Asa ou Cinza contra o Alvo do inimigo.
+- **Preso no fim da rodada, sem ninguém perto:** Banquete, de três a sete dias. Um dia, uma letra.
+- **Perseguição:** começa em 2. Em 6 escaparam, em 0 pegaram.
 - **Alarme 10:** ele vem. Corram.
