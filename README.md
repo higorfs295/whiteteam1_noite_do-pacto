@@ -119,6 +119,7 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 
 **Três futuros, quarta versão (27/12/2026)**
 - *Roxo como o Vinho*: Kooka redesenhado como bruxo, com traços de bicho-papão, jacaré e mariposa, poderes novos e mais falas. Chegaram os ferais suricatos e os meio-suricatos. Os noitibós ficaram a meio caminho entre ave e gente.
+- *Roxo como o Vinho*: a mudança do banquete é definitiva e passa pros filhos. Os povos novos são raças oficiais.
 - *Inferno Abissal*: os onze tigres de lava, com duas criaturas e três variantes. São 32 criaturas agora.
 
 **Três futuros, terceira versão (27/12/2026)**

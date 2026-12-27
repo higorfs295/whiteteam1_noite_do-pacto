@@ -128,6 +128,7 @@ ok("morto em batalha" in ler("roxo_como_o_vinho", "1_Livro_do_Jogador") and "**M
 ok(all("Bênção de Baco" in ler("roxo_como_o_vinho", n) and "Toque do Delírio" in ler("roxo_como_o_vinho", n) for n in ("1_Livro_do_Jogador", "3_Livro_do_Mestre")), "Roxo: as armas de Amaro")
 ok("caldeirão" not in ler("roxo_como_o_vinho", "5_Aventuras").split("O Último Armário")[-1] and "bicho-papão" in R["secretos"][0]["texto"], "Roxo: Kooka como foi pedido")
 ok(len([x for m in I["monstros"] if m.get("familia") == "tigre" for x in (m, *m["var"])]) == 5, "Inferno: os tigres")
+ok("nasce goblin" not in "".join(ler("roxo_como_o_vinho", n) for n in ("1_Livro_do_Jogador", "2_Livro_do_Mundo", "3_Livro_do_Mestre")) and "definitiva e passa pros filhos" in ler("roxo_como_o_vinho", "1_Livro_do_Jogador"), "Roxo: a mudança do banquete é hereditária")
 SAIU = {"mareano", "urutau", "nomeado", "androide", "capivano", "micelial", "cinzarro", "bis", "palido", "alisio"}
 ok(POVO(C, "antigo") == ANTIGOS - {"humano", "feerico", "toupo"} - SAIU and "geminado" not in POVO(C) and any(m["id"] == "geminado" for m in C["monstros"]), "Cemitério: povos (humano, feérico e toupo são restante, apagado e coveiro)")
 for n, _ in LIVROS:

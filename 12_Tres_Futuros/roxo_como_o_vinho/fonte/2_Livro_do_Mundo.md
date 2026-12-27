@@ -47,6 +47,18 @@ Nasceu onde ele caiu. Tem um ano e o tronco da largura de uma casa. O palácio n
 - **Muda, ou mudou.** Quem bebeu no dia da coroação virou outra coisa. Quem bebeu depois só ficou bêbado. Já se tentou de tudo: a mesma pipa, a mesma taça, a mesma música.
 - **Falsificam.** O falso faz o contrário: faz esquecer.
 
+### O que passa adiante
+
+No primeiro inverno, as parteiras esperavam goblins. Nasceu uma bugbear, do tamanho de um goblin adulto e com orelha maior que a cabeça. A avó goblin a pegou no colo, olhou bem e disse que tinha a cara da família.
+
+**A mudança é definitiva.** O vinho não pôs uma roupa em ninguém: mexeu no sangue. Filho de dois ogros nasce ogro. Filho de bugbear com enxertada nasce híbrido, com um traço de cada um. A regra vale pra todos os povos novos, os do banquete e os da videira.
+
+Amaro resolveu a papelada com o segundo decreto mais curto do reinado. O primeiro tinha três palavras. Este tem seis:
+
+> *Quem mudou, mudou. Quem nasce, é.*
+
+Desde então têm certidão, cadeira, imposto e feriado. A exceção é antiga e triste, e o decreto não pôde com ela: **enxertado com eco não tem filhos**.
+
 ### Baco
 
 O nome voltou a ser dito este ano, primeiro em taverna, depois em templo. Era o deus da vinha, da festa e do que se confessa às quatro da manhã. As três cortes o expulsaram há seis séculos, com ata. Nenhum templo dele ficou de pé, e mesmo assim, em 417, há quem acorde com uva na mão e uma frase na cabeça. As duas relíquias que o imperador usa, a **Bênção de Baco** e o **Toque do Delírio**, são dele. Ninguém sabe se são presente ou adiantamento.

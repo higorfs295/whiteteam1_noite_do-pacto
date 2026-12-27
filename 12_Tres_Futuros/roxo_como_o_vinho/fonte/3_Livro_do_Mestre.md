@@ -53,6 +53,7 @@ Os regentes sabem disso tudo e escreveram *causas da guerra*.
 
 A videira tinha quarenta dias, e o vinho era de uvas que ela mesma pisou. Dentro dele estavam os dois homens. **Sarmento queria que ninguém mais fosse pequeno. Icarus queria que ninguém pudesse ser largado num corredor.** Foi isso que o vinho fez com cada um: deu a forma mais forte que aquele sangue podia ter. Só naquele dia, porque naquele dia o menino estava rindo, e os dois ouviam.
 
+- **Por que é definitivo, e passa pros filhos.** Nenhum dos dois aceitaria outra coisa. Icarus foi largado porque nasceu diferente dos pais. O vinho dele não ia deixar uma criança nascer diferente dos seus. Nenhum final da campanha desfaz os povos novos, nem o que recolhe a videira.
 - **Por que as cópias morreram.** O vinho devolvia cada um a si mesmo. Pra quem era feito de outro, não havia pra onde devolver.
 - **Por que quem recusou azedou.** Segurar a taça já era estar no brinde.
 - **Dá pra repetir?** Sim, uma vez: no último banquete da campanha, se Amaro rir daquele jeito. Não conte.
@@ -275,7 +276,7 @@ A cena final é no pátio. Os dois nomes, em voz alta. O melhor é que quem os d
 
 - **O brinde verdadeiro.** Amaro conta tudo, com a Vindima ou sem ela. Perde o trono ou o merece, e isso depende dos amigos que os jogadores fizeram.
 - **O segundo Enjeitado.** Mentiram tanto pra ele que ele aprendeu. A máscara que usa na última cena é bonita, tem duas caras, e a manopla não sai mais.
-- **O Jardim aberto.** Os dois nomes são ditos. A videira recolhe as raízes devagar, as pontes afundam, e o mundo volta a ter mar no meio. Cada reino decide se ainda quer visita.
+- **O Jardim aberto.** Os dois nomes são ditos. A videira recolhe as raízes devagar, as pontes afundam, e o mundo volta a ter mar no meio. Os povos novos continuam: o que mudou no sangue fica. Cada reino decide se ainda quer visita.
 - **A coroa partida.** O império se divide em paz, com tratado, choro e festa. Uma menina de dez anos governa a Serra, com conselho e hora de dormir. Um rapaz de dezoito vai aprender carpintaria.
 - **Vinho falso.** O continente inteiro bebe e esquece. É uma paz. Alguém, um dia, encontra um caderno.
 

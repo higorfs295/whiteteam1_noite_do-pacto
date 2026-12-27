@@ -681,7 +681,7 @@
    ],
    "peso": "Com a taça na mão, mentir custa 1 Mancha.",
    "grupo": "safra",
-   "vive": "Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a própria pele. Uma vez por mês, alguém acorda na cama de infância, na corte antiga, sem saber como andou até lá. A casa costuma estar vazia. Ninguém comenta. Quem foi da Prata reconhece quem foi da Prata pelo jeito de contar as pessoas de uma sala antes de sentar.",
+   "vive": "Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a própria pele. Uma vez por mês, alguém acorda na cama de infância, na corte antiga, sem saber como andou até lá. A casa costuma estar vazia. Ninguém comenta. Quem foi da Prata reconhece quem foi da Prata pelo jeito de contar as pessoas de uma sala antes de sentar. Quando os primeiros filhos nasceram roxos, todos entenderam que não tinha volta.",
    "nomes": "Violante, Cassis, Malbino, Ametista, Corino, Garança"
   },
   {
@@ -703,7 +703,7 @@
    ],
    "peso": "Você não pode beber vinho pra ganhar dados.",
    "grupo": "safra",
-   "vive": "São quase todos gente da Maré, que foi morar no gelo, longe do mar, pra não ver o que o mar virou. Moram com livros. Dizem que é melhor assim, porque alguém precisa lembrar de como era. Cozinham muito bem e por orgulho nunca elogiam o próprio prato.",
+   "vive": "São quase todos gente da Maré, que foi morar no gelo, longe do mar, pra não ver o que o mar virou. Moram com livros. Dizem que é melhor assim, porque alguém precisa lembrar de como era. Cozinham muito bem e por orgulho nunca elogiam o próprio prato. Os filhos nascem de cabelo branco e com opinião.",
    "nomes": "Acácia, Septimus, Acídia, Lauro, Ágata, Severino Azedo"
   },
   {
@@ -770,7 +770,7 @@
    ],
    "peso": "A videira sabe onde você está. Perto dela, você tem 1 dado a menos pra se esconder.",
    "grupo": "safra",
-   "vive": "São a maioria do continente, e quem faz o pão. O ramo tem gosto próprio: escolhe música, vira pro sol, reclama de casaco. Os que nasceram humanos escondem a flor na primeira semana e depois param. Os que foram fabricados fazem o contrário: mostram a todo mundo, na rua, a primeira folha.",
+   "vive": "São a maioria do continente, e quem faz o pão. O ramo tem gosto próprio: escolhe música, vira pro sol, reclama de casaco. Os que nasceram humanos escondem a flor na primeira semana e depois param. Os que foram fabricados fazem o contrário: mostram a todo mundo, na rua, a primeira folha. As crianças já nascem com um broto atrás da orelha.",
    "nomes": "Benta, Lázaro, Dorotéia, Zé da Cepa, Muda, Basílio, Onze, Unidade Flor",
    "linhagens": [
     [
@@ -914,7 +914,7 @@
    "plural": "Spriggans",
    "origem": "Mascates que beberam no dia da coroação",
    "texto": "Eram filhos de goblin com humano, altos demais pros Tralhares, vendedores de estrada com uma mala nas costas. Beberam pra fechar negócio. O vinho procurou neles o que havia de mais antigo e achou árvore. São a forma mais poderosa que aquele sangue pode tomar: **corpo de árvore sagrada**, com três metros de altura e runas de Ogham fundas na casca, que ninguém entalhou. Pelas fendas da madeira sai luz.",
-   "vive": "A luz é a força da terra passando por dentro deles. Os velhos usam uma palavra velha, *awen*: a centelha de que vêm a vida e a música. Dourada ou branco-azulada quando estão em paz; **esmeralda ou violeta quando lutam**, e aí convém sair da frente. Na cabeça, os galhos se torceram em galhada de cervo, com folhas que brilham e não caem. Há quem se ajoelhe, porque existe um deus antigo com aquela silhueta, senhor das florestas. Eles ficam sem jeito. Ainda perguntam o preço de tudo e ainda dão desconto a criança. São duzentos e sete.",
+   "vive": "A luz é a força da terra passando por dentro deles. Os velhos usam uma palavra velha, *awen*: a centelha de que vêm a vida e a música. Dourada ou branco-azulada quando estão em paz; **esmeralda ou violeta quando lutam**, e aí convém sair da frente. Na cabeça, os galhos se torceram em galhada de cervo, com folhas que brilham e não caem. Há quem se ajoelhe, porque existe um deus antigo com aquela silhueta, senhor das florestas. Eles ficam sem jeito. Ainda perguntam o preço de tudo e ainda dão desconto a criança. São duzentos e sete. Os filhos nascem do tamanho de um vaso, com uma folha acesa e uma runa só.",
    "tracos": [
     [
      "Aura de awen",
@@ -952,7 +952,7 @@
    "plural": "Bugbears",
    "origem": "Goblins e hobgoblins que beberam no dia da coroação",
    "texto": "Foram dormir com um metro e pouco e acordaram com dois e meio, cobertos de pelo cor de ferrugem, com orelha de morcego, garra e uma voz que faz tremer a louça. Os que eram goblins continuam rápidos. Os que eram hobgoblins continuam em fila, só que a fila agora ocupa a rua. Por dentro, nada mudou, e essa é a parte difícil.",
-   "vive": "Ninguém avisa a um goblin de dois metros e meio que ele não cabe mais no duto. Ficam presos com frequência. Formaram a guarda de honra do Mercado da Rolha, onde são ótimos: assustam sem querer e pedem desculpa por querer. Muitos dormem encolhidos, por hábito. À noite, com a janela aberta, andam sem fazer barulho nenhum, e isso sim dá medo.",
+   "vive": "Ninguém avisa a um goblin de dois metros e meio que ele não cabe mais no duto. Ficam presos com frequência. Formaram a guarda de honra do Mercado da Rolha, onde são ótimos: assustam sem querer e pedem desculpa por querer. Muitos dormem encolhidos, por hábito. À noite, com a janela aberta, andam sem fazer barulho nenhum, e isso sim dá medo. Os filhos já nascem bugbears, e os avós goblins os carregam com orgulho e dor nas costas.",
    "tracos": [
     [
      "Sair do escuro",
@@ -974,7 +974,7 @@
    "plural": "Ogros",
    "origem": "Bichos-papões que beberam no dia da coroação",
    "texto": "Moravam em armário e viviam do medo de criança. Beberam, e o armário não fechou mais. Têm três metros de altura e quase isso de largura, presas de javali, pele cor de ameixa e uma barriga que responde quando falam com ela. O medo já não os alimenta. Agora é comida mesmo, em quantidade, e descobriram que adoram cozinhar.",
-   "vive": "As melhores cozinhas do Jardim têm um ogro no fogão. Sentam-se à cabeceira porque é onde cabem. Guardam da vida antiga um talento: sabem do que cada pessoa tem medo, e usam isso pra escolher a sobremesa certa. **Não resta nenhum bicho-papão**, dizem, e se corrigem: um não bebeu. Ninguém sabe onde ele foi parar, e quando se pergunta, o ogro abaixa o fogo.",
+   "vive": "As melhores cozinhas do Jardim têm um ogro no fogão. Sentam-se à cabeceira porque é onde cabem. Guardam da vida antiga um talento: sabem do que cada pessoa tem medo, e usam isso pra escolher a sobremesa certa. **Não resta nenhum bicho-papão**, dizem, e se corrigem: um não bebeu. Ninguém sabe onde ele foi parar, e quando se pergunta, o ogro abaixa o fogo. Filho de ogro nasce ogro, e com fome.",
    "tracos": [
     [
      "Do que você tem medo",
@@ -996,7 +996,7 @@
    "plural": "Trolls de pedra",
    "origem": "Gremlins que beberam no dia da coroação",
    "texto": "Eram os menores de todos, orelhudos, nervosos, inimigos de qualquer coisa com engrenagem. O vinho lhes deu o contrário: três metros de granito e quartzo, musgo no ombro, um passo que se sente no estômago. Pensam devagar pela primeira vez na vida e estão achando muito bom.",
-   "vive": "Ficam parados por horas, encantados com o silêncio que há dentro de uma pedra. Os taceiros os adoram, porque nunca esbarram em nada. As máquinas ainda param quando um deles chega perto, só que agora por respeito. Viram estátua ao sol se quiserem, e não se quiserem também não. Visitam, uma vez por mês, um casal muito velho que mora numa oficina, e levam o banco de sentar.",
+   "vive": "Ficam parados por horas, encantados com o silêncio que há dentro de uma pedra. Os taceiros os adoram, porque nunca esbarram em nada. As máquinas ainda param quando um deles chega perto, só que agora por respeito. Viram estátua ao sol se quiserem, e não se quiserem também não. Visitam, uma vez por mês, um casal muito velho que mora numa oficina, e levam o banco de sentar. Os filhos nascem de pedra, mornos como pão, e levam dois dias pra começar a chorar.",
    "tracos": [
     [
      "Granito",
@@ -1018,7 +1018,7 @@
    "plural": "Noitibós",
    "origem": "Os trinta filhos de urutau com pálido",
    "texto": "Os urutaus viam tudo e foram mortos por isso, até o último. Dos pálidos sobrou um. Mas havia trinta pessoas que eram filhas dos dois povos: tinham bico, não tinham olhos e viviam de vigiar a noite pelos outros. Foram à coroação de luto. Beberam em pé, em silêncio, a mesma taça. De manhã tinham **plumagem de luar, asas que não fazem som e, no rosto que era cego, um disco prateado que enxerga o que já passou**. Ficaram no meio do caminho: andam como gente, vestem casaco e têm mão de segurar xícara. A cabeça, o bico, as penas e os pés são de ave.",
-   "vive": "São trinta. Todos se conhecem, e nenhum dorme longe dos outros mais de uma lua. Cumprem duas tradições inteiras com trinta pessoas: de dia viram galho, como os avós de um lado; de noite escutam, como os avós do outro. Guardam o último depoimento dos urutaus, decorado, em trinta partes. Só dá pra ouvi-lo com todos na sala.",
+   "vive": "São trinta. Todos se conhecem, e nenhum dorme longe dos outros mais de uma lua. Cumprem duas tradições inteiras com trinta pessoas: de dia viram galho, como os avós de um lado; de noite escutam, como os avós do outro. Guardam o último depoimento dos urutaus, decorado, em trinta partes. Só dá pra ouvi-lo com todos na sala. Há três crianças a caminho. Serão noitibós também, e os trinta discutem os nomes toda noite.",
    "tracos": [
     [
      "Olho de lua",

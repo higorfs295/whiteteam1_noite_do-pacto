@@ -160,7 +160,17 @@ Nem todos. Este livro não finge que estão todos aqui: o **Livro do Mundo** diz
 
 {{ESPECIES antigo}}
 
-**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de enxertado com eco não tem filhos. Mistura não herda a mudança do banquete: filho de bugbear nasce goblin, e isso tem sido uma alegria nas maternidades. Em todas as outras misturas, é só questão de coragem.
+**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Em quase todas, é só questão de coragem.
+
+**A mudança do banquete é definitiva e passa pros filhos.** Os povos novos são povos de verdade, como qualquer outro:
+
+| Os pais | Quem nasce |
+|---|---|
+| **Do mesmo povo novo** | Desse povo, inteiro. Filho de bugbear com bugbear nasce **bugbear** |
+| **De um povo novo com qualquer outro** | **Híbrido**, com um traço de cada lado, como em toda mistura |
+| **Goblin com goblin** | Goblin. Quem não bebeu naquele dia não tem o que passar |
+
+**Enxertado com eco não gera filhos.** É a única mistura que não gera.
 
 **Com suricato, a conta é outra.** O sangue deles ganha sempre. Filho de suricato com qualquer povo nasce **suricato** ou, no mínimo, **meio-suricato**. Na dúvida, role 1d6: de 1 a 4, suricato; 5 ou 6, meio. Vale também pros filhos do meio-suricato. Nunca se viu nascer um que não ficasse em pé.
 
