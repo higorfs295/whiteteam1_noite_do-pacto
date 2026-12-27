@@ -87,6 +87,7 @@ def mundo():
     bio = dist.argmin(0)
     longe = dist.min(0) > 62
     d4 = np.tile(BAYER, (H // 4 + 1, W // 4 + 1))[:H, :W]
+    mundo.regiao = np.array(ids)[bio]                    # quem reusa o terreno (pasta 12) sabe de quem é cada célula
     img = np.zeros((H, W, 3))
     # mar em faixas, com pontilhado
     fundo = np.clip(-terra, 0, 1.2) / 1.2 + d4 * .10 + (n1 - .5) * .18
@@ -394,7 +395,8 @@ ILHOTAS = [(243, 206, 8, 5, "feira"), (264, 223, 9, 6, "montes"), (252, 218, 4, 
            (228, 40, 11, 7, "sem"), (246, 52, 5, 3, "sem"), (460, 146, 8, 9, "sem"), (32, 122, 7, 5, "sem"), (330, 246, 13, 7, "sem"), (200, 250, 8, 4, "sem"), (22, 238, 8, 6, "sem")]
 
 
-def mapa_global():
+def mapa_global(so_terreno=False):
+    """so_terreno devolve o desenho antes dos nomes, o dono de cada célula e a máscara de terra, sem gravar nada."""
     regs = json.loads((RAIZ / "dados/regioes.json").read_text(encoding="utf-8"))
     terras = json.loads((RAIZ / "dados/terras.json").read_text(encoding="utf-8"))
     pos = {r["id"]: (r["mapa"][0] / 2, r["mapa"][1] / 2, r["terra"]) for r in regs if "terra" in r}
@@ -567,6 +569,9 @@ def mapa_global():
         if not solo[y, x]:
             d.polygon([(x - 4, y + 2), (x + 4, y + 2), (x + rnd.randint(-1, 2), y - 3)], fill="#e8f4fa")
 
+    if so_terreno:
+        dono[(solo) & (dono == "")] = "cortes"
+        return im, dono, solo
     g = im.resize((W * K, H * K), Image.NEAREST)
     d = ImageDraw.Draw(g)
     nomes = {t["id"]: t["nome"] for t in terras}

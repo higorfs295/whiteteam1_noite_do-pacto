@@ -147,3 +147,13 @@ A primeira versão era uma ficha de chefe com uma conversa na frente. Agora são
 ## 24. O grimório
 
 A primeira arte era um caderno verde com um panda na capa. A nova é um tomo de casca e bronze, abraçado por raízes vivas, com galhada, cogumelos acesos e uma árvore com um olho dentro de um anel de runas. A pata do panda ficou só no fecho.
+
+## 25. Fugir de Quebranto tem preço
+
+Antes, fugir terminava numa frase: "o relógio anda". Agora são três rotas, contadas em campanhas, e cada uma leva a um jogo próprio em [`12_Tres_Futuros`](../12_Tres_Futuros/README.md).
+
+- **Duas perguntas decidem a rota:** houve luta? Cromo morreu? Assim o mestre não precisa escolher um castigo.
+- **Uma campanha vale mais ou menos um ano** [PREMISSA]. O pedido conta o tempo em campanhas, e o mundo precisa de datas.
+- **As Garras Demoníacas só aparecem se o grupo lutar e fugir.** Elas não entram na luta do casebre nem na simulação dela: ele facilitou, e o livro diz isso.
+- **Dá pra curar.** Três noites de vigília de alguém que ama a pessoa. O pedido não falava de cura; sem ela, um personagem contaminado seria só uma contagem regressiva.
+- **A morte sem dado, na rota do Abismo,** foi mantida como pedida. Acrescentei uma conversa no começo da campanha e a volta como Eco no jogo seguinte.

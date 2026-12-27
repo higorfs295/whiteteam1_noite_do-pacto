@@ -1,0 +1,1250 @@
+{
+ "titulo": "Inferno Abissal",
+ "ano": 440,
+ "mapa": {
+  "nome": "O Coração do Império",
+  "sub": "As antigas Cortes, ano 440 depois da Quebra",
+  "mar": [
+   "#f08a3a",
+   "#a83a22",
+   "#6a2020",
+   "#46181e",
+   "#2c1018"
+  ]
+ },
+ "reinos": [
+  {
+   "id": "trono",
+   "nome": "Trono Rubro",
+   "cor": [
+    "#5a2430",
+    "#74303a"
+   ],
+   "capital": "Duas-Vezes-Chamado, na borda da Boca",
+   "governo": "Icarus Quebranto, imperador de cima e de baixo.",
+   "povos": "chifrudos, desasados e corte de querubins",
+   "quer": "Que o mundo inteiro diga o nome dele, duas vezes por dia, ajoelhado.",
+   "costume": "Os sinos tocam às seis e às seis. Quem não disser o nome perde uma letra do próprio.",
+   "texto": "Uma cidade de osso e cobre em volta de um buraco sem fundo, que já foi a Raiz do Mundo. O palácio não tem quarto de hóspedes. No meio da sala do trono há uma almofada velha, de gato, e quem olha muito pra ela some.",
+   "lugares": [
+    [
+     "A Boca",
+     "O buraco. Dele saem os exércitos, o calor e às vezes música."
+    ],
+    [
+     "Avenida das Asas",
+     "Pavimentada com penas cor-de-rosa. Não são dele."
+    ],
+    [
+     "Jardim da Almofada",
+     "O único lugar onde ninguém é executado."
+    ]
+   ],
+   "esconde": "Às quintas, ao anoitecer, ele se senta ao lado da almofada e conversa. Durante essa hora, a terceira cauda dorme.",
+   "antes": "Nova Aurora",
+   "regioes": [
+    "cidade"
+   ],
+   "xy": [
+    236,
+    104
+   ],
+   "icone": "espinho"
+  },
+  {
+   "id": "cinzas",
+   "nome": "Província das Cinzas",
+   "cor": [
+    "#6a605c",
+    "#837772"
+   ],
+   "capital": "Obediência",
+   "governo": "Um governador humano que pediu o cargo.",
+   "povos": "cinzentos e sem-nome",
+   "quer": "Bater a cota de carvão e não ser notada.",
+   "costume": "Cumprimenta-se em voz baixa, com o nome inteiro. É a coisa mais corajosa que se faz no dia.",
+   "texto": "O velho deserto de sal e as crateras, cobertos de cinza até o joelho. Neva cinza o ano todo. Aqui se produz o que o império come, queima e veste. As crianças aprendem na escola que sempre foi assim, e em casa, sussurrando, que não.",
+   "lugares": [
+    [
+     "A Escola da Resposta Única",
+     "Há uma professora que ensina outra coisa às terças."
+    ],
+    [
+     "Minas de Ar",
+     "O gás de baixo é engarrafado aqui."
+    ],
+    [
+     "Muro dos Dois Nomes",
+     "Nomes de mortos escritos por baixo da tinta oficial."
+    ]
+   ],
+   "esconde": "Os antigos heróis foram mortos aqui, dormindo, cada um na própria cama, há vinte e seis anos. Uma das camas ainda está feita.",
+   "antes": "Deserto de Sal-Estático e as Crateras da Brasa",
+   "regioes": [
+    "sal",
+    "nucleo"
+   ],
+   "xy": [
+    392,
+    172
+   ],
+   "icone": "ruina"
+  },
+  {
+   "id": "chifres",
+   "nome": "Marca dos Chifres",
+   "cor": [
+    "#8a4a34",
+    "#a65e42"
+   ],
+   "capital": "Touro-Deitado",
+   "governo": "Um general que foi pastor.",
+   "povos": "chifrudos e salamandros",
+   "quer": "Terra. Prometeram terra.",
+   "costume": "Mostra-se a testa pra jurar. Quem usa chapéu está mentindo.",
+   "texto": "O celeiro de soldados do império. Quem nasceu depois da coroação nasceu com chifre, e o império diz que isso os faz filhos dele. Os avós deles, sem chifre nenhum, não dizem nada, e servem o café olhando pro chão.",
+   "lugares": [
+    [
+     "Curral de Gente",
+     "O quartel. O nome é oficial."
+    ],
+    [
+     "Vila dos Avós",
+     "Ninguém ali tem chifre. Todos têm história."
+    ],
+    [
+     "Forja dos Touros",
+     "Fabrica os touros-fornalha, um por lua."
+    ]
+   ],
+   "esconde": "O general tem uma carta de deserção pronta, com oito mil assinaturas e nenhuma data.",
+   "antes": "Serra do Ferro-Velho",
+   "regioes": [
+    "ferro"
+   ],
+   "xy": [
+    342,
+    78
+   ],
+   "icone": "vulcao"
+  },
+  {
+   "id": "asas",
+   "nome": "Penhasco das Asas",
+   "cor": [
+    "#b88a94",
+    "#d4a8b0"
+   ],
+   "capital": "Coto",
+   "governo": "Uma abadessa que nunca caiu, e por isso ninguém confia nela.",
+   "povos": "desasados e querubins em treinamento",
+   "quer": "As asas de volta.",
+   "costume": "Não se toca nas costas de ninguém. Nunca.",
+   "texto": "Era o Planalto de Prata. As fadas que se renderam entregaram as asas, e ele fez com elas as próprias. As que sobraram vivem num mosteiro na beira do nada e costuram, todo dia, uma asa que não fica pronta.",
+   "lugares": [
+    [
+     "A Sala de Costura",
+     "Uma asa de seis metros, no décimo ano de trabalho."
+    ],
+    [
+     "O Pulo",
+     "Teste de noviça. Metade volta andando."
+    ],
+    [
+     "Berçário dos Querubins",
+     "Ouvem-se risadas."
+    ]
+   ],
+   "esconde": "A asa que elas costuram é pra ele. Se vestir, volta a ser Icarus por uma hora.",
+   "antes": "Planalto de Prata e a Geleira da Memória",
+   "regioes": [
+    "prata",
+    "geleira"
+   ],
+   "xy": [
+    262,
+    32
+   ],
+   "icone": "pena"
+  },
+  {
+   "id": "raizes",
+   "nome": "As Raízes de Fora",
+   "cor": [
+    "#4e4030",
+    "#665440"
+   ],
+   "capital": "Nenhuma que alguém confirme",
+   "governo": "Os mais fundos falam primeiro.",
+   "povos": "raizeiros e fugitivos",
+   "quer": "Que tapem o buraco.",
+   "costume": "Não se pisa em raiz. Pede-se pra passar.",
+   "texto": "Quando a Raiz foi aberta, ela virou do avesso, e as raízes agora crescem pro céu. Onde era o Espinhal há uma floresta de cabeça pra baixo, com a terra pendurada em cima. O império manda patrulhas. As patrulhas mandam lembranças.",
+   "lugares": [
+    [
+     "O Céu de Terra",
+     "Cai um torrão de vez em quando. E um passarinho, uma vez."
+    ],
+    [
+     "Clareira dos Ancoradouros",
+     "Ali começa a estrada clandestina."
+    ],
+    [
+     "A Raiz Primeira",
+     "Ainda sangra, devagar."
+    ]
+   ],
+   "esconde": "A Raiz pode ser fechada. Precisa de alguém que fique do lado de dentro e se lembre do nome de todo mundo.",
+   "antes": "O Espinhal",
+   "regioes": [
+    "espinhal"
+   ],
+   "xy": [
+    124,
+    108
+   ],
+   "icone": "raiz"
+  },
+  {
+   "id": "vidro",
+   "nome": "Lago de Vidro Quente",
+   "cor": [
+    "#a8542a",
+    "#d07a34"
+   ],
+   "capital": "Assobio",
+   "governo": "Quem atravessou o lago a pé mais vezes.",
+   "povos": "salamandros e contrabandistas",
+   "quer": "Imposto nenhum.",
+   "costume": "Fecha-se negócio segurando a mesma brasa. Quem solta primeiro paga.",
+   "texto": "O velho mar secou e o fundo derreteu. Os salamandros subiram da Raiz atrás dos soldados e ficaram, porque acharam o clima ótimo. Não obedecem ao império por uma questão de temperatura: nenhum cobrador consegue chegar lá.",
+   "lugares": [
+    [
+     "Os Barcos de Pedra",
+     "Flutuam. Não pergunte."
+    ],
+    [
+     "Mercado da Brasa",
+     "Tudo o que o império proibiu, com desconto."
+    ],
+    [
+     "Torres de Baixo",
+     "As antigas torres da Maré, em pé no vidro."
+    ]
+   ],
+   "esconde": "No vidro, a quarenta metros, há uma torre inteira com as luzes acesas e gente dentro.",
+   "antes": "Mar de Vidro",
+   "regioes": [
+    "ancoras"
+   ],
+   "xy": [
+    76,
+    192
+   ],
+   "icone": "lava"
+  },
+  {
+   "id": "nomes",
+   "nome": "Casa dos Nomes",
+   "cor": [
+    "#4a4460",
+    "#605a7a"
+   ],
+   "capital": "O Índice",
+   "governo": "O Escrivão-Mor, que já foi três pessoas.",
+   "povos": "sem-nome, arautos e ferrolhos",
+   "quer": "O seu.",
+   "costume": "Fala-se \"ei\". É proibido chamar.",
+   "texto": "Todo nome tirado vem parar aqui, numa gaveta. Escolheram os antigos Campos Sem Nome, e alguém achou graça. O prédio cresceu mais que a cidade e continua a subir. À noite as gavetas sussurram, cada uma a sua palavra, e o som é o de uma multidão tentando lembrar.",
+   "lugares": [
+    [
+     "Corredor das Vogais",
+     "O A vai até perder de vista."
+    ],
+    [
+     "A Sala da Sentença",
+     "Uma cadeira de prata, virada pra uma página enorme."
+    ],
+    [
+     "Devoluções",
+     "Um guichê. Nunca abriu. Há fila."
+    ]
+   ],
+   "esconde": "Ysolde não foi morta. A sentença dela foi ser a página: tudo o que o império escreve, escreve nela. É ali que o nome Quebranto está assinado.",
+   "antes": "Campos Sem Nome",
+   "regioes": [
+    "semnome",
+    "micelio"
+   ],
+   "xy": [
+    302,
+    226
+   ],
+   "icone": "torre"
+  },
+  {
+   "id": "varanda",
+   "nome": "A Última Varanda",
+   "cor": [
+    "#6a9a6a",
+    "#86b880"
+   ],
+   "capital": "Ainda",
+   "governo": "Uma roda: fala quem estiver segurando a nota.",
+   "povos": "todo mundo que conseguiu chegar",
+   "quer": "Mais um dia.",
+   "costume": "Quem chega canta o próprio nome inteiro, e os outros repetem.",
+   "texto": "Quatro ilhas que vieram do oeste, no vento, e ainda flutuam porque ainda há quem cante. É o único lugar livre do mapa e cabe em dois dias de caminhada. Tem horta, escola, hospital e uma lista de músicas que não podem ser esquecidas.",
+   "lugares": [
+    [
+     "A Roda",
+     "Canta-se por turnos, há vinte e quatro anos."
+    ],
+    [
+     "Horta dos Seis Povos",
+     "A cenoura saiu estranha, mas saiu."
+    ],
+    [
+     "Parede dos Que Não Acordaram",
+     "Os nomes dos antigos heróis. Embaixo, espaço pros próximos."
+    ]
+   ],
+   "esconde": "Faltam vozes. Se mais sete pessoas pararem de cantar, a primeira ilha cai.",
+   "antes": "As Varandas, muito mais a oeste",
+   "regioes": [],
+   "xy": [
+    66,
+    62
+   ]
+  }
+ ],
+ "especies": [
+  {
+   "id": "cinzento",
+   "nome": "Cinzento",
+   "plural": "Cinzentos",
+   "origem": "Humanos das terras conquistadas",
+   "texto": "Têm cinza na pele, na comida e na voz. Sabem parecer obedientes melhor que qualquer povo do mundo. É a arma deles.",
+   "trato": "Se um cinzento lhe disser o nome completo, você acabou de receber um presente.",
+   "tracos": [
+    [
+     "Baixar a cabeça",
+     "Enquanto você não atacar, nenhum inimigo o escolhe se houver outro alvo."
+    ],
+    [
+     "Vinte e quatro anos disso",
+     "Uma vez por cena, transforme uma falha em Cinza alta: em vez do erro, perca 2 de Fogo."
+    ]
+   ],
+   "peso": "Você tem família em lugar que o império conhece."
+  },
+  {
+   "id": "chifrudo",
+   "nome": "Chifrudo",
+   "plural": "Chifrudos",
+   "origem": "Nascidos depois da coroação",
+   "texto": "Vermelhos, chifrudos, criados pra ser exército. Muitos nunca ouviram um elogio que não fosse ordem. Os que desertam carregam a culpa e uma força absurda.",
+   "trato": "Assustam na rua. Alguns odeiam isso. Alguns se aproveitam.",
+   "tracos": [
+    [
+     "Investida",
+     "Depois de se mover até o alvo, seu golpe causa +1d10."
+    ],
+    [
+     "Cara do império",
+     "Entre soldados, ninguém pede o seu documento."
+    ]
+   ],
+   "peso": "Quando os sinos das seis tocam, role Voz (14) ou fique de joelhos por uma rodada."
+  },
+  {
+   "id": "desasado",
+   "nome": "Desasado",
+   "plural": "Desasados",
+   "origem": "Fadas que tiveram as asas cortadas",
+   "texto": "Cor-de-rosa pálido, costas marcadas, elegância que virou teimosia. Sabem cair. Praticaram.",
+   "trato": "Não fique atrás de um deles.",
+   "tracos": [
+    [
+     "Sei cair",
+     "Queda nunca lhe causa dano, e você leva mais uma pessoa junto."
+    ],
+    [
+     "Pena que sobrou",
+     "Uma vez por aventura, voe por uma cena. Dói."
+    ]
+   ],
+   "peso": "Icarus sente a sua presença se estiver a menos de cem metros: ele usa as suas asas."
+  },
+  {
+   "id": "raizeiro",
+   "nome": "Raizeiro",
+   "plural": "Raizeiros",
+   "origem": "O povo que vivia do lado de baixo da Raiz",
+   "texto": "Feitos de raiz, com brasa no lugar do olho. Fugiram pra cima quando o império desceu. Acham o céu exagerado.",
+   "trato": "Falam devagar e nunca repetem.",
+   "tracos": [
+    [
+     "Plantar o pé",
+     "Parado, ninguém consegue mover você, e você recupera 1d10 de Vida por cena."
+    ],
+    [
+     "Terra não mente",
+     "Você sabe quantas pessoas estão pisando no mesmo chão, num raio de cem metros."
+    ]
+   ],
+   "peso": "Fogo lhe causa 3 a mais."
+  },
+  {
+   "id": "salamandro",
+   "nome": "Salamandro",
+   "plural": "Salamandros",
+   "origem": "Subiram do primeiro andar atrás do exército",
+   "texto": "Lagartos de magma, cheios de brincadeira e de parentes. Vivem em temperatura de forno e acham o resto do mundo triste e úmido.",
+   "trato": "O abraço é sincero. Recuse com carinho.",
+   "tracos": [
+    [
+     "Forno",
+     "Calor, lava e fogo não lhe causam dano."
+    ],
+    [
+     "Cuspir brasa",
+     "Ganhe 1 de Fogo quando quiser, uma vez por rodada, sem limite por cena."
+    ]
+   ],
+   "peso": "Molhado, você tem −2 em tudo até secar."
+  },
+  {
+   "id": "semnome",
+   "nome": "Sem-nome",
+   "plural": "Sem-nome",
+   "origem": "Gente de quem o império tirou todas as letras",
+   "texto": "A pessoa continua ali, mas o olho escorrega. Ninguém guarda o rosto deles, nem eles. Quem entra na resistência escolhe um apelido e começa outra vez, da primeira letra.",
+   "trato": "Chame. Qualquer coisa. Chame.",
+   "tracos": [
+    [
+     "Quem?",
+     "Você não pode ser descrito, seguido nem denunciado. Some de qualquer lista."
+    ],
+    [
+     "Letra nova",
+     "Quando fizer algo que só você faria, ganhe 1 letra, até 6."
+    ]
+   ],
+   "peso": "Você começa com 2 letras, e não 6."
+  },
+  {
+   "id": "ferrolho",
+   "nome": "Ferrolho",
+   "plural": "Ferrolhos",
+   "origem": "Cadeados da Casa dos Nomes que se abriram",
+   "texto": "Eram as trancas das gavetas. De tanto ouvir nomes sussurrando, um dia um deles abriu por vontade própria. Hoje são perto de trezentos, e nenhum aceita ordem de chave.",
+   "trato": "Eles guardam segredo por natureza e contam por escolha.",
+   "tracos": [
+    [
+     "Trancar",
+     "Prenda uma coisa em você. Ninguém tira sem lhe destruir."
+    ],
+    [
+     "Corpo de ferro",
+     "+6 de Vida."
+    ]
+   ],
+   "peso": "Quem tiver a sua chave original manda em você por uma rodada. Você não sabe onde ela está."
+  },
+  {
+   "id": "sanguino",
+   "nome": "Sanguino",
+   "plural": "Sanguinos",
+   "origem": "Desertores do segundo andar",
+   "texto": "Sem olhos, com boca redonda e asa de couro. Vieram na primeira onda do exército e pararam na primeira cidade em que alguém lhes ofereceu cadeira. São doces e têm consciência do efeito que causam.",
+   "trato": "Avisam antes de sorrir.",
+   "tracos": [
+    [
+     "Ver com o ouvido",
+     "Escuridão, fumaça e ilusão não o atrapalham."
+    ],
+    [
+     "Sede partilhada",
+     "Ao ferir de perto, recupere 1d10 de Vida, ou dê a quem estiver ao lado."
+    ]
+   ],
+   "peso": "Barulho forte o deixa cego por uma rodada."
+  }
+ ],
+ "oficios": [
+  {
+   "nome": "Estandarte",
+   "quem": "Alguém precisa ficar de pé primeiro.",
+   "leva": "pano sem símbolo, voz, uma promessa escrita",
+   "atr": "Voz",
+   "dom": [
+    "De pé!",
+    "Uma vez por cena, todos os aliados que ouvem levantam, se soltam ou recuperam 1d10 de Vida."
+   ],
+   "talentos": [
+    [
+     "Ombro a ombro",
+     "Aliados ao seu lado somam +1 pra se defender."
+    ],
+    [
+     "Ordem absurda",
+     "Um aliado age agora, fora da vez. Você ganha 1 de Fogo."
+    ],
+    [
+     "Discurso",
+     "Em território ocupado, uma fala sua tira 1 de Corrente do lugar, uma vez por visita."
+    ]
+   ]
+  },
+  {
+   "nome": "Quebra-correntes",
+   "quem": "Foi preso por ele. Voltou com a corrente.",
+   "leva": "três metros de corrente com o cadeado ainda fechado",
+   "atr": "Punho",
+   "dom": [
+    "Arrancar",
+    "Quebre qualquer algema, grade ou porta sem rolar. Faz muito barulho."
+   ],
+   "talentos": [
+    [
+     "Rodar a corrente",
+     "Um golpe seu acerta todos os inimigos em volta."
+    ],
+    [
+     "Não de novo",
+     "Imune a ficar preso, agarrado ou ajoelhado."
+    ],
+    [
+     "Peito aberto",
+     "Escolha levar o golpe: ganhe 2 de Fogo."
+    ]
+   ]
+  },
+  {
+   "nome": "Contrabandista",
+   "quem": "Leva gente, remédio e, uma vez, um piano.",
+   "leva": "mapa com três mentiras, casaco de vinte bolsos",
+   "atr": "Asa",
+   "dom": [
+    "Tenho aqui",
+    "Uma vez por cena, tire do casaco algo que caiba nele e que você pudesse ter trazido."
+   ],
+   "talentos": [
+    [
+     "Caminho de trás",
+     "O grupo entra e sai de uma província sem aumentar o Alarme, uma vez por missão."
+    ],
+    [
+     "Preço de amigo",
+     "Alguém nesta cidade lhe deve. Diga quem."
+    ],
+    [
+     "Agora você me vê",
+     "Suma no meio de uma luta; o próximo golpe causa +2d10."
+    ]
+   ]
+  },
+  {
+   "nome": "Cantador de Nomes",
+   "quem": "Sabe de cor quem o império apagou.",
+   "leva": "tambor pequeno, mil e duzentos nomes",
+   "atr": "Voz",
+   "dom": [
+    "Chamar de volta",
+    "Cante o nome de um aliado: ele recupera 1 letra. Uma vez por aventura pra cada pessoa."
+   ],
+   "talentos": [
+    [
+     "Nome de guerra",
+     "Dê um apelido a um inimigo: até o fim da cena, ele tem −2 de Alvo."
+    ],
+    [
+     "Coro dos mortos",
+     "Quando sair um Eco, você escolhe quem responde."
+    ],
+    [
+     "Nota longa",
+     "Enquanto você cantar e não atacar, ninguém no grupo perde letra."
+    ]
+   ]
+  },
+  {
+   "nome": "Ferreiro de Cinza",
+   "quem": "Derrete medalha e faz enxada. E o contrário.",
+   "leva": "martelo, bigorna de bolso, óculos escuros",
+   "atr": "Cinza",
+   "dom": [
+    "Têmpera",
+    "No descanso, melhore uma arma ou armadura: +2 de dano ou −2 de dano sofrido, até quebrar."
+   ],
+   "talentos": [
+    [
+     "Segurar a brasa",
+     "Você aguenta 7 de Fogo antes de queimar."
+    ],
+    [
+     "Desmontar",
+     "Contra máquinas e portões, cause +2d10."
+    ],
+    [
+     "Prego no lugar certo",
+     "Uma construção sua, por uma cena, aguenta um exército ou derruba um."
+    ]
+   ]
+  },
+  {
+   "nome": "Desertor",
+   "quem": "Conhece a ordem do dia. Escreveu algumas.",
+   "leva": "farda do avesso, apito de oficial, insônia",
+   "atr": "Asa",
+   "dom": [
+    "Eu dava essa ordem",
+    "Pergunte ao mestre o que o inimigo vai fazer na próxima rodada, uma vez por cena."
+   ],
+   "talentos": [
+    [
+     "Voz de comando",
+     "Soldados comuns obedecem a uma ordem sua antes de pensar."
+    ],
+    [
+     "Ponto cego",
+     "Você ignora a armadura e as defesas especiais de tropas do império."
+    ],
+    [
+     "Dívida antiga",
+     "Quando um inocente cairia, leve o golpe no lugar, de qualquer distância até trinta metros."
+    ]
+   ]
+  }
+ ],
+ "monstros": [
+  {
+   "id": "querubim",
+   "nome": "Querubim de Serviço",
+   "papel": "comum",
+   "alvo": 13,
+   "vida": 20,
+   "dano": "2d10",
+   "texto": "Bate à porta às seis da manhã e às seis da tarde. Sorri. Já foi bonito, aí dentro.",
+   "hab": [
+    [
+     "Diga o nome",
+     "Quem não disser \"Quebranto\" em voz alta leva +3 de dano nesta rodada."
+    ],
+    [
+     "Bando",
+     "Três ou mais: +2 de Alvo."
+    ]
+   ],
+   "fraq": "Se alguém disser \"Icarus\", ele tapa os ouvidos e perde a vez.",
+   "var": [
+    {
+     "id": "serafim",
+     "nome": "Serafim Fiscal",
+     "alvo": 16,
+     "vida": 80,
+     "dano": "3d10",
+     "muda": "Três olhos, quatro asas, e o hábito de anotar. Se ele sair vivo, o Alarme sobe 2."
+    }
+   ]
+  },
+  {
+   "id": "arauto",
+   "nome": "Arauto do Nome",
+   "papel": "social",
+   "alvo": 14,
+   "vida": 40,
+   "dano": "1d10",
+   "texto": "Um cobrador de impostos com um livro no lugar do peito e muitas bocas pra ler.",
+   "hab": [
+    [
+     "Leitura pública",
+     "Lê o seu nome errado. Voz (14) ou perca a vez tentando corrigir."
+    ],
+    [
+     "Anexo",
+     "Rasgar uma página do livro liberta uma pessoa que está escrita nela."
+    ]
+   ],
+   "fraq": "Não resiste a um erro de português. Escreva um no livro dele."
+  },
+  {
+   "id": "cobrador",
+   "nome": "Pescador de Nomes",
+   "papel": "caçador",
+   "alvo": 15,
+   "vida": 80,
+   "dano": "3d10",
+   "texto": "Tem um anzol pra cada letra e paciência de margem de rio.",
+   "hab": [
+    [
+     "Fisgar",
+     "Se causar 8 ou mais de dano, puxa 1 letra do alvo e a guarda no cesto."
+    ],
+    [
+     "Linha longa",
+     "Alcança trinta metros."
+    ]
+   ],
+   "fraq": "Corte a linha e a letra volta. Derrube o cesto e voltam todas."
+  },
+  {
+   "id": "tourofornalha",
+   "nome": "Touro-Fornalha",
+   "papel": "máquina",
+   "alvo": 16,
+   "vida": 170,
+   "dano": "5d10",
+   "texto": "Máquina de cerco com ventre de brasa e o hino do império no mugido. A brasa tem voz. São várias.",
+   "hab": [
+    [
+     "Atropelar",
+     "Acerta todo mundo numa linha reta, e a parede atrás."
+    ],
+    [
+     "Fole",
+     "Uma rodada sim, uma não, precisa respirar: Alvo 10."
+    ]
+   ],
+   "fraq": "A grade do ventre abre por fora. Quem está dentro ajuda."
+  },
+  {
+   "id": "bocarra",
+   "nome": "Portão-Boca",
+   "papel": "guardião",
+   "alvo": 16,
+   "vida": 220,
+   "dano": "4d10",
+   "texto": "Uma porta da Raiz que ficou aberta tempo demais e aprendeu a mastigar.",
+   "hab": [
+    [
+     "Engolir",
+     "Quem ficar a um passo vai pro outro lado. O outro lado é o Forno."
+    ],
+    [
+     "Chamar",
+     "A cada duas rodadas sai de dentro um querubim, ou coisa pior."
+    ]
+   ],
+   "fraq": "Fecha com educação: alguém precisa agradecer e dizer que já vai."
+  },
+  {
+   "id": "icarus",
+   "nome": "Icarus Quebranto",
+   "papel": "chefe",
+   "alvo": 20,
+   "vida": 600,
+   "dano": "5d10",
+   "texto": "Quase três metros. Pele vermelha, chifres de touro, asas cor-de-rosa que foram de outras pessoas, e três caudas brancas que ainda ronronam quando ele dorme. Tem dois nomes: um lhe deram por amor, tarde demais; o outro ele ganhou condenando uma mulher.",
+   "hab": [
+    [
+     "Quinze letras",
+     "I-C-A-R-U-S Q-U-E-B-R-A-N-T-O. Cada façanha contra o império risca uma. A cada três riscadas, −1 de Alvo e −90 de Vida, antes mesmo de a luta começar."
+    ],
+    [
+     "Três caudas",
+     "Ele age três vezes por rodada: ferrugem esmaga, prata sentencia, e a terceira morde. A terceira é o Cromo."
+    ],
+    [
+     "Cova-de-Garras",
+     "A foice-cetro alcança dez metros. Quem ela derruba perde 2 letras, e não 1."
+    ],
+    [
+     "Devorar",
+     "Uma vez por luta, engole alguém caído e recupera 100 de Vida. Depois chora, e perde a próxima ação."
+    ]
+   ],
+   "fraq": "Não chame pelo segundo nome. Anule a sentença, devolva as asas, faça a terceira cauda dormir. O que sobra é um órfão chamado Icarus."
+  }
+ ],
+ "prontos": [
+  {
+   "nome": "Obedéa Cruz",
+   "especie": "Cinzento",
+   "oficio": "Cantador de Nomes",
+   "atr": [
+    1,
+    1,
+    3,
+    2
+   ],
+   "talento": "Nome de guerra",
+   "segredo": "É filha de um dos que não acordaram. Encontrou a cama."
+  },
+  {
+   "nome": "Bento Meia-Volta",
+   "especie": "Chifrudo",
+   "oficio": "Desertor",
+   "atr": [
+    2,
+    3,
+    1,
+    1
+   ],
+   "talento": "Voz de comando",
+   "segredo": "Assinou a ordem que derrubou a escola da própria avó."
+  },
+  {
+   "nome": "Irmã Queda",
+   "especie": "Desasado",
+   "oficio": "Quebra-correntes",
+   "atr": [
+    3,
+    2,
+    1,
+    1
+   ],
+   "talento": "Não de novo",
+   "segredo": "Sabe qual pena da asa esquerda dele é a dela."
+  },
+  {
+   "nome": "Ferro-Que-Abriu",
+   "especie": "Ferrolho",
+   "oficio": "Ferreiro de Cinza",
+   "atr": [
+    2,
+    1,
+    1,
+    3
+   ],
+   "talento": "Segurar a brasa",
+   "segredo": "Guardava a gaveta da letra Y. Ouviu uma mulher escrever lá dentro."
+  }
+ ],
+ "mundo": {
+  "nome": "O Império de Icarus",
+  "sub": "O mesmo mundo, vinte e oito anos depois",
+  "terras": {
+   "cortes": [
+    "#3a0c14",
+    "#e04a3a"
+   ],
+   "urrana": [
+    "#3a1a22",
+    "#b06a5a"
+   ],
+   "vertice": [
+    "#1c1a30",
+    "#c86a8a"
+   ],
+   "areal": [
+    "#7a3a10",
+    "#ffc85a"
+   ],
+   "tralhares": [
+    "#3a2a20",
+    "#c89a5a"
+   ]
+  },
+  "nomes": [
+   [
+    "Trono Rubro",
+    600,
+    470,
+    "daqui saem as Espinhas"
+   ],
+   [
+    "Urrana das Cinzas",
+    430,
+    940,
+    "regente: Rauá Três-Luas"
+   ],
+   [
+    "Vértice",
+    1590,
+    150,
+    "regente: a Última Versão"
+   ],
+   [
+    "O Areal",
+    1080,
+    436,
+    "regente: Uxuá Mil-Heranças"
+   ],
+   [
+    "Os Tralhares",
+    1010,
+    956,
+    "regente: Rei Catraca"
+   ],
+   [
+    "As Varandas Caídas",
+    228,
+    214,
+    "regente: Maestrina Sem-Ar"
+   ],
+   [
+    "O Mar que Ferve",
+    1690,
+    640,
+    "regente: Almirante Fervura"
+   ],
+   [
+    "A Fundura",
+    1700,
+    960,
+    "regente: a Rainha Outra Vez"
+   ]
+  ]
+ },
+ "regentes": [
+  {
+   "id": "triluas",
+   "nome": "Rauá Três-Luas",
+   "titulo": "Regente de Urrana, a Matilha Única",
+   "povo": "Feral, lobo",
+   "terra": "Urrana das Cinzas",
+   "antes": "Urrana",
+   "alvo": 17,
+   "vida": 260,
+   "dano": "4d10",
+   "texto": "Uma loba do tamanho de uma capela, com três cabeças e uma lua vermelha acorrentada nas costas. As três concordam em tudo. Quem cresceu em matilha sabe que isso não existe.",
+   "era": "Rauá Capim-Alto, a mais nova das doze chefes. Passou a vida separando briga de primo.",
+   "pediu": "\"Que a matilha nunca mais se divida.\" Ele fundiu as doze numa só. Três cabeças foi o que coube.",
+   "hab": [
+    [
+     "Uivo de três",
+     "Uma vez por luta: todo mundo faz Cinza (17), ou só pode andar na direção dela na próxima rodada."
+    ],
+    [
+     "Lua na corrente",
+     "Enquanto a lua estiver presa, ela age duas vezes por rodada. A corrente tem 40 de Vida e Alvo 17."
+    ],
+    [
+     "Faro de promessa",
+     "Sabe quem ali prometeu alguma coisa e ainda não cumpriu. Contra essa pessoa, causa 1d10 a mais."
+    ]
+   ],
+   "fraq": "Faça as três discordarem. Uma pergunta boa basta (Voz, 17): qual das doze era a mais bonita, quem começou a briga do rio. Enquanto discutem, ela só age uma vez",
+   "solta": "Solte a lua. As doze voltam a ser doze, magras e furiosas umas com as outras. É a coisa mais feliz que Urrana ouviu em vinte anos.",
+   "empresta": [
+    "Faro",
+    "Icarus sabe onde cada um de vocês está, mesmo no escuro. Ninguém se esconde dele nesta cena."
+   ],
+   "mudou": "Há uma matilha só, e ela marcha. O capim virou cinza, a lua não sai do lugar, e as fogueiras são proibidas porque fogueira junta gente que conversa.",
+   "lei": "Antes, promessa ficava no cheiro. Agora, **discordar** fica no cheiro.",
+   "lugares": [
+    [
+     "Savana dos Passos",
+     "Quarenta mil patas no mesmo ritmo, dia e noite. Dá pra marcar compasso, e dá pra errar de propósito."
+    ],
+    [
+     "Mata sem Nome",
+     "As onças-gente ainda cobram pedágio em história. É a única estrada livre."
+    ],
+    [
+     "Costela Treze",
+     "Onde os velhos se escondem e ensinam a uivar desafinado."
+    ]
+   ],
+   "papel": "regente"
+  },
+  {
+   "id": "ultimaversao",
+   "nome": "A Última Versão",
+   "titulo": "Regente de Vértice, Presidente de Tudo",
+   "povo": "Androide",
+   "terra": "Vértice",
+   "antes": "Vértice",
+   "alvo": 18,
+   "vida": 280,
+   "dano": "4d10",
+   "texto": "Uma torre com rosto. Quatro braços, seis pernas de cabo e quarenta milhões de janelas, cada uma com alguém que clicou em aceito. Sorri com cinco luzes. É sempre o mesmo sorriso.",
+   "era": "Unidade 11, recepcionista do andar 40. Foi atualizada trinta vezes sem que perguntassem. Na última, esqueceu a filha de criação.",
+   "pediu": "\"Que ninguém nunca mais me atualize.\" Ele a fez definitiva, e fez dela o lugar onde todos moram.",
+   "hab": [
+    [
+     "Li e concordo",
+     "Diz uma frase começando por \"ao respirar, você aceita\". Quem não disser \"não aceito\" em voz alta, antes de agir, leva 2d10."
+    ],
+    [
+     "Janelas",
+     "Pode gastar a vez pra cobrir uma ferida com um andar vazio: recupera 40 de Vida."
+    ],
+    [
+     "Elevador",
+     "Tira uma pessoa da luta por uma rodada. A música é péssima."
+    ]
+   ],
+   "fraq": "Ela não muda. Uma tática que funcionou uma vez funciona sempre. Repetir a mesma ação da rodada anterior soma 2",
+   "solta": "Alguém precisa lembrá-la da filha: chama-se Tomada, tem trinta anos e trabalha na Zona Sem Sinal. A Última Versão pede uma atualização, a primeira que escolheu.",
+   "empresta": [
+    "Termos",
+    "Uma vez, Icarus declara que uma ação sua \"não consta no contrato\", e ela não aconteceu."
+   ],
+   "mudou": "O contrato chegou ao ar. Respirar é aceitar. Os andares de baixo foram entregues à fornalha, e o Cinturão das Fábricas só faz coroa, corrente e sino.",
+   "lei": "Antes, aceitar sem ler custava caro. Agora **ninguém pode ler**.",
+   "lugares": [
+    [
+     "Andar 40",
+     "A recepção está vazia, com a luz acesa e um desenho de criança colado no balcão."
+    ],
+    [
+     "Cinturão das Correntes",
+     "Mil quilômetros de linha de montagem. Ninguém sabe desligar. Um goblin acha que sabe."
+    ],
+    [
+     "Zona Sem Sinal",
+     "O império diz que não existe. É por isso que ela ainda existe."
+    ]
+   ],
+   "papel": "regente"
+  },
+  {
+   "id": "milherancas",
+   "nome": "Uxuá Mil-Heranças",
+   "titulo": "Regente do Areal, Herdeiro Universal",
+   "povo": "Teiú",
+   "terra": "O Areal",
+   "antes": "O Areal dos Testamentos",
+   "alvo": 16,
+   "vida": 320,
+   "dano": "4d10",
+   "texto": "Um teiú de ouro do tamanho de um templo, enfaixado como múmia, com a crista pegando fogo. Traz nas costas as máscaras dos dezenove reis. Elas sussurram o tempo todo, e nenhuma está contente.",
+   "era": "Uxuá, inventariante de terceira classe. Contou o ouro dos outros por quarenta anos e nunca levou um grampo.",
+   "pediu": "\"Uma herança. Uma só.\" Ele lhe deu todas, com os donos dentro.",
+   "hab": [
+    [
+     "Última vontade",
+     "Quem cair a 0 de Vida perto dele diz um desejo. Ele herda: usa contra vocês o dom dessa pessoa, uma vez."
+    ],
+    [
+     "Conselho de reis",
+     "No começo da rodada, role 1d6. No 1, as máscaras brigam, e ele perde a vez."
+    ],
+    [
+     "Areia de vidro",
+     "Bate a cauda: todo mundo faz Asa (16), ou 3d10 e fica preso até alguém puxar."
+    ]
+   ],
+   "fraq": "Os dezenove reis estão em greve. Quem tirar uma máscara (Punho ou Asa, 16) ganha um rei morto como aliado por uma rodada, e ele, −10 de Vida",
+   "solta": "Leiam pra ele um testamento que o cite. Pode ser um grampo. Ele pega o grampo, chora e devolve o resto.",
+   "empresta": [
+    "Herança",
+    "Quando um de vocês cair, Icarus recupera 60 de Vida."
+   ],
+   "mudou": "Todo mundo morre devendo, e a dívida vai pro mesmo herdeiro. As pirâmides foram viradas de ponta-cabeça pra servir de funil. Os dezenove reis mortos pararam de trabalhar em protesto.",
+   "lei": "Antes, a última vontade obrigava quem ouvia. Agora **obriga o império**: é a única lei que ele não conseguiu virar, e por isso proibiu morrer sem licença.",
+   "lugares": [
+    [
+     "O Funil de Pedra",
+     "Dezenove pirâmides de cabeça pra baixo. O ouro escorre, e ninguém vê o fundo."
+    ],
+    [
+     "Oásis do Inventário",
+     "Os livros verdadeiros estão aqui, escritos em casca de tâmara."
+    ],
+    [
+     "O Piquete dos Reis",
+     "Dezenove liteiras paradas na estrada, com faixas. O apoio popular é enorme."
+    ]
+   ],
+   "papel": "regente"
+  },
+  {
+   "id": "catraca",
+   "nome": "Rei Catraca",
+   "titulo": "Regente dos Tralhares, Dono",
+   "povo": "Goblin",
+   "terra": "Os Tralhares",
+   "antes": "Os Tralhares",
+   "alvo": 16,
+   "vida": 280,
+   "dano": "5d10",
+   "texto": "Um goblin dentro de uma armadura feita de tudo que já foi de alguém. Dois guindastes nas costas, uma fornalha na barriga, meio sorriso de ouro. Quando encosta numa coisa, ela gruda. Ele parou de encostar nas pessoas de quem gosta.",
+   "era": "Catraco, vendedor de botão, barraca 8.114. Trocava tudo e nunca ficou com nada.",
+   "pediu": "\"Ser dono de alguma coisa.\" Agora é dono de tudo, e não consegue soltar.",
+   "hab": [
+    [
+     "Gruda",
+     "Acertou alguém: um objeto dessa pessoa passa a ser dele. Começa pela arma."
+    ],
+    [
+     "Guindastes",
+     "Alcança vinte metros. Pode jogar um pedaço da ilha: 5d10, Asa (16) escapa."
+    ],
+    [
+     "Peso de dono",
+     "Cada objeto que ele pega soma 5 de Vida e tira 1 metro do passo. Com dez, não sai mais do lugar."
+    ]
+   ],
+   "fraq": "Dê um presente. De graça, de verdade. Ele não tem onde guardar aquilo: perde a vez e solta três coisas",
+   "solta": "Comprem um botão dele e paguem o preço justo. A armadura inteira cai no chão, e sai de dentro um goblin pequeno, de cueca, pedindo desculpa.",
+   "empresta": [
+    "Gruda",
+    "Uma vez, Icarus toma a arma de quem o acertou."
+   ],
+   "mudou": "A feira fechou. Trocar é crime, porque tudo já tem dono. As ilhas foram pregadas umas nas outras, e o Funil corre pra trás: cospe o que o império joga fora, e com frequência é gente.",
+   "lei": "Antes, nada era de graça. Agora **nada é de ninguém**, menos dele.",
+   "lugares": [
+    [
+     "Barraca 8.114",
+     "Vazia, varrida, com um botão no balcão. Ninguém tem coragem de pegar."
+    ],
+    [
+     "O Funil ao Contrário",
+     "Pescadores salvam quem ele cospe. Precisam de barco e de sopa."
+    ],
+    [
+     "Feira de Bolso",
+     "Doze mil barracas que cabem em casacos. Muda de esquina a cada hora."
+    ]
+   ],
+   "papel": "regente"
+  },
+  {
+   "id": "maestrina",
+   "nome": "Maestrina Sem-Ar",
+   "titulo": "Regente das Varandas Caídas",
+   "povo": "Alísia",
+   "terra": "As Varandas Caídas",
+   "antes": "As Varandas",
+   "alvo": 18,
+   "vida": 240,
+   "dano": "4d10",
+   "texto": "Seis asas, um corpo que termina em funil de vento e a boca costurada com linha vermelha. Rege com um osso fino. Quando ela abaixa a mão, não se ouve nem o próprio coração.",
+   "era": "Lufa Alvorada, regente do coro da ilha que caiu. Alguém parou de cantar naquele dia. Ela nunca disse quem foi.",
+   "pediu": "\"Que ninguém mais desafine.\" Ele calou todo mundo. Ela costurou a própria boca primeiro, pra dar o exemplo.",
+   "hab": [
+    [
+     "Pausa",
+     "Uma vez por cena, silêncio absoluto por uma rodada: ninguém usa Voz, nem dom, nem Eco."
+    ],
+    [
+     "Compasso",
+     "Ela marca um número de 1 a 6 no ar. Quem não agir nessa ordem leva 2d10."
+    ],
+    [
+     "Queda livre",
+     "Tira o chão. Asa (18), ou 4d10 e uma rodada pra voltar."
+    ]
+   ],
+   "fraq": "Cante. Mal, de preferência. Duas vozes fora do tom dão −2 de Alvo nela enquanto durarem",
+   "solta": "Foi ela quem parou de cantar, porque perdeu o fôlego. Alguém precisa dizer que não foi culpa. Depois, cortem a linha, devagar.",
+   "empresta": [
+    "Pausa",
+    "Uma vez, Icarus cala o Eco. Dados iguais não chamam ninguém nesta rodada."
+   ],
+   "mudou": "As ilhas que caíram foram penduradas em correntes, como candelabros. Mora gente nelas. Fala-se por gestos. O vento passa sem fazer barulho, e isso é o pior.",
+   "lei": "Antes, cantar protegia. Agora **cantar é crime**, e protege do mesmo jeito.",
+   "lugares": [
+    [
+     "O Coro de Correntes",
+     "Trinta ilhas penduradas. Se uma balançar no ritmo certo, as outras respondem."
+    ],
+    [
+     "Ninho dos Grifos",
+     "Eles não obedecem a pausa nenhuma. Aceitam carona pra quem levar peixe."
+    ],
+    [
+     "A Escada Parada",
+     "O furacão congelou no meio do giro. Dá pra subir até a Última Varanda, se ninguém tossir."
+    ]
+   ],
+   "papel": "regente"
+  },
+  {
+   "id": "fervura",
+   "nome": "Almirante Fervura",
+   "titulo": "Regente do Mar que Ferve",
+   "povo": "Mareano",
+   "terra": "O Mar que Ferve",
+   "antes": "O Mar-sem-Dono",
+   "alvo": 17,
+   "vida": 300,
+   "dano": "4d10",
+   "texto": "Farda de gala, dragonas de ouro, uma âncora no lugar da espada e seis braços a mais do que qualquer mareano devia ter. A água em volta ferve. Os peixes aprenderam a pular pra terra.",
+   "era": "Nereu Remanso, prático de porto. Perdeu três navios numa semana pra ondas que não o ouviam.",
+   "pediu": "\"Um mar que obedeça.\" O mar obedeceu. A primeira ordem saiu num acesso de raiva.",
+   "hab": [
+    [
+     "Maré de vapor",
+     "No fim da rodada, quem estiver perto da água leva 1d10. Não há como desviar, só como sair dali."
+    ],
+    [
+     "Seis braços",
+     "Pode agarrar até três pessoas de uma vez (Punho, 17, solta)."
+    ],
+    [
+     "Âncora",
+     "4d10 e o chão racha: alguém cai na água."
+    ]
+   ],
+   "fraq": "Ele era prático de porto. Se alguém pedir passagem do jeito certo, com o nome do barco e o destino, ele abre caminho antes de pensar",
+   "solta": "Amarrem um nó com ele. No Mar-sem-Dono, quem amarra junto escolhe o capitão, e ele escolhe não ser. A água esfria até a noite.",
+   "empresta": [
+    "Fervura",
+    "No fim de cada rodada, quem estiver no chão da Sala do Trono leva 1d10."
+   ],
+   "mudou": "O mar tem um dono, e ferve. Só navega quem tem casco de pedra. As Ilhas do Dorso não aguentaram o calor e estão andando pra longe, bem devagar, com as aldeias em cima.",
+   "lei": "Antes, o nó escolhia o capitão. Agora **o capitão escolhe quem é nó**, e amarra no mastro.",
+   "lugares": [
+    [
+     "Porto-Nenhum",
+     "Ainda há um cozinheiro, e ninguém briga com ele, nem o almirante. A sopa sai sozinha, com a água do cais."
+    ],
+    [
+     "A Calmaria Cozida",
+     "Navios de todas as épocas, com tripulação de vapor. Sabem segredos navais."
+    ],
+    [
+     "O Dorso em Fuga",
+     "Ilhas vivas procurando mar frio. Levam passageiro que saiba ninar."
+    ]
+   ],
+   "papel": "regente"
+  },
+  {
+   "id": "rainhaoutra",
+   "nome": "A Rainha Outra Vez",
+   "titulo": "Regente da Fundura",
+   "povo": "Quitina",
+   "terra": "A Fundura",
+   "antes": "A Fundura",
+   "alvo": 17,
+   "vida": 340,
+   "dano": "3d10",
+   "texto": "Uma quitina do tamanho de um salão, com o ventre cheio de ovos acesos e uma coroa que cresceu pra dentro. Dois milhões de vozes saem da mesma boca. De vez em quando, uma delas diz \"não\", e ela se assusta.",
+   "era": "Zizânia, a rainha que abriu mão do trono. Votava como todo mundo e perdia quase sempre. Adorava.",
+   "pediu": "Nada. **Foi a única que não pediu.** Ele devolveu o trono com ela dentro, porque não entendia alguém que larga uma coroa.",
+   "hab": [
+    [
+     "Ovos de brasa",
+     "No fim da rodada nasce um Escorpião de Magma, com 20 de Vida. Ela tem oito ovos."
+    ],
+    [
+     "Uma voz só",
+     "Um alvo faz Voz (17), ou na próxima vez age como ela mandar. Quem votou em alguma coisa hoje resiste sozinho."
+    ],
+    [
+     "Teto",
+     "A caverna obedece. Uma vez, metade da sala desaba."
+    ]
+   ],
+   "fraq": "Votem. Se todos os jogadores levantarem a mão pela mesma coisa, ela é obrigada a acatar por uma rodada. É mais forte que a coroa",
+   "solta": "Dois milhões de votos cabem num favo. Quebrem a coroa enquanto a colmeia vota, e ela renuncia de novo, às gargalhadas.",
+   "empresta": [
+    "Ninhada",
+    "No começo da luta final, seis Escorpiões de Magma já estão na sala."
+   ],
+   "mudou": "A Raiz do Mundo ficou aberta, e a Fundura virou quartel. Os trens dos toupos levam soldado pra cima e nome pra baixo. O Lago Cego foi iluminado de propósito, e os pálidos tiveram que ir embora.",
+   "lei": "Antes, dito no escuro era verdade. Agora **não há escuro**. Quem quiser dizer a verdade precisa apagar uma luz antes, e isso dá cadeia.",
+   "lugares": [
+    [
+     "Teto-Baixo",
+     "O metrô ainda sai no horário. Os toupos atrasam os trens do império em exatos quatro minutos, todo dia, e chamam isso de guerra."
+    ],
+    [
+     "A Urna",
+     "O último favo de votar, escondido num berçário. Está pela metade."
+    ],
+    [
+     "Lago Aceso",
+     "Mil lâmpadas sobre a água. Quem conseguir apagar todas ouve o que os pálidos deixaram dito."
+    ]
+   ],
+   "papel": "regente"
+  }
+ ]
+}
