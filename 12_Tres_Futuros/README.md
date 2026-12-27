@@ -27,7 +27,7 @@ Quando o grupo foge de Quebranto, o mundo segue por uma de três rotas. Cada uma
 | Livro | Quem abre |
 |---|---|
 | **1. Jogador**: regras, povos, ofícios, poderes, equipamento, personagens prontos | Todos |
-| **2. Mundo**: crônica, reinos, facções, costumes, mapas | Todos |
+| **2. Mundo**: crônica, povos e misturas, reinos, facções, costumes, mapas | Todos |
 | **3. Mestre**: a verdade, o elenco, segredos, campanha, finais, tabelas | **Só quem mestra** |
 | **4. Bestiário**: criaturas, com sinal, comportamento, fraqueza e o que deixam | **Só quem mestra** |
 | **5. Aventuras**: prontas, em ordem | **Só quem mestra** |

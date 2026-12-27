@@ -163,7 +163,7 @@ São oito, e nenhum existia deste jeito há um ano. A videira mudou todo mundo q
 
 **Feéricos das três cortes que beberam no banquete da coroação.** Da Corte de Prata e da Corte do Espinho sobrou quase ninguém: uns poucos centos, contados numa manhã só. Todos esses beberam. Da Maré sobrou metade, e muitos dessa metade beberam também. A pele tomou a cor do vinho na mesma noite, e de manhã já eram outro povo. São elegantes, ansiosos, e ainda se confundem na hora de dizer a que corte pertencem.
 
-Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a própria pele. Uma vez por mês, alguém acorda na cama de infância, na corte antiga, sem saber como andou até lá. A casa costuma estar vazia. Ninguém comenta. Quem foi da Prata reconhece quem foi da Prata pelo jeito de contar as pessoas de uma sala antes de sentar.
+Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a própria pele. Uma vez por mês, alguém acorda na cama de infância, na corte antiga, sem saber como andou até lá. A casa costuma estar vazia. Ninguém comenta. Quem foi da Prata reconhece quem foi da Prata pelo jeito de contar as pessoas de uma sala antes de sentar. Quando os primeiros filhos nasceram roxos, todos entenderam que não tinha volta.
 
 - **Brinde.** Uma vez por banquete, quando você ergue a taça, todos na sala precisam responder ou explicar por que não.
 - **Meia asa.** Você plana, não voa. Queda nunca lhe faz Corte.
@@ -181,7 +181,7 @@ Vivem nas ruas novas em volta do palácio e mandam fazer roupa que combine com a
 
 **Feéricos da Maré que recusaram a taça.** A taça passou de mão em mão no banquete da coroação. Eles a seguraram, olharam o vinho e a devolveram cheia. Só que recusar um brinde também é um brinde: o que não entrou pela boca entrou pela mão. Azedaram. Envelhecem, o que pra uma fada é novidade, e encaram isso com o humor de quem perdeu a casa e guardou a chave. Cabelo branco, língua afiada, memória perfeita.
 
-São quase todos gente da Maré, que foi morar no gelo, longe do mar, pra não ver o que o mar virou. Moram com livros. Dizem que é melhor assim, porque alguém precisa lembrar de como era. Cozinham muito bem e por orgulho nunca elogiam o próprio prato.
+São quase todos gente da Maré, que foi morar no gelo, longe do mar, pra não ver o que o mar virou. Moram com livros. Dizem que é melhor assim, porque alguém precisa lembrar de como era. Cozinham muito bem e por orgulho nunca elogiam o próprio prato. Os filhos nascem de cabelo branco e com opinião.
 
 - **Azedar.** Uma vez por ato, cancele o efeito de um gole de vinho de alguém que você vê.
 - **Eu estava lá.** Pergunte ao mestre um fato verdadeiro sobre as três cortes, uma vez por banquete.
@@ -253,7 +253,7 @@ São uns quatro mil, e não param de aparecer: toda semana alguém tira o chapé
 
 **Os humanos que restaram, e todos os antigos androides.** A guerra levou muita gente, e foi entre os humanos que levou mais. A cura oferecida aos feridos era um ramo da videira na carne, que fecha o corte e floresce em março. Funcionou. Quem não aceitou não passou do inverno. **Até onde se sabe, todo humano vivo tem um ramo**, menos um, e esse usa coroa. Os androides fizeram fila por conta própria: mil e duzentos, em três dias. Queriam alguma coisa que crescesse. O ramo também escuta, mas isso ninguém leu na bula.
 
-São a maioria do continente, e quem faz o pão. O ramo tem gosto próprio: escolhe música, vira pro sol, reclama de casaco. Os que nasceram humanos escondem a flor na primeira semana e depois param. Os que foram fabricados fazem o contrário: mostram a todo mundo, na rua, a primeira folha.
+São a maioria do continente, e quem faz o pão. O ramo tem gosto próprio: escolhe música, vira pro sol, reclama de casaco. Os que nasceram humanos escondem a flor na primeira semana e depois param. Os que foram fabricados fazem o contrário: mostram a todo mundo, na rua, a primeira folha. As crianças já nascem com um broto atrás da orelha.
 
 - **Poda.** Uma vez por banquete, arranque um broto e recupere 2 de Corpo.
 - **Gente comum.** Em meio a criados, guardas ou povo, ninguém nota você até você querer.
@@ -433,7 +433,7 @@ Três coisas são certas, e muita gente já perdeu dinheiro duvidando:
 
 **Mascates que beberam no dia da coroação.** Eram filhos de goblin com humano, altos demais pros Tralhares, vendedores de estrada com uma mala nas costas. Beberam pra fechar negócio. O vinho procurou neles o que havia de mais antigo e achou árvore. São a forma mais poderosa que aquele sangue pode tomar: **corpo de árvore sagrada**, com três metros de altura e runas de Ogham fundas na casca, que ninguém entalhou. Pelas fendas da madeira sai luz.
 
-A luz é a força da terra passando por dentro deles. Os velhos usam uma palavra velha, *awen*: a centelha de que vêm a vida e a música. Dourada ou branco-azulada quando estão em paz; **esmeralda ou violeta quando lutam**, e aí convém sair da frente. Na cabeça, os galhos se torceram em galhada de cervo, com folhas que brilham e não caem. Há quem se ajoelhe, porque existe um deus antigo com aquela silhueta, senhor das florestas. Eles ficam sem jeito. Ainda perguntam o preço de tudo e ainda dão desconto a criança. São duzentos e sete.
+A luz é a força da terra passando por dentro deles. Os velhos usam uma palavra velha, *awen*: a centelha de que vêm a vida e a música. Dourada ou branco-azulada quando estão em paz; **esmeralda ou violeta quando lutam**, e aí convém sair da frente. Na cabeça, os galhos se torceram em galhada de cervo, com folhas que brilham e não caem. Há quem se ajoelhe, porque existe um deus antigo com aquela silhueta, senhor das florestas. Eles ficam sem jeito. Ainda perguntam o preço de tudo e ainda dão desconto a criança. São duzentos e sete. Os filhos nascem do tamanho de um vaso, com uma folha acesa e uma runa só.
 
 - **Aura de awen.** Uma vez por ato, acenda. Dourada: um aliado recupera 2 Cortes. Violeta: até o fim da cena, você tem 2 dados a mais em Lâmina, e todo golpe seu faz 1 Corte a mais.
 - **Corpo de árvore sagrada.** Tire 1 do Dano de todo golpe. Você tem 1 quadrado a mais de Corpo.
@@ -475,7 +475,7 @@ A luz é a força da terra passando por dentro deles. Os velhos usam uma palavra
 
 **Goblins e hobgoblins que beberam no dia da coroação.** Foram dormir com um metro e pouco e acordaram com dois e meio, cobertos de pelo cor de ferrugem, com orelha de morcego, garra e uma voz que faz tremer a louça. Os que eram goblins continuam rápidos. Os que eram hobgoblins continuam em fila, só que a fila agora ocupa a rua. Por dentro, nada mudou, e essa é a parte difícil.
 
-Ninguém avisa a um goblin de dois metros e meio que ele não cabe mais no duto. Ficam presos com frequência. Formaram a guarda de honra do Mercado da Rolha, onde são ótimos: assustam sem querer e pedem desculpa por querer. Muitos dormem encolhidos, por hábito. À noite, com a janela aberta, andam sem fazer barulho nenhum, e isso sim dá medo.
+Ninguém avisa a um goblin de dois metros e meio que ele não cabe mais no duto. Ficam presos com frequência. Formaram a guarda de honra do Mercado da Rolha, onde são ótimos: assustam sem querer e pedem desculpa por querer. Muitos dormem encolhidos, por hábito. À noite, com a janela aberta, andam sem fazer barulho nenhum, e isso sim dá medo. Os filhos já nascem bugbears, e os avós goblins os carregam com orgulho e dor nas costas.
 
 - **Sair do escuro.** Se atacar antes de ser visto, o primeiro golpe faz 2 Cortes a mais.
 - **Braço comprido.** Você alcança três metros, e carrega uma pessoa em cada um sem perder o passo.
@@ -493,7 +493,7 @@ Ninguém avisa a um goblin de dois metros e meio que ele não cabe mais no duto.
 
 **Bichos-papões que beberam no dia da coroação.** Moravam em armário e viviam do medo de criança. Beberam, e o armário não fechou mais. Têm três metros de altura e quase isso de largura, presas de javali, pele cor de ameixa e uma barriga que responde quando falam com ela. O medo já não os alimenta. Agora é comida mesmo, em quantidade, e descobriram que adoram cozinhar.
 
-As melhores cozinhas do Jardim têm um ogro no fogão. Sentam-se à cabeceira porque é onde cabem. Guardam da vida antiga um talento: sabem do que cada pessoa tem medo, e usam isso pra escolher a sobremesa certa. **Não resta nenhum bicho-papão**, dizem, e se corrigem: um não bebeu. Ninguém sabe onde ele foi parar, e quando se pergunta, o ogro abaixa o fogo.
+As melhores cozinhas do Jardim têm um ogro no fogão. Sentam-se à cabeceira porque é onde cabem. Guardam da vida antiga um talento: sabem do que cada pessoa tem medo, e usam isso pra escolher a sobremesa certa. **Não resta nenhum bicho-papão**, dizem, e se corrigem: um não bebeu. Ninguém sabe onde ele foi parar, e quando se pergunta, o ogro abaixa o fogo. Filho de ogro nasce ogro, e com fome.
 
 - **Do que você tem medo.** Olhe pra alguém e saiba do que essa pessoa mais tem medo. Uma vez por ato. Dizer em voz alta faz 2 Manchas.
 - **Montanha.** Você tem 2 quadrados a mais de Corpo e conta como duas pessoas pra segurar, empurrar ou bloquear.
@@ -511,7 +511,7 @@ As melhores cozinhas do Jardim têm um ogro no fogão. Sentam-se à cabeceira po
 
 **Gremlins que beberam no dia da coroação.** Eram os menores de todos, orelhudos, nervosos, inimigos de qualquer coisa com engrenagem. O vinho lhes deu o contrário: três metros de granito e quartzo, musgo no ombro, um passo que se sente no estômago. Pensam devagar pela primeira vez na vida e estão achando muito bom.
 
-Ficam parados por horas, encantados com o silêncio que há dentro de uma pedra. Os taceiros os adoram, porque nunca esbarram em nada. As máquinas ainda param quando um deles chega perto, só que agora por respeito. Viram estátua ao sol se quiserem, e não se quiserem também não. Visitam, uma vez por mês, um casal muito velho que mora numa oficina, e levam o banco de sentar.
+Ficam parados por horas, encantados com o silêncio que há dentro de uma pedra. Os taceiros os adoram, porque nunca esbarram em nada. As máquinas ainda param quando um deles chega perto, só que agora por respeito. Viram estátua ao sol se quiserem, e não se quiserem também não. Visitam, uma vez por mês, um casal muito velho que mora numa oficina, e levam o banco de sentar. Os filhos nascem de pedra, mornos como pão, e levam dois dias pra começar a chorar.
 
 - **Granito.** O primeiro Corte de cada rodada não entra.
 - **Mão pesada nas coisas.** Encoste numa máquina, fechadura ou relógio: ele para até você ir embora.
@@ -529,7 +529,7 @@ Ficam parados por horas, encantados com o silêncio que há dentro de uma pedra.
 
 **Os trinta filhos de urutau com pálido.** Os urutaus viam tudo e foram mortos por isso, até o último. Dos pálidos sobrou um. Mas havia trinta pessoas que eram filhas dos dois povos: tinham bico, não tinham olhos e viviam de vigiar a noite pelos outros. Foram à coroação de luto. Beberam em pé, em silêncio, a mesma taça. De manhã tinham **plumagem de luar, asas que não fazem som e, no rosto que era cego, um disco prateado que enxerga o que já passou**. Ficaram no meio do caminho: andam como gente, vestem casaco e têm mão de segurar xícara. A cabeça, o bico, as penas e os pés são de ave.
 
-São trinta. Todos se conhecem, e nenhum dorme longe dos outros mais de uma lua. Cumprem duas tradições inteiras com trinta pessoas: de dia viram galho, como os avós de um lado; de noite escutam, como os avós do outro. Guardam o último depoimento dos urutaus, decorado, em trinta partes. Só dá pra ouvi-lo com todos na sala.
+São trinta. Todos se conhecem, e nenhum dorme longe dos outros mais de uma lua. Cumprem duas tradições inteiras com trinta pessoas: de dia viram galho, como os avós de um lado; de noite escutam, como os avós do outro. Guardam o último depoimento dos urutaus, decorado, em trinta partes. Só dá pra ouvi-lo com todos na sala. Há três crianças a caminho. Serão noitibós também, e os trinta discutem os nomes toda noite.
 
 - **Olho de lua.** Olhando um lugar no escuro, veja a última coisa importante que aconteceu ali. Uma vez por ato.
 - **Asa sem som.** Você voa no escuro, sem ruído, por quanto tempo quiser. Imóvel, passa por galho, viga ou enfeite.
@@ -843,7 +843,17 @@ A perda do mundo chegou lá em cima como silêncio: paravam de responder às can
 
 </div>
 
-**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de enxertado com eco não tem filhos. Mistura não herda a mudança do banquete: filho de bugbear nasce goblin, e isso tem sido uma alegria nas maternidades. Em todas as outras misturas, é só questão de coragem.
+**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Em quase todas, é só questão de coragem.
+
+**A mudança do banquete é definitiva e passa pros filhos.** Os povos novos são povos de verdade, como qualquer outro:
+
+| Os pais | Quem nasce |
+|---|---|
+| **Do mesmo povo novo** | Desse povo, inteiro. Filho de bugbear com bugbear nasce **bugbear** |
+| **De um povo novo com qualquer outro** | **Híbrido**, com um traço de cada lado, como em toda mistura |
+| **Goblin com goblin** | Goblin. Quem não bebeu naquele dia não tem o que passar |
+
+**Enxertado com eco não gera filhos.** É a única mistura que não gera.
 
 **Com suricato, a conta é outra.** O sangue deles ganha sempre. Filho de suricato com qualquer povo nasce **suricato** ou, no mínimo, **meio-suricato**. Na dúvida, role 1d6: de 1 a 4, suricato; 5 ou 6, meio. Vale também pros filhos do meio-suricato. Nunca se viu nascer um que não ficasse em pé.
 

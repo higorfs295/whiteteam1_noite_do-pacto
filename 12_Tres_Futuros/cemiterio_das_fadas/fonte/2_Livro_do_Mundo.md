@@ -49,6 +49,26 @@ Chamavam-no **o Enjeitado**, ou Quebranto, ou coisa pior. Tinha garras nas duas 
 | **Dá pra voltar?** | Depois que acorda, ninguém voltou. Antes, às vezes: veja o Chá de Nome |
 | **E mudar?** | Mudam. Os que ficaram muito tempo presos, molhados, salgados ou juntos já não parecem convivas. Fuja primeiro, descreva depois |
 
+## Como foi que aconteceu
+
+Cada abrigo conta de um jeito. Esta é a versão em que quase todos concordam, copiada do caderno de uma professora.
+
+**Outono de 413.** Sumiu gente. Primeiro nas estradas, depois nas vilas da beira. Os que voltavam vinham fortes, calados e com fome. As famílias ficaram felizes por uma noite.
+
+**Primavera de 414.** As cortes fecharam a fronteira pra que ninguém de fora soubesse, e brigaram entre si pra saber de quem era a culpa. Meia cidade lutava contra a outra meia, com convivas entrando pelas duas pontas. Ysolde de Prata tentou reunir as três. Conseguiu por onze dias. A última ordem dela chegou a todas as casas, em todas as línguas: *corram*.
+
+**415.** O mundo inteiro declarou guerra. Vieram navios, trens e gente que nunca tinha visto neve. Empilharam o deserto de sal num muro de quatrocentos quilômetros. Pela primeira vez se comeu bem no Domínio, porque o exército trouxe cozinha. Os soldados davam chocolate às crianças e perguntavam quanto tempo ia durar.
+
+**Inverno de 416.** Quatro avenidas, uma noite. O dono dos mortos caiu ao amanhecer. Comemorou-se por quatro minutos. O muro recuou de manhã, recuou à tarde e recuou à noite. Quem estava em Marco Zero viu as costas dos outros indo embora.
+
+**Verão de 417.** Os convivas foram vistos entrando no mar. Andando. Ninguém conta quantos.
+
+**Agora.** O primeiro inverno em que ninguém vem. A neve é cinza, e há crianças que acham que neve é assim.
+
+### O que se diz de quem fez isso
+
+Todo abrigo tem um culpado: as cortes, a Liga, a Serra, um grupo de aventureiros que o teria visto antes e fugido. **Essa última é a que mais se repete.** Teria sido num casebre, no começo de tudo. Ninguém sabe o nome deles. Há quem procure.
+
 ## Lá fora
 
 **Não sabemos.** O Deserto de Sal-Estático sempre estragou rádio, e agora ele é um muro à nossa volta. O que se tem é isto:
@@ -75,7 +95,39 @@ Toca de seis em seis horas, numa frequência só:
 
 > "Aqui é a Liga. Permaneçam onde estão. Mantenham silêncio. O resgate está a caminho." *(tosse)* "Aqui é a Liga."
 
-## Quem mora do lado de cá
+## Quem ainda está aqui
+
+Dezessete povos têm alguém vivo do lado de cá do muro, ou quase vivo, ou morto com bons modos. Este capítulo é o que um sabe do outro depois de dividir a sopa. Traços e pesos, pra montar personagem, ficam no *Livro do Jogador*. As contas são da Escola da Turma, feitas no quadro, com giz, e alguém as corrige pra menos toda semana.
+
+{{QUEMEQUEM}}
+
+### Os que a guerra fez
+
+{{POVOS restou}}
+
+### Os que já estavam aqui
+
+{{POVOS antigo}}
+
+<div class="larga">
+
+### Filhos de dois povos
+
+Nasceu gente no meio disso. Uma criança de dois povos puxa **um traço de cada lado**, e os abrigos lhes dão apelido porque nome, aqui, se guarda.
+
+| Apelido | De quem com quem | Como é |
+|---|---|---|
+| **Toco-de-vela** | Apagado com restante | Acende quando ri. As mães aprenderam a contar piada só de dia |
+| **Trinco** | Ferrenho com restante | Abre o que os outros trancam. Começa aos dois anos |
+| **Pé-de-cova** | Coveiro com ferrenho | Cava reto. Discute com a parede e ganha |
+| **Bolso** | Goblin com quem for | Tem sempre alguma coisa na mão. Era sua |
+| **Ombrinho** | Feral com restante | Morde quando sonha. Dorme no meio, e ninguém tem frio |
+
+Restante com eco não tem filhos. Muitos criam os dos outros, e são bons nisso.
+
+</div>
+
+## Os grupos do lado de cá
 
 {{FACCOES}}
 
@@ -133,7 +185,64 @@ Não estão no mapa porque pediram. Cada um tem um sinal na porta, uma coisa pra
 | **Aniversário** | Uma vela, apagada com o dedo |
 | **Domingo** | Existe. Alguém marcou num calendário, e ninguém ousa parar |
 
+<div class="larga">
+
+### O que se come
+
+| O quê | De onde | O que se diz |
+|---|---|---|
+| **Sopa** | De tudo | Se perguntar o que tem, lava a panela |
+| **Hortaliça de barca** | A *Sem Pressa*, quando passa | Custa calma. Não corra no cais |
+| **Cogumelo** | Toca Grande | Os coveiros sabem quais. Você não |
+| **Conserva da Liga** | Marco Zero, ou o lixo de Marco Zero | Validade: 419. Já é otimismo |
+| **Pão de bolota** | Mata dos Corvos | Trocado por botão |
+| **Carne macia e barata** | O Açougue do Quatorze | Não |
+
+</div>
+
+### No que se acredita
+
+Ninguém tem padre, e cada canto reza de um jeito. Três costumes se espalharam por todos os abrigos, e ninguém lembra quem começou.
+
+- **O prato a mais.** Põe-se um, vazio, virado pra baixo. É pra quem ainda pode chegar. Virado pra cima, chama outra coisa.
+- **O nome na terra.** Escreve-se com o dedo o nome de quem se perdeu, na soleira. Quem pisa pede desculpa.
+- **A vela de dedo.** Uma chama, um pedido, e se apaga com o dedo antes de terminar de pedir. O resto do pedido fica por conta de alguém.
+
+<div class="larga">
+
+### Um ano aqui dentro
+
+| Quando | O que muda |
+|---|---|
+| **Inverno** | A neve abafa passo: o seu e o deles. Vai-se mais longe e volta-se menos |
+| **Degelo** | O que dormiu no gelo acorda molhado. Ninguém sai por duas semanas |
+| **Primavera** | Os rebrotados florescem. Faz-se o que se adiou: casamento, telhado, enterro |
+| **Verão** | Cheiro. Eles andam de dia. Os canais baixam e se vê o fundo |
+| **Outono** | Junta-se tudo. Cada abrigo decide, numa noite só, se aceita mais alguém. É a pior noite do ano |
+
+</div>
+
+<div class="larga">
+
+### O que se anda vendo
+
+Fora os convivas comuns, há coisas que as crianças da Turma desenham na parede. Os nomes são delas.
+
+| Nome | O desenho | O recado embaixo |
+|---|---|---|
+| **Nó de Gente** | Muitos braços, uma porta | *não ajuda a desatar* |
+| **Espia-Muro** | Um pescoço que não cabe na folha | *se você vê ele ele já viu* |
+| **Salgado** | Todo riscado de branco | *não deixa ele encostar* |
+| **Encharcado** | Redondo, com um peixe | *barulho de bota* |
+| **Carroça de Buscar** | Uma lanterna e uma sineta | *não é sorvete* |
+| **A Fila** | Quarenta bonecos iguais, e a folha acabou | *não entra nem pra perguntar* |
+| **O Sineiro** | Uma torre andando | *CORRE* |
+
+</div>
+
 ## Palavras novas
+
+<div class="larga">
 
 | Diz-se | Quer dizer |
 |---|---|
@@ -145,3 +254,5 @@ Não estão no mapa porque pediram. Cada um tem um sinal na porta, uma coisa pra
 | **Terça-feira** | Nunca. É o dia em que a frota prometeu voltar |
 | **Lá fora** | Qualquer coisa boa em que não se quer pensar |
 | **Trezentos e treze** | O próximo. A esperança, em geral |
+
+</div>

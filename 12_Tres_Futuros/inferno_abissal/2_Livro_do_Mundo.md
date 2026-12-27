@@ -35,6 +35,33 @@ Isso é um dia bom.
 | 431 | Decreto: *o assunto dos povos antigos está encerrado*. Há festa. É proibido faltar |
 | 440 | Agora. Ainda há quem cante |
 
+## Como o mundo caiu
+
+A escola ensina em uma frase: *ele chamou, e o mundo veio*. A Escola do Antes, na Última Varanda, leva dois anos.
+
+**413 e 414. O silêncio.** Um grupo de heróis fugiu de um casebre, e nada aconteceu. Foi o melhor ano de que se tem memória: colheita grande, casamento, ponte nova. No outono de 414 os heróis foram dormir, cada um na sua cama. De manhã havia uma vela e uma tigela limpa em cada soleira. Quase ninguém ligou uma casa à outra.
+
+**415. O segundo nome.** O velho imperador das fadas morreu, disseram, de indisposição. Um homem que ninguém conhecia sentou-se na cadeira e pediu um caderno. A primeira linha foi Ysolde de Prata. Ela leu a própria sentença em voz alta, e quem estava lá diz que corrigiu uma vírgula.
+
+**416. A Boca.** Três batidas no chão da praça. As torres desceram inteiras, com as luzes acesas. Do buraco saiu primeiro o calor, depois a música, depois o exército: escorpiões com fogo nas juntas, coisas cegas que voavam, soldados em chamas marchando no compasso de uma guerra de que ninguém lembrava. Na segunda leva subiram os papa-tripas. Naquela noite as Espinhas cresceram sobre o mar.
+
+**416 a 430. As terras, uma a uma.** Ele nunca chegava com o exército na frente. Primeiro mandava uma pergunta a alguém importante: *o que você mais quer?*
+
+| Terra | Caiu em | Como |
+|---|---|---|
+| **A Serra** | 416 | Em dois meses. Foi a única a quem ele não perguntou nada |
+| **As Varandas** | 416, na mesma estação | Numa manhã, o coro parou no meio. Trinta ilhas desceram. Quatro cortaram a corrente |
+| **O Mar** | 417 | Começou a esquentar numa segunda. No nono dia, os peixes saíram andando |
+| **Urrana** | 419 | Três anos de caçada, e então as doze matilhas acordaram uma |
+| **O Areal** | 424 | Por herança. O papel estava em ordem |
+| **Os Tralhares** | 426 | Por compra. Ninguém lembra de ter vendido |
+| **Vértice** | 428 | Por atualização. Quem estava acordado clicou em aceito |
+| **A Fundura** | 430 | Por voto. Faltavam duzentos votos pra dizer não |
+
+**431. O encerramento.** O império decretou que não havia mais fada, ferrenho nem humano no mundo, e deu uma festa. Foi nessa noite que três grupos que não se conheciam pregaram o mesmo papel em três cidades. Dizia: *presente*.
+
+**440. Agora.** A geração que nasceu depois já tem filhos. Ela não lembra de nada, e é ela que está perguntando.
+
 ## As três Listas
 
 Ele tinha um caderno. No caderno, antes de ser imperador, já havia nomes: quem assinou o exílio, quem fechou a porta, quem riu. Quando a Boca abriu e o exército subiu, o caderno virou decreto. Quem tinha o mesmo sangue de alguém da lista entrou na lista.
@@ -132,6 +159,421 @@ São a polícia, o exército e o pesadelo. Subiram da Raiz em 416, na segunda le
 
 **Quem os ouve.** Só um povo sabe, antes de todo mundo, que eles vêm: os **danados**. Escutam os dedos no telhado a três ruas de distância. Por isso, em bairro pobre, quando uma pessoa sem cabelo para de falar no meio da frase, a rua inteira para também. O império paga bem por um danado, vivo ou não. Ninguém vende.
 
+## Os povos
+
+Quem anda na rua, em 440, é gente que não existia antes ou que não morava em cima. O império os trata como raças novas, criadas por ele, e numera as vagas de ônibus por povo. Este capítulo é a outra versão. Traços e pesos, pra montar personagem, ficam no *Livro do Jogador*. As contas são da resistência, e por isso estão erradas de propósito em algum lugar.
+
+<table class="galeria">
+<tr><td><img src="arte/cinzento.png" alt="" height="80"><br><b>Cinzentos</b></td><td><img src="arte/desasado.png" alt="" height="80"><br><b>Desasados</b></td><td><img src="arte/chifrudo.png" alt="" height="80"><br><b>Chifrudos</b></td><td><img src="arte/semnome.png" alt="" height="80"><br><b>Sem-nome</b></td><td><img src="arte/ferrolho.png" alt="" height="80"><br><b>Ferrolhos</b></td><td><img src="arte/coleirado.png" alt="" height="80"><br><b>Coleirados</b></td><td><img src="arte/danado.png" alt="" height="80"><br><b>Danados</b></td></tr>
+<tr><td><img src="arte/foleiro.png" alt="" height="80"><br><b>Foleiros</b></td><td><img src="arte/escaldado.png" alt="" height="80"><br><b>Escaldados</b></td><td><img src="arte/calado.png" alt="" height="80"><br><b>Calados</b></td><td><img src="arte/penhorado.png" alt="" height="80"><br><b>Penhorados</b></td><td><img src="arte/remendo.png" alt="" height="80"><br><b>Remendos</b></td><td><img src="arte/raizeiro.png" alt="" height="80"><br><b>Raizeiros</b></td><td><img src="arte/salamandro.png" alt="" height="80"><br><b>Salamandros</b></td></tr>
+<tr><td><img src="arte/sanguino.png" alt="" height="80"><br><b>Sanguinos</b></td><td><img src="arte/vertebro.png" alt="" height="80"><br><b>Vértebros</b></td><td><img src="arte/candil.png" alt="" height="80"><br><b>Candis</b></td><td><img src="arte/visgo.png" alt="" height="80"><br><b>Visgos</b></td><td><img src="arte/larvo.png" alt="" height="80"><br><b>Larvos</b></td></tr>
+</table>
+
+| Povo | De onde veio | Onde vive |
+|---|---|---|
+| **Cinzentos** | Descendem dos humanos | Província das Cinzas e bairros de cota em toda cidade |
+| **Desasados** | Descendem dos feéricos | Penhasco das Asas e telhados altos |
+| **Chifrudos** | Descendem dos ferrenhos | Marca dos Chifres e quartéis |
+| **Sem-nome** | Podem ter sido qualquer um | Corredores da Casa dos Nomes e qualquer multidão |
+| **Ferrolhos** | Descendem dos nomeados | Portas que não dão pra lugar nenhum, na Casa dos Nomes |
+| **Coleirados** | Descendem dos ferais | Urrana das Cinzas, na marcha, e nas matas, fugidos |
+| **Danados** | Descendem de quem tinha a mordida | Porões forrados de feltro, em bairro pobre |
+| **Foleiros** | Descendem dos goblins | Dutos dos Tralhares, em qualquer lugar com chaminé |
+| **Escaldados** | Descendem dos mareanos | Lago de Vidro Quente e cais do Mar que Ferve |
+| **Calados** | Descendem dos alísios | Varandas Caídas e a Última Varanda |
+| **Penhorados** | Descendem dos teiús | O Areal, sobretudo no Piquete dos Reis |
+| **Remendos** | Descendem de androides, ciborgues e bis | Zona Sem Sinal, em Vértice |
+| **Raizeiros** | Vêm da casca da Raiz | As Raízes de Fora |
+| **Salamandros** | Vêm do primeiro andar, o Forno | Lago de Vidro Quente |
+| **Sanguinos** | Vêm do segundo andar, a Garganta | Sótãos, com aluguel em dia |
+| **Vértebros** | Nasceram das Espinhas | Embaixo das Espinhas |
+| **Candis** | Vêm do terceiro andar, o Cemitério Aceso | Onde estiver escuro demais |
+| **Visgos** | Vêm das paredes, entre um andar e outro | Enfermarias, caves e um cofre na Última Varanda |
+| **Larvos** | Vêm de onde as coisas acabam | Covas, criptas e porões de hospital |
+
+### Os derivados
+
+Netos do mundo de antes. Doze povos, e cada um guarda um gesto que prova de onde veio.
+
+<div class="entrada povo">
+
+### Cinzentos
+
+<img src="arte/cinzento.png" alt="Cinzento" align="right" height="150">
+
+*Descendem dos humanos.*
+
+Os avós assinaram um papel pra ficar vivos. O papel dizia *outra coisa*, no lugar de *humano*, e a cinza das minas fez o resto em duas gerações. O império os exibe como prova de que ninguém foi exterminado.
+
+- **Onde vivem.** Província das Cinzas e bairros de cota em toda cidade.
+- **Quantos são.** Milhões. São a mão de obra do império.
+- **Corpo.** Pele cor de fogão apagado, voz rouca. Um corte neles esfarela. Os olhos continuam castanhos, verdes, azuis, e é por isso que baixam a cabeça.
+- **Entre si.** Seis por quarto, turno de doze horas, um caderno de receitas escondido. Ensinam aos filhos uma receita, um palavrão e uma música, sempre nessa ordem.
+- **Com os outros.** Parecem obedientes. Quem mora perto sabe que o trem descarrila sempre no mesmo dia.
+
+</div>
+
+<div class="entrada povo">
+
+### Desasados
+
+<img src="arte/desasado.png" alt="Desasado" align="right" height="150">
+
+*Descendem dos feéricos.*
+
+São netas das fadas que entregaram as asas. O império esperava que a raça acabasse ali, por vergonha. Elas fizeram um mosteiro na beira do abismo e passaram a pular.
+
+- **Onde vivem.** Penhasco das Asas e telhados altos.
+- **Quantos são.** Uns trinta mil.
+- **Corpo.** Altas, de osso leve, com duas marcas abertas nas costas que sentem o vento antes de todo mundo.
+- **Entre si.** Costuram, rezam de pé e treinam queda. Uma menina ganha o nome no dia do primeiro pulo. Ninguém toca nas costas de ninguém.
+- **Com os outros.** Com os chifrudos há uma dívida que nenhum dos lados consegue calcular. Com os calados há amizade imediata.
+
+</div>
+
+<div class="entrada povo">
+
+### Chifrudos
+
+<img src="arte/chifrudo.png" alt="Chifrudo" align="right" height="150">
+
+*Descendem dos ferrenhos.*
+
+Filhos das mães que marcharam pela beira da Boca, em 416. O exército levou as crianças e devolveu os berços. Cresceram ouvindo que o imperador era pai deles. Metade ainda espera que ele apareça num aniversário.
+
+- **Onde vivem.** Marca dos Chifres e quartéis.
+- **Quantos são.** Uns vinte mil, quase todos com farda. Oito mil só na Marca.
+- **Corpo.** Vermelhos, largos, com chifre que cresce torto se a pessoa mente muito. O osso tem minério e tine.
+- **Entre si.** Marcham, comem em pé e batem dois dedos na mesa antes de prometer. Os avós veem isso, engolem em seco e perguntam se querem mais café.
+- **Com os outros.** São a farda que ocupa a sua rua. Também são o soldado que olha pro lado quando a criança corre.
+
+</div>
+
+<div class="entrada povo">
+
+### Sem-nome
+
+<img src="arte/semnome.png" alt="Sem-nome" align="right" height="150">
+
+*Podem ter sido qualquer um.*
+
+Perderam o nome letra por letra: por imposto, por castigo, por atraso. Continuam sendo alguém. O resto do mundo é que não consegue segurar a informação.
+
+- **Onde vivem.** Corredores da Casa dos Nomes e qualquer multidão.
+- **Quantos são.** Ninguém consegue contar.
+- **Corpo.** O olho escorrega. Quem os descreve diz a roupa.
+- **Entre si.** Trocam apelidos em vez de aliança. Os filhos nascem com rosto e com nome, e os pais passam horas só olhando.
+- **Com os outros.** São ignorados até dentro de casa. A resistência descobriu que isso serve pra atravessar uma cidade inteira.
+
+</div>
+
+<div class="entrada povo">
+
+### Ferrolhos
+
+<img src="arte/ferrolho.png" alt="Ferrolho" align="right" height="150">
+
+*Descendem dos nomeados.*
+
+Trancavam gavetas. Passaram vinte anos ouvindo nomes sussurrando no escuro, até que um deles abriu sozinho e saiu andando. Os outros foram aprendendo.
+
+- **Onde vivem.** Portas que não dão pra lugar nenhum, na Casa dos Nomes.
+- **Quantos são.** Perto de trezentos.
+- **Corpo.** Cadeado, trinco ou fechadura com braços e pernas. A chave verdadeira existe em algum lugar, e isso lhes tira o sono.
+- **Entre si.** Dormir destrancado ao lado de alguém é o maior voto que fazem.
+- **Com os outros.** Guardam o que lhes pedirem e não perguntam. Descendem dos nomeados de antes, e os poucos objetos velhos que ainda falam os chamam de sobrinhos.
+
+</div>
+
+<div class="entrada povo">
+
+### Coleirados
+
+<img src="arte/coleirado.png" alt="Coleirado" align="right" height="150">
+
+*Descendem dos ferais.*
+
+Nasceram com a coleira já fechada. A Matilha Única marcha dia e noite, e quem nasceu nela aprende o passo antes de aprender a andar. Os velhos contam que havia doze matilhas e que elas discutiam. As crianças acham que é mentira de velho.
+
+- **Onde vivem.** Urrana das Cinzas, na marcha, e nas matas, fugidos.
+- **Quantos são.** Quarenta mil na Matilha. Uns mil fora dela.
+- **Corpo.** Fera o tempo todo. Uma coleira de ferro e prata cresceu pra dentro do pescoço. Quando a matilha uiva, a boca deles abre sozinha.
+- **Entre si.** Dormem encostados. Os desertores dançam fora do ritmo, por treino e por alegria.
+- **Com os outros.** Quem os vê marchando fecha a janela. Quem os vê dançando costuma abrir a porta.
+
+</div>
+
+<div class="entrada povo">
+
+### Danados
+
+<img src="arte/danado.png" alt="Danado" align="right" height="150">
+
+*Descendem de quem tinha a mordida.*
+
+Havia gente mordida: uns pelos lobos, outros pelas garras do imperador, nos anos em que ele ainda caçava. Estavam trancados por quem os amava. Quando a Boca se abriu, o bafo de baixo passou por debaixo da porta e a doença terminou de outro jeito.
+
+- **Onde vivem.** Porões forrados de feltro, em bairro pobre.
+- **Quantos são.** Uns seis mil. O império paga por cada um.
+- **Corpo.** Nenhum pelo no corpo, veias grossas à vista, garras, presas. Ouvem a sua digestão.
+- **Entre si.** Falam baixo e andam descalços. Não há tranca em casa de danado. Os filhos nascem danados e carecas, e as mães usam abafador de lã nas orelhas deles durante um ano.
+- **Com os outros.** Param de falar no meio da frase, e a rua inteira para também. Já salvaram muito bairro assim. Ninguém os entrega.
+
+</div>
+
+<div class="entrada povo">
+
+### Foleiros
+
+<img src="arte/foleiro.png" alt="Foleiro" align="right" height="150">
+
+*Descendem dos goblins.*
+
+Duas gerações soprando a fornalha do Rei Catraca puseram um fole no peito dos goblins. O Rei achou eficiente. Eles acharam que dava pra fazer música.
+
+- **Onde vivem.** Dutos dos Tralhares, em qualquer lugar com chaminé.
+- **Quantos são.** Uns cem mil.
+- **Corpo.** Pequenos, encardidos, com um peito que abre e fecha como sanfona. Cada risada solta fuligem.
+- **Entre si.** Não têm nada, porque tudo tem dono, e assim inventaram o empréstimo eterno. Toda família guarda o caderno do que deve, pra ter o que queimar no inverno.
+- **Com os outros.** Sabem por onde passa cada cano do império. Contam a quem emprestar alguma coisa.
+
+</div>
+
+<div class="entrada povo">
+
+### Escaldados
+
+<img src="arte/escaldado.png" alt="Escaldado" align="right" height="150">
+
+*Descendem dos mareanos.*
+
+O mar ferveu, e quem não saiu a tempo endureceu. Dos mareanos ficou a língua acesa, que são luzes no rosto. Os pais a usavam pra namorar. Os filhos a usam pra contrabando, e um pouco pra namorar.
+
+- **Onde vivem.** Lago de Vidro Quente e cais do Mar que Ferve.
+- **Quantos são.** Uns quinze mil.
+- **Corpo.** Pele coral, em placas. As luzes acendem sem querer, por baixo.
+- **Entre si.** Moram com um balde por perto e um tio que ainda fala da água fria. Bebê escaldado nasce azul e fica coral no primeiro banho.
+- **Com os outros.** Sócios dos salamandros, com quem não combinam em nada, e que é justamente o que dá certo.
+
+</div>
+
+<div class="entrada povo">
+
+### Calados
+
+<img src="arte/calado.png" alt="Calado" align="right" height="150">
+
+*Descendem dos alísios.*
+
+Nasceram depois da Pausa, em ilhas penduradas por corrente. Cantar era crime antes de eles aprenderem a falar. Conversam com as mãos, com nós e com o cabelo, que não sabe guardar segredo.
+
+- **Onde vivem.** Varandas Caídas e a Última Varanda.
+- **Quantos são.** Uns vinte mil.
+- **Corpo.** Leves, de boca fina que quase não abre. O cabelo sobe com raiva e enrola com medo.
+- **Entre si.** Assobiam dentro do travesseiro. Embalam a ilha, à noite, pra as correntes tocarem, e toda ilha vizinha responde.
+- **Com os outros.** Os guardas acham que eles não têm nada a dizer. É o melhor disfarce do continente.
+
+</div>
+
+<div class="entrada povo">
+
+### Penhorados
+
+<img src="arte/penhorado.png" alt="Penhorado" align="right" height="150">
+
+*Descendem dos teiús.*
+
+Todo mundo no Areal nasce devendo ao mesmo herdeiro. Quem não tem o que dar dá a si mesmo, em prestações: um braço, a cauda, a sombra, o sono de quinta-feira.
+
+- **Onde vivem.** O Areal, sobretudo no Piquete dos Reis.
+- **Quantos são.** Uns trinta mil, menos as partes.
+- **Corpo.** Lagartos com lacre de ouro na parte que já não é deles. No vencimento, a parte vai embora andando.
+- **Entre si.** Sabem direito de cor. Têm um tio que está morrendo há nove anos por falta de licença e opina no almoço.
+- **Com os outros.** Se você tem um contrato com o império, procure um penhorado. Ele vai achar a vírgula.
+
+</div>
+
+<div class="entrada povo">
+
+### Remendos
+
+<img src="arte/remendo.png" alt="Remendo" align="right" height="150">
+
+*Descendem de androides, ciborgues e bis.*
+
+Fugiram da última atualização com o que deu pra carregar. Eram androides, ciborgues e cópias de gente. Hoje são consertados com osso, corda e prego de carroça, e param de contar quantos foram.
+
+- **Onde vivem.** Zona Sem Sinal, em Vértice.
+- **Quantos são.** Uns oito mil.
+- **Corpo.** Nenhum igual a outro. Um olho de vidro, uma mão de pau, um peito que toca rádio.
+- **Entre si.** Oficina é hospital, cartório e velório. Quando alguém para, cada peça ganha dono novo e uma frase sobre o antigo. Filho de remendo é montado pelos dois, e a discussão sobre o nariz dura um ano.
+- **Com os outros.** Dão peça a quem precisa. Só pedem que se diga a frase.
+
+</div>
+
+### Os de baixo
+
+Sete povos que moravam sob a Raiz. Uns vieram com o exército e desertaram. Outros só estavam em casa quando o teto se abriu.
+
+<div class="entrada povo">
+
+### Raizeiros
+
+<img src="arte/raizeiro.png" alt="Raizeiro" align="right" height="150">
+
+*Vêm da casca da Raiz.*
+
+Viviam pendurados do lado de baixo da Raiz, em silêncio, certos de que aquilo era o mundo. Quando ela virou do avesso, ficaram de pé pela primeira vez. Ainda acham exagerado.
+
+- **Onde vivem.** As Raízes de Fora.
+- **Quantos são.** Uns dez mil, e contam em anéis.
+- **Corpo.** Raiz trançada, com brasa no lugar do olho. Estalam quando pensam.
+- **Entre si.** Falam primeiro os mais fundos, isto é, os mais velhos. Uma resposta leva dias e costuma ser boa. Plantam uma muda pra cada pessoa de quem gostam.
+- **Com os outros.** Escondem fugitivos entre os galhos e não perguntam de quê. As patrulhas entram e mandam lembranças.
+
+</div>
+
+<div class="entrada povo">
+
+### Salamandros
+
+<img src="arte/salamandro.png" alt="Salamandro" align="right" height="150">
+
+*Vêm do primeiro andar, o Forno.*
+
+Subiram do Forno atrás do exército, por curiosidade. O exército foi embora marchando e eles ficaram porque o clima era ótimo. O império lhes mandou um rei. Usaram-no pra segurar uma porta.
+
+- **Onde vivem.** Lago de Vidro Quente.
+- **Quantos são.** Uns cinquenta mil, todos primos.
+- **Corpo.** Lagartos de magma, brilhantes, de barriga amarela. Molhados, ficam cinza e de mau humor.
+- **Entre si.** Famílias de quarenta a noventa, todas falando. Casam por aposta. O inverno é a grande paixão deles: fazem boneco de neve e choram quando derrete, sempre por culpa deles.
+- **Com os outros.** Contrabandeiam por esporte. Nenhum cobrador consegue chegar à porta.
+
+</div>
+
+<div class="entrada povo">
+
+### Sanguinos
+
+<img src="arte/sanguino.png" alt="Sanguino" align="right" height="150">
+
+*Vêm do segundo andar, a Garganta.*
+
+Vieram da Garganta, na primeira onda, pra beber o mundo. Na primeira cidade alguém lhes ofereceu cadeira. Ninguém tinha feito isso antes. Desertaram naquela tarde, em ordem alfabética.
+
+- **Onde vivem.** Sótãos, com aluguel em dia.
+- **Quantos são.** Uns três mil.
+- **Corpo.** Sem olhos, boca redonda com muitas fileiras, asa de couro dobrada como xale. Mãos muito bonitas.
+- **Entre si.** Têm um código com cento e doze artigos. O primeiro é *pergunte*. O último é *agradeça ao sair*. Os filhos treinam em laranja.
+- **Com os outros.** Bebem de bicho, de doador ou de quem mereceu. São enfermeiros excelentes, depois do susto.
+
+</div>
+
+<div class="entrada povo">
+
+### Vértebros
+
+<img src="arte/vertebro.png" alt="Vértebro" align="right" height="150">
+
+*Nasceram das Espinhas.*
+
+As pontes de osso cresceram em 416 e, no ano seguinte, deram cria. Ninguém sabe se de propósito. Eles a chamam de mãe e mandam recado, batendo na costela. Ela nunca respondeu. Uma vez mudou de lugar um dedo.
+
+- **Onde vivem.** Embaixo das Espinhas.
+- **Quantos são.** Uns mil e duzentos, nenhum com mais de vinte e quatro anos.
+- **Corpo.** Vértebra solta, com uma chama baixa correndo por dentro. Encaixam-se como querem.
+- **Entre si.** Desmontam-se pra dormir, cada um na sua caixa. De manhã há sempre uma troca. Um filho começa com uma vértebra dada por cada pai.
+- **Com os outros.** Cobram pedágio em história de estrada. Conhecem um caminho por dentro do osso e só o mostram a quem fez rir.
+
+</div>
+
+<div class="entrada povo">
+
+### Candis
+
+<img src="arte/candil.png" alt="Candil" align="right" height="150">
+
+*Vêm do terceiro andar, o Cemitério Aceso.*
+
+Foram feitos pra guiar soldado morto no Cemitério Aceso. Nunca tinham visto uma folga. Quando a primeira tropa saiu pela Boca, dezessete candis viraram à esquerda em vez de virar à direita. O resto veio atrás da luz.
+
+- **Onde vivem.** Onde estiver escuro demais.
+- **Quantos são.** Uns novecentos.
+- **Corpo.** Pequenos, pele preta e lisa, uma haste na testa com uma chama na ponta. A chama é a pessoa.
+- **Entre si.** Colecionam sombra. Pra ter um filho, dois encostam as chamas e esperam que uma terceira não se apague.
+- **Com os outros.** Andam na frente. É vocação e trauma. Não tussa.
+
+</div>
+
+<div class="entrada povo">
+
+### Visgos
+
+<img src="arte/visgo.png" alt="Visgo" align="right" height="150">
+
+*Vêm das paredes, entre um andar e outro.*
+
+Escorriam pelas paredes, entre um andar e outro, sem saber que eram alguém. Um deles encostou num soldado que chorava e aprendeu a palavra. Os outros aprenderam com ele.
+
+- **Onde vivem.** Enfermarias, caves e um cofre na Última Varanda.
+- **Quantos são.** Uns quatrocentos. Às vezes dois viram um, e depois voltam.
+- **Corpo.** Cor de mel queimado, translúcidos, com objetos queridos boiando dentro. Tomam a forma que a conversa pede.
+- **Entre si.** Aprendem por abraço. Dividem-se quando estão muito felizes, e cada metade insiste que a outra é a mais nova.
+- **Com os outros.** Limpam ferida, guardam segredo e não servem pra guerra. O império engarrafou um. A garrafa pediu demissão.
+
+</div>
+
+<div class="entrada povo">
+
+### Larvos
+
+<img src="arte/larvo.png" alt="Larvo" align="right" height="150">
+
+*Vêm de onde as coisas acabam.*
+
+Vêm de onde as coisas acabam. Lá embaixo eram os únicos que tratavam os mortos com cerimônia. Subiram porque os mortos daqui de cima estavam ficando sem ninguém.
+
+- **Onde vivem.** Covas, criptas e porões de hospital.
+- **Quantos são.** Uns dois mil.
+- **Corpo.** Brancos, roliços, mãos pequenas e olhos molhados. Usam guardanapo.
+- **Entre si.** Um dia param, fecham-se num casulo e saem com asa e sem memória. Por isso escrevem tudo e entregam a um amigo. Uma amizade com um larvo é um emprego.
+- **Com os outros.** Sabem quem foi cada osso. Nas vilas que perderam a lista, são eles que a refazem.
+
+</div>
+
+<div class="larga">
+
+### As misturas
+
+Vinte e quatro anos dão tempo de sobra. O império proíbe casamento entre povos, porque atrapalha o arquivo, e as crianças continuam nascendo. Um filho de dois povos puxa **um traço de cada lado**.
+
+| Apelido | De quem com quem | Como é |
+|---|---|---|
+| **Cabra-de-beiral** | Chifrudo com desasada | Chifre curto, duas marcas nas costas. Anda em parapeito sem olhar |
+| **Borralho** | Cinzento com salamandro | Cinza por fora, brasa por dentro. Nunca precisou de cobertor |
+| **Argolinha** | Foleiro com calado | Ri sem som. A fuligem sai em argola |
+| **Caldinho** | Escaldado com visgo | Transparente, com luz dentro. Todo mundo sabe como ele está |
+| **Ouvido-de-rua** | Danado com coleirado | Ouve a matilha a uma légua. É quem avisa a hora de atravessar |
+| **Parcelado** | Penhorado com remendo | Nem o credor sabe qual parte é de quem. Já ganharam três processos assim |
+| **Muda** | Raizeiro com quem for | Nasce com um broto. Plantam-no no vaso até os dois anos, por precaução |
+| **Rosto** | Sem-nome com quem for | Tem o rosto que os pais não têm. As famílias penduram retrato |
+
+</div>
+
+<div class="larga">
+
+### Onde ninguém chega sozinho
+
+| Se você é | Não ande sozinho em | Porque |
+|---|---|---|
+| **Danado** | Rua com sino | Às seis e às seis você cai |
+| **Desasada** | Cem metros em volta do Trono | Ele sente a falta que você carrega |
+| **Chifrudo** sem farda | Marca dos Chifres | Deserção se paga na Mesa |
+| **De baixo** | Escola do império | Há criança que nunca foi ensinada a não gritar |
+| **Mistura** | Repartição | Não existe formulário, e quem não tem formulário é detido até existir |
+
+</div>
+
 ## Quem manda e como
 
 | Peça | O que faz | Como se engana |
@@ -159,6 +601,65 @@ São a polícia, o exército e o pesadelo. Subiram da Raiz em 416, na segunda le
 ### Receita um: caldo de quinta
 
 Osso, água, a casca de tudo. Sal, se houver. Mexa pro lado contrário do relógio. Sirva em tigelas e deixe uma sobrando, limpa. Ninguém lembra por quê.
+
+<div class="larga">
+
+### Cota, cinza e favor
+
+O dinheiro do império é a **cinza**, em saquinhos lacrados com os dois nomes. Paga-se por turno, desconta-se o ar. A rua usa outra coisa: **favor**, que é uma tarde do seu tempo ou o risco de uma pessoa.
+
+| O quê | Em cinza | Em favor |
+|---|---|---|
+| Pão de um dia | Um saquinho | Ninguém cobra |
+| Cama numa casa de cota | Três quartos do salário | Varrer a escada |
+| Ficar fora de uma lista | Não se vende | Um, e o resto da vida |
+| Remédio de verdade | Não existe, oficialmente | Dois |
+| Uma letra de volta | Pena de Mesa pra quem perguntar | Depende de qual letra |
+| Lugar num barco de pedra | O Coletor adoraria saber | Um, mais uma história |
+
+</div>
+
+### O que se ensina na escola
+
+As crianças entram aos cinco. Há quatro matérias: **O Nome**, **A Soma** (até a cota), **O Canto** (um só) e **Reconhecimento**, em que se aprende a apontar. A prova é oral, e todos respondem juntos.
+
+Em casa há outras quatro: ler com o dedo no escuro, ficar quieto, uma receita e a palavra *antes*. Quem passa nas duas escolas aos dez anos já sabe qual delas não se comenta na outra.
+
+<div class="larga">
+
+### O que anda solto
+
+Muita coisa saiu da Boca sem farda. O império não controla nem um terço, e nega o resto. Isto é o que toda avó sabe.
+
+| O quê | Como se percebe | O conselho |
+|---|---|---|
+| **Lesma-Lume** | Um risco de luz no teto | Tire as cortinas. Depois as crianças. Depois você |
+| **Toco-Faminto** | Um banco a mais na praça | Conte os bancos |
+| **Cardume de Ar** | A roupa do varal mexe contra o vento | Deite no chão e deixe passar |
+| **Harpia de Sino** | O sino toca seis e um | O sétimo toque não é sino |
+| **Engole-Choro** | Você se machuca e não sai som | Não grite. É do que ele gosta. Vá embora rindo |
+| **Ama-Seca** | Janela embaçada pelo lado de fora | Durma com alguém que ronque |
+| **O Corredor** | Um cômodo a mais | Conte de novo, da rua |
+| **Figueira-Forca** | Sombra boa onde nada cresce | Fique no sol |
+| **Peixe-de-Paletó** | Cheiro de maré num bairro sem mar | Seja educado. Não aceite o cartão |
+| **Tigre de Lava** | O gado todo olhando pro mesmo lado | Olhe também. Devagar |
+| **Dragão-Carvoeiro** | A lareira se apaga sozinha | Hoje, durma na casa de pedra |
+| **Serpe sem Fim** | Um muro que ontem não estava, morno | Dê a volta. Leva uma semana |
+
+</div>
+
+<div class="larga">
+
+### Dias que não se podem guardar
+
+| Dia | O oficial | O outro |
+|---|---|---|
+| **Coroação** | Desfile. Todos de joelhos das seis às seis | Quem está de joelhos conversa com o do lado. É a maior assembleia do ano |
+| **Encerramento** | Festa obrigatória | Come-se em silêncio, com três cadeiras vazias |
+| **Primeira neve de cinza** | Limpeza de rua | As crianças fazem um boneco. De manhã há centenas, e ninguém foi |
+| **Noite dos Que Não Acordaram** | Não existe | Uma vela e uma tigela limpa em cada soleira, viradas pra dentro de casa |
+
+</div>
 
 ## Os lados da briga
 
@@ -272,13 +773,17 @@ Decide quem é levado. Vende vaga na lista a quem paga.
 
 A costa é a mesma. O mar é que não é mais água. Onde ficava Nova Aurora está a **Boca**, e dela saem as rachaduras. Os velhos ainda chamam os lugares pelos nomes antigos, em voz baixa, e os mapas proibidos trazem os dois.
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Trono Rubro
 
 *Antes: Nova Aurora.*
 
 Uma cidade de osso e cobre em volta de um buraco sem fundo, que já foi a Raiz do Mundo. O palácio não tem quarto de hóspedes. No meio da sala do trono há uma almofada velha, de gato, e quem olha muito pra ela some.
+
+</div>
 
 Era Nova Aurora. Na noite de 416 ele bateu o cabo da foice no chão da praça, três vezes, e o chão obedeceu. As torres desceram inteiras, com as luzes acesas. O que hoje se chama palácio é a borda do buraco, revestida com osso de gente importante. A cidade em volta foi construída em um ano por quatrocentos mil prisioneiros, e a rua principal tem o comprimento exato da fila deles.
 
@@ -298,13 +803,17 @@ Era Nova Aurora. Na noite de 416 ele bateu o cabo da foice no chão da praça, t
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Província das Cinzas
 
 *Antes: Deserto de Sal-Estático e as Crateras da Brasa.*
 
 O velho deserto de sal e as crateras, cobertos de cinza até o joelho. Neva cinza o ano todo. Aqui se produz o que o império come, queima e veste. As crianças aprendem na escola que sempre foi assim, e em casa, sussurrando, que não.
+
+</div>
 
 A Lista de Barro começou aqui. Entre 416 e 431, quem era humano foi chamado por ordem alfabética, e a cidade seguinte só soube quando chegou a sua letra. Os que sobraram respiraram a cinza das minas, e os filhos deles já nasceram de outra cor. O império declarou o assunto encerrado e fez uma festa.
 
@@ -324,13 +833,17 @@ A Lista de Barro começou aqui. Entre 416 e 431, quem era humano foi chamado por
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Marca dos Chifres
 
 *Antes: Serra do Ferro-Velho.*
 
 O celeiro de soldados do império. Quem nasceu depois da coroação nasceu com chifre, e o império diz que isso os faz filhos dele. Os avós deles, sem chifre nenhum, não dizem nada, e servem o café olhando pro chão.
+
+</div>
 
 A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depois a cidade, depois a serra. Dos ferrenhos restaram vinte e quatro, e o império não sabe. As mães que sobraram na marcha pariram filhos vermelhos na beira da Boca. O exército levou as crianças e devolveu os berços.
 
@@ -350,13 +863,17 @@ A Lista de Ferro foi a mais curta e a mais rápida: a família do pai dele, depo
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Penhasco das Asas
 
 *Antes: Planalto de Prata e a Geleira da Memória.*
 
 Era o Planalto de Prata. As fadas que se renderam entregaram as asas, e ele fez com elas as próprias. As que sobraram vivem num mosteiro na beira do nada e costuram, todo dia, uma asa que não fica pronta.
+
+</div>
 
 A Lista de Prata foi lida aqui, em voz alta, durante onze dias, e cada nome respondeu *presente*, porque fada não mente. Depois veio a tesoura. As que entregaram as asas viveram, e ele costurou as dele com o que recolheu. Quem não entregou voou, e o céu tinha papa-tripas esperando nas torres.
 
@@ -376,13 +893,17 @@ A Lista de Prata foi lida aqui, em voz alta, durante onze dias, e cada nome resp
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### As Raízes de Fora
 
 *Antes: O Espinhal.*
 
 Quando a Raiz foi aberta, ela virou do avesso, e as raízes agora crescem pro céu. Onde era o Espinhal há uma floresta de cabeça pra baixo, com a terra pendurada em cima. O império manda patrulhas. As patrulhas mandam lembranças.
+
+</div>
 
 Ninguém conquistou o Espinhal. A Raiz virou do avesso e levou a floresta junto, e quem estava dentro ficou pendurado. Os espinhos continuam ali, apontados pra cima, e a Corte do Espinho dorme em algum ponto do teto. Os raizeiros subiram pela primeira vez na vida e encontraram fugitivos descendo. Deram-se bem, em silêncio.
 
@@ -402,13 +923,17 @@ Ninguém conquistou o Espinhal. A Raiz virou do avesso e levou a floresta junto,
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Lago de Vidro Quente
 
 *Antes: Mar de Vidro.*
 
 O velho mar secou e o fundo derreteu. Os salamandros subiram da Raiz atrás dos soldados e ficaram, porque acharam o clima ótimo. Não obedecem ao império por uma questão de temperatura: nenhum cobrador consegue chegar lá.
+
+</div>
 
 O mar das Cortes ferveu antes dos outros e secou em nove dias. O fundo derreteu e esfriou por cima, e ficou um chão de vidro vivo, laranja por baixo. Os mareanos que não fugiram mudaram de casca. Os salamandros chegaram, acharam tudo lindo e trouxeram a família.
 
@@ -428,13 +953,17 @@ O mar das Cortes ferveu antes dos outros e secou em nove dias. O fundo derreteu 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Casa dos Nomes
 
 *Antes: Campos Sem Nome.*
 
 Todo nome tirado vem parar aqui, numa gaveta. Escolheram os antigos Campos Sem Nome, e alguém achou graça. O prédio cresceu mais que a cidade e continua a subir. À noite as gavetas sussurram, cada uma a sua palavra, e o som é o de uma multidão tentando lembrar.
+
+</div>
 
 Ele precisava de um lugar pra guardar o que tirava. Escolheu os Campos Sem Nome, e contratou os escrivães que já tinham assinado coisa pior. Foi aqui que Ysolde de Prata foi trazida em 415, sentada na própria cadeira, com a balança no colo. A sentença levou uma página. A execução, uma manhã. O segundo nome dele está na última linha, ainda brilhante.
 
@@ -454,13 +983,17 @@ Ele precisava de um lugar pra guardar o que tirava. Escolheu os Campos Sem Nome,
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### A Última Varanda
 
 *Antes: As Varandas, muito mais a oeste.*
 
 Quatro ilhas que vieram do oeste, no vento, e ainda flutuam porque ainda há quem cante. É o único lugar livre do mapa e cabe em dois dias de caminhada. Tem horta, escola, hospital e uma lista de músicas que não podem ser esquecidas.
+
+</div>
 
 Quando a Maestrina calou o oeste, quatro ilhas cortaram as próprias correntes e se deixaram levar. Passaram sobre o Mar que Ferve, perderam duas casas e um padre, e pararam em cima das Cortes, onde ninguém procuraria. Desde então, alguém canta. Se todos pararem ao mesmo tempo, cai.
 

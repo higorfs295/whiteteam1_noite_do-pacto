@@ -81,13 +81,17 @@ O que acontece depois: quarenta mil pessoas largam o garfo. Não voltam à vida.
 
 **Nem tudo foi tomado.** Na verdade, quase nada foi, fora as Cortes. No verão, convivas que entraram andando pelos rios saíram em quatro praias. Três foram contidas. Uma diminui. O resto do mundo planta, briga, casa e lê no jornal que a situação nas Cortes está *estável*. O muro não é pra proteger vocês. É pra que ninguém precise olhar.
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Urrana
 
 *A terra dos ferais. Perdeu uma praia e ganhou um muro de fogo.*
 
 Vivíssima. As matilhas recuaram duas léguas do litoral norte e acenderam uma linha de fogueira que não se apaga há sete meses. Ao sul dela, a vida é quase a de sempre: feira, briga de família, rio cheio. Quem chega nos barcos do porto fica num acampamento limpo, com escola e cerca. Podem sair quando quiserem, desde que assinem que nunca saíram de lugar nenhum.
+
+</div>
 
 **Quem mora:** ferais, gente de fronteira e cinquenta e oito barcos de gente que você talvez conheça. **Querem:** que o mar pare de trazer visita.
 
@@ -101,13 +105,17 @@ Vivíssima. As matilhas recuaram duas léguas do litoral norte e acenderam uma l
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Vértice
 
 *A terra das máquinas. É a sede da Liga e escreve as notícias.*
 
 Funciona. As luzes piscam, o café é quente e o jornal diz que a situação nas Cortes está *estável*. Há convivas na Ponta Sul, atrás de uma cerca com anúncio. O governo fala em exercício de segurança. As empresas falam em oportunidade: três delas já registraram a palavra *conviva*.
+
+</div>
 
 **Quem mora:** ciborgues, enxames e gente de crachá. **Querem:** que ninguém pergunte dos três mil soldados do lado de dentro.
 
@@ -121,13 +129,17 @@ Funciona. As luzes piscam, o café é quente e o jornal diz que a situação nas
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### O Areal
 
 *A terra dos teiús e dos reis mortos. É a única praia que diminui.*
 
 Quando os convivas entraram na primeira pirâmide, os reis mortos se ofenderam. São defuntos antigos, bem-educados e muito fortes. Puseram os intrusos pra fora, **um por um, com nome e recibo**, porque ali todo morto tem registro. Sem saber, resolveram o problema do jeito certo.
+
+</div>
 
 **Quem mora:** teiús, reis testados, múmias de repartição e caravaneiros. **Querem:** mandar inventariantes ao Domínio. A Liga não autoriza.
 
@@ -141,13 +153,17 @@ Quando os convivas entraram na primeira pirâmide, os reis mortos se ofenderam. 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Os Tralhares
 
 *A terra dos goblins. Caiu metade em onze dias. A outra metade flutua.*
 
 Vendiam fantasia de conviva quando os de verdade chegaram. A costa foi perdida, e doze mil barracas viraram uma frota amarrada com varal, que nunca encosta em terra. Há mercado, há casamento, há dívida. É a cidade mais barulhenta do mundo, porque no mar o barulho não chama ninguém. Quase ninguém.
+
+</div>
 
 **Quem mora:** goblins, bichos-papões, gremlins e fregueses presos a bordo. **Querem:** a terra de volta, com juros.
 
@@ -161,13 +177,17 @@ Vendiam fantasia de conviva quando os de verdade chegaram. A costa foi perdida, 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### As Varandas
 
 *A terra do vento. Recolheram as escadas e não desceram mais.*
 
 Do alto se vê tudo: o Domínio verde-escuro, o muro branco, as fogueiras. Quem estava lá em cima foi o primeiro a entender o tamanho da coisa e o primeiro a puxar a corda. Têm vergonha disso. Há uma sala onde alguém anota, toda manhã clara, os lençóis que se agitam lá embaixo. São trinta e um. O nome da sala é Culpa.
+
+</div>
 
 **Quem mora:** gente das Cortes que subiu na última corda, e quem a puxou. **Querem:** coragem pra jogar a escada de volta.
 
@@ -181,13 +201,17 @@ Do alto se vê tudo: o Domínio verde-escuro, o muro branco, as fogueiras. Quem 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### A Fundura
 
 *A terra de baixo. Fechou os túneis e continua votando.*
 
 Os toupos selaram onze túneis na primeira semana. O décimo segundo, não: a placa dizia *Linha Verde*, e do lado de lá havia parente. Cavam de volta desde então, devagar, com escora boa. Estão a quatrocentos metros. Batem no trilho todos os dias, às cinco, e escutam.
+
+</div>
 
 **Quem mora:** toupos, quitinos e trem no horário. **Querem:** abrir o túnel. Metade da assembleia tem medo do que vai sair.
 

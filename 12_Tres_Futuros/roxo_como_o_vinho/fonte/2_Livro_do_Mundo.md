@@ -47,9 +47,37 @@ Nasceu onde ele caiu. Tem um ano e o tronco da largura de uma casa. O palácio n
 - **Muda, ou mudou.** Quem bebeu no dia da coroação virou outra coisa. Quem bebeu depois só ficou bêbado. Já se tentou de tudo: a mesma pipa, a mesma taça, a mesma música.
 - **Falsificam.** O falso faz o contrário: faz esquecer.
 
+### O que passa adiante
+
+No primeiro inverno, as parteiras esperavam goblins. Nasceu uma bugbear, do tamanho de um goblin adulto e com orelha maior que a cabeça. A avó goblin a pegou no colo, olhou bem e disse que tinha a cara da família.
+
+**A mudança é definitiva.** O vinho não pôs uma roupa em ninguém: mexeu no sangue. Filho de dois ogros nasce ogro. Filho de bugbear com enxertada nasce híbrido, com um traço de cada um. A regra vale pra todos os povos novos, os do banquete e os da videira.
+
+Amaro resolveu a papelada com o segundo decreto mais curto do reinado. O primeiro tinha três palavras. Este tem seis:
+
+> *Quem mudou, mudou. Quem nasce, é.*
+
+Desde então têm certidão, cadeira, imposto e feriado. A exceção é antiga e triste, e o decreto não pôde com ela: **enxertado com eco não tem filhos**.
+
 ### Baco
 
 O nome voltou a ser dito este ano, primeiro em taverna, depois em templo. Era o deus da vinha, da festa e do que se confessa às quatro da manhã. As três cortes o expulsaram há seis séculos, com ata. Nenhum templo dele ficou de pé, e mesmo assim, em 417, há quem acorde com uva na mão e uma frase na cabeça. As duas relíquias que o imperador usa, a **Bênção de Baco** e o **Toque do Delírio**, são dele. Ninguém sabe se são presente ou adiantamento.
+
+## Os quatro anos, contados devagar
+
+A tabela lá atrás cabe num mural. Isto é o que se conta em casa, depois que as crianças dormem.
+
+**412. O trem parou de responder.** Primeiro foi a linha funda, depois a do lado. Os toupos mandaram um inspetor, e o inspetor voltou com o chapéu na mão e pediu pra não descer mais. Na superfície, ninguém deu importância. Naquele outono, um grupo de aventureiros comeu sopa num casebre do bosque com um homem muito educado. Foram embora de manhã. Contaram a alguns amigos, anos depois, bebendo.
+
+**413. As coincidências.** Um conselheiro caiu de uma torre. Uma fada que voava bem afogou-se numa fonte. Os jornais usaram a palavra *acidente* quarenta e uma vezes. Quem limpava as casas dos mortos reparou que faltava sempre um retrato, e ninguém perguntou a quem limpava.
+
+**414. A semana.** Na segunda-feira morreu Ysolde de Prata, Senhora do Pacto. No sábado, a família real ferrenha inteira. No domingo, os sinos das três cortes tocaram ao mesmo tempo, e foi a primeira vez que concordaram em alguma coisa. Muita gente jura ter sonhado, naquela semana, com uma mulher de cabelo branco mandando correr. Os que correram estão contando.
+
+**415. O Período.** As fronteiras fecharam numa quarta. Havia toque de recolher, lista de espera pra sair e uma lista de outro tipo. O tirano quase não aparecia. Quando aparecia, a rua ficava tão quieta que se ouvia o gato. Foi o ano dos navios pra Urrana, dos postes sem urutau e das janelas pintadas. Também foi o ano em que vizinho escondeu vizinho, e isso não está em nenhum mural.
+
+**416. Uma noite e quarenta dias.** Três cortes que não se falavam, mais a Serra, atacaram ao pôr do sol. O mar saiu do lugar. De manhã havia onze mil mortos, um tirano entre eles, uma muda de videira e um menino. Quarenta dias depois serviram o vinho. **Quem estava de pé naquela sala não se levantou o mesmo.**
+
+**417. Agora.** Há mais berços do que se esperava e nenhum deles é igual ao do lado. Falta gente que saiba fazer telhado, julgar briga e dizer não a um imperador de treze anos.
 
 ## Quem não está mais aqui
 
@@ -78,6 +106,51 @@ No terceiro dia de cada mês, à tarde, os sinos do continente não tocam por um
 São pessoas, e não povos. Não dá pra jogar com nenhuma delas, e qualquer uma pode mudar a sua campanha. Os cinco mareanos se deram os próprios títulos, porque não havia mais ninguém pra fazê-lo.
 
 {{FIGURANTES}}
+
+## Os povos
+
+Vinte e seis povos dividem o continente, e treze deles não existiam em 415. Aqui está o que qualquer pessoa sabe de cada um: de onde veio, onde mora, como trata os seus e os outros. Traços e pesos, pra montar personagem, ficam no *Livro do Jogador*.
+
+{{QUEMEQUEM}}
+
+### Os povos da videira
+
+Oito povos que nasceram do sangue, do vinho e do ano seguinte.
+
+{{POVOS safra}}
+
+### Os povos do banquete
+
+Cinco povos que foram dormir outra coisa, na noite da coroação. A mudança é **definitiva**, e os filhos já nascem assim.
+
+{{POVOS banquete}}
+
+### Os povos de antes
+
+Treze que continuam como eram, o que hoje dá muito mais trabalho.
+
+{{POVOS antigo}}
+
+<div class="larga">
+
+### As misturas
+
+Quase todo par de povos tem filhos, e o filho puxa **um traço de cada lado**. Os que nasceram de povos novos têm meses de idade, e os nomes ainda são apelido de família. Alguns pegaram:
+
+| Apelido | De quem com quem | Como é |
+|---|---|---|
+| **Moita** | Bugbear com enxertado | Pelo cor de ferrugem que floresce em março. Assusta e cheira bem |
+| **Primo-do-meio** | Bugbear com goblin | Do tamanho de gente. É o único da família que cabe em todas as cadeiras |
+| **Muda-real** | Spriggan com parreiral | Dá uva com runa. Ninguém teve coragem de provar |
+| **Geodo** | Troll de pedra com taceiro | Pedra por fora, cristal por dentro. Só se vê a cor quando boceja |
+| **Favo-gordo** | Ogro com abelhudo | Listrado, enorme, voa mal e com muita alegria |
+| **Cobre-roxo** | Púrpuro com juramentado | O primeiro nasceu escondido. As duas avós se encontram às terças, em segredo |
+| **Agridoce** | Púrpuro com vinagre | Um dos pais é exilado. Passa metade do ano em cada mesa e corrige as duas |
+| **Meio-suricato** | Suricato com qualquer um | A exceção: o sangue suricato ganha sempre. Veja adiante |
+
+**Enxertado com eco não tem filhos.** É a única porta fechada, e quem bate nela conhece todas as famílias que adotam.
+
+</div>
 
 ## Os espinhados, enfim
 
@@ -158,6 +231,37 @@ Isso virou assunto de jantar em três reinos. Os lobos, que são poucos, fazem c
 
 Uma rolha compra um pão ou um boato ruim. Dez, uma noite limpa. Cem, um vestido. Mil, um título pequeno, de lugar que não existe mais. Um dia de pedreiro no palácio rende seis rolhas e quatorze segredos.
 
+<div class="larga">
+
+### Quem decide o quê
+
+| Assunto | Quem decide | Como se contorna |
+|---|---|---|
+| **Lei** | O imperador, com a assinatura de três dos regentes | Leis dele têm uma linha. Dos regentes, quarenta páginas. Cite a dele |
+| **Imposto** | O Mercado da Rolha, por pregão | Pague em segredo. É aceito, e o câmbio é bom |
+| **Briga entre povos** | Um capivano, se houver, com um noitibó de testemunha | Ninguém contorna um noitibó. Peça adiamento |
+| **Família e nome** | Os testamenteiros | Chegue com bolo e com a certidão da avó |
+| **Fronteira** | O reino que chegar primeiro com a cadeira | Leve a sua |
+| **Correio** | A Colmeia | Escreva a verdade no envelope. Elas vão ler de todo jeito |
+| **Guerra** | Precisa da taça de seis reinos, erguida ao mesmo tempo | Convide um deles pro banheiro |
+
+</div>
+
+<div class="larga">
+
+### O calendário
+
+| Quando | O que é |
+|---|---|
+| **Poda**, no inverno | Ninguém casa nem assina nada. Conserta-se telhado. Os parreirais dormem |
+| **Brotação**, na primavera | Festa das certidões. Quem nasceu no ano ganha nome lido em voz alta na praça |
+| **Terceiro dia de cada mês** | Os sinos não tocam por um minuto |
+| **Semana dos Sapatos**, no verão | Urrana manda um par novo ao imperador. Ele usa por um dia |
+| **Vindima**, no outono | Quarenta dias de colheita. O último é o aniversário do banquete, e ninguém dorme sozinho |
+| **Noite do Último Brinde** | Apaga-se a cidade inteira. Quem tem alguém pra lembrar acende uma vela, e a cidade fica clara |
+
+</div>
+
 ## Quem puxa a toalha
 
 {{FACCOES}}
@@ -178,6 +282,8 @@ Onde havia vinte dias de barco há uma estrada de raiz. Ninguém pediu licença.
 
 {{TERRAS}}
 
+<div class="larga">
+
 ### As pontes
 
 | Ponte | Dias a pé | O que há nela |
@@ -188,7 +294,11 @@ Onde havia vinte dias de barco há uma estrada de raiz. Ninguém pediu licença.
 | **A Ponte Torta**, até os Tralhares | 6 | Faltam trechos. Vendem-se os trechos na chegada |
 | **Nenhuma**, até as Varandas | 0 | Uma corda, se jogarem |
 
+</div>
+
 ## Expressões do ano
+
+<div class="larga">
 
 | Diz-se | Quando |
 |---|---|
@@ -201,3 +311,5 @@ Onde havia vinte dias de barco há uma estrada de raiz. Ninguém pediu licença.
 | **"Beber no dia seguinte"** | Chegar atrasado a uma coisa que mudaria a sua vida |
 | **"Tem armário fechado aí"** | Desconfie. Alguma coisa ficou de fora da conta |
 | **"Pergunta pro menino"** | Quando todos os adultos estão mentindo |
+
+</div>

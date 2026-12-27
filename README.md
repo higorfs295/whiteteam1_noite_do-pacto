@@ -117,8 +117,14 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 
 ## Histórico de versões
 
+**Três futuros, quinta versão (27/12/2026)**
+- Os três *Livros do Mundo* ganharam o capítulo dos povos: 62 verbetes com figura, história, corpo, costume, vizinhança e linhagens, mais uma tabela de misturas por jogo. Antes, as raças só apareciam no *Livro do Jogador*.
+- *Roxo como o Vinho*: os quatro anos da tirania, quem decide o quê e o calendário. *Cemitério das Fadas*: a guerra contada pelos abrigos, comida, crenças, estações e o que anda aparecendo. *Inferno Abissal*: a queda de cada terra, dinheiro, escola, datas e o que saiu da Boca.
+- Os reinos correm de uma página pra outra, sem meia página vazia.
+
 **Três futuros, quarta versão (27/12/2026)**
 - *Roxo como o Vinho*: Kooka redesenhado como bruxo, com traços de bicho-papão, jacaré e mariposa, poderes novos e mais falas. Chegaram os ferais suricatos e os meio-suricatos. Os noitibós ficaram a meio caminho entre ave e gente.
+- *Roxo como o Vinho*: a mudança do banquete é definitiva e passa pros filhos. Os povos novos são raças oficiais.
 - *Inferno Abissal*: os onze tigres de lava, com duas criaturas e três variantes. São 32 criaturas agora.
 
 **Três futuros, terceira versão (27/12/2026)**
