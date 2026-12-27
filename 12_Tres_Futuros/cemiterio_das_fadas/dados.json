@@ -658,7 +658,15 @@
    "peso": "Você deixou alguém pra trás. Diga quem. O mestre vai anotar.",
    "vive": "Moram em qualquer lugar que tranque. Têm um jeito próprio de contar gente: em voz baixa, com o dedo, três vezes por noite. Quando a conta não bate, ninguém pergunta primeiro. Todo mundo levanta.",
    "nomes": "Rita, Anselmo, Cida, Nonato, Dona Quitéria, Zé Fininho",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Em qualquer porão que tranque",
+    "quantos": "Nove mil no relatório da Liga. Menos, hoje",
+    "historia": "Eram os que moravam no andar errado, os que voltaram pra buscar a avó, os que não acreditaram. A Liga evacuou trinta e um mil em nove noites e, na décima, escreveu a palavra *restantes* no pé da página. Eles acharam a folha. Alguns a emolduraram.",
+    "corpo": "Gente comum, magra, de casaco sobre casaco. Reconhece-se um restante pelo jeito de se sentar: de frente pra porta e com o pé já no chão.",
+    "casa": "Contam-se três vezes por noite. Dividem tudo por quantos forem e fazem a conta de novo se chegar mais um. Bebê novo ganha o nome de alguém que ficou pra trás.",
+    "outros": "Desconfiam da Liga, que os deixou, e abrem a porta pra soldado do mesmo jeito."
+   }
   },
   {
    "id": "meiomordido",
@@ -680,7 +688,15 @@
    "peso": "Você começa com 3 marcas de Contágio que nunca saem. Sem comer carne por dois dias, role Peito ou ataque quem estiver perto.",
    "vive": "Dormem do lado de fora da última porta, por escolha, com uma corda no tornozelo que alguém de confiança segura. Dividem a carne crua com educação e pedem desculpa pelo barulho dos dentes. Um em cada três guarda no bolso o nome de quem ficou doze horas acordado.",
    "nomes": "Tomé, Lázara, Verdinho, Irene Metade, Seu Paulo",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Do lado de fora da última porta",
+    "quantos": "Um ou dois por abrigo",
+    "historia": "Alguém passou doze horas dizendo o nome deles, e o Contágio parou no meio. Não recuou. No primeiro inverno eram tratados como bomba. No segundo, como sentinela. Gostam mais do segundo.",
+    "corpo": "Um lado do corpo cinza-esverdeado e forte demais, o outro igual ao de sempre. Uma presa que não cabe na boca. Os dois olhos choram, e só um arde.",
+    "casa": "Reconhecem-se de longe e cumprimentam-se com a mão boa. Ninguém pergunta quem ficou acordado. Quem quer conta.",
+    "outros": "Sentem um conviva antes de qualquer cachorro. Num abrigo sensato, são os últimos a dormir e os primeiros a comer."
+   }
   },
   {
    "id": "coveiro",
@@ -702,7 +718,15 @@
    "peso": "Sob luz forte, o seu dado de Cabeça cai um passo.",
    "vive": "São sindicalizados. Fazem assembleia na cova aberta, porque a acústica é boa. Cobram em nome: o do morto, inteiro, com o da mãe. Nunca enterram dois no mesmo buraco, nem quando pedem.",
    "nomes": "Sete-Palmos, Tatu, Dona Barro, Pazinha, Fundinho",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Toca Grande e embaixo de qualquer lugar com terra",
+    "quantos": "Uns dois mil",
+    "historia": "Eram toupos da Linha Verde. Quando o trem parou, o turno da noite continuou cavando porque ninguém mandou parar. A primeira cova foi um acidente. A segunda foi uma decisão. São o único povo daqui que tem um plano com número no fim.",
+    "corpo": "Baixos, largos, mão de pá, capacete com lanterna. Quase cegos ao sol, e com um faro que lê a idade da terra.",
+    "casa": "Tudo vai a voto, com a pá pra cima. Uma piada ruim em enterro é perdoada. Nenhuma piada, não.",
+    "outros": "Querem nomes. Trocam cama quente por um sobrenome bem escrito."
+   }
   },
   {
    "id": "apagado",
@@ -724,7 +748,15 @@
    "peso": "Convivas preferem você. Entre dois alvos, escolhem o apagado.",
    "vive": "Vivem em fila, uma vela acendendo a outra, e a mais velha dorme por último. Têm vergonha de lembrar das próprias asas e lembram o tempo todo. As crianças que nasceram depois da guerra nunca brilharam, e perguntam como era.",
    "nomes": "Pavio, Candeia, Lamparina, Fósforo, Vó Cinza",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Planalto das Velas e sótãos de Nova Aurora",
+    "quantos": "Uns cinco mil",
+    "historia": "Descobriu-se tarde que os convivas farejavam o brilho. Numa noite só, dez mil fadas tentaram se apagar. Metade conseguiu. Os que conseguiram não falam da outra metade, e acendem uma vela por ela, o que é a coisa mais arriscada que fazem.",
+    "corpo": "Cinza, altos, sem asa. Uma vela presa ao cabelo com arame. Quando acendem de verdade, por um minuto, a sala inteira se lembra de alguma coisa.",
+    "casa": "Queimam livro por ordem alfabética. Ensinam as crianças a brilhar por três segundos, com a cortina fechada e duas pessoas na porta.",
+    "outros": "Foram os donos daqui. Pedem licença até pra sentar."
+   }
   },
   {
    "id": "corvejo",
@@ -746,7 +778,15 @@
    "peso": "Coisa brilhante solta: role Cabeça ou pegue.",
    "vive": "Galho-Seco tem quatrocentos ninhos e um tribunal. A pena para roubo é devolver com juros. A pena para mentira é ouvir todo mundo repetir a mentira até ela ficar ridícula. Enterram os seus no alto.",
    "nomes": "Pega-Tudo, Graxa, Dona Bica, Três-Relógios, Brilhosa",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Mata dos Corvos",
+    "quantos": "Uns oito mil. Eram dez, na primeira manhã",
+    "historia": "Dez mil corvos desceram num pátio pra trabalhar. Uma semana depois um deles disse *bom dia*. Não sabem por que aconteceu e acham de mau gosto perguntar o que comeram.",
+    "corpo": "Do tamanho de uma criança, de casaco remendado, com bico que imita qualquer voz. As mãos são novas, e eles as admiram muito.",
+    "casa": "Têm tribunal, feira e quatrocentos ninhos. O filhote aprende três coisas: voar, barganhar e a hora em que os relógios pararam.",
+    "outros": "Sabem onde está o que você perdeu. O preço é outra coisa que você vá perder."
+   }
   },
   {
    "id": "costurado",
@@ -768,7 +808,15 @@
    "peso": "Uma das suas metades tem família procurando.",
    "vive": "Fazem aniversário duas vezes. Muitos aprenderam um ofício só com a mão esquerda, porque era ela que sabia. Quando dois costurados descobrem que têm pedaços da mesma pessoa, tratam-se por irmãos e brigam como irmãos.",
    "nomes": "Ponto-Cruz, Retalho, Dona Emenda, Bento-e-Mário, Linha",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Planalto das Velas e as enfermarias de Marco Zero",
+    "quantos": "Uns setecentos",
+    "historia": "Os cirurgiões da Liga tinham metades demais e tempo de menos. Costuraram. Algumas metades acordaram, agradeceram e perguntaram o nome uma da outra. A Liga chamou aquilo de procedimento. Eles chamam de terça-feira.",
+    "corpo": "Dois tons de pele, dois tamanhos de mão, uma linha de ponto que coça quando vai chover.",
+    "casa": "Têm dois aniversários e costumam gostar mais do segundo. Quem descobre outro com pedaço da mesma pessoa ganha um irmão e uma briga.",
+    "outros": "Há sempre uma família procurando uma das metades. Eles vão à porta, deixam que ela olhe e voltam devagar."
+   }
   },
   {
    "id": "guardaportao",
@@ -790,7 +838,15 @@
    "peso": "Você range. Correr faz 2 de Ruído, e não 1.",
    "vive": "Escolhem uma passagem e adotam quem mora atrás dela. Não entram em casa nenhuma: dormem de pé, no batente. São vaidosos com tinta e se ofendem com cadeado.",
    "nomes": "Range, Dona Ferrolha, Século, Batente, Portão das Almas",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Batentes, passagens e a Porta Gorda",
+    "quantos": "Uns trezentos",
+    "historia": "Portões de cemitério, de escola, de vila. Durante cem anos decidiram quem entrava. Na semana em que tudo caiu, alguns perceberam que a coisa a ser guardada tinha ido embora correndo, e foram atrás.",
+    "corpo": "Ferro batido, ombro largo, ponta de lança no alto da cabeça. Rangem. A pintura é assunto delicado.",
+    "casa": "Não têm casa, têm passagem. Quando dois se encontram, ficam de frente e deixam um vão no meio, por respeito.",
+    "outros": "Adotam um grupo e não explicam o critério. Fique feliz e compre óleo."
+   }
   },
   {
    "id": "lembrado",
@@ -812,7 +868,15 @@
    "peso": "Você só recupera Carne quando alguém diz o seu nome com carinho. Remédio não funciona.",
    "vive": "Aos domingos sentam-se na alameda, polidos, à espera de visita. Quando a visita não vem, dizem que o bonde atrasou. Sabem de cor a árvore da família inteira, e corrigem você sobre a sua.",
    "nomes": "Seu Anísio, Dona Flor, Ossian, Bisa, Coronel Fêmur",
-   "grupo": "restou"
+   "grupo": "restou",
+   "mundo": {
+    "onde": "Comarca dos Lembrados",
+    "quantos": "Uns doze mil, de oitenta mil lápides",
+    "historia": "No terceiro mês da guerra levantaram os mortos que alguém ainda visitava. Espanaram-se e fizeram eleição no mesmo dia. Os outros sessenta e tantos mil continuam deitados, e todo domingo um lembrado passa por ali com uma flor, tentando.",
+    "corpo": "Osso limpo, flor no crânio, roupa do enterro com remendo novo. Estalam quando riem.",
+    "casa": "Medem o tempo em visitas. Polir o nome do vizinho é namoro. O medo deles é um só, e ninguém o diz perto dos novos.",
+    "outros": "Convivas não comem osso. Por isso acompanham gente viva na estrada e só pedem que lhes escrevam depois."
+   }
   },
   {
    "id": "rebrotado",
@@ -834,7 +898,15 @@
     ]
    ],
    "peso": "O sal arde em você como neles: uma linha no chão também segura você por uma rodada, e na Cinta tudo cai um passo.",
-   "trato": "Elogie a flor. Não a arranque."
+   "trato": "Elogie a flor. Não a arranque.",
+   "mundo": {
+    "onde": "Toca Grande e a Estufa Quatro",
+    "quantos": "Uns noventa",
+    "historia": "Caíram de peito aberto num pedaço do velho bosque, e o chão os remendou com o que tinha. Metade não acordou. A outra metade acordou com fome de sol. O Contágio está lá dentro, plantado, e eles o regam sem querer.",
+    "corpo": "Pele de gente com musgo, orelha-de-pau e um galho que dá flor na hora errada. No lugar do buraco há casca.",
+    "casa": "Podam-se uns aos outros, em silêncio. Quando um deles seca, plantam-no de pé.",
+    "outros": "Nenhum guichê sabe em que fila eles entram. Escrevem *outros* e desenham uma folha."
+   }
   },
   {
    "id": "ferrenho",
@@ -854,7 +926,15 @@
     ]
    ],
    "peso": "O seu sangue alimenta. Um conviva que tirar Carne de você recupera a mesma quantidade.",
-   "trato": "Bata dois dedos na mesa, sem som, e espere ele bater de volta."
+   "trato": "Bata dois dedos na mesa, sem som, e espere ele bater de volta.",
+   "mundo": {
+    "onde": "Serra Calada",
+    "quantos": "Uns quatro mil",
+    "historia": "O povo mais barulhento do mundo passou um ano sem bater um martelo. Fecharam as minas por dentro, com o rei do lado de fora segurando a porta. Não coroaram outro. Trabalham com lixa.",
+    "corpo": "Baixos, largos, barba enrolada em pano pra não tilintar. Mãos que tremem quando passam perto de uma bigorna.",
+    "casa": "Falam com os dedos e brigam no Salão do Feltro. Aos domingos descem comida por um cesto a uma galeria em que ninguém toca no assunto.",
+    "outros": "Fazem a melhor porta que você vai ter. O preço é um dia inteiro sem som, e eles contam."
+   }
   },
   {
    "id": "eco",
@@ -874,7 +954,15 @@
     ]
    ],
    "peso": "Se alguém gritar o seu nome completo, você responde, alto, onde estiver.",
-   "trato": "Convide-o pra sentar. Ele não precisa, e nota."
+   "trato": "Convide-o pra sentar. Ele não precisa, e nota.",
+   "mundo": {
+    "onde": "Lavanderia Bem-Estar, linhas de telefone, cadeiras vazias",
+    "quantos": "Impossível saber. Metade não se apresentou",
+    "historia": "Já estavam mortos quando isso virou problema. Tinham contrato, recado, plantão. Olham pros convivas com vergonha, como quem vê um parente fazer escândalo em festa.",
+    "corpo": "A pessoa, mais clara. Atravessam parede e fazem questão da porta.",
+    "casa": "Reúnem-se pra dobrar lençol. **Humano com eco não tem filhos**, e nestes anos isso virou motivo de adoção: um eco vela o sono de criança como ninguém.",
+    "outros": "São os melhores pra sentar ao lado de quem está na marca 4. Já fizeram a travessia e sabem o que não dizer."
+   }
   },
   {
    "id": "feral",
@@ -894,7 +982,15 @@
     ]
    ],
    "peso": "O Contágio entende o seu corpo melhor do que os outros: o seu relógio marca a cada 8 horas, e não a cada 12.",
-   "trato": "Ofereça a mão aberta, com a palma pra baixo."
+   "trato": "Ofereça a mão aberta, com a palma pra baixo.",
+   "mundo": {
+    "onde": "Marco Zero e o alto do muro, virados pro sul",
+    "quantos": "Uns quatrocentos",
+    "historia": "Vieram com a Liga, em matilha, pra uma guerra de um mês. A matilha que caiu junta ainda caça junta, do outro lado, sem voz. Os que sobraram uivam pro sul toda noite e contam até cem antes de descer.",
+    "corpo": "Pelo, presa, cauda, conforme a linhagem: lobo, onça, urso, o que o navio trouxe. A mordida pega neles mais depressa.",
+    "casa": "Dormem amontoados, com um acordado. Promessa se guarda no cheiro, e aqui o cheiro é ruim, então repetem as promessas em voz alta.",
+    "outros": "Seguem a General Terceira. Desconfiam que ela inventa as ordens e acham que faz bem."
+   }
   },
   {
    "id": "goblin",
@@ -914,7 +1010,15 @@
     ]
    ],
    "peso": "Quando algo dá muito certo, você ri. Maior dado 7 ou mais numa hora de perigo: o Ruído sobe 1.",
-   "trato": "Pechinche. Pagar o preço pedido é um insulto."
+   "trato": "Pechinche. Pagar o preço pedido é um insulto.",
+   "mundo": {
+    "onde": "A Última Feira e os armazéns do Porto",
+    "quantos": "Uns oitocentos",
+    "historia": "Chegaram com carroça, atrás de liquidação. O fim do mundo tinha preços ótimos. Quando o portão fechou, tinham estoque pra três anos e quarenta e tantos sobrinhos. Estão no segundo ano e no trigésimo nono sobrinho.",
+    "corpo": "Um metro e pouco, orelha comprida, vinte bolsos. Riem alto quando estão com medo, o que é uma pena.",
+    "casa": "Garantia de um dia, amizade pra sempre. Toda noite contam os pequenos, pelo tato, no escuro.",
+    "outros": "Têm o que você precisa. Também precisam de alguma coisa e nunca dizem na primeira visita."
+   }
   },
   {
    "id": "ciborgue",
@@ -934,7 +1038,15 @@
     ]
    ],
    "peso": "A cada três dias você precisa de uma noite de tomada. Sem ela, a Peça para, e pesa.",
-   "trato": "Não pergunte quanto custou."
+   "trato": "Não pergunte quanto custou.",
+   "mundo": {
+    "onde": "Garagem do Terceiro Subsolo e Marco Zero",
+    "quantos": "Uns seiscentos",
+    "historia": "Desceram do avião com perna nova e contrato de seis meses. O contrato acabou. A perna ainda manda relatório toda manhã, com nota de desempenho, a um escritório que não responde.",
+    "corpo": "Gente com peça: braço, olho, pulmão. As luzes foram cobertas com fita preta.",
+    "casa": "Dividem bateria como os outros dividem pão. Quando um deles morre, a peça vai pra quem precisa, e a nota de desempenho vai junto, cinco estrelas.",
+    "outros": "Consertam elevador, bomba e gente. Não falam do General Primeiro."
+   }
   },
   {
    "id": "enxame",
@@ -954,7 +1066,15 @@
     ]
    ],
    "peso": "Você zumbe. Ficar parado não baixa o Ruído enquanto você estiver ali.",
-   "trato": "Dirija-se ao rosto que ele montou. Deu trabalho."
+   "trato": "Dirija-se ao rosto que ele montou. Deu trabalho.",
+   "mundo": {
+    "onde": "Marco Zero, forros de telhado, perto de motor quente",
+    "quantos": "Uns sessenta, cada um com milhares de peças",
+    "historia": "Um batalhão numa pessoa só, dizia o cartaz de alistamento. No frio, parte de cada um não acorda. Guardam as que pararam numa caixa de fósforos e esperam abril.",
+    "corpo": "Uma nuvem de besourinhos de lata que faz cara, mão e continência. No inverno, a cara tem falhas.",
+    "casa": "Decidem por votação interna. Às vezes dá empate, e a pessoa fica parada no corredor até alguém trazer café.",
+    "outros": "Passam por fresta e voltam contando. Todo abrigo quer um. Todo abrigo reclama do zumbido."
+   }
   },
   {
    "id": "quitino",
@@ -974,7 +1094,15 @@
     ]
    ],
    "peso": "Sozinho, sem ninguém à vista, o seu dado de Peito cai dois passos.",
-   "trato": "Vote em alguma coisa com ele. Qualquer coisa."
+   "trato": "Vote em alguma coisa com ele. Qualquer coisa.",
+   "mundo": {
+    "onde": "Ramal Sete",
+    "quantos": "Cento e doze",
+    "historia": "Subiram pra trocar trilho, e o túnel desabou atrás deles. Mantêm limpo um trecho de linha que não vai a parte alguma. Os convivas confundem o cheiro de colmeia com o de móvel velho, e foi o que os salvou.",
+    "corpo": "Quatro braços, casca escura, antena. Trabalham com dois e gesticulam com os outros dois.",
+    "casa": "Votam tudo, até a sopa. Nas votações grandes deixam em branco o voto dos ausentes e leem os nomes. A sessão dura horas. Ninguém sai.",
+    "outros": "Trabalham em troca de companhia. Um quitino sozinho adoece, então nunca lhe peça que espere aqui."
+   }
   },
   {
    "id": "teiu",
@@ -994,7 +1122,15 @@
     ]
    ],
    "peso": "É inverno. Sem fogo por perto, a sua primeira ação de cada cena é sempre a última.",
-   "trato": "Ofereça o lado da cama que dá pro fogão."
+   "trato": "Ofereça o lado da cama que dá pro fogão.",
+   "mundo": {
+    "onde": "Marco Zero e as Repartições da Comarca",
+    "quantos": "Uns duzentos",
+    "historia": "Foram contratados pra contar os mortos. Estavam em nove mil quando os mortos começaram a trocar de lugar. Rasgaram a folha, afiaram o lápis e recomeçaram.",
+    "corpo": "Lagartos de pé, de três cachecóis. A cauda se solta e cresce torta por causa do frio.",
+    "casa": "Fazem testamento todo mês, porque aqui se justifica. Leem uns aos outros em volta do fogo e corrigem a gramática.",
+    "outros": "Trabalham com os lembrados, de quem admiram os modos. Sabem o nome de muita gente que você procura. Vão perguntar o grau de parentesco."
+   }
   }
  ],
  "oficios": [

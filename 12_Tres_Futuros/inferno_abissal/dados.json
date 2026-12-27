@@ -629,7 +629,15 @@
    "peso": "Você tem família em lugar que o império conhece.",
    "grupo": "derivado",
    "vive": "Moram em casas de cota, seis por quarto, e trabalham no turno do carvão. Sabem parecer obedientes melhor que qualquer povo do mundo. É a arma deles. Em casa, com a janela tapada, ensinam aos filhos três coisas que o avô humano sabia: uma receita, um palavrão e uma música.",
-   "nomes": "Obedéa, Zeferino, Dalila, Custódio, Nair, Belmiro"
+   "nomes": "Obedéa, Zeferino, Dalila, Custódio, Nair, Belmiro",
+   "mundo": {
+    "onde": "Província das Cinzas e bairros de cota em toda cidade",
+    "quantos": "Milhões. São a mão de obra do império",
+    "historia": "Os avós assinaram um papel pra ficar vivos. O papel dizia *outra coisa*, no lugar de *humano*, e a cinza das minas fez o resto em duas gerações. O império os exibe como prova de que ninguém foi exterminado.",
+    "corpo": "Pele cor de fogão apagado, voz rouca. Um corte neles esfarela. Os olhos continuam castanhos, verdes, azuis, e é por isso que baixam a cabeça.",
+    "casa": "Seis por quarto, turno de doze horas, um caderno de receitas escondido. Ensinam aos filhos uma receita, um palavrão e uma música, sempre nessa ordem.",
+    "outros": "Parecem obedientes. Quem mora perto sabe que o trem descarrila sempre no mesmo dia."
+   }
   },
   {
    "id": "desasado",
@@ -651,7 +659,15 @@
    "peso": "Icarus sente a sua presença se estiver a menos de cem metros: ele usa as suas asas.",
    "grupo": "derivado",
    "vive": "Vivem em mosteiros, em telhados e em qualquer lugar de onde se possa pular. Uma desasada reza de pé, na beira. As mais velhas ainda conseguem não mentir. As mais novas acham isso um luxo.",
-   "nomes": "Pluma, Coto, Serena, Alvo, Irmã Queda, Leve"
+   "nomes": "Pluma, Coto, Serena, Alvo, Irmã Queda, Leve",
+   "mundo": {
+    "onde": "Penhasco das Asas e telhados altos",
+    "quantos": "Uns trinta mil",
+    "historia": "São netas das fadas que entregaram as asas. O império esperava que a raça acabasse ali, por vergonha. Elas fizeram um mosteiro na beira do abismo e passaram a pular.",
+    "corpo": "Altas, de osso leve, com duas marcas abertas nas costas que sentem o vento antes de todo mundo.",
+    "casa": "Costuram, rezam de pé e treinam queda. Uma menina ganha o nome no dia do primeiro pulo. Ninguém toca nas costas de ninguém.",
+    "outros": "Com os chifrudos há uma dívida que nenhum dos lados consegue calcular. Com os calados há amizade imediata."
+   }
   },
   {
    "id": "chifrudo",
@@ -673,7 +689,15 @@
    "peso": "Quando os sinos das seis tocam, role Voz (14) ou fique de joelhos por uma rodada.",
    "grupo": "derivado",
    "vive": "A infância deles é formação, sopa e hino. Os que desertam carregam a culpa e uma força absurda. Sentem saudade de uma bigorna que nunca viram: batem dois dedos na mesa antes de prometer, e ninguém lhes ensinou de onde vem isso.",
-   "nomes": "Bento, Marrada, Rubra, Tenaz, Cabo Sete, Mansinha"
+   "nomes": "Bento, Marrada, Rubra, Tenaz, Cabo Sete, Mansinha",
+   "mundo": {
+    "onde": "Marca dos Chifres e quartéis",
+    "quantos": "Uns vinte mil, quase todos com farda. Oito mil só na Marca",
+    "historia": "Filhos das mães que marcharam pela beira da Boca, em 416. O exército levou as crianças e devolveu os berços. Cresceram ouvindo que o imperador era pai deles. Metade ainda espera que ele apareça num aniversário.",
+    "corpo": "Vermelhos, largos, com chifre que cresce torto se a pessoa mente muito. O osso tem minério e tine.",
+    "casa": "Marcham, comem em pé e batem dois dedos na mesa antes de prometer. Os avós veem isso, engolem em seco e perguntam se querem mais café.",
+    "outros": "São a farda que ocupa a sua rua. Também são o soldado que olha pro lado quando a criança corre."
+   }
   },
   {
    "id": "semnome",
@@ -695,7 +719,15 @@
    "peso": "Você começa com 2 letras, e não 6.",
    "grupo": "derivado",
    "vive": "Moram nos corredores da Casa dos Nomes, na fila de Devoluções e em qualquer multidão. Casam entre si trocando apelidos. Guardam objetos com cuidado exagerado, porque um objeto ao menos fica onde foi posto.",
-   "nomes": "Terça, Quase, Aquele Ali, Dois-Botões, Chuva, Meia"
+   "nomes": "Terça, Quase, Aquele Ali, Dois-Botões, Chuva, Meia",
+   "mundo": {
+    "onde": "Corredores da Casa dos Nomes e qualquer multidão",
+    "quantos": "Ninguém consegue contar",
+    "historia": "Perderam o nome letra por letra: por imposto, por castigo, por atraso. Continuam sendo alguém. O resto do mundo é que não consegue segurar a informação.",
+    "corpo": "O olho escorrega. Quem os descreve diz a roupa.",
+    "casa": "Trocam apelidos em vez de aliança. Os filhos nascem com rosto e com nome, e os pais passam horas só olhando.",
+    "outros": "São ignorados até dentro de casa. A resistência descobriu que isso serve pra atravessar uma cidade inteira."
+   }
   },
   {
    "id": "ferrolho",
@@ -717,7 +749,15 @@
    "peso": "Quem tiver a sua chave original manda em você por uma rodada. Você não sabe onde ela está.",
    "grupo": "derivado",
    "vive": "Vivem em portas que não dão pra lugar nenhum e fazem dessas portas uma casa. Acham falta de educação perguntar o que alguém está guardando. Entre si, a prova máxima de amor é ficar destrancado enquanto dorme.",
-   "nomes": "Ferro-Que-Abriu, Trinco, Lingueta, Dona Tramela, Segredo, Cinco-Voltas"
+   "nomes": "Ferro-Que-Abriu, Trinco, Lingueta, Dona Tramela, Segredo, Cinco-Voltas",
+   "mundo": {
+    "onde": "Portas que não dão pra lugar nenhum, na Casa dos Nomes",
+    "quantos": "Perto de trezentos",
+    "historia": "Trancavam gavetas. Passaram vinte anos ouvindo nomes sussurrando no escuro, até que um deles abriu sozinho e saiu andando. Os outros foram aprendendo.",
+    "corpo": "Cadeado, trinco ou fechadura com braços e pernas. A chave verdadeira existe em algum lugar, e isso lhes tira o sono.",
+    "casa": "Dormir destrancado ao lado de alguém é o maior voto que fazem.",
+    "outros": "Guardam o que lhes pedirem e não perguntam. Descendem dos nomeados de antes, e os poucos objetos velhos que ainda falam os chamam de sobrinhos."
+   }
   },
   {
    "id": "coleirado",
@@ -739,7 +779,15 @@
     ]
    ],
    "peso": "Quando ouvir um uivo da matilha, faça Voz (14) ou marche na direção dele por uma rodada.",
-   "trato": "Não puxe a coleira. Nem pra ajudar."
+   "trato": "Não puxe a coleira. Nem pra ajudar.",
+   "mundo": {
+    "onde": "Urrana das Cinzas, na marcha, e nas matas, fugidos",
+    "quantos": "Quarenta mil na Matilha. Uns mil fora dela",
+    "historia": "Nasceram com a coleira já fechada. A Matilha Única marcha dia e noite, e quem nasceu nela aprende o passo antes de aprender a andar. Os velhos contam que havia doze matilhas e que elas discutiam. As crianças acham que é mentira de velho.",
+    "corpo": "Fera o tempo todo. Uma coleira de ferro e prata cresceu pra dentro do pescoço. Quando a matilha uiva, a boca deles abre sozinha.",
+    "casa": "Dormem encostados. Os desertores dançam fora do ritmo, por treino e por alegria.",
+    "outros": "Quem os vê marchando fecha a janela. Quem os vê dançando costuma abrir a porta."
+   }
   },
   {
    "id": "danado",
@@ -761,7 +809,15 @@
    ],
    "peso": "Tudo é alto demais. Sino, sirene ou holofote na cara: Cinza (14) ou perca a próxima ação. Todo dia, às seis e às seis, dói.",
    "trato": "Baixe a voz e tire o relógio do pulso.",
-   "nomes": "Veia, Doze, Rosa Sem-Lua, Careca, Pulso, Dona Vigília"
+   "nomes": "Veia, Doze, Rosa Sem-Lua, Careca, Pulso, Dona Vigília",
+   "mundo": {
+    "onde": "Porões forrados de feltro, em bairro pobre",
+    "quantos": "Uns seis mil. O império paga por cada um",
+    "historia": "Havia gente mordida: uns pelos lobos, outros pelas garras do imperador, nos anos em que ele ainda caçava. Estavam trancados por quem os amava. Quando a Boca se abriu, o bafo de baixo passou por debaixo da porta e a doença terminou de outro jeito.",
+    "corpo": "Nenhum pelo no corpo, veias grossas à vista, garras, presas. Ouvem a sua digestão.",
+    "casa": "Falam baixo e andam descalços. Não há tranca em casa de danado. Os filhos nascem danados e carecas, e as mães usam abafador de lã nas orelhas deles durante um ano.",
+    "outros": "Param de falar no meio da frase, e a rua inteira para também. Já salvaram muito bairro assim. Ninguém os entrega."
+   }
   },
   {
    "id": "foleiro",
@@ -783,7 +839,15 @@
     ]
    ],
    "peso": "Você não consegue falar baixo. Em silêncio obrigatório, faça Cinza (11) a cada cena.",
-   "trato": "Conte os botões do casaco na chegada e na saída."
+   "trato": "Conte os botões do casaco na chegada e na saída.",
+   "mundo": {
+    "onde": "Dutos dos Tralhares, em qualquer lugar com chaminé",
+    "quantos": "Uns cem mil",
+    "historia": "Duas gerações soprando a fornalha do Rei Catraca puseram um fole no peito dos goblins. O Rei achou eficiente. Eles acharam que dava pra fazer música.",
+    "corpo": "Pequenos, encardidos, com um peito que abre e fecha como sanfona. Cada risada solta fuligem.",
+    "casa": "Não têm nada, porque tudo tem dono, e assim inventaram o empréstimo eterno. Toda família guarda o caderno do que deve, pra ter o que queimar no inverno.",
+    "outros": "Sabem por onde passa cada cano do império. Contam a quem emprestar alguma coisa."
+   }
   },
   {
    "id": "escaldado",
@@ -805,7 +869,15 @@
     ]
    ],
    "peso": "O que você sente aparece no rosto, em luz. Mentir pra quem conhece a língua acesa: −3.",
-   "trato": "Ofereça água fria. É o único luxo que eles aceitam."
+   "trato": "Ofereça água fria. É o único luxo que eles aceitam.",
+   "mundo": {
+    "onde": "Lago de Vidro Quente e cais do Mar que Ferve",
+    "quantos": "Uns quinze mil",
+    "historia": "O mar ferveu, e quem não saiu a tempo endureceu. Dos mareanos ficou a língua acesa, que são luzes no rosto. Os pais a usavam pra namorar. Os filhos a usam pra contrabando, e um pouco pra namorar.",
+    "corpo": "Pele coral, em placas. As luzes acendem sem querer, por baixo.",
+    "casa": "Moram com um balde por perto e um tio que ainda fala da água fria. Bebê escaldado nasce azul e fica coral no primeiro banho.",
+    "outros": "Sócios dos salamandros, com quem não combinam em nada, e que é justamente o que dá certo."
+   }
   },
   {
    "id": "calado",
@@ -827,7 +899,15 @@
     ]
    ],
    "peso": "Você tem −2 em qualquer uso falado de Voz. Gesto, dança e nó não contam.",
-   "trato": "Olhe pro cabelo enquanto conversa."
+   "trato": "Olhe pro cabelo enquanto conversa.",
+   "mundo": {
+    "onde": "Varandas Caídas e a Última Varanda",
+    "quantos": "Uns vinte mil",
+    "historia": "Nasceram depois da Pausa, em ilhas penduradas por corrente. Cantar era crime antes de eles aprenderem a falar. Conversam com as mãos, com nós e com o cabelo, que não sabe guardar segredo.",
+    "corpo": "Leves, de boca fina que quase não abre. O cabelo sobe com raiva e enrola com medo.",
+    "casa": "Assobiam dentro do travesseiro. Embalam a ilha, à noite, pra as correntes tocarem, e toda ilha vizinha responde.",
+    "outros": "Os guardas acham que eles não têm nada a dizer. É o melhor disfarce do continente."
+   }
   },
   {
    "id": "penhorado",
@@ -849,7 +929,15 @@
     ]
    ],
    "peso": "O credor pode chamar a parte de volta. Quando sair um Eco numa rolagem sua que falhou, ela some até o fim da cena.",
-   "trato": "Não assine nada na frente deles. Eles choram."
+   "trato": "Não assine nada na frente deles. Eles choram.",
+   "mundo": {
+    "onde": "O Areal, sobretudo no Piquete dos Reis",
+    "quantos": "Uns trinta mil, menos as partes",
+    "historia": "Todo mundo no Areal nasce devendo ao mesmo herdeiro. Quem não tem o que dar dá a si mesmo, em prestações: um braço, a cauda, a sombra, o sono de quinta-feira.",
+    "corpo": "Lagartos com lacre de ouro na parte que já não é deles. No vencimento, a parte vai embora andando.",
+    "casa": "Sabem direito de cor. Têm um tio que está morrendo há nove anos por falta de licença e opina no almoço.",
+    "outros": "Se você tem um contrato com o império, procure um penhorado. Ele vai achar a vírgula."
+   }
   },
   {
    "id": "remendo",
@@ -871,7 +959,15 @@
     ]
    ],
    "peso": "Você não se cura descansando. Alguém precisa consertá-lo: Cinza (11), uma hora e sucata.",
-   "trato": "Pergunte o nome das peças, uma por uma."
+   "trato": "Pergunte o nome das peças, uma por uma.",
+   "mundo": {
+    "onde": "Zona Sem Sinal, em Vértice",
+    "quantos": "Uns oito mil",
+    "historia": "Fugiram da última atualização com o que deu pra carregar. Eram androides, ciborgues e cópias de gente. Hoje são consertados com osso, corda e prego de carroça, e param de contar quantos foram.",
+    "corpo": "Nenhum igual a outro. Um olho de vidro, uma mão de pau, um peito que toca rádio.",
+    "casa": "Oficina é hospital, cartório e velório. Quando alguém para, cada peça ganha dono novo e uma frase sobre o antigo. Filho de remendo é montado pelos dois, e a discussão sobre o nariz dura um ano.",
+    "outros": "Dão peça a quem precisa. Só pedem que se diga a frase."
+   }
   },
   {
    "id": "raizeiro",
@@ -893,7 +989,15 @@
    "peso": "Fogo lhe causa 3 a mais.",
    "grupo": "baixo",
    "vive": "Viviam do lado de baixo, pendurados, em silêncio, e achavam que aquilo era o mundo inteiro. Contam o tempo em anéis. Um raizeiro que gosta de você planta uma muda com o seu nome e vai ver, todo ano, como você anda.",
-   "nomes": "O Mais Fundo, Cerne, Nó-de-Baixo, Tuberosa, Broto-Tardio, Lenho"
+   "nomes": "O Mais Fundo, Cerne, Nó-de-Baixo, Tuberosa, Broto-Tardio, Lenho",
+   "mundo": {
+    "onde": "As Raízes de Fora",
+    "quantos": "Uns dez mil, e contam em anéis",
+    "historia": "Viviam pendurados do lado de baixo da Raiz, em silêncio, certos de que aquilo era o mundo. Quando ela virou do avesso, ficaram de pé pela primeira vez. Ainda acham exagerado.",
+    "corpo": "Raiz trançada, com brasa no lugar do olho. Estalam quando pensam.",
+    "casa": "Falam primeiro os mais fundos, isto é, os mais velhos. Uma resposta leva dias e costuma ser boa. Plantam uma muda pra cada pessoa de quem gostam.",
+    "outros": "Escondem fugitivos entre os galhos e não perguntam de quê. As patrulhas entram e mandam lembranças."
+   }
   },
   {
    "id": "salamandro",
@@ -915,7 +1019,15 @@
    "peso": "Molhado, você tem −2 em tudo até secar.",
    "grupo": "baixo",
    "vive": "Uma família tem de quarenta a noventa pessoas e discute tudo ao mesmo tempo. Casam por aposta. Nunca tiveram rei, e quando o império lhes mandou um, usaram-no pra segurar uma porta. Adoram inverno, que consideram uma invenção.",
-   "nomes": "Faísca, Braseiro, Tição, Prima Lava, Estalo, Fagulhinha"
+   "nomes": "Faísca, Braseiro, Tição, Prima Lava, Estalo, Fagulhinha",
+   "mundo": {
+    "onde": "Lago de Vidro Quente",
+    "quantos": "Uns cinquenta mil, todos primos",
+    "historia": "Subiram do Forno atrás do exército, por curiosidade. O exército foi embora marchando e eles ficaram porque o clima era ótimo. O império lhes mandou um rei. Usaram-no pra segurar uma porta.",
+    "corpo": "Lagartos de magma, brilhantes, de barriga amarela. Molhados, ficam cinza e de mau humor.",
+    "casa": "Famílias de quarenta a noventa, todas falando. Casam por aposta. O inverno é a grande paixão deles: fazem boneco de neve e choram quando derrete, sempre por culpa deles.",
+    "outros": "Contrabandeiam por esporte. Nenhum cobrador consegue chegar à porta."
+   }
   },
   {
    "id": "sanguino",
@@ -937,7 +1049,15 @@
    "peso": "Barulho forte o deixa cego por uma rodada.",
    "grupo": "baixo",
    "vive": "Moram em sótãos, de cabeça pra baixo, e pagam aluguel em dia. Bebem de bicho, de doador ou de quem mereceu. Fizeram um código de boas maneiras com cento e doze artigos, e o primeiro é: pergunte.",
-   "nomes": "Vespertino, Doce, Senhor Ventosa, Lúmia, Ecolália, Morcega"
+   "nomes": "Vespertino, Doce, Senhor Ventosa, Lúmia, Ecolália, Morcega",
+   "mundo": {
+    "onde": "Sótãos, com aluguel em dia",
+    "quantos": "Uns três mil",
+    "historia": "Vieram da Garganta, na primeira onda, pra beber o mundo. Na primeira cidade alguém lhes ofereceu cadeira. Ninguém tinha feito isso antes. Desertaram naquela tarde, em ordem alfabética.",
+    "corpo": "Sem olhos, boca redonda com muitas fileiras, asa de couro dobrada como xale. Mãos muito bonitas.",
+    "casa": "Têm um código com cento e doze artigos. O primeiro é *pergunte*. O último é *agradeça ao sair*. Os filhos treinam em laranja.",
+    "outros": "Bebem de bicho, de doador ou de quem mereceu. São enfermeiros excelentes, depois do susto."
+   }
   },
   {
    "id": "vertebro",
@@ -959,7 +1079,15 @@
     ]
    ],
    "peso": "Longe de qualquer Espinha por mais de uma semana, a sua Vida máxima cai 6.",
-   "trato": "Se um pedaço deles rolar até você, devolva com as duas mãos."
+   "trato": "Se um pedaço deles rolar até você, devolva com as duas mãos.",
+   "mundo": {
+    "onde": "Embaixo das Espinhas",
+    "quantos": "Uns mil e duzentos, nenhum com mais de vinte e quatro anos",
+    "historia": "As pontes de osso cresceram em 416 e, no ano seguinte, deram cria. Ninguém sabe se de propósito. Eles a chamam de mãe e mandam recado, batendo na costela. Ela nunca respondeu. Uma vez mudou de lugar um dedo.",
+    "corpo": "Vértebra solta, com uma chama baixa correndo por dentro. Encaixam-se como querem.",
+    "casa": "Desmontam-se pra dormir, cada um na sua caixa. De manhã há sempre uma troca. Um filho começa com uma vértebra dada por cada pai.",
+    "outros": "Cobram pedágio em história de estrada. Conhecem um caminho por dentro do osso e só o mostram a quem fez rir."
+   }
   },
   {
    "id": "candil",
@@ -981,7 +1109,15 @@
     ]
    ],
    "peso": "Água no rosto apaga você: caia inconsciente até alguém acender.",
-   "trato": "Proteja a chama com a mão. É um aperto de mão."
+   "trato": "Proteja a chama com a mão. É um aperto de mão.",
+   "mundo": {
+    "onde": "Onde estiver escuro demais",
+    "quantos": "Uns novecentos",
+    "historia": "Foram feitos pra guiar soldado morto no Cemitério Aceso. Nunca tinham visto uma folga. Quando a primeira tropa saiu pela Boca, dezessete candis viraram à esquerda em vez de virar à direita. O resto veio atrás da luz.",
+    "corpo": "Pequenos, pele preta e lisa, uma haste na testa com uma chama na ponta. A chama é a pessoa.",
+    "casa": "Colecionam sombra. Pra ter um filho, dois encostam as chamas e esperam que uma terceira não se apague.",
+    "outros": "Andam na frente. É vocação e trauma. Não tussa."
+   }
   },
   {
    "id": "visgo",
@@ -1003,7 +1139,15 @@
     ]
    ],
    "peso": "Frio forte endurece você: −2 em Asa, e um golpe pesado causa 1d10 a mais.",
-   "trato": "Avise antes de abraçar. Você pode levar um tempo pra sair."
+   "trato": "Avise antes de abraçar. Você pode levar um tempo pra sair.",
+   "mundo": {
+    "onde": "Enfermarias, caves e um cofre na Última Varanda",
+    "quantos": "Uns quatrocentos. Às vezes dois viram um, e depois voltam",
+    "historia": "Escorriam pelas paredes, entre um andar e outro, sem saber que eram alguém. Um deles encostou num soldado que chorava e aprendeu a palavra. Os outros aprenderam com ele.",
+    "corpo": "Cor de mel queimado, translúcidos, com objetos queridos boiando dentro. Tomam a forma que a conversa pede.",
+    "casa": "Aprendem por abraço. Dividem-se quando estão muito felizes, e cada metade insiste que a outra é a mais nova.",
+    "outros": "Limpam ferida, guardam segredo e não servem pra guerra. O império engarrafou um. A garrafa pediu demissão."
+   }
   },
   {
    "id": "larvo",
@@ -1025,7 +1169,15 @@
     ]
    ],
    "peso": "Luz do sol direta: 1d10 de dano por rodada.",
-   "trato": "Aceite a condolência, mesmo que ninguém tenha morrido ainda."
+   "trato": "Aceite a condolência, mesmo que ninguém tenha morrido ainda.",
+   "mundo": {
+    "onde": "Covas, criptas e porões de hospital",
+    "quantos": "Uns dois mil",
+    "historia": "Vêm de onde as coisas acabam. Lá embaixo eram os únicos que tratavam os mortos com cerimônia. Subiram porque os mortos daqui de cima estavam ficando sem ninguém.",
+    "corpo": "Brancos, roliços, mãos pequenas e olhos molhados. Usam guardanapo.",
+    "casa": "Um dia param, fecham-se num casulo e saem com asa e sem memória. Por isso escrevem tudo e entregam a um amigo. Uma amizade com um larvo é um emprego.",
+    "outros": "Sabem quem foi cada osso. Nas vilas que perderam a lista, são eles que a refazem."
+   }
   }
  ],
  "oficios": [

@@ -559,6 +559,8 @@ Vivem a vida inteira esperando o casulo. Um dia param, se enrolam e saem outra c
 
 </div>
 
+**Misturas.** Se a sua família vem de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. O império proíbe. Os apelidos estão no *Livro do Mundo*.
+
 **E os humanos, as fadas, os ferrenhos?** Ninguém joga com eles. São tão poucos que cada um é um acontecimento, e um acontecimento pertence ao mestre. O mesmo vale pras sombras avulsas. Estão no *Livro do Mundo*.
 
 ## Os doze ofícios

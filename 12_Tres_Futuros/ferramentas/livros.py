@@ -57,6 +57,30 @@ def especies(j, D, grupo=""):
     return "\n\n".join(b for e in D["especies"] if not grupo or e.get("grupo") == grupo for b in [um(e)] + [linhagem(e, l) for l in e.get("linhagens", [])])
 
 
+def quem_e_quem(j, D):
+    """Abertura do capítulo de povos: a figura e o endereço de cada um, na ordem do texto."""
+    E = D["especies"]
+    cel = [f'<td><img src="arte/{e["id"]}.png" alt="" height="80"><br><b>{e["plural"]}</b></td>' for e in E]
+    n = 7 if len(E) % 7 in (0, 5, 6) else 6
+    gal = '<table class="galeria">\n' + "\n".join("<tr>" + "".join(cel[i:i + n]) + "</tr>" for i in range(0, len(cel), n)) + "\n</table>"
+    return gal + "\n\n" + tab(["Povo", "De onde veio", "Onde vive"], [(f"**{e['plural']}**", e["origem"], e["mundo"]["onde"]) for e in E])
+
+
+def povos_do_mundo(j, D, grupo):
+    """O povo visto da rua: história, corpo, costume e vizinhança. Traço e peso ficam no Livro do Jogador."""
+    def um(e):
+        m, ls = e["mundo"], e.get("linhagens", [])
+        s = (f"### {e['plural']}\n\n{img(e['id'], e['nome'], 150)}\n\n*{e['origem']}.*\n\n{m['historia']}\n\n"
+             f"- **Onde vivem.** {m['onde']}.\n- **Quantos são.** {m['quantos']}.\n- **Corpo.** {m['corpo']}\n- **Entre si.** {m['casa']}\n- **Com os outros.** {m['outros']}")
+        if ls:
+            s += "\n\n**Linhagens**\n\n" + "\n".join(f"- **{l[0]}.** {l[3]}" for l in ls)
+            figs = [(l[2], l[0]) for l in ls if l[2] and l[2] != e["id"]]
+            if figs:
+                s += '\n\n<table class="galeria">\n<tr>' + "".join(f'<td><img src="arte/{i}.png" alt="" height="80"><br><b>{html.escape(n)}</b></td>' for i, n in figs) + "</tr>\n</table>"
+        return caixa("entrada povo", s)
+    return "\n\n".join(um(e) for e in D["especies"] if e["grupo"] == grupo)
+
+
 def povo_de(D, p):
     """O povo de um personagem pronto. especies_unicas guarda quem só existe como pronto."""
     return next(e for e in D["especies"] + D.get("especies_unicas", []) if e["nome"] == p["especie"])
@@ -90,7 +114,7 @@ def faccoes(j, D):
 
 
 def terras(j, D):
-    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n*{r['antes']}.*\n\n{r['texto']}\n\n**Quem mora:** {r['quem'][0].lower() + r['quem'][1:]}. **Querem:** {r['quer'][0].lower() + r['quer'][1:]}.\n\n"
+    return "\n\n".join(caixa("entrada corre", caixa("bloco", f"### {r['nome']}\n\n*{r['antes']}.*\n\n{r['texto']}") + f"\n\n**Quem mora:** {r['quem'][0].lower() + r['quem'][1:]}. **Querem:** {r['quer'][0].lower() + r['quer'][1:]}.\n\n"
                              + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"]) + gente_de(r)) for r in D["terras"])
 
 
@@ -112,7 +136,7 @@ def oficios(j, D):
 
 
 def reinos(j, D):
-    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n*Antes: {r['antes']}.*\n\n{r['texto']}\n\n{r.get('historia', '')}\n\n**Capital:** {r['capital']}. **Quem manda:** {r['governo'].rstrip('.')}. **Quem mora:** {r['povos']}.\n\n**Quer:** {r['quer'][0].lower() + r['quer'][1:].rstrip('.')}. **Costume:** {r['costume'][0].lower() + r['costume'][1:]}\n\n"
+    return "\n\n".join(caixa("entrada corre", caixa("bloco", f"### {r['nome']}\n\n*Antes: {r['antes']}.*\n\n{r['texto']}") + f"\n\n{r.get('historia', '')}\n\n**Capital:** {r['capital']}. **Quem manda:** {r['governo'].rstrip('.')}. **Quem mora:** {r['povos']}.\n\n**Quer:** {r['quer'][0].lower() + r['quer'][1:].rstrip('.')}. **Costume:** {r['costume'][0].lower() + r['costume'][1:]}\n\n"
                              + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"]) + gente_de(r)) for r in D["reinos"])
 
 
@@ -181,9 +205,11 @@ def monta(j, nome):
             return mapa(j, D, k)
         if k == "ESPECIES":
             return especies(j, D, arg)
+        if k == "POVOS":
+            return povos_do_mundo(j, D, arg)
         if k == "SECRETOS":
             return monstros(j, D, "secretos")
-        return {"FIGURANTES": figurantes, "FIGURANTES_MESTRE": figurantes_mestre, "PODERES": poderes, "FACCOES": faccoes, "FACCOES_SEGREDO": faccoes_segredo, "TERRAS": terras, "TERRAS_ESCONDE": terras_esconde, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
+        return {"QUEMEQUEM": quem_e_quem, "FIGURANTES": figurantes, "FIGURANTES_MESTRE": figurantes_mestre, "PODERES": poderes, "FACCOES": faccoes, "FACCOES_SEGREDO": faccoes_segredo, "TERRAS": terras, "TERRAS_ESCONDE": terras_esconde, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
     t = re.sub(r"\{\{(\w+)(?: ([^}]*))?\}\}", marca, t)
     assert "{{" not in t, (j, nome)
     return t
@@ -199,6 +225,8 @@ CSS = """
 .mapona{margin:3mm 0 5mm;break-inside:avoid}.mapona p{margin:0}.mapona img{width:100%}
 .quadro{text-align:center;break-inside:avoid;margin:3mm 0 5mm}.quadro img{height:auto;width:auto;max-width:100%}.quadro.grande img{max-height:74mm}.quadro.media img{max-height:50mm}.quadro p{margin:0 0 2mm}.quadro.par{column-count:2;column-gap:8mm}.quadro.par p:nth-child(2n+1){break-before:column}.quadro.par p:first-child{break-before:auto}.quadro.par img{max-height:58mm}
 .capa .mapa img{image-rendering:auto}
+.entrada.corre{break-inside:auto}
+.larga{break-inside:avoid;margin:0 0 8pt}.corrido:has(+.entrada),.corrido:has(+.larga){break-after:avoid}
 """
 
 

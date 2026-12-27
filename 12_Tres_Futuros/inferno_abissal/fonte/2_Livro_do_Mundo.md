@@ -33,6 +33,33 @@ Isso é um dia bom.
 | 431 | Decreto: *o assunto dos povos antigos está encerrado*. Há festa. É proibido faltar |
 | 440 | Agora. Ainda há quem cante |
 
+## Como o mundo caiu
+
+A escola ensina em uma frase: *ele chamou, e o mundo veio*. A Escola do Antes, na Última Varanda, leva dois anos.
+
+**413 e 414. O silêncio.** Um grupo de heróis fugiu de um casebre, e nada aconteceu. Foi o melhor ano de que se tem memória: colheita grande, casamento, ponte nova. No outono de 414 os heróis foram dormir, cada um na sua cama. De manhã havia uma vela e uma tigela limpa em cada soleira. Quase ninguém ligou uma casa à outra.
+
+**415. O segundo nome.** O velho imperador das fadas morreu, disseram, de indisposição. Um homem que ninguém conhecia sentou-se na cadeira e pediu um caderno. A primeira linha foi Ysolde de Prata. Ela leu a própria sentença em voz alta, e quem estava lá diz que corrigiu uma vírgula.
+
+**416. A Boca.** Três batidas no chão da praça. As torres desceram inteiras, com as luzes acesas. Do buraco saiu primeiro o calor, depois a música, depois o exército: escorpiões com fogo nas juntas, coisas cegas que voavam, soldados em chamas marchando no compasso de uma guerra de que ninguém lembrava. Na segunda leva subiram os papa-tripas. Naquela noite as Espinhas cresceram sobre o mar.
+
+**416 a 430. As terras, uma a uma.** Ele nunca chegava com o exército na frente. Primeiro mandava uma pergunta a alguém importante: *o que você mais quer?*
+
+| Terra | Caiu em | Como |
+|---|---|---|
+| **A Serra** | 416 | Em dois meses. Foi a única a quem ele não perguntou nada |
+| **As Varandas** | 416, na mesma estação | Numa manhã, o coro parou no meio. Trinta ilhas desceram. Quatro cortaram a corrente |
+| **O Mar** | 417 | Começou a esquentar numa segunda. No nono dia, os peixes saíram andando |
+| **Urrana** | 419 | Três anos de caçada, e então as doze matilhas acordaram uma |
+| **O Areal** | 424 | Por herança. O papel estava em ordem |
+| **Os Tralhares** | 426 | Por compra. Ninguém lembra de ter vendido |
+| **Vértice** | 428 | Por atualização. Quem estava acordado clicou em aceito |
+| **A Fundura** | 430 | Por voto. Faltavam duzentos votos pra dizer não |
+
+**431. O encerramento.** O império decretou que não havia mais fada, ferrenho nem humano no mundo, e deu uma festa. Foi nessa noite que três grupos que não se conheciam pregaram o mesmo papel em três cidades. Dizia: *presente*.
+
+**440. Agora.** A geração que nasceu depois já tem filhos. Ela não lembra de nada, e é ela que está perguntando.
+
 ## As três Listas
 
 Ele tinha um caderno. No caderno, antes de ser imperador, já havia nomes: quem assinou o exílio, quem fechou a porta, quem riu. Quando a Boca abriu e o exército subiu, o caderno virou decreto. Quem tinha o mesmo sangue de alguém da lista entrou na lista.
@@ -78,6 +105,57 @@ São a polícia, o exército e o pesadelo. Subiram da Raiz em 416, na segunda le
 
 **Quem os ouve.** Só um povo sabe, antes de todo mundo, que eles vêm: os **danados**. Escutam os dedos no telhado a três ruas de distância. Por isso, em bairro pobre, quando uma pessoa sem cabelo para de falar no meio da frase, a rua inteira para também. O império paga bem por um danado, vivo ou não. Ninguém vende.
 
+## Os povos
+
+Quem anda na rua, em 440, é gente que não existia antes ou que não morava em cima. O império os trata como raças novas, criadas por ele, e numera as vagas de ônibus por povo. Este capítulo é a outra versão. Traços e pesos, pra montar personagem, ficam no *Livro do Jogador*. As contas são da resistência, e por isso estão erradas de propósito em algum lugar.
+
+{{QUEMEQUEM}}
+
+### Os derivados
+
+Netos do mundo de antes. Doze povos, e cada um guarda um gesto que prova de onde veio.
+
+{{POVOS derivado}}
+
+### Os de baixo
+
+Sete povos que moravam sob a Raiz. Uns vieram com o exército e desertaram. Outros só estavam em casa quando o teto se abriu.
+
+{{POVOS baixo}}
+
+<div class="larga">
+
+### As misturas
+
+Vinte e quatro anos dão tempo de sobra. O império proíbe casamento entre povos, porque atrapalha o arquivo, e as crianças continuam nascendo. Um filho de dois povos puxa **um traço de cada lado**.
+
+| Apelido | De quem com quem | Como é |
+|---|---|---|
+| **Cabra-de-beiral** | Chifrudo com desasada | Chifre curto, duas marcas nas costas. Anda em parapeito sem olhar |
+| **Borralho** | Cinzento com salamandro | Cinza por fora, brasa por dentro. Nunca precisou de cobertor |
+| **Argolinha** | Foleiro com calado | Ri sem som. A fuligem sai em argola |
+| **Caldinho** | Escaldado com visgo | Transparente, com luz dentro. Todo mundo sabe como ele está |
+| **Ouvido-de-rua** | Danado com coleirado | Ouve a matilha a uma légua. É quem avisa a hora de atravessar |
+| **Parcelado** | Penhorado com remendo | Nem o credor sabe qual parte é de quem. Já ganharam três processos assim |
+| **Muda** | Raizeiro com quem for | Nasce com um broto. Plantam-no no vaso até os dois anos, por precaução |
+| **Rosto** | Sem-nome com quem for | Tem o rosto que os pais não têm. As famílias penduram retrato |
+
+</div>
+
+<div class="larga">
+
+### Onde ninguém chega sozinho
+
+| Se você é | Não ande sozinho em | Porque |
+|---|---|---|
+| **Danado** | Rua com sino | Às seis e às seis você cai |
+| **Desasada** | Cem metros em volta do Trono | Ele sente a falta que você carrega |
+| **Chifrudo** sem farda | Marca dos Chifres | Deserção se paga na Mesa |
+| **De baixo** | Escola do império | Há criança que nunca foi ensinada a não gritar |
+| **Mistura** | Repartição | Não existe formulário, e quem não tem formulário é detido até existir |
+
+</div>
+
 ## Quem manda e como
 
 | Peça | O que faz | Como se engana |
@@ -105,6 +183,65 @@ São a polícia, o exército e o pesadelo. Subiram da Raiz em 416, na segunda le
 ### Receita um: caldo de quinta
 
 Osso, água, a casca de tudo. Sal, se houver. Mexa pro lado contrário do relógio. Sirva em tigelas e deixe uma sobrando, limpa. Ninguém lembra por quê.
+
+<div class="larga">
+
+### Cota, cinza e favor
+
+O dinheiro do império é a **cinza**, em saquinhos lacrados com os dois nomes. Paga-se por turno, desconta-se o ar. A rua usa outra coisa: **favor**, que é uma tarde do seu tempo ou o risco de uma pessoa.
+
+| O quê | Em cinza | Em favor |
+|---|---|---|
+| Pão de um dia | Um saquinho | Ninguém cobra |
+| Cama numa casa de cota | Três quartos do salário | Varrer a escada |
+| Ficar fora de uma lista | Não se vende | Um, e o resto da vida |
+| Remédio de verdade | Não existe, oficialmente | Dois |
+| Uma letra de volta | Pena de Mesa pra quem perguntar | Depende de qual letra |
+| Lugar num barco de pedra | O Coletor adoraria saber | Um, mais uma história |
+
+</div>
+
+### O que se ensina na escola
+
+As crianças entram aos cinco. Há quatro matérias: **O Nome**, **A Soma** (até a cota), **O Canto** (um só) e **Reconhecimento**, em que se aprende a apontar. A prova é oral, e todos respondem juntos.
+
+Em casa há outras quatro: ler com o dedo no escuro, ficar quieto, uma receita e a palavra *antes*. Quem passa nas duas escolas aos dez anos já sabe qual delas não se comenta na outra.
+
+<div class="larga">
+
+### O que anda solto
+
+Muita coisa saiu da Boca sem farda. O império não controla nem um terço, e nega o resto. Isto é o que toda avó sabe.
+
+| O quê | Como se percebe | O conselho |
+|---|---|---|
+| **Lesma-Lume** | Um risco de luz no teto | Tire as cortinas. Depois as crianças. Depois você |
+| **Toco-Faminto** | Um banco a mais na praça | Conte os bancos |
+| **Cardume de Ar** | A roupa do varal mexe contra o vento | Deite no chão e deixe passar |
+| **Harpia de Sino** | O sino toca seis e um | O sétimo toque não é sino |
+| **Engole-Choro** | Você se machuca e não sai som | Não grite. É do que ele gosta. Vá embora rindo |
+| **Ama-Seca** | Janela embaçada pelo lado de fora | Durma com alguém que ronque |
+| **O Corredor** | Um cômodo a mais | Conte de novo, da rua |
+| **Figueira-Forca** | Sombra boa onde nada cresce | Fique no sol |
+| **Peixe-de-Paletó** | Cheiro de maré num bairro sem mar | Seja educado. Não aceite o cartão |
+| **Tigre de Lava** | O gado todo olhando pro mesmo lado | Olhe também. Devagar |
+| **Dragão-Carvoeiro** | A lareira se apaga sozinha | Hoje, durma na casa de pedra |
+| **Serpe sem Fim** | Um muro que ontem não estava, morno | Dê a volta. Leva uma semana |
+
+</div>
+
+<div class="larga">
+
+### Dias que não se podem guardar
+
+| Dia | O oficial | O outro |
+|---|---|---|
+| **Coroação** | Desfile. Todos de joelhos das seis às seis | Quem está de joelhos conversa com o do lado. É a maior assembleia do ano |
+| **Encerramento** | Festa obrigatória | Come-se em silêncio, com três cadeiras vazias |
+| **Primeira neve de cinza** | Limpeza de rua | As crianças fazem um boneco. De manhã há centenas, e ninguém foi |
+| **Noite dos Que Não Acordaram** | Não existe | Uma vela e uma tigela limpa em cada soleira, viradas pra dentro de casa |
+
+</div>
 
 ## Os lados da briga
 

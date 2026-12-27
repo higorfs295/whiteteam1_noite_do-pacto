@@ -51,6 +51,26 @@ Chamavam-no **o Enjeitado**, ou Quebranto, ou coisa pior. Tinha garras nas duas 
 | **Dá pra voltar?** | Depois que acorda, ninguém voltou. Antes, às vezes: veja o Chá de Nome |
 | **E mudar?** | Mudam. Os que ficaram muito tempo presos, molhados, salgados ou juntos já não parecem convivas. Fuja primeiro, descreva depois |
 
+## Como foi que aconteceu
+
+Cada abrigo conta de um jeito. Esta é a versão em que quase todos concordam, copiada do caderno de uma professora.
+
+**Outono de 413.** Sumiu gente. Primeiro nas estradas, depois nas vilas da beira. Os que voltavam vinham fortes, calados e com fome. As famílias ficaram felizes por uma noite.
+
+**Primavera de 414.** As cortes fecharam a fronteira pra que ninguém de fora soubesse, e brigaram entre si pra saber de quem era a culpa. Meia cidade lutava contra a outra meia, com convivas entrando pelas duas pontas. Ysolde de Prata tentou reunir as três. Conseguiu por onze dias. A última ordem dela chegou a todas as casas, em todas as línguas: *corram*.
+
+**415.** O mundo inteiro declarou guerra. Vieram navios, trens e gente que nunca tinha visto neve. Empilharam o deserto de sal num muro de quatrocentos quilômetros. Pela primeira vez se comeu bem no Domínio, porque o exército trouxe cozinha. Os soldados davam chocolate às crianças e perguntavam quanto tempo ia durar.
+
+**Inverno de 416.** Quatro avenidas, uma noite. O dono dos mortos caiu ao amanhecer. Comemorou-se por quatro minutos. O muro recuou de manhã, recuou à tarde e recuou à noite. Quem estava em Marco Zero viu as costas dos outros indo embora.
+
+**Verão de 417.** Os convivas foram vistos entrando no mar. Andando. Ninguém conta quantos.
+
+**Agora.** O primeiro inverno em que ninguém vem. A neve é cinza, e há crianças que acham que neve é assim.
+
+### O que se diz de quem fez isso
+
+Todo abrigo tem um culpado: as cortes, a Liga, a Serra, um grupo de aventureiros que o teria visto antes e fugido. **Essa última é a que mais se repete.** Teria sido num casebre, no começo de tudo. Ninguém sabe o nome deles. Há quem procure.
+
 ## Lá fora
 
 **Não sabemos.** O Deserto de Sal-Estático sempre estragou rádio, e agora ele é um muro à nossa volta. O que se tem é isto:
@@ -77,7 +97,365 @@ Toca de seis em seis horas, numa frequência só:
 
 > "Aqui é a Liga. Permaneçam onde estão. Mantenham silêncio. O resgate está a caminho." *(tosse)* "Aqui é a Liga."
 
-## Quem mora do lado de cá
+## Quem ainda está aqui
+
+Dezessete povos têm alguém vivo do lado de cá do muro, ou quase vivo, ou morto com bons modos. Este capítulo é o que um sabe do outro depois de dividir a sopa. Traços e pesos, pra montar personagem, ficam no *Livro do Jogador*. As contas são da Escola da Turma, feitas no quadro, com giz, e alguém as corrige pra menos toda semana.
+
+<table class="galeria">
+<tr><td><img src="arte/restante.png" alt="" height="80"><br><b>Restantes</b></td><td><img src="arte/meiomordido.png" alt="" height="80"><br><b>Meio-mordidos</b></td><td><img src="arte/coveiro.png" alt="" height="80"><br><b>Coveiros</b></td><td><img src="arte/apagado.png" alt="" height="80"><br><b>Apagados</b></td><td><img src="arte/corvejo.png" alt="" height="80"><br><b>Corvejos</b></td><td><img src="arte/costurado.png" alt="" height="80"><br><b>Costurados</b></td></tr>
+<tr><td><img src="arte/guardaportao.png" alt="" height="80"><br><b>Guarda-portões</b></td><td><img src="arte/lembrado.png" alt="" height="80"><br><b>Lembrados</b></td><td><img src="arte/rebrotado.png" alt="" height="80"><br><b>Rebrotados</b></td><td><img src="arte/ferrenho.png" alt="" height="80"><br><b>Ferrenhos</b></td><td><img src="arte/eco.png" alt="" height="80"><br><b>Ecos</b></td><td><img src="arte/feral.png" alt="" height="80"><br><b>Ferais</b></td></tr>
+<tr><td><img src="arte/goblin.png" alt="" height="80"><br><b>Goblins</b></td><td><img src="arte/ciborgue.png" alt="" height="80"><br><b>Ciborgues</b></td><td><img src="arte/enxame.png" alt="" height="80"><br><b>Enxames</b></td><td><img src="arte/quitino.png" alt="" height="80"><br><b>Quitinos</b></td><td><img src="arte/teiu.png" alt="" height="80"><br><b>Teiús</b></td></tr>
+</table>
+
+| Povo | De onde veio | Onde vive |
+|---|---|---|
+| **Restantes** | Humanos que não conseguiram sair a tempo | Em qualquer porão que tranque |
+| **Meio-mordidos** | Gente em quem o Contágio parou na metade | Do lado de fora da última porta |
+| **Coveiros** | Toupos que trocaram o túnel pela cova | Toca Grande e embaixo de qualquer lugar com terra |
+| **Apagados** | Feéricos que perderam o brilho pra não serem farejados | Planalto das Velas e sótãos de Nova Aurora |
+| **Corvejos** | Corvos que comeram o que não deviam | Mata dos Corvos |
+| **Costurados** | Montados por cirurgiões com o que havia | Planalto das Velas e as enfermarias de Marco Zero |
+| **Guarda-portões** | Portões de cemitério que levantaram | Batentes, passagens e a Porta Gorda |
+| **Lembrados** | Ossos que acordaram porque alguém levava flor | Comarca dos Lembrados |
+| **Rebrotados** | Mordidos que a terra do Bosque de Baixo salvou, sem perguntar | Toca Grande e a Estufa Quatro |
+| **Ferrenhos** | Da Serra Calada, de mãos paradas | Serra Calada |
+| **Ecos** | Mortos que já estavam mortos antes de isso virar moda | Lavanderia Bem-Estar, linhas de telefone, cadeiras vazias |
+| **Ferais** | De Urrana, presos do lado errado do mar | Marco Zero e o alto do muro, virados pro sul |
+| **Goblins** | Da última feira aberta | A Última Feira e os armazéns do Porto |
+| **Ciborgues** | De Vértice, com a garantia vencida | Garagem do Terceiro Subsolo e Marco Zero |
+| **Enxames** | Soldados da Liga, o que é um jeito de dizer *um batalhão numa pessoa só* | Marco Zero, forros de telhado, perto de motor quente |
+| **Quitinos** | Da Fundura, de quando o metrô ainda ligava tudo | Ramal Sete |
+| **Teiús** | Do Areal, guias, testamenteiros e muito agasalhados | Marco Zero e as Repartições da Comarca |
+
+### Os que a guerra fez
+
+<div class="entrada povo">
+
+### Restantes
+
+<img src="arte/restante.png" alt="Restante" align="right" height="150">
+
+*Humanos que não conseguiram sair a tempo.*
+
+Eram os que moravam no andar errado, os que voltaram pra buscar a avó, os que não acreditaram. A Liga evacuou trinta e um mil em nove noites e, na décima, escreveu a palavra *restantes* no pé da página. Eles acharam a folha. Alguns a emolduraram.
+
+- **Onde vivem.** Em qualquer porão que tranque.
+- **Quantos são.** Nove mil no relatório da Liga. Menos, hoje.
+- **Corpo.** Gente comum, magra, de casaco sobre casaco. Reconhece-se um restante pelo jeito de se sentar: de frente pra porta e com o pé já no chão.
+- **Entre si.** Contam-se três vezes por noite. Dividem tudo por quantos forem e fazem a conta de novo se chegar mais um. Bebê novo ganha o nome de alguém que ficou pra trás.
+- **Com os outros.** Desconfiam da Liga, que os deixou, e abrem a porta pra soldado do mesmo jeito.
+
+</div>
+
+<div class="entrada povo">
+
+### Meio-mordidos
+
+<img src="arte/meiomordido.png" alt="Meio-mordido" align="right" height="150">
+
+*Gente em quem o Contágio parou na metade.*
+
+Alguém passou doze horas dizendo o nome deles, e o Contágio parou no meio. Não recuou. No primeiro inverno eram tratados como bomba. No segundo, como sentinela. Gostam mais do segundo.
+
+- **Onde vivem.** Do lado de fora da última porta.
+- **Quantos são.** Um ou dois por abrigo.
+- **Corpo.** Um lado do corpo cinza-esverdeado e forte demais, o outro igual ao de sempre. Uma presa que não cabe na boca. Os dois olhos choram, e só um arde.
+- **Entre si.** Reconhecem-se de longe e cumprimentam-se com a mão boa. Ninguém pergunta quem ficou acordado. Quem quer conta.
+- **Com os outros.** Sentem um conviva antes de qualquer cachorro. Num abrigo sensato, são os últimos a dormir e os primeiros a comer.
+
+</div>
+
+<div class="entrada povo">
+
+### Coveiros
+
+<img src="arte/coveiro.png" alt="Coveiro" align="right" height="150">
+
+*Toupos que trocaram o túnel pela cova.*
+
+Eram toupos da Linha Verde. Quando o trem parou, o turno da noite continuou cavando porque ninguém mandou parar. A primeira cova foi um acidente. A segunda foi uma decisão. São o único povo daqui que tem um plano com número no fim.
+
+- **Onde vivem.** Toca Grande e embaixo de qualquer lugar com terra.
+- **Quantos são.** Uns dois mil.
+- **Corpo.** Baixos, largos, mão de pá, capacete com lanterna. Quase cegos ao sol, e com um faro que lê a idade da terra.
+- **Entre si.** Tudo vai a voto, com a pá pra cima. Uma piada ruim em enterro é perdoada. Nenhuma piada, não.
+- **Com os outros.** Querem nomes. Trocam cama quente por um sobrenome bem escrito.
+
+</div>
+
+<div class="entrada povo">
+
+### Apagados
+
+<img src="arte/apagado.png" alt="Apagado" align="right" height="150">
+
+*Feéricos que perderam o brilho pra não serem farejados.*
+
+Descobriu-se tarde que os convivas farejavam o brilho. Numa noite só, dez mil fadas tentaram se apagar. Metade conseguiu. Os que conseguiram não falam da outra metade, e acendem uma vela por ela, o que é a coisa mais arriscada que fazem.
+
+- **Onde vivem.** Planalto das Velas e sótãos de Nova Aurora.
+- **Quantos são.** Uns cinco mil.
+- **Corpo.** Cinza, altos, sem asa. Uma vela presa ao cabelo com arame. Quando acendem de verdade, por um minuto, a sala inteira se lembra de alguma coisa.
+- **Entre si.** Queimam livro por ordem alfabética. Ensinam as crianças a brilhar por três segundos, com a cortina fechada e duas pessoas na porta.
+- **Com os outros.** Foram os donos daqui. Pedem licença até pra sentar.
+
+</div>
+
+<div class="entrada povo">
+
+### Corvejos
+
+<img src="arte/corvejo.png" alt="Corvejo" align="right" height="150">
+
+*Corvos que comeram o que não deviam.*
+
+Dez mil corvos desceram num pátio pra trabalhar. Uma semana depois um deles disse *bom dia*. Não sabem por que aconteceu e acham de mau gosto perguntar o que comeram.
+
+- **Onde vivem.** Mata dos Corvos.
+- **Quantos são.** Uns oito mil. Eram dez, na primeira manhã.
+- **Corpo.** Do tamanho de uma criança, de casaco remendado, com bico que imita qualquer voz. As mãos são novas, e eles as admiram muito.
+- **Entre si.** Têm tribunal, feira e quatrocentos ninhos. O filhote aprende três coisas: voar, barganhar e a hora em que os relógios pararam.
+- **Com os outros.** Sabem onde está o que você perdeu. O preço é outra coisa que você vá perder.
+
+</div>
+
+<div class="entrada povo">
+
+### Costurados
+
+<img src="arte/costurado.png" alt="Costurado" align="right" height="150">
+
+*Montados por cirurgiões com o que havia.*
+
+Os cirurgiões da Liga tinham metades demais e tempo de menos. Costuraram. Algumas metades acordaram, agradeceram e perguntaram o nome uma da outra. A Liga chamou aquilo de procedimento. Eles chamam de terça-feira.
+
+- **Onde vivem.** Planalto das Velas e as enfermarias de Marco Zero.
+- **Quantos são.** Uns setecentos.
+- **Corpo.** Dois tons de pele, dois tamanhos de mão, uma linha de ponto que coça quando vai chover.
+- **Entre si.** Têm dois aniversários e costumam gostar mais do segundo. Quem descobre outro com pedaço da mesma pessoa ganha um irmão e uma briga.
+- **Com os outros.** Há sempre uma família procurando uma das metades. Eles vão à porta, deixam que ela olhe e voltam devagar.
+
+</div>
+
+<div class="entrada povo">
+
+### Guarda-portões
+
+<img src="arte/guardaportao.png" alt="Guarda-portão" align="right" height="150">
+
+*Portões de cemitério que levantaram.*
+
+Portões de cemitério, de escola, de vila. Durante cem anos decidiram quem entrava. Na semana em que tudo caiu, alguns perceberam que a coisa a ser guardada tinha ido embora correndo, e foram atrás.
+
+- **Onde vivem.** Batentes, passagens e a Porta Gorda.
+- **Quantos são.** Uns trezentos.
+- **Corpo.** Ferro batido, ombro largo, ponta de lança no alto da cabeça. Rangem. A pintura é assunto delicado.
+- **Entre si.** Não têm casa, têm passagem. Quando dois se encontram, ficam de frente e deixam um vão no meio, por respeito.
+- **Com os outros.** Adotam um grupo e não explicam o critério. Fique feliz e compre óleo.
+
+</div>
+
+<div class="entrada povo">
+
+### Lembrados
+
+<img src="arte/lembrado.png" alt="Lembrado" align="right" height="150">
+
+*Ossos que acordaram porque alguém levava flor.*
+
+No terceiro mês da guerra levantaram os mortos que alguém ainda visitava. Espanaram-se e fizeram eleição no mesmo dia. Os outros sessenta e tantos mil continuam deitados, e todo domingo um lembrado passa por ali com uma flor, tentando.
+
+- **Onde vivem.** Comarca dos Lembrados.
+- **Quantos são.** Uns doze mil, de oitenta mil lápides.
+- **Corpo.** Osso limpo, flor no crânio, roupa do enterro com remendo novo. Estalam quando riem.
+- **Entre si.** Medem o tempo em visitas. Polir o nome do vizinho é namoro. O medo deles é um só, e ninguém o diz perto dos novos.
+- **Com os outros.** Convivas não comem osso. Por isso acompanham gente viva na estrada e só pedem que lhes escrevam depois.
+
+</div>
+
+<div class="entrada povo">
+
+### Rebrotados
+
+<img src="arte/rebrotado.png" alt="Rebrotado" align="right" height="150">
+
+*Mordidos que a terra do Bosque de Baixo salvou, sem perguntar.*
+
+Caíram de peito aberto num pedaço do velho bosque, e o chão os remendou com o que tinha. Metade não acordou. A outra metade acordou com fome de sol. O Contágio está lá dentro, plantado, e eles o regam sem querer.
+
+- **Onde vivem.** Toca Grande e a Estufa Quatro.
+- **Quantos são.** Uns noventa.
+- **Corpo.** Pele de gente com musgo, orelha-de-pau e um galho que dá flor na hora errada. No lugar do buraco há casca.
+- **Entre si.** Podam-se uns aos outros, em silêncio. Quando um deles seca, plantam-no de pé.
+- **Com os outros.** Nenhum guichê sabe em que fila eles entram. Escrevem *outros* e desenham uma folha.
+
+</div>
+
+### Os que já estavam aqui
+
+<div class="entrada povo">
+
+### Ferrenhos
+
+<img src="arte/ferrenho.png" alt="Ferrenho" align="right" height="150">
+
+*Da Serra Calada, de mãos paradas.*
+
+O povo mais barulhento do mundo passou um ano sem bater um martelo. Fecharam as minas por dentro, com o rei do lado de fora segurando a porta. Não coroaram outro. Trabalham com lixa.
+
+- **Onde vivem.** Serra Calada.
+- **Quantos são.** Uns quatro mil.
+- **Corpo.** Baixos, largos, barba enrolada em pano pra não tilintar. Mãos que tremem quando passam perto de uma bigorna.
+- **Entre si.** Falam com os dedos e brigam no Salão do Feltro. Aos domingos descem comida por um cesto a uma galeria em que ninguém toca no assunto.
+- **Com os outros.** Fazem a melhor porta que você vai ter. O preço é um dia inteiro sem som, e eles contam.
+
+</div>
+
+<div class="entrada povo">
+
+### Ecos
+
+<img src="arte/eco.png" alt="Eco" align="right" height="150">
+
+*Mortos que já estavam mortos antes de isso virar moda.*
+
+Já estavam mortos quando isso virou problema. Tinham contrato, recado, plantão. Olham pros convivas com vergonha, como quem vê um parente fazer escândalo em festa.
+
+- **Onde vivem.** Lavanderia Bem-Estar, linhas de telefone, cadeiras vazias.
+- **Quantos são.** Impossível saber. Metade não se apresentou.
+- **Corpo.** A pessoa, mais clara. Atravessam parede e fazem questão da porta.
+- **Entre si.** Reúnem-se pra dobrar lençol. **Humano com eco não tem filhos**, e nestes anos isso virou motivo de adoção: um eco vela o sono de criança como ninguém.
+- **Com os outros.** São os melhores pra sentar ao lado de quem está na marca 4. Já fizeram a travessia e sabem o que não dizer.
+
+</div>
+
+<div class="entrada povo">
+
+### Ferais
+
+<img src="arte/feral.png" alt="Feral" align="right" height="150">
+
+*De Urrana, presos do lado errado do mar.*
+
+Vieram com a Liga, em matilha, pra uma guerra de um mês. A matilha que caiu junta ainda caça junta, do outro lado, sem voz. Os que sobraram uivam pro sul toda noite e contam até cem antes de descer.
+
+- **Onde vivem.** Marco Zero e o alto do muro, virados pro sul.
+- **Quantos são.** Uns quatrocentos.
+- **Corpo.** Pelo, presa, cauda, conforme a linhagem: lobo, onça, urso, o que o navio trouxe. A mordida pega neles mais depressa.
+- **Entre si.** Dormem amontoados, com um acordado. Promessa se guarda no cheiro, e aqui o cheiro é ruim, então repetem as promessas em voz alta.
+- **Com os outros.** Seguem a General Terceira. Desconfiam que ela inventa as ordens e acham que faz bem.
+
+</div>
+
+<div class="entrada povo">
+
+### Goblins
+
+<img src="arte/goblin.png" alt="Goblin" align="right" height="150">
+
+*Da última feira aberta.*
+
+Chegaram com carroça, atrás de liquidação. O fim do mundo tinha preços ótimos. Quando o portão fechou, tinham estoque pra três anos e quarenta e tantos sobrinhos. Estão no segundo ano e no trigésimo nono sobrinho.
+
+- **Onde vivem.** A Última Feira e os armazéns do Porto.
+- **Quantos são.** Uns oitocentos.
+- **Corpo.** Um metro e pouco, orelha comprida, vinte bolsos. Riem alto quando estão com medo, o que é uma pena.
+- **Entre si.** Garantia de um dia, amizade pra sempre. Toda noite contam os pequenos, pelo tato, no escuro.
+- **Com os outros.** Têm o que você precisa. Também precisam de alguma coisa e nunca dizem na primeira visita.
+
+</div>
+
+<div class="entrada povo">
+
+### Ciborgues
+
+<img src="arte/ciborgue.png" alt="Ciborgue" align="right" height="150">
+
+*De Vértice, com a garantia vencida.*
+
+Desceram do avião com perna nova e contrato de seis meses. O contrato acabou. A perna ainda manda relatório toda manhã, com nota de desempenho, a um escritório que não responde.
+
+- **Onde vivem.** Garagem do Terceiro Subsolo e Marco Zero.
+- **Quantos são.** Uns seiscentos.
+- **Corpo.** Gente com peça: braço, olho, pulmão. As luzes foram cobertas com fita preta.
+- **Entre si.** Dividem bateria como os outros dividem pão. Quando um deles morre, a peça vai pra quem precisa, e a nota de desempenho vai junto, cinco estrelas.
+- **Com os outros.** Consertam elevador, bomba e gente. Não falam do General Primeiro.
+
+</div>
+
+<div class="entrada povo">
+
+### Enxames
+
+<img src="arte/enxame.png" alt="Enxame" align="right" height="150">
+
+*Soldados da Liga, o que é um jeito de dizer *um batalhão numa pessoa só*.*
+
+Um batalhão numa pessoa só, dizia o cartaz de alistamento. No frio, parte de cada um não acorda. Guardam as que pararam numa caixa de fósforos e esperam abril.
+
+- **Onde vivem.** Marco Zero, forros de telhado, perto de motor quente.
+- **Quantos são.** Uns sessenta, cada um com milhares de peças.
+- **Corpo.** Uma nuvem de besourinhos de lata que faz cara, mão e continência. No inverno, a cara tem falhas.
+- **Entre si.** Decidem por votação interna. Às vezes dá empate, e a pessoa fica parada no corredor até alguém trazer café.
+- **Com os outros.** Passam por fresta e voltam contando. Todo abrigo quer um. Todo abrigo reclama do zumbido.
+
+</div>
+
+<div class="entrada povo">
+
+### Quitinos
+
+<img src="arte/quitino.png" alt="Quitino" align="right" height="150">
+
+*Da Fundura, de quando o metrô ainda ligava tudo.*
+
+Subiram pra trocar trilho, e o túnel desabou atrás deles. Mantêm limpo um trecho de linha que não vai a parte alguma. Os convivas confundem o cheiro de colmeia com o de móvel velho, e foi o que os salvou.
+
+- **Onde vivem.** Ramal Sete.
+- **Quantos são.** Cento e doze.
+- **Corpo.** Quatro braços, casca escura, antena. Trabalham com dois e gesticulam com os outros dois.
+- **Entre si.** Votam tudo, até a sopa. Nas votações grandes deixam em branco o voto dos ausentes e leem os nomes. A sessão dura horas. Ninguém sai.
+- **Com os outros.** Trabalham em troca de companhia. Um quitino sozinho adoece, então nunca lhe peça que espere aqui.
+
+</div>
+
+<div class="entrada povo">
+
+### Teiús
+
+<img src="arte/teiu.png" alt="Teiú" align="right" height="150">
+
+*Do Areal, guias, testamenteiros e muito agasalhados.*
+
+Foram contratados pra contar os mortos. Estavam em nove mil quando os mortos começaram a trocar de lugar. Rasgaram a folha, afiaram o lápis e recomeçaram.
+
+- **Onde vivem.** Marco Zero e as Repartições da Comarca.
+- **Quantos são.** Uns duzentos.
+- **Corpo.** Lagartos de pé, de três cachecóis. A cauda se solta e cresce torta por causa do frio.
+- **Entre si.** Fazem testamento todo mês, porque aqui se justifica. Leem uns aos outros em volta do fogo e corrigem a gramática.
+- **Com os outros.** Trabalham com os lembrados, de quem admiram os modos. Sabem o nome de muita gente que você procura. Vão perguntar o grau de parentesco.
+
+</div>
+
+<div class="larga">
+
+### Filhos de dois povos
+
+Nasceu gente no meio disso. Uma criança de dois povos puxa **um traço de cada lado**, e os abrigos lhes dão apelido porque nome, aqui, se guarda.
+
+| Apelido | De quem com quem | Como é |
+|---|---|---|
+| **Toco-de-vela** | Apagado com restante | Acende quando ri. As mães aprenderam a contar piada só de dia |
+| **Trinco** | Ferrenho com restante | Abre o que os outros trancam. Começa aos dois anos |
+| **Pé-de-cova** | Coveiro com ferrenho | Cava reto. Discute com a parede e ganha |
+| **Bolso** | Goblin com quem for | Tem sempre alguma coisa na mão. Era sua |
+| **Ombrinho** | Feral com restante | Morde quando sonha. Dorme no meio, e ninguém tem frio |
+
+Restante com eco não tem filhos. Muitos criam os dos outros, e são bons nisso.
+
+</div>
+
+## Os grupos do lado de cá
 
 <div class="grade">
 
@@ -189,13 +567,17 @@ Dizem que andam de noite, no meio dos convivas, sem serem tocados.
 
 O desenho é o de antes: as mesmas serras, os mesmos rios, a mesma costa. Quem conhecia as Cortes ainda sabe o caminho. É isso que dói. O que sobrou dos vivos são **manchas** dentro do Domínio, e entre uma e outra se anda depressa.
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### O Domínio dos Mortos
 
 *Antes: Nova Aurora, a Geleira, as Crateras e quase todo o resto.*
 
 Quase tudo o que era território das fadas, e a cada mês um pouco mais. As torres ainda estão de pé, e na praça central há uma mesa comprida, com pratos, que ninguém recolhe. O dono da festa morreu na guerra. Os convidados continuam com fome e não esperam mais ninguém servir. **Eles não precisam respirar:** no verão, alguns entraram no mar andando. Não se sabe até onde foram.
+
+</div>
 
 Nova Aurora caiu em três etapas: primeiro a confiança, depois a luz, depois a porta. Quem morava aqui sabe dizer a hora exata em que percebeu, e quase sempre era de tarde. No último inverno da guerra, os exércitos do mundo entraram por quatro avenidas. Saíram por uma.
 
@@ -215,13 +597,17 @@ Nova Aurora caiu em três etapas: primeiro a confiança, depois a luz, depois a 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Serra Calada
 
 *Antes: Serra do Ferro-Velho.*
 
 Os ferrenhos fecharam as próprias minas por dentro. Não há bigorna batendo há um ano. Fazem as melhores portas do mundo e cobram por elas em silêncio: um dia de trabalho sem emitir som. As galerias de baixo ainda são deles. As encostas, não.
+
+</div>
 
 O príncipe herdeiro foi dos primeiros a morrer. O rei mandou fechar tudo na semana seguinte e ficou do lado de fora, segurando a última porta, porque ela só trancava por fora. Os ferrenhos não coroaram outro. Dizem que o rei está em serviço.
 
@@ -241,13 +627,17 @@ O príncipe herdeiro foi dos primeiros a morrer. O rei mandou fechar tudo na sem
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Planalto das Velas
 
 *Antes: Planalto de Prata.*
 
 As fadas que restaram ficaram sem brilho, porque é o brilho que os convivas farejam. Vivem no velho arquivo de Prata, queimam os livros aos poucos e discutem a ordem. Poesia primeiro ou contrato primeiro?
+
+</div>
 
 Quando a Prata percebeu o que os convivas farejavam, dez mil fadas se apagaram na mesma noite. Dói, dizem, como prender a respiração pra sempre. Metade conseguiu. A outra metade acendeu de susto. Ysolde tinha morrido no outono. Foi a última a dar uma ordem que todos obedeceram: *corram*.
 
@@ -267,13 +657,17 @@ Quando a Prata percebeu o que os convivas farejavam, dez mil fadas se apagaram n
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Comarca dos Lembrados
 
 *Antes: Campos Sem Nome.*
 
 Os Campos Sem Nome viraram o maior cemitério das cortes, e ele também acordou. Mas acordou educado. Quem tinha alguém que lembrasse dele voltou com nome, modos e saudade. Convivas não comem osso. É o lugar mais seguro da região e o mais triste aos domingos.
+
+</div>
 
 Eram oitenta mil lápides sem nome. No terceiro mês da guerra, os que alguém ainda visitava levantaram, espanaram-se e perguntaram que barulho era aquele. Fizeram eleição no mesmo dia. A plataforma vencedora tinha um item: *flores*.
 
@@ -293,13 +687,17 @@ Eram oitenta mil lápides sem nome. No terceiro mês da guerra, os que alguém a
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### A Cinta de Sal
 
 *Antes: Deserto de Sal-Estático.*
 
 Um muro de sal com quatrocentos quilômetros, levantado quando o mundo declarou guerra ao império das fadas. O material estava ali: é o velho deserto, empilhado. Já recuou três vezes. Na terceira, recuou depressa demais, e **Marco Zero ficou do lado de dentro**: três mil soldados de todas as terras, três generais e um portão que só abre por fora. Eles ainda fazem revista, rancho e chamada. O rádio não responde há cinco meses.
+
+</div>
 
 A Liga se juntou em nove dias, o que nunca tinha acontecido: ferais, vértices, teiús, goblins e toupos no mesmo mapa. A guerra durou uma estação. Na última noite, tomaram o palácio, e o dono da festa caiu com a espada na mão. Festejaram por quatro minutos. Então repararam que os convidados continuavam de pé.
 
@@ -319,13 +717,17 @@ A Liga se juntou em nove dias, o que nunca tinha acontecido: ferais, vértices, 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Porto Quarentena
 
 *Antes: Arquipélago das Âncoras.*
 
 A última saída por mar, é o que dizem. Quem chega fica quarenta dias num barco ancorado, com comida, livro ruim e um sino. Quem não adoece é solto na névoa. **Nenhum barco solto mandou notícia até hoje.** O porto existe pra salvar gente. Também existe pra decidir quem.
+
+</div>
 
 As Âncoras seguravam o mar no lugar, e seguram ainda, de má vontade. Quando a frota da Liga foi embora, levou os navios bons e deixou uma médica, um farol e a promessa de voltar na terça.
 
@@ -345,13 +747,17 @@ As Âncoras seguravam o mar no lugar, e seguram ainda, de má vontade. Quando a 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Mata dos Corvos
 
 *Antes: O Espinhal.*
 
 O velho Espinhal secou em pé. Os corvos que limparam os campos de batalha comeram coisa que não deviam, e um dia começaram a conversar. Sabem onde caiu cada carroça, cada soldado e cada chave.
+
+</div>
 
 Na manhã depois da última batalha, dez mil corvos desceram no pátio do palácio. Era só trabalho. Comeram o que havia. Uma semana depois, um deles disse *bom dia* e ninguém achou graça, porque todos tinham entendido.
 
@@ -371,13 +777,17 @@ Na manhã depois da última batalha, dez mil corvos desceram no pátio do palác
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Toca Grande
 
 *Antes: Bosque de Baixo.*
 
 Embaixo do velho Bosque dos cogumelos, os toupos que cavavam metrô passaram a cavar cova. Têm um plano: enterrar cada conviva, um por um, com o nome certo. São quarenta mil. Já fizeram trezentos e doze.
+
+</div>
 
 Eram a Linha Verde do metrô. Quando os trens pararam, o turno da noite continuou cavando, por hábito, e abriu a primeira cova por engano. Puseram nela uma colega, com o nome no capacete. Foi a única de todo o turno que não levantou. Alguém reparou.
 
@@ -443,7 +853,64 @@ Não estão no mapa porque pediram. Cada um tem um sinal na porta, uma coisa pra
 | **Aniversário** | Uma vela, apagada com o dedo |
 | **Domingo** | Existe. Alguém marcou num calendário, e ninguém ousa parar |
 
+<div class="larga">
+
+### O que se come
+
+| O quê | De onde | O que se diz |
+|---|---|---|
+| **Sopa** | De tudo | Se perguntar o que tem, lava a panela |
+| **Hortaliça de barca** | A *Sem Pressa*, quando passa | Custa calma. Não corra no cais |
+| **Cogumelo** | Toca Grande | Os coveiros sabem quais. Você não |
+| **Conserva da Liga** | Marco Zero, ou o lixo de Marco Zero | Validade: 419. Já é otimismo |
+| **Pão de bolota** | Mata dos Corvos | Trocado por botão |
+| **Carne macia e barata** | O Açougue do Quatorze | Não |
+
+</div>
+
+### No que se acredita
+
+Ninguém tem padre, e cada canto reza de um jeito. Três costumes se espalharam por todos os abrigos, e ninguém lembra quem começou.
+
+- **O prato a mais.** Põe-se um, vazio, virado pra baixo. É pra quem ainda pode chegar. Virado pra cima, chama outra coisa.
+- **O nome na terra.** Escreve-se com o dedo o nome de quem se perdeu, na soleira. Quem pisa pede desculpa.
+- **A vela de dedo.** Uma chama, um pedido, e se apaga com o dedo antes de terminar de pedir. O resto do pedido fica por conta de alguém.
+
+<div class="larga">
+
+### Um ano aqui dentro
+
+| Quando | O que muda |
+|---|---|
+| **Inverno** | A neve abafa passo: o seu e o deles. Vai-se mais longe e volta-se menos |
+| **Degelo** | O que dormiu no gelo acorda molhado. Ninguém sai por duas semanas |
+| **Primavera** | Os rebrotados florescem. Faz-se o que se adiou: casamento, telhado, enterro |
+| **Verão** | Cheiro. Eles andam de dia. Os canais baixam e se vê o fundo |
+| **Outono** | Junta-se tudo. Cada abrigo decide, numa noite só, se aceita mais alguém. É a pior noite do ano |
+
+</div>
+
+<div class="larga">
+
+### O que se anda vendo
+
+Fora os convivas comuns, há coisas que as crianças da Turma desenham na parede. Os nomes são delas.
+
+| Nome | O desenho | O recado embaixo |
+|---|---|---|
+| **Nó de Gente** | Muitos braços, uma porta | *não ajuda a desatar* |
+| **Espia-Muro** | Um pescoço que não cabe na folha | *se você vê ele ele já viu* |
+| **Salgado** | Todo riscado de branco | *não deixa ele encostar* |
+| **Encharcado** | Redondo, com um peixe | *barulho de bota* |
+| **Carroça de Buscar** | Uma lanterna e uma sineta | *não é sorvete* |
+| **A Fila** | Quarenta bonecos iguais, e a folha acabou | *não entra nem pra perguntar* |
+| **O Sineiro** | Uma torre andando | *CORRE* |
+
+</div>
+
 ## Palavras novas
+
+<div class="larga">
 
 | Diz-se | Quer dizer |
 |---|---|
@@ -455,3 +922,5 @@ Não estão no mapa porque pediram. Cada um tem um sinal na porta, uma coisa pra
 | **Terça-feira** | Nunca. É o dia em que a frota prometeu voltar |
 | **Lá fora** | Qualquer coisa boa em que não se quer pensar |
 | **Trezentos e treze** | O próximo. A esperança, em geral |
+
+</div>

@@ -65,6 +65,22 @@ Desde então têm certidão, cadeira, imposto e feriado. A exceção é antiga e
 
 O nome voltou a ser dito este ano, primeiro em taverna, depois em templo. Era o deus da vinha, da festa e do que se confessa às quatro da manhã. As três cortes o expulsaram há seis séculos, com ata. Nenhum templo dele ficou de pé, e mesmo assim, em 417, há quem acorde com uva na mão e uma frase na cabeça. As duas relíquias que o imperador usa, a **Bênção de Baco** e o **Toque do Delírio**, são dele. Ninguém sabe se são presente ou adiantamento.
 
+## Os quatro anos, contados devagar
+
+A tabela lá atrás cabe num mural. Isto é o que se conta em casa, depois que as crianças dormem.
+
+**412. O trem parou de responder.** Primeiro foi a linha funda, depois a do lado. Os toupos mandaram um inspetor, e o inspetor voltou com o chapéu na mão e pediu pra não descer mais. Na superfície, ninguém deu importância. Naquele outono, um grupo de aventureiros comeu sopa num casebre do bosque com um homem muito educado. Foram embora de manhã. Contaram a alguns amigos, anos depois, bebendo.
+
+**413. As coincidências.** Um conselheiro caiu de uma torre. Uma fada que voava bem afogou-se numa fonte. Os jornais usaram a palavra *acidente* quarenta e uma vezes. Quem limpava as casas dos mortos reparou que faltava sempre um retrato, e ninguém perguntou a quem limpava.
+
+**414. A semana.** Na segunda-feira morreu Ysolde de Prata, Senhora do Pacto. No sábado, a família real ferrenha inteira. No domingo, os sinos das três cortes tocaram ao mesmo tempo, e foi a primeira vez que concordaram em alguma coisa. Muita gente jura ter sonhado, naquela semana, com uma mulher de cabelo branco mandando correr. Os que correram estão contando.
+
+**415. O Período.** As fronteiras fecharam numa quarta. Havia toque de recolher, lista de espera pra sair e uma lista de outro tipo. O tirano quase não aparecia. Quando aparecia, a rua ficava tão quieta que se ouvia o gato. Foi o ano dos navios pra Urrana, dos postes sem urutau e das janelas pintadas. Também foi o ano em que vizinho escondeu vizinho, e isso não está em nenhum mural.
+
+**416. Uma noite e quarenta dias.** Três cortes que não se falavam, mais a Serra, atacaram ao pôr do sol. O mar saiu do lugar. De manhã havia onze mil mortos, um tirano entre eles, uma muda de videira e um menino. Quarenta dias depois serviram o vinho. **Quem estava de pé naquela sala não se levantou o mesmo.**
+
+**417. Agora.** Há mais berços do que se esperava e nenhum deles é igual ao do lado. Falta gente que saiba fazer telhado, julgar briga e dizer não a um imperador de treze anos.
+
 ## Quem não está mais aqui
 
 Em toda casa do continente há um prato a menos. Este capítulo existe porque a duquesa de Vinagre exigiu, e tinha razão: **quem não é escrito some duas vezes**.
@@ -175,6 +191,607 @@ São pessoas, e não povos. Não dá pra jogar com nenhuma delas, e qualquer uma
 
 </div>
 
+## Os povos
+
+Vinte e seis povos dividem o continente, e treze deles não existiam em 415. Aqui está o que qualquer pessoa sabe de cada um: de onde veio, onde mora, como trata os seus e os outros. Traços e pesos, pra montar personagem, ficam no *Livro do Jogador*.
+
+<table class="galeria">
+<tr><td><img src="arte/purpuro.png" alt="" height="80"><br><b>Púrpuros</b></td><td><img src="arte/vinagre.png" alt="" height="80"><br><b>Vinagres</b></td><td><img src="arte/espinhado.png" alt="" height="80"><br><b>Espinhados</b></td><td><img src="arte/enxertado.png" alt="" height="80"><br><b>Enxertados</b></td><td><img src="arte/juramentado.png" alt="" height="80"><br><b>Juramentados</b></td><td><img src="arte/parreiral.png" alt="" height="80"><br><b>Parreirais</b></td><td><img src="arte/abelhudo.png" alt="" height="80"><br><b>Abelhudos</b></td></tr>
+<tr><td><img src="arte/taceiro.png" alt="" height="80"><br><b>Taceiros</b></td><td><img src="arte/spriggan.png" alt="" height="80"><br><b>Spriggans</b></td><td><img src="arte/bugbear.png" alt="" height="80"><br><b>Bugbears</b></td><td><img src="arte/ogro.png" alt="" height="80"><br><b>Ogros</b></td><td><img src="arte/trollpedra.png" alt="" height="80"><br><b>Trolls de pedra</b></td><td><img src="arte/noitibo.png" alt="" height="80"><br><b>Noitibós</b></td><td><img src="arte/feerico.png" alt="" height="80"><br><b>Feéricos antigos</b></td></tr>
+<tr><td><img src="arte/feral.png" alt="" height="80"><br><b>Ferais</b></td><td><img src="arte/goblin.png" alt="" height="80"><br><b>Goblins</b></td><td><img src="arte/eco.png" alt="" height="80"><br><b>Ecos</b></td><td><img src="arte/capivano.png" alt="" height="80"><br><b>Capivanos</b></td><td><img src="arte/cinzarro.png" alt="" height="80"><br><b>Cinzarros</b></td><td><img src="arte/nomeado.png" alt="" height="80"><br><b>Nomeados</b></td><td><img src="arte/micelial.png" alt="" height="80"><br><b>Miceliais</b></td></tr>
+<tr><td><img src="arte/ciborgue.png" alt="" height="80"><br><b>Ciborgues</b></td><td><img src="arte/enxame.png" alt="" height="80"><br><b>Enxames</b></td><td><img src="arte/toupo.png" alt="" height="80"><br><b>Toupos</b></td><td><img src="arte/alisio.png" alt="" height="80"><br><b>Alísios</b></td><td><img src="arte/teiu.png" alt="" height="80"><br><b>Teiús</b></td></tr>
+</table>
+
+| Povo | De onde veio | Onde vive |
+|---|---|---|
+| **Púrpuros** | Feéricos das três cortes que beberam no banquete da coroação | Jardim Púrpura, nas ruas novas em volta do palácio |
+| **Vinagres** | Feéricos da Maré que recusaram a taça | Ducado de Vinagre, no gelo do norte |
+| **Espinhados** | Filhos de feral com feérico, e de todos os que vieram depois | Casa da Roseira, no Jardim; Urrana; e onde houver um chapéu grande demais |
+| **Enxertados** | Os humanos que restaram, e todos os antigos androides | Em todo o continente. São a maioria em quase toda cidade |
+| **Juramentados** | Todos os ferrenhos que restaram | Serra Vassala |
+| **Parreirais** | Gente que nasceu da videira, no primeiro outono | Vinhedos do Jardim e da Colmeia |
+| **Abelhudos** | Povo que saiu das flores da videira | Colmeia Livre, e uma agência em cada cidade |
+| **Taceiros** | O cristal quebrado do palácio, de pé outra vez | Ilhas de Cristal |
+| **Spriggans** | Mascates que beberam no dia da coroação | Bosques do Jardim, estradas e a Feira do Botão, do lado de fora |
+| **Bugbears** | Goblins e hobgoblins que beberam no dia da coroação | Mercado da Rolha, no Jardim, e Os Tralhares |
+| **Ogros** | Bichos-papões que beberam no dia da coroação | Cozinhas do Jardim e a Rua do Armário, nos Tralhares |
+| **Trolls de pedra** | Gremlins que beberam no dia da coroação | Pátios de pedra das Ilhas de Cristal, Bigorna-Mansa e Os Tralhares |
+| **Noitibós** | Os trinta filhos de urutau com pálido | Uma torre sem luz, na borda do Bairro dos Onze Mil |
+| **Feéricos antigos** | Da Maré, e só da Maré: os últimos | Nove navios, sem porto fixo |
+| **Ferais** | De Urrana: lobos, queixadas e sucuris. E, sem explicação, suricatos | Urrana Coroada |
+| **Goblins** | Dos Tralhares: os que não beberam naquele dia | Os Tralhares e o Mercado da Rolha |
+| **Ecos** | Quem ficou depois da morte | Uma ala do palácio, o Principado e o Ducado |
+| **Capivanos** | Do rio, sem pressa | Canais, termas do palácio e jangadas |
+| **Cinzarros** | Gente que morre e reacende | Crateras Mornas, na Colmeia |
+| **Nomeados** | Máquinas que ganharam nome | Coroa-de-Cacho, onde houver obra ou porta |
+| **Miceliais** | Dos que conversam por baixo da terra | Embaixo dos Campos e do Bosque de Baixo |
+| **Ciborgues** | De Vértice, com peças em dia | República do Rótulo e Vértice |
+| **Enxames** | Muitos pequenos, uma pessoa só | República do Rótulo, Colmeia e correio |
+| **Toupos** | Da Fundura, onde agora moram quase sozinhos | A Fundura, e de óculos escuros na superfície |
+| **Alísios** | Das Varandas, onde a raiz não chegou | As Varandas, nove ilhas no céu |
+| **Teiús** | Do Areal, com a papelada em dia | Principado dos Testamenteiros |
+
+### Os povos da videira
+
+Oito povos que nasceram do sangue, do vinho e do ano seguinte.
+
+<div class="entrada povo">
+
+### Púrpuros
+
+<img src="arte/purpuro.png" alt="Púrpuro" align="right" height="150">
+
+*Feéricos das três cortes que beberam no banquete da coroação.*
+
+Séculos de corte acabaram numa fila de assinatura. Da Prata e do Espinho vieram poucas centenas, da Maré veio o resto, e naquela noite todos beberam da mesma pipa. O império é deles no papel. Na prática, passam o dia aprendendo a fazer coisas que antes mandavam fazer.
+
+- **Onde vivem.** Jardim Púrpura, nas ruas novas em volta do palácio.
+- **Quantos são.** Pouco mais de dois mil. Já nascem crianças.
+- **Corpo.** Altos, finos, de pele entre a uva e a ameixa. As asas ficaram, menores e com nervura de folha. Coram em roxo mais escuro, e isso estragou a diplomacia.
+- **Entre si.** Casam depressa e com festa grande, porque sobraram poucos nomes de família e ninguém quer ser o último do seu. Filho de púrpuro nasce púrpuro. O primeiro ganhou onze padrinhos.
+- **Com os outros.** Tratam bem os espinhados, com culpa, e os vinagres com saudade. Dos juramentados não falam.
+
+</div>
+
+<div class="entrada povo">
+
+### Vinagres
+
+<img src="arte/vinagre.png" alt="Vinagre" align="right" height="150">
+
+*Feéricos da Maré que recusaram a taça.*
+
+Duzentas e uma pessoas seguraram a taça e a devolveram cheia. Outras chegaram depois, com o mesmo gosto na boca. São da Maré, quase todas. Levaram os arquivos e deixaram as joias, e quem conhece fada sabe o que isso custou.
+
+- **Onde vivem.** Ducado de Vinagre, no gelo do norte.
+- **Quantos são.** Duzentos na primeira noite. Hoje, uns quatrocentos.
+- **Corpo.** Pele clara, manchada de vinho só na mão que segurou a taça. Cabelo branco de um dia pro outro. Ganharam rugas e discutem qual delas é a mais elegante.
+- **Entre si.** Reúnem-se pra ler atas em voz alta, corrigir a pronúncia e brigar. Os filhos nascem de cabelo branco e aprendem três línguas mortas antes da primeira cantiga.
+- **Com os outros.** Desprezam o Jardim e escrevem pra ele toda semana. Contratam goblin, porque goblin não finge.
+
+</div>
+
+<div class="entrada povo">
+
+### Espinhados
+
+<img src="arte/espinhado.png" alt="Espinhado" align="right" height="150">
+
+*Filhos de feral com feérico, e de todos os que vieram depois.*
+
+Existiam havia quatrocentos anos e não existiam em papel nenhum. A história deles tem capítulo próprio, mais adiante.
+
+- **Onde vivem.** Casa da Roseira, no Jardim; Urrana; e onde houver um chapéu grande demais.
+- **Quantos são.** Uns quatro mil conhecidos.
+- **Corpo.** Pelo, escama ou cerda, com flor no meio. Os filhos de dois espinhados nascem espinhados, e a flor só abre por volta dos três anos.
+- **Entre si.** Têm avó em duas línguas. Discutem se a poda é higiene ou vergonha, e a discussão já tem partido.
+- **Com os outros.** São a moda da estação e sabem quanto dura uma estação.
+
+**Linhagens**
+
+- **De lobo.** Roseira no pelo, cauda, ouvido fino. É a mais numerosa, e a do imperador.
+- **De queixada.** Cacto e cerdas. Largo, teimoso, com flor amarela uma vez por ano, e nesse dia ninguém trabalha.
+- **De sucuri.** Maracujá-do-mato em escama. Fala devagar e aperta a mão por tempo demais.
+
+<table class="galeria">
+<tr><td><img src="arte/espinhado_queixada.png" alt="" height="80"><br><b>De queixada</b></td><td><img src="arte/espinhado_sucuri.png" alt="" height="80"><br><b>De sucuri</b></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
+
+### Enxertados
+
+<img src="arte/enxertado.png" alt="Enxertado" align="right" height="150">
+
+*Os humanos que restaram, e todos os antigos androides.*
+
+O ramo começou como curativo, num hospital de campanha, na semana seguinte à batalha. Quem o aceitou viveu. No inverno de 416 já havia fila de gente sem ferida nenhuma. A dos androides durou três dias e foi a mais organizada da história: mil e duzentos lugares, todos numerados, ninguém furou.
+
+- **Onde vivem.** Em todo o continente. São a maioria em quase toda cidade.
+- **Quantos são.** Milhões. O povo mais numeroso das Cortes.
+- **Corpo.** De carne ou de fábrica, com um ramo de videira que sai de um corte antigo. A flor diz a estação, o humor e, às vezes, a mentira. Os de fábrica têm a emenda visível e a mantêm polida.
+- **Entre si.** Trocam muda como quem troca receita. Podar o ramo de alguém é coisa de marido, de mãe ou de barbeiro. As crianças nascem com um broto atrás da orelha, e a de uma enxertada de fábrica com um enxertado de carne foi manchete em três jornais.
+- **Com os outros.** Fazem o pão, a rua e a eleição. Todo mundo depende deles e quase ninguém os convida.
+
+**Linhagens**
+
+- **De carne.** Nasceu humano. O ramo saiu de um corte de verdade, e a cicatriz conta de qual noite.
+- **De fábrica.** Foi androide. O ramo encontrou parafuso, deu a volta e floresceu pelo ombro. Já não é máquina, e ainda guarda o manual.
+
+<table class="galeria">
+<tr><td><img src="arte/enxertado_fabrica.png" alt="" height="80"><br><b>De fábrica</b></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
+
+### Juramentados
+
+<img src="arte/juramentado.png" alt="Juramentado" align="right" height="150">
+
+*Todos os ferrenhos que restaram.*
+
+A Serra perdeu a família real numa noite, quatro mil soldados em outra e a liberdade numa manhã de inverno, em troca de farinha. Beberam em fila, por nove dias. Ninguém saiu dali falando.
+
+- **Onde vivem.** Serra Vassala.
+- **Quantos são.** Uns trinta mil. Antes da guerra, eram o triplo.
+- **Corpo.** Baixos, largos, de barba trançada e mãos quentes. O lacre roxo cresce no aro da testa. As crianças nascem com o aro liso, e o lacre aparece no dia em que aprendem a palavra *rei*.
+- **Entre si.** Trabalham em turno, comem em mesa comprida e deixam sempre um prato pequeno a mais. Contam piada de fada em voz baixa. Quando alguém para no meio de uma frase e coça a testa, todos mudam de assunto por ele.
+- **Com os outros.** Obedecem ao Jardim ao pé da letra, o que é uma arte. Com os toupos têm amizade antiga. Com os púrpuros, recibo.
+
+</div>
+
+<div class="entrada povo">
+
+### Parreirais
+
+<img src="arte/parreiral.png" alt="Parreiral" align="right" height="150">
+
+*Gente que nasceu da videira, no primeiro outono.*
+
+Na primeira vindima, os podadores abriram a folhagem e havia gente dormindo de pé atrás dela. Acordaram, agradeceram e perguntaram onde ficava a tesoura. O Canal dos Batizados trabalhou um mês inteiro pra dar nome a todos.
+
+- **Onde vivem.** Vinhedos do Jardim e da Colmeia.
+- **Quantos são.** Três mil, e mais a cada outono.
+- **Corpo.** Verdes, de braços compridos, com gavinha no lugar de cabelo e uma uva ou outra que não se deve comentar. Perdem folha no inverno e ficam sonolentos.
+- **Entre si.** Dormem em fila, de mãos dadas. Os que nascem de pai e mãe, e não da videira, nascem pequenos. São os primeiros da raça a ter infância, e os adultos param tudo pra assistir.
+- **Com os outros.** Perguntam o que não se pergunta. São queridos por isso e, pelo mesmo motivo, sentam longe da cabeceira.
+
+</div>
+
+<div class="entrada povo">
+
+### Abelhudos
+
+<img src="arte/abelhudo.png" alt="Abelhudo" align="right" height="150">
+
+*Povo que saiu das flores da videira.*
+
+Na primavera de 416 os Campos Sem Nome floriram numa noite. De manhã as flores falavam, já no meio de uma frase. Em duas semanas tinham rainha, em três, tarifa postal.
+
+- **Onde vivem.** Colmeia Livre, e uma agência em cada cidade.
+- **Quantos são.** Uns noventa mil, quase todos abelhas.
+- **Corpo.** Um palmo menores que um humano, seis membros, antena e sacola. A cor e o resto dependem da flor de onde saíram.
+- **Entre si.** Moram sessenta por casa e não têm porta. A flor decide o que se nasce: filha de duas abelhas é abelha, e uma vez em três mil não é. Quando acontece, há festa e um certo susto.
+- **Com os outros.** Levam a carta de todo mundo e contam a verdade, na ordem que preferem. Consideram os enxames parentes.
+
+**Linhagens**
+
+- **Abelha.** Oito em cada dez. Redonda, educada, com uma sacola de cartas atravessada no peito. É a que você imaginou.
+- **Vespa.** Fina, comprida, elegante e sem paciência nenhuma. Faz a segurança das agências e as cobranças. Não tem mel, tem agenda.
+- **Joaninha.** Uma em cada três mil. Casco vermelho, sete pintas, e uma calma que incomoda as outras. Ninguém sabe de que flor sai.
+- **Formiga.** Uma em cada três mil. Sem asa, preta, com seis membros e uma linha reta na cabeça. A flor de onde sai morre no mesmo dia.
+
+<table class="galeria">
+<tr><td><img src="arte/abelhudo_vespa.png" alt="" height="80"><br><b>Vespa</b></td><td><img src="arte/abelhudo_joaninha.png" alt="" height="80"><br><b>Joaninha</b></td><td><img src="arte/abelhudo_formiga.png" alt="" height="80"><br><b>Formiga</b></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
+
+### Taceiros
+
+<img src="arte/taceiro.png" alt="Taceiro" align="right" height="150">
+
+*O cristal quebrado do palácio, de pé outra vez.*
+
+Eram os copos, os espelhos e as janelas do palácio, na noite em que ele caiu. Os cacos foram pro mar, e o mar os devolveu de pé, numa praia com seiscentas casas vazias. Passaram três meses do lado de fora por educação.
+
+- **Onde vivem.** Ilhas de Cristal.
+- **Quantos são.** Quarenta mil.
+- **Corpo.** Transparentes, facetados, com um líquido dentro que muda de cor. Trincam. Uma trinca antiga é sinal de respeito, como cabelo branco.
+- **Entre si.** Falam baixo, moram em feltro e se consertam com fio de ouro. Pra ter um filho, cada um dos dois dá um caco pequeno, e os dois passam nove meses sem poder rir.
+- **Com os outros.** Viram tudo o que aconteceu diante de um espelho. Não contam, a menos que se pergunte do jeito certo.
+
+</div>
+
+### Os povos do banquete
+
+Cinco povos que foram dormir outra coisa, na noite da coroação. A mudança é **definitiva**, e os filhos já nascem assim.
+
+<div class="entrada povo">
+
+### Spriggans
+
+<img src="arte/spriggan.png" alt="Spriggan" align="right" height="150">
+
+*Mascates que beberam no dia da coroação.*
+
+Eram os mascates, filhos de goblin com humano, que pertenciam à estrada porque nenhum dos dois lados tinha cama do tamanho deles. Duzentos e sete foram vender lenço na coroação. Acordaram na praça com raiz no calçamento, e a praça ganhou de presente o único bosque sagrado com tabela de preço.
+
+- **Onde vivem.** Bosques do Jardim, estradas e a Feira do Botão, do lado de fora.
+- **Quantos são.** Duzentos e sete adultos.
+- **Corpo.** Três metros de Teixo Antigo ou de Carvalho Branco, com runas que ninguém entalhou e galhada de cervo. A luz sai pelas fendas: dourada em paz, esmeralda ou violeta em briga.
+- **Entre si.** Os filhos nascem do tamanho de um vaso e crescem um palmo por lua. Cada um traz uma runa só. A família passa anos discutindo o que ela quer dizer.
+- **Com os outros.** Muita gente se ajoelha. Eles oferecem um desconto e pedem, por favor, que se levante.
+
+**Linhagens**
+
+- **Teixo Antigo.** Madeira avermelhada, quase preta, retorcida, folha escura. O teixo é a árvore da morte e do que volta depois dela.
+- **Carvalho Branco.** Madeira clara, tronco largo, porte de rei que nunca pediu coroa. O carvalho é a árvore da realeza e da força dos deuses.
+
+<table class="galeria">
+<tr><td><img src="arte/spriggan_carvalho.png" alt="" height="80"><br><b>Carvalho Branco</b></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
+
+### Bugbears
+
+<img src="arte/bugbear.png" alt="Bugbear" align="right" height="150">
+
+*Goblins e hobgoblins que beberam no dia da coroação.*
+
+Goblins e hobgoblins que beberam no dia. A primeira manhã foi de roupa rasgada, porta quebrada e pedido de desculpas. Houve quem procurasse cura. A procura acabou no inverno, quando nasceu a primeira menina, já grande, já peluda, e a mãe disse que cura era pra doença.
+
+- **Onde vivem.** Mercado da Rolha, no Jardim, e Os Tralhares.
+- **Quantos são.** Uns mil e quinhentos.
+- **Corpo.** Dois metros e meio, pelo cor de ferrugem, orelha de morcego e garra. Andam sem fazer barulho, o que ninguém espera.
+- **Entre si.** Mantêm a conta, a barganha e a sopa da família goblin, em panela maior. Filho de dois bugbears nasce bugbear. Os avós goblins fazem questão de carregar no colo e depois passam uma semana deitados.
+- **Com os outros.** Guardam portas. Assustam antes de cumprimentar e gastam o resto da noite compensando.
+
+</div>
+
+<div class="entrada povo">
+
+### Ogros
+
+<img src="arte/ogro.png" alt="Ogro" align="right" height="150">
+
+*Bichos-papões que beberam no dia da coroação.*
+
+Foram os bichos-papões. Durante séculos viveram do medo de criança, numa relação que os dois lados levavam a sério. O vinho lhes deu fome de comida, e metade chorou na primeira sopa. A outra metade perguntou quem tinha feito e pediu emprego.
+
+- **Onde vivem.** Cozinhas do Jardim e a Rua do Armário, nos Tralhares.
+- **Quantos são.** Pouco mais de trezentos.
+- **Corpo.** Três metros por quase três, presas de javali, pele de ameixa e uma barriga que opina.
+- **Entre si.** Cada família tem uma panela com nome. Os filhos nascem com dente e com fome, e a primeira palavra costuma ser *mais*. Os armários antigos viraram despensa.
+- **Com os outros.** Sabem do que você tem medo e fazem a sobremesa de acordo. Crianças os adoram, e isso ainda os deixa confusos.
+
+</div>
+
+<div class="entrada povo">
+
+### Trolls de pedra
+
+<img src="arte/trollpedra.png" alt="Troll de pedra" align="right" height="150">
+
+*Gremlins que beberam no dia da coroação.*
+
+Os gremlins eram minúsculos, nervosos e odiavam qualquer engrenagem. Beberam quase todos. Hoje são granito, e a raiva virou uma espécie de paciência geológica. Dois velhinhos ficaram em casa com gripe naquela noite, e o povo inteiro vai visitá-los em turno.
+
+- **Onde vivem.** Pátios de pedra das Ilhas de Cristal, Bigorna-Mansa e Os Tralhares.
+- **Quantos são.** Uns duzentos.
+- **Corpo.** Três metros de granito, quartzo nas juntas e musgo no ombro. Os que ficam muito tempo parados ganham ninho.
+- **Entre si.** Uma conversa leva a tarde. Os filhos nascem mornos, pesam como uma bigorna e só choram no segundo dia. Ganham um nome curto, porque vai ser dito devagar.
+- **Com os outros.** Os taceiros os escolheram como vizinhos: nunca esbarram em nada. Máquina ainda desliga quando um deles passa.
+
+</div>
+
+<div class="entrada povo">
+
+### Noitibós
+
+<img src="arte/noitibo.png" alt="Noitibó" align="right" height="150">
+
+*Os trinta filhos de urutau com pálido.*
+
+Filhos de urutau com pálido, os trinta que restaram dos dois lados. Foram à coroação de luto e beberam em pé. Os pais vigiavam a noite e os outros pais guardavam o escuro. Eles fazem as duas coisas, e ainda enxergam o que já passou.
+
+- **Onde vivem.** Uma torre sem luz, na borda do Bairro dos Onze Mil.
+- **Quantos são.** Trinta. Três crianças a caminho.
+- **Corpo.** Meio caminho entre ave e gente: cabeça, bico, penas e pés de ave noturna, postura e mãos de pessoa. No rosto, um disco de prata. As asas não fazem som.
+- **Entre si.** Dormem perto. Sabem o último depoimento dos urutaus em trinta partes, uma por pessoa, e só dizem juntos. As três crianças terão que aprender a sua, e ainda se discute de quem vão herdar.
+- **Com os outros.** São testemunhas em julgamento, e a sala inteira se endireita quando um deles entra.
+
+</div>
+
+### Os povos de antes
+
+Treze que continuam como eram, o que hoje dá muito mais trabalho.
+
+<div class="entrada povo">
+
+### Feéricos antigos
+
+<img src="arte/feerico.png" alt="Feérico antigo" align="right" height="150">
+
+*Da Maré, e só da Maré: os últimos.*
+
+A patrulha da Maré estava longe na noite do banquete. Quando os nove navios voltaram, as três cortes cabiam neles. São tudo o que resta do povo que mandou no mundo por mais tempo do que há calendário.
+
+- **Onde vivem.** Nove navios, sem porto fixo.
+- **Quantos são.** Cento e doze, contando o bebê.
+- **Corpo.** Pele de sempre, asas inteiras, brilho próprio. Em terra, usam capa.
+- **Entre si.** Conhecem-se todos pelo nome e pelo turno. Um casal novo é assunto dos nove navios. Filho de dois feéricos nasce feérico, e já houve um: a lanterna dele foi a primeira acesa em um ano.
+- **Com os outros.** Não mentem, e por isso recusam entrevista. O Jardim lhes oferece casa toda primavera. A resposta vem sempre com o mesmo laço.
+
+</div>
+
+<div class="entrada povo">
+
+### Ferais
+
+<img src="arte/feral.png" alt="Feral" align="right" height="150">
+
+*De Urrana: lobos, queixadas e sucuris. E, sem explicação, suricatos.*
+
+Eram doze linhagens. Em 415 vieram os navios com uma pergunta, e nenhuma respondeu. Sobraram lobos, queixadas e sucuris. Um ano depois, quarenta suricatos apareceram numa praia, contaram-se e perguntaram onde era a décima terceira fogueira.
+
+- **Onde vivem.** Urrana Coroada.
+- **Quantos são.** Três matilhas antigas e uma que ninguém esperava.
+- **Corpo.** Gente com o bicho à mostra: pelo, presa, cauda, escama. Mudam pouco com a lua e muito com a fome.
+- **Entre si.** Promessa fica no cheiro. Criança é da matilha inteira. À noite acendem as nove fogueiras de quem não tem mais quem acenda.
+- **Com os outros.** O imperador é neto deles. Orgulham-se, cobram e reparam no sapato.
+
+**Linhagens**
+
+- **Lobo.** Fala com as orelhas. Não come sozinho.
+- **Queixada.** Baixo, largo, em bando. Não recua, nem em conversa.
+- **Sucuri.** Alta, lenta, paciente. Gosta de poltrona perto do fogo.
+- **Suricato.** Em pé, sempre em pé. Apresenta a família inteira antes de dizer o próprio nome.
+- **Meio-suricato.** Filho de suricato com qualquer outro povo. Tem a cara do outro lado e as manchas deste. Também fica em pé.
+
+<table class="galeria">
+<tr><td><img src="arte/feral_queixada.png" alt="" height="80"><br><b>Queixada</b></td><td><img src="arte/feral_sucuri.png" alt="" height="80"><br><b>Sucuri</b></td><td><img src="arte/feral_suricato.png" alt="" height="80"><br><b>Suricato</b></td><td><img src="arte/meio_suricato.png" alt="" height="80"><br><b>Meio-suricato</b></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
+
+### Goblins
+
+<img src="arte/goblin.png" alt="Goblin" align="right" height="150">
+
+*Dos Tralhares: os que não beberam naquele dia.*
+
+Metade foi à festa e voltou com três metros. A outra metade cuidou da loja. Desde então cada família tem dois tamanhos de cadeira, e quem ficou aprendeu a responder *não me arrependo* antes de a pergunta terminar.
+
+- **Onde vivem.** Os Tralhares e o Mercado da Rolha.
+- **Quantos são.** Muitos. Contam-se por barraca.
+- **Corpo.** Um metro e pouco, orelha comprida, dedo rápido. Os hobgoblins são maiores e andam em fila até sozinhos.
+- **Entre si.** Trocam tudo, inclusive aniversário. Filho de goblin com goblin nasce goblin. Com um bugbear, nasce no meio, e as duas avós reclamam o queixo.
+- **Com os outros.** Vendem a todos. Confie na etiqueta, que é ilegível por honestidade.
+
+**Linhagens**
+
+- **Goblin.** Pequeno, veloz, com um bolso a mais do que a roupa tem.
+- **Hobgoblin.** Alto, fardado, faz fila por gosto. Ficou de guarda enquanto os outros foram à festa, e por isso ainda é hobgoblin.
+
+<table class="galeria">
+<tr><td><img src="arte/goblin_hob.png" alt="" height="80"><br><b>Hobgoblin</b></td></tr>
+</table>
+
+</div>
+
+<div class="entrada povo">
+
+### Ecos
+
+<img src="arte/eco.png" alt="Eco" align="right" height="150">
+
+*Quem ficou depois da morte.*
+
+Depois de quatro anos ruins, nem todo mundo foi embora. Ficaram os que tinham recado a dar, plantão a cumprir ou bolo no forno. O Jardim lhes paga pensão, em rolhas que atravessam a mão.
+
+- **Onde vivem.** Uma ala do palácio, o Principado e o Ducado.
+- **Quantos são.** Milhares. Diminuem quando alguém é ouvido.
+- **Corpo.** A própria pessoa, mais clara, com a roupa do último dia. Somem um pouco quando ninguém olha.
+- **Entre si.** Reúnem-se pra lembrar uns dos outros em voz alta. **Enxertado com eco não tem filhos.** Muitos casam assim mesmo e criam os dos vizinhos.
+- **Com os outros.** Só eles ainda falam certas línguas. Os testamenteiros os contratam como dicionário.
+
+</div>
+
+<div class="entrada povo">
+
+### Capivanos
+
+<img src="arte/capivano.png" alt="Capivano" align="right" height="150">
+
+*Do rio, sem pressa.*
+
+Atravessaram a tirania do mesmo jeito que atravessam tudo: sentados na água. O tirano mandou prendê-los duas vezes. Os guardas voltaram descansados e sem os presos.
+
+- **Onde vivem.** Canais, termas do palácio e jangadas.
+- **Quantos são.** Ninguém conta. Eles acham deselegante.
+- **Corpo.** Largos, de pelo grosso e olhar que baixa a pressão alheia. Quase sempre há um passarinho em cima.
+- **Entre si.** Decidem de molho e por silêncio. Uma briga entre dois capivanos dura três dias e consiste em sentar mais longe.
+- **Com os outros.** Todo mundo os quer como juiz. Aceitam se houver almoço.
+
+</div>
+
+<div class="entrada povo">
+
+### Cinzarros
+
+<img src="arte/cinzarro.png" alt="Cinzarro" align="right" height="150">
+
+*Gente que morre e reacende.*
+
+Morrem, viram cinza e reacendem, com alguma coisa faltando. Muitos lutaram na Noite do Último Brinde e não sabem de que lado. O tribunal decidiu que quem renasce não herda sentença. A dívida, sim.
+
+- **Onde vivem.** Crateras Mornas, na Colmeia.
+- **Quantos são.** Uns cinco mil, em vidas diferentes.
+- **Corpo.** Pele de carvão rachado com brasa por baixo. A cor da brasa muda a cada vida.
+- **Entre si.** Deixam cartas pra si mesmos e as abrem desconfiados. Contam idade em vidas e aniversário em incêndios.
+- **Com os outros.** Alugam banho de cinza e memória duvidosa. As abelhudas pagam pelas duas coisas.
+
+</div>
+
+<div class="entrada povo">
+
+### Nomeados
+
+<img src="arte/nomeado.png" alt="Nomeado" align="right" height="150">
+
+*Máquinas que ganharam nome.*
+
+Coisas que alguém chamou pelo nome vezes demais. O palácio caído deixou centenas sem função: portas sem parede, um elevador sem andar. Foram os primeiros a se apresentar pra reconstruir, e a planta certa está na cabeça deles.
+
+- **Onde vivem.** Coroa-de-Cacho, onde houver obra ou porta.
+- **Quantos são.** Uns dois mil.
+- **Corpo.** O objeto que foram, com braço, perna e opinião. Trocam peça sem trocar de pessoa.
+- **Entre si.** Nascem quando alguém dá nome a um objeto e o objeto aceita. Guardam a data da nomeação e o dono da voz.
+- **Com os outros.** Deram-se bem com os androides, que lhes ofereceram um ramo. Agradeceram. Já tinham nome.
+
+</div>
+
+<div class="entrada povo">
+
+### Miceliais
+
+<img src="arte/micelial.png" alt="Micelial" align="right" height="150">
+
+*Dos que conversam por baixo da terra.*
+
+Conversam por baixo da terra desde antes de haver terra em cima. Então a videira entrou na sala, falando alto. Alguns mudaram de quarto. Outros ficaram pra ouvir e hoje sabem mais do que gostariam.
+
+- **Onde vivem.** Embaixo dos Campos e do Bosque de Baixo.
+- **Quantos são.** Uma conversa só, com milhares de bocas.
+- **Corpo.** Chapéu, haste e uma penugem que solta pó quando riem. Crescem no escuro e encolhem ao sol.
+- **Entre si.** O que um sabe, os vizinhos sabem até sexta. Segredo se guarda em vaso, separado do chão.
+- **Com os outros.** Contam o que ouviram a quem pede com calma. Quase ninguém pede com calma.
+
+</div>
+
+<div class="entrada povo">
+
+### Ciborgues
+
+<img src="arte/ciborgue.png" alt="Ciborgue" align="right" height="150">
+
+*De Vértice, com peças em dia.*
+
+Vieram de Vértice com os engenheiros, atrás de sal, espaço e contrato curto. A República lhes deu trabalho. A mensalidade da perna continua sendo cobrada do outro lado do mar, com juros e jingle.
+
+- **Onde vivem.** República do Rótulo e Vértice.
+- **Quantos são.** Uns vinte mil deste lado das pontes.
+- **Corpo.** Gente com peça: braço, olho, pulmão. A peça fala, às vezes, e quase sempre é propaganda.
+- **Entre si.** Emprestam peça entre irmãos. Uma festa boa termina com alguém de braço trocado. Os filhos nascem de carne e escolhem depois.
+- **Com os outros.** Discutem com os enxertados quem mudou mais. Os dois lados levam a sério.
+
+</div>
+
+<div class="entrada povo">
+
+### Enxames
+
+<img src="arte/enxame.png" alt="Enxame" align="right" height="150">
+
+*Muitos pequenos, uma pessoa só.*
+
+Um enxame é uma nuvem de peças miúdas que decidiu dizer *eu*. Os que vieram pelas pontes acharam as abelhudas e não foram mais embora. Dividem o correio com elas e discordam do método.
+
+- **Onde vivem.** República do Rótulo, Colmeia e correio.
+- **Quantos são.** Algumas centenas de pessoas, muitos milhões de peças.
+- **Corpo.** Uma nuvem do tamanho de uma pessoa, que faz cara, mão e chapéu quando precisa.
+- **Entre si.** Votam consigo mesmos. Dois enxames que se gostam trocam cem peças, e às vezes, no meio, alguém novo diz *eu*.
+- **Com os outros.** Trabalham em lugar estreito, alto ou perigoso. Pedem que não se use ventilador.
+
+</div>
+
+<div class="entrada povo">
+
+### Toupos
+
+<img src="arte/toupo.png" alt="Toupo" align="right" height="150">
+
+*Da Fundura, onde agora moram quase sozinhos.*
+
+Dividiam o escuro com dois povos. Hoje dirigem o trem deles, regam as plantas deles e param nas estações deles, trinta segundos, porta aberta. Subiram pra reclamar da videira e viraram o departamento de raízes do império.
+
+- **Onde vivem.** A Fundura, e de óculos escuros na superfície.
+- **Quantos são.** Trezentos mil.
+- **Corpo.** Baixos, largos, mãos de pá, nariz que lê parede. Quase cegos ao sol.
+- **Entre si.** Tudo tem ata. O casamento tem ata. A primeira palavra de um filho é lida na assembleia e aprovada por aclamação.
+- **Com os outros.** Amigos dos juramentados. Com o Jardim, têm onze processos e um contrato.
+
+</div>
+
+<div class="entrada povo">
+
+### Alísios
+
+<img src="arte/alisio.png" alt="Alísio" align="right" height="150">
+
+*Das Varandas, onde a raiz não chegou.*
+
+A ditadura não alcançou as ilhas, porque não havia como subir. Souberam da guerra pelo silêncio: as praias deixavam de responder ao coro, uma por vez. Desde então cantam também as partes dos outros.
+
+- **Onde vivem.** As Varandas, nove ilhas no céu.
+- **Quantos são.** Uns quarenta mil. Quase ninguém desceu.
+- **Corpo.** Altos, leves, de osso oco e cabelo que não obedece. No chão, andam como quem pede licença.
+- **Entre si.** Quem canta segura a ilha, e por isso ninguém grita com ninguém antes do café. Batizam criança com uma nota.
+- **Com os outros.** Jogam corda a quem pede com educação. Aceitam um hóspede por família e por estação.
+
+</div>
+
+<div class="entrada povo">
+
+### Teiús
+
+<img src="arte/teiu.png" alt="Teiú" align="right" height="150">
+
+*Do Areal, com a papelada em dia.*
+
+Contaram os mortos quando ninguém mais queria. Levaram meses e não erraram um nome. Desde então, até quem os odeia abaixa a voz na repartição deles. Foram eles que leram a certidão do menino, em dois minutos, com um pigarro no meio.
+
+- **Onde vivem.** Principado dos Testamenteiros.
+- **Quantos são.** Sessenta mil vivos e vinte e um reis.
+- **Corpo.** Lagartos de pé, de escama clara, cauda que se solta e língua que sente papel falso.
+- **Entre si.** Fazem testamento aos sete anos, e é uma festa. Os mortos importantes continuam no emprego. Os outros recebem visita.
+- **Com os outros.** Perguntam de quem você é herdeiro. Se não souber, eles sabem.
+
+</div>
+
+<div class="larga">
+
+### As misturas
+
+Quase todo par de povos tem filhos, e o filho puxa **um traço de cada lado**. Os que nasceram de povos novos têm meses de idade, e os nomes ainda são apelido de família. Alguns pegaram:
+
+| Apelido | De quem com quem | Como é |
+|---|---|---|
+| **Moita** | Bugbear com enxertado | Pelo cor de ferrugem que floresce em março. Assusta e cheira bem |
+| **Primo-do-meio** | Bugbear com goblin | Do tamanho de gente. É o único da família que cabe em todas as cadeiras |
+| **Muda-real** | Spriggan com parreiral | Dá uva com runa. Ninguém teve coragem de provar |
+| **Geodo** | Troll de pedra com taceiro | Pedra por fora, cristal por dentro. Só se vê a cor quando boceja |
+| **Favo-gordo** | Ogro com abelhudo | Listrado, enorme, voa mal e com muita alegria |
+| **Cobre-roxo** | Púrpuro com juramentado | O primeiro nasceu escondido. As duas avós se encontram às terças, em segredo |
+| **Agridoce** | Púrpuro com vinagre | Um dos pais é exilado. Passa metade do ano em cada mesa e corrige as duas |
+| **Meio-suricato** | Suricato com qualquer um | A exceção: o sangue suricato ganha sempre. Veja adiante |
+
+**Enxertado com eco não tem filhos.** É a única porta fechada, e quem bate nela conhece todas as famílias que adotam.
+
+</div>
+
 ## Os espinhados, enfim
 
 <div class="quadro media">
@@ -271,6 +888,37 @@ Isso virou assunto de jantar em três reinos. Os lobos, que são poucos, fazem c
 ### O preço das coisas
 
 Uma rolha compra um pão ou um boato ruim. Dez, uma noite limpa. Cem, um vestido. Mil, um título pequeno, de lugar que não existe mais. Um dia de pedreiro no palácio rende seis rolhas e quatorze segredos.
+
+<div class="larga">
+
+### Quem decide o quê
+
+| Assunto | Quem decide | Como se contorna |
+|---|---|---|
+| **Lei** | O imperador, com a assinatura de três dos regentes | Leis dele têm uma linha. Dos regentes, quarenta páginas. Cite a dele |
+| **Imposto** | O Mercado da Rolha, por pregão | Pague em segredo. É aceito, e o câmbio é bom |
+| **Briga entre povos** | Um capivano, se houver, com um noitibó de testemunha | Ninguém contorna um noitibó. Peça adiamento |
+| **Família e nome** | Os testamenteiros | Chegue com bolo e com a certidão da avó |
+| **Fronteira** | O reino que chegar primeiro com a cadeira | Leve a sua |
+| **Correio** | A Colmeia | Escreva a verdade no envelope. Elas vão ler de todo jeito |
+| **Guerra** | Precisa da taça de seis reinos, erguida ao mesmo tempo | Convide um deles pro banheiro |
+
+</div>
+
+<div class="larga">
+
+### O calendário
+
+| Quando | O que é |
+|---|---|
+| **Poda**, no inverno | Ninguém casa nem assina nada. Conserta-se telhado. Os parreirais dormem |
+| **Brotação**, na primavera | Festa das certidões. Quem nasceu no ano ganha nome lido em voz alta na praça |
+| **Terceiro dia de cada mês** | Os sinos não tocam por um minuto |
+| **Semana dos Sapatos**, no verão | Urrana manda um par novo ao imperador. Ele usa por um dia |
+| **Vindima**, no outono | Quarenta dias de colheita. O último é o aniversário do banquete, e ninguém dorme sozinho |
+| **Noite do Último Brinde** | Apaga-se a cidade inteira. Quem tem alguém pra lembrar acende uma vela, e a cidade fica clara |
+
+</div>
 
 ## Quem puxa a toalha
 
@@ -384,13 +1032,17 @@ Compram, imitam, processam.
 
 É o mesmo Arrebol de sempre, com a mesma costa e as mesmas serras. O que mudou foi o que cresceu em cima, quem veio morar e quem não veio. As fronteiras novas foram desenhadas às pressas, por gente com sono.
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Jardim Púrpura
 
 *Antes: Nova Aurora, o Espinhal e o Planalto de Prata.*
 
 As cortes acabaram, e não por decreto: faltou gente. Os poucos que restavam da Prata e do Espinho e a metade viva da Maré assinaram a mesma folha, com a mesma tinta, e a tinta era vinho. No lugar das três torres há um só palácio, em obras, agarrado por uma videira que ninguém plantou. As ruas cheiram a uva o ano inteiro.
+
+</div>
 
 Na noite do Último Brinde, em 416, três cortes que não se falavam cercaram o palácio com o tirano dentro. Lutaram do pôr do sol à madrugada. De manhã havia onze mil mortos, um tirano entre eles, nenhuma torre em pé e, no pátio, uma muda de videira com quarenta centímetros. Ao meio-dia tinha quatro metros. À noite, alguém achou o menino.
 
@@ -413,13 +1065,17 @@ Na noite do Último Brinde, em 416, três cortes que não se falavam cercaram o 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Serra Vassala
 
 *Antes: Serra do Ferro-Velho.*
 
 A família real ferrenha morreu numa noite só. O que sobrou da Serra jurou obediência ao trono púrpura, em troca de comida e de alguém que não perguntasse onde estavam os guardas, e bebeu da taça que lhe puseram na frente. Todos. Não há ferrenho livre em montanha nenhuma. É a primeira vez que ferro e fada comem do mesmo prato, e ninguém gosta do tempero.
+
+</div>
 
 O rei, a rainha, os cinco filhos, a avó e o irmão mais novo do rei. Uma noite de 414. O tirano foi pessoalmente, e a pé. A Serra ainda atacou o palácio em 416, na primeira linha, e perdeu quatro mil. Depois disso veio o inverno. O tratado de vassalagem chegou junto com a farinha, e a farinha só era descarregada depois da taça.
 
@@ -440,13 +1096,17 @@ O rei, a rainha, os cinco filhos, a avó e o irmão mais novo do rei. Uma noite 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Ducado de Vinagre
 
 *Antes: Geleira da Memória.*
 
 Quem recusou a taça na coroação foi embora pro norte, pro gelo que era da Corte da Geada, com o que cabia na carroça. São quase todos da Maré: das outras cortes, os que sobraram beberam. A recusa azedou a magia deles, e o corpo envelhece. São pobres, cultos, rancorosos, e têm a única cópia de tudo o que o Jardim preferia esquecer.
+
+</div>
 
 A Corte da Geada já era um exílio elegante, e estava vazia desde 413. Quando a taça da coroação passou, a duquesa a segurou um minuto inteiro diante de todos e a devolveu cheia. Outros duzentos fizeram o mesmo. Foram embora na mesma noite, com quarenta carroças. Trinta e seis levavam papel.
 
@@ -466,13 +1126,17 @@ A Corte da Geada já era um exílio elegante, e estava vazia desde 413. Quando a
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Urrana Coroada
 
 *Antes: Urrana.*
 
 O avô do imperador é daqui, e ninguém em Urrana deixa ninguém esquecer. Eram doze matilhas, e das doze restam três: em 415 o tirano mandou navios, com uma pergunta, e as doze preferiram não responder. Metade dos que restaram quer proteger o menino por quem morreram. A outra metade quer saber por que ele ainda usa sapato. Fica do outro lado do mar, onde sempre ficou. O que mudou é que agora se vai a pé.
+
+</div>
 
 Em 415 vieram os navios. Perguntavam por um homem que um dia tinha uivado embaixo de uma janela do Espinho, e pelo filho dele. As doze matilhas sabiam. Nenhuma disse. No fim do inverno havia três. Quando a ponte de raiz chegou à praia, em 416, os batedores a morderam, por via das dúvidas, e tinha gosto de uva. O filho do Velho Trovão tinha ido embora por mar, vinte e cinco anos antes, com uma princesa que não podia dizer o nome dele. Ninguém esqueceu a música que tocava.
 
@@ -493,13 +1157,17 @@ Em 415 vieram os navios. Perguntavam por um homem que um dia tinha uivado embaix
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### República do Rótulo
 
 *Antes: Deserto de Sal-Estático.*
 
 Engenheiros de Vértice vieram pela ponte magnética, acharam o deserto de sal vazio e o cercaram. Em um ano havia torres. Vendem de tudo a todo mundo, e principalmente vendem a mesma coisa duas vezes: metade do vinho imperial do mundo é falsificado aqui.
+
+</div>
 
 Quando o deserto ficou sem dono, durante a tirania, alguém em Vértice reparou primeiro. Vieram em comboio, com torre desmontável e contrato impresso. Trouxeram também as cópias: todo rico tinha a sua, na gaveta, pra emergência. **Na noite da coroação, todas as cópias do mundo morreram no mesmo minuto.** O vinho tinha sido servido, e ele não aceita que haja dois da mesma pessoa. O tratado que reconhece a República tem uma mancha de café em cima da palavra *temporariamente*.
 
@@ -520,13 +1188,17 @@ Quando o deserto ficou sem dono, durante a tirania, alguém em Vértice reparou 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Principado dos Testamenteiros
 
 *Antes: Areal dos Testamentos.*
 
 Decidem quem herda o quê, e o mundo inteiro finge que não depende deles. Foi um testamenteiro que leu em voz alta o nome do menino. Foi também um testamenteiro que pigarreou no meio.
+
+</div>
 
 Dizem que a primeira lei do mundo foi um testamento. O Principado sobreviveu a três impérios porque todos os três precisavam provar que eram filhos de alguém. Em 416, os inventariantes levaram onze dias pra contar os mortos da batalha, meses pra contar os dos outros três anos, e dois minutos pra ler a certidão do menino.
 
@@ -547,13 +1219,17 @@ Dizem que a primeira lei do mundo foi um testamento. O Principado sobreviveu a t
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Colmeia Livre
 
 *Antes: Campos Sem Nome e as Crateras da Brasa.*
 
 Os Campos Sem Nome amanheceram floridos, e das flores saíram elas, falando. Em um ano viraram o correio do mundo. As abelhas entregam, as vespas cobram, e as joaninhas e formigas, que são raríssimas, fazem o que quiserem. Uma abelhuda não mente sobre o que ouviu; só escolhe a quem contar primeiro. O lugar enfim ganhou nome, e faz questão dele.
+
+</div>
 
 Os Campos Sem Nome eram o lugar mais quieto do continente. Na primavera de 416 floriram inteiros, numa noite. Das flores saíram elas, já no meio de uma frase. Os miceliais que moravam embaixo mudaram de quarto. Os cinzarros das crateras acharam ótimo: enfim alguém pra conversar que não estava morto.
 
@@ -575,13 +1251,17 @@ Os Campos Sem Nome eram o lugar mais quieto do continente. Na primavera de 416 f
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Ilhas de Cristal
 
 *Antes: Arquipélago das Âncoras.*
 
 Na noite do massacre o palácio inteiro virou caco. Os cacos foram jogados ao mar, e o mar os devolveu de pé, nas antigas Âncoras. Os taceiros são os copos, espelhos e janelas daquela noite. Encontraram seiscentas casas à beira d'água, com a porta aberta e a mesa posta, e ninguém dentro. Um único morador apareceu com toalhas. Os taceiros lembram do que refletiram, mas só contam a quem pergunta com jeito.
+
+</div>
 
 As Âncoras prendiam o mar no lugar. Na noite do cerco, o tirano mandou o mar sair, e o mar obedeceu por cinquenta e um minutos. **Quem vivia embaixo dele não teve cinquenta e um minutos.** Quando a água voltou, trouxe quarenta mil cacos de cristal. O Sobrevivente Austral chegou três meses depois. Os taceiros estavam em pé na praia, com frio, sem coragem de entrar nas casas dos outros. Foi ele quem abriu a primeira porta.
 
@@ -612,13 +1292,17 @@ As Âncoras prendiam o mar no lugar. Na noite do cerco, o tirano mandou o mar sa
 
 Onde havia vinte dias de barco há uma estrada de raiz. Ninguém pediu licença. Os outros continentes não foram conquistados. Alguns foram feridos, todos perderam gente, e acordaram com vizinhos. Urrana, o Areal e a gente de Vértice têm reino próprio nas Cortes, descritos acima. Aqui estão as terras de lá.
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Vértice
 
 *A cidade-empresa, sem mudança.*
 
 A raiz bateu na fundação da maior torre e parou. Os engenheiros mandaram um orçamento. A videira não respondeu, então cobraram aluguel do chão. É a única terra do mundo onde a chegada da ponte melhorou o trânsito. Continua chovendo propaganda, continua tudo parcelado, e pela primeira vez há fila pra sair.
+
+</div>
 
 **Quem mora:** ciborgues, enxames e enxertados com mensalidade, muitos deles de fábrica. **Querem:** que a República do Rótulo pague royalties.
 
@@ -632,13 +1316,17 @@ A raiz bateu na fundação da maior torre e parou. Os engenheiros mandaram um or
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### Os Tralhares
 
 *As ilhas de sucata, com estoque novo.*
 
 Nada anima um goblin como uma tragédia com espólio. Os Tralhares receberam o entulho de um palácio e, no mesmo mês, quarenta quilômetros de raiz viva que ninguém reclamou. Receberam também de volta metade da própria população, três vezes maior. Alargaram as pontes, reforçaram as redes e fingem que não olham pra cima. Vendem raiz a metro. Ela cresce de volta. É o melhor negócio da história das ilhas, e todos sabem que não pode acabar bem.
+
+</div>
 
 **Quem mora:** goblins e hobgoblins, bugbears, ogros, trolls de pedra, spriggans em visita, dois gremlins e marujos sem barco. **Querem:** raiz. E a outra metade do trono.
 
@@ -654,13 +1342,17 @@ Nada anima um goblin como uma tragédia com espólio. Os Tralhares receberam o e
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### As Varandas
 
 *Ilhas no céu, sem ponte.*
 
 São nove ilhas que flutuam enquanto alguém canta. As raízes subiram o quanto puderam, esticaram-se na ponta do pé e desistiram a duzentos metros. Os alísios mandam lembranças lá de cima, e corda pra quem pedir com educação. É o único lugar do mundo que não cheira a uva, e um dos poucos onde não morreu ninguém.
+
+</div>
 
 **Quem mora:** alísios, grifos e refugiados de casamento. **Querem:** continuar sendo o único lugar sem ponte.
 
@@ -674,13 +1366,17 @@ São nove ilhas que flutuam enquanto alguém canta. As raízes subiram o quanto 
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### O Mar-sem-Dono
 
 *O velho Mar do Dorso, agora com pontes e com um rei.*
 
 O mar não gostou. As Ilhas do Dorso, que são bichos enormes dormindo, acordaram com uma raiz fazendo cócegas e mudaram de lugar. Os piratas perderam as rotas e viraram cobradores: hoje há mais alfândega debaixo de uma ponte do que peixe. Lá no fundo, as cidades mareanas têm luz e não têm ninguém. Há um rei. Ele se nomeou.
+
+</div>
 
 **Quem mora:** marujos, sereias, capivanos de jangada, uma tripulação de fantasmas e dois mareanos que não se falam. **Querem:** pedágio, e que a videira aprenda a nadar ou saia.
 
@@ -695,13 +1391,17 @@ O mar não gostou. As Ilhas do Dorso, que são bichos enormes dormindo, acordara
 
 </div>
 
-<div class="entrada">
+<div class="entrada corre">
+
+<div class="bloco">
 
 ### A Fundura
 
 *Os túneis, com raiz atravessando a sala.*
 
 Embaixo de tudo há trem, eleição e escuro. Havia três povos. O tirano subiu ao mundo por aqui, em 412, e a Fundura foi a primeira coisa que ele encontrou: **não ficou nenhum quitino, e dos pálidos, um**. Os toupos estavam no turno da noite, na outra ponta da linha. Continuam o trabalho. A videira, quando passou, furou onze estações, uma escola e a urna do último pleito. Eles remendaram, e votaram assim mesmo.
+
+</div>
 
 **Quem mora:** toupos, um pálido e gente que não gosta de sol. **Querem:** uma indenização, passageiros, e que ela pare de cantar à noite.
 
@@ -716,6 +1416,8 @@ Embaixo de tudo há trem, eleição e escuro. Havia três povos. O tirano subiu 
 
 </div>
 
+<div class="larga">
+
 ### As pontes
 
 | Ponte | Dias a pé | O que há nela |
@@ -726,7 +1428,11 @@ Embaixo de tudo há trem, eleição e escuro. Havia três povos. O tirano subiu 
 | **A Ponte Torta**, até os Tralhares | 6 | Faltam trechos. Vendem-se os trechos na chegada |
 | **Nenhuma**, até as Varandas | 0 | Uma corda, se jogarem |
 
+</div>
+
 ## Expressões do ano
+
+<div class="larga">
 
 | Diz-se | Quando |
 |---|---|
@@ -739,3 +1445,5 @@ Embaixo de tudo há trem, eleição e escuro. Havia três povos. O tirano subiu 
 | **"Beber no dia seguinte"** | Chegar atrasado a uma coisa que mudaria a sua vida |
 | **"Tem armário fechado aí"** | Desconfie. Alguma coisa ficou de fora da conta |
 | **"Pergunta pro menino"** | Quando todos os adultos estão mentindo |
+
+</div>
