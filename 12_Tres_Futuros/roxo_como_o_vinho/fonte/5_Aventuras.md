@@ -252,7 +252,7 @@ Na hora em que o nome é dito, três coisas acontecem, e só dá tempo de cuidar
 
 ## Evento secreto: O Último Armário
 
-{{FIG kooka|Kooka. A metade de ferrugem do rosto não é dela|grande}}
+{{FIG kooka|Kooka. A metade de ferrugem do rosto não é dele|grande}}
 
 **Pra 3 a 5 convidados com pelo menos três estações de estrada. Três sessões. É difícil de propósito.** Não ofereça esta aventura. Espere que perguntem.
 
@@ -284,11 +284,32 @@ Fizeram um pacto, os dois últimos de alguma coisa.
 > **Armando:** *(muito tempo depois)* "E como é que se faz?"
 > **O eco:** "A gente guarda. Antes."
 
-O papão deu o corpo. O eco deu a fome. O que subiu era maior que os dois, e o primeiro nome que lhe deram, num berçário de Azedo, foi o que um menino conseguiu dizer antes de dormir: **Kooka**.
+O papão deu o corpo. O eco deu a fome. **Nenhum dos dois quis dar a cara:** um tinha vergonha da sua, e o outro só tinha uma de ferro. Usaram então a que estava no ar. Quando uma criança aponta pro canto e jura que há um bruxo ali, ele é enorme e tem cara de adulto que não dormiu, porque é a que ela mais vê. Tem dente e rabo de jacaré, porque ela viu um no livro, e asa de mariposa, porque mariposa é o que bate na lâmpada depois que a mãe sai.
+
+Foi isso o que subiu. Por baixo do casaco ficou o que era do papão: o tamanho, o pelo roxo, a orelha caída, as presas de baixo. E o hábito de varrer embaixo da cama antes de se deitar lá, que ninguém no pacto soube explicar.
+
+O primeiro nome que lhe deram, num berçário de Azedo, foi o que um menino conseguiu dizer antes de dormir. A avó dele conhecia uma história antiga, com outro nome, parecido. O menino falava errado: **Kooka**.
 
 ### O que Kooka quer
 
-Guardar todas as crianças do mundo, dormindo, dentro da barriga, onde é sempre noite e há estrelas de papel. Lá não crescem. Lá ninguém as esquece num corredor nem as senta num trono. **Ela acha que está salvando.** Já guardou trezentas e onze. A última da lista é a que ela mais quer proteger, e tem um berço vazio esperando por ele: Amaro.
+Guardar todas as crianças do mundo, dormindo, no forro do casaco, onde é sempre noite e há estrelas de papel. Lá não crescem. Lá ninguém as esquece num corredor nem as senta num trono. **Ele acha que está salvando.** Já guardou trezentas e onze. O último da lista é quem ele mais quer proteger, e já tem um berço vazio à espera: Amaro.
+
+### Como ele fala
+
+Baixo, sem pressa, com muita educação. Trata criança por *senhor* e *senhora*, e adulto por *você*. Nunca ameaça. Nunca mente, tampouco: se perguntarem, responde.
+
+| Se | Ele diz |
+|---|---|
+| Perguntam quem é | "Eu era o que ficava embaixo. Agora eu fico em cima. É mais confortável pra todo mundo." |
+| Dizem que ele roubou alguém | "Guardei. Roubar é quando a gente não cuida." |
+| Dizem que as mães estão chorando | *(Ele para.)* "Elas vêm? Quando a criança chama, elas *vêm*?" Se responderem que sim, ele perde a próxima ação |
+| Reparam nas orelhas ou no pelo | Fecha o casaco. "É do outro." E, depois, mais baixo: "É meu." |
+| Tentam passar por ele | Não se mexe. Abre as asas até encostar nas duas paredes. "Sente-se. Por favor. Eu só peço uma vez." |
+| A mão esquerda se mexe sozinha | "Desculpe. Ele acorda com barulho." |
+| Oferecem um cobertor | O lado sem máscara sorri de verdade, com a boca fechada |
+| Acendem uma luz | Os olhos das asas se viram primeiro. Depois ele. "Não faça isso. Por favor. Eu não consigo não ir." |
+
+**Um bicho-papão da velha escola** (um ogro, ou qualquer afilhado dele) reconhece Armando na hora, pelo jeito de sentar na beira da cama. Dê-lhe essa cena.
 
 ### Primeira sessão: ela não acorda
 
@@ -297,10 +318,12 @@ Comece longe. Uma família conhecida dos jogadores, a filha de um aliado, um sob
 | Se fizerem | Descobrem | Cachos |
 |---|---|---|
 | Olhar embaixo da cama | Está varrido. Um círculo limpo, do tamanho de uma mala | 1 |
-| Perguntar às outras crianças | "Foi a Kooka. Ela pergunta se você está cansado." | 1 |
+| Perguntar às outras crianças | "Foi o Kooka. Ele pergunta se você está cansado." E abrem os braços, pra mostrar o tamanho | 1 |
+| Olhar a lâmpada do quarto | Há um pó dourado no vidro, e a marca de quatro asas, do tamanho de uma mão. Quem o cheira boceja | 1 |
 | Juntar os casos num mapa | Uma casa por noite. A espiral se fecha no palácio, no solstício | 2 |
-| Chamar um noitibó | O disco de prata mostra uma sombra sentada na beira da cama, cantando. A mão esquerda dela brilha, e não combina com a direita | 2 |
+| Chamar um noitibó | O disco de prata mostra um homem enorme, de casaco, sentado na beira da cama, com as asas fechadas. A mão esquerda dele brilha, e não combina com a direita, que tem pelo | 2 |
 | Mostrar o desenho da mão a quem viu os Sete Minutos | É a garra dele. *Dele.* | 0 |
+| Contar aos ogros que o monstro varreu embaixo da cama | A cozinha inteira para de mexer a panela | 0 |
 | Perguntar ao Senhor Musgo | "São dois corações. Um está com fome, e o outro com pena." | 0 |
 
 **Os primos.** Os ogros sabem quem é. Não vão dizer, porque têm vergonha: beberam, e deixaram que ele fosse sozinho. Zilda conta, se alguém ficar pra lavar a louça.
@@ -309,11 +332,11 @@ Comece longe. Uma família conhecida dos jogadores, a filha de um aliado, um sob
 
 **A oficina.** Arruela e Parafuseta têm a chave do armário trancado da rua. Trancaram por fora porque, toda noite, alguma coisa batia do lado de dentro com muita educação.
 
-**Fim da sessão.** De noite, no salão dos jogadores, alguém apaga uma vela. Uma voz grave e doce, embaixo do sofá, pergunta a um deles, pelo apelido de infância: *"Você está cansado?"* Se alguém responder que sim, dorme até o meio-dia, e acorda chorando de saudade. Se ninguém responder, ela suspira. *"Eu volto."*
+**Fim da sessão.** De noite, no salão dos jogadores, uma mariposa pousa na vela, e a vela se apaga. Uma voz grave e doce, embaixo do sofá, pergunta a um deles, pelo apelido de infância: *"Você está cansado?"* Se alguém responder que sim, dorme até o meio-dia, e acorda chorando de saudade. Se ninguém responder, ele suspira. *"Eu volto."*
 
 ### Segunda sessão: embaixo da cama
 
-Só há um caminho até ela, e é o de sempre. **Cada um precisa entrar embaixo da cama onde dormia quando era criança**, ou de uma igual. Fechem os olhos. Quando abrirem, o teto é muito mais alto.
+Só há um caminho até ele, e é o de sempre. **Cada um precisa entrar embaixo da cama onde dormia quando era criança**, ou de uma igual. Fechem os olhos. Quando abrirem, o teto é muito mais alto.
 
 Lá embaixo todos têm seis anos: **Lâmina vale 1, e Raiz vale 1 a mais do que valia.** As armas são de madeira. O que era ofício virou brincadeira, e continua funcionando.
 
@@ -343,19 +366,19 @@ Ele não some. Não consegue: está preso ao pacto, e o pacto está lá em cima,
 
 ### Terceira sessão: a noite mais longa
 
-> Ela está sentada na beira da cama dele, dobrada em três pra caber. As portas da barriga estão entreabertas, e de dentro vem um cheiro de lençol limpo e o barulho de trezentas e onze pessoas respirando devagar. O gato está no meio do quarto, com o dobro do tamanho, e não sabe em quem avançar. Conhece uma das duas vozes.
+> Há um homem sentado na beira da cama, com os cotovelos nos joelhos, e a cama inteira se inclina pro lado dele. As asas dele tapam a janela de um lado e a porta do outro, e os quatro olhos estão abertos. O casaco está desabotoado, e de dentro vem um cheiro de lençol limpo e o barulho de trezentas e onze pessoas respirando devagar. O gato está no meio do quarto, com o dobro do tamanho, e não sabe em quem avançar. Conhece uma das duas vozes.
 >
 > "Shh", diz Kooka. "Ele quase dormiu."
 
-Amaro está acordado, de olho arregalado. **Conhece a mão.** Não grita. Pergunta: "Dói lá dentro?" "Não." "E a gente acorda?" "Não." "Nunca?" E ela, muito gentil: "Você queria?"
+Amaro está acordado, de olho arregalado. **Conhece a mão.** Não grita. Pergunta: "Dói lá dentro?" "Não." "E a gente acorda?" "Não." "Nunca?" E ele, muito gentil: "Você queria?"
 
 Dê aos jogadores **uma rodada antes de ele responder**. Se ninguém disser nada, ele diz que está cansado.
 
-**A luta.** São cinco velas no quarto, mais uma por colo da segunda sessão. Cada uma que ela apagar soma 1 de Guarda. Acender custa uma ação e uma lembrança boa, dita em voz alta.
+**A luta.** São cinco velas no quarto, mais uma por colo da segunda sessão. Cada uma que ele apagar soma 1 de Guarda. Acender custa uma ação e uma lembrança boa, dita em voz alta. **Uma vela recém-acesa o atrai:** é a melhor maneira de tirá-lo de cima de alguém, e a mais rápida de ficar sem velas.
 
-1. **O acalanto.** Ela não quer lutar. Nina. Agarra um por vez e tenta guardar, e pede desculpa. Seis Colchas ajudam. Dura até ela perder 6 de Corpo.
-2. **A outra mão.** A garra de ferrugem age sozinha, e a voz muda. "*Ninguém veio. Ninguém vai vir. Fecha a porta.*" O papão, dentro, puxa pro outro lado: uma vez por rodada, role 1d6. No 6, a mão direita segura a esquerda. Cada verdade dita na sessão anterior soma 1 a esse dado.
-3. **As portas.** Com 5 de Corpo ou menos, ela tenta se fechar com todos dentro. Quem estiver do lado de fora tem uma ação antes do trinco. Quem estiver dentro vê as crianças, e **pode acordá-las**: basta fazer um barulho engraçado. Trezentas e onze crianças acordando de bom humor é a única coisa no mundo mais forte que ela.
+1. **O pó.** Ele não quer lutar. Fica sentado. Bate as asas uma vez, devagar, e o quarto boceja. Agarra um por vez, tenta guardar e pede desculpa: *"Você também está cansado. Olhe só pra você."* Seis Colchas ajudam. Dura até ele perder 6 de Corpo.
+2. **A outra mão.** Ele se levanta, e a cabeça encosta no teto. A garra de ferrugem age sozinha, e a voz muda. "*Ninguém veio. Ninguém vai vir. Fecha a porta.*" O papão, dentro, puxa pro outro lado: uma vez por rodada, role 1d6. No 6, a mão direita segura a esquerda. Cada verdade dita na sessão anterior soma 1 a esse dado.
+3. **As portas.** Com 5 de Corpo ou menos, ele abre o casaco inteiro, como quem abre um armário, e tenta se fechar com todos dentro. Quem estiver do lado de fora tem uma ação antes do trinco. Quem estiver dentro vê as crianças, e **pode acordá-las**: basta fazer um barulho engraçado. Trezentas e onze crianças acordando de bom humor é a única coisa no mundo mais forte que ele.
 
 **O obrigado.** Funciona a qualquer momento, e só uma vez. Alguém que lhe deva um susto de infância diz quando foi, quem veio e *obrigado*. Precisa ser verdade. O melhor é que seja **Amaro**: ele se lembra de um guarda-roupa, na casa da estrada, que rosnou uma noite. O pai veio correndo. Foi a última vez que dormiu no colo dele.
 
@@ -363,10 +386,10 @@ Dê aos jogadores **uma rodada antes de ele responder**. Se ninguém disser nada
 
 | Se | Então |
 |---|---|
-| **Desfizeram o pacto** (três verdades e um obrigado) | A máscara cai em duas. O eco diz o próprio nome, muito baixo, atravessa a parede e entra na videira, que floresce no pátio em pleno solstício. No chão sobra Armando, de pantufas, com vergonha. As portas da barriga são só um colete |
-| **Venceram na força** | Ela cai. As crianças acordam assustadas, mas inteiras. O papão morre com o eco, e nenhum ogro do continente cozinha por três dias. De vez em quando, uma criança diz que sente falta de ter medo de alguma coisa pequena |
-| **Acordaram as crianças** | Trezentas e onze saem correndo por entre as pernas dela. Uma volta e lhe devolve uma estrela de papel. Kooka se senta. A luta acaba, e o que acontece depois é conversa |
-| **Alguém ficou no lugar de Amaro** | Ela aceita. Fecha as portas e vai embora, satisfeita, pra debaixo do mundo. O personagem dorme e não envelhece. **Dá pra buscar**, e é outra campanha |
+| **Desfizeram o pacto** (três verdades e um obrigado) | A máscara cai em duas. O eco diz o próprio nome, muito baixo, atravessa a parede e entra na videira, que floresce no pátio em pleno solstício. No chão sobra Armando, de pantufas, com vergonha. O casaco é só um casaco, e agora sobra nos ombros. Uma mariposa pequena sai pela janela |
+| **Venceram na força** | Ele cai, e as asas viram pó. As crianças acordam assustadas, mas inteiras. O papão morre com o eco, e nenhum ogro do continente cozinha por três dias. De vez em quando, uma criança diz que sente falta de ter medo de alguma coisa pequena |
+| **Acordaram as crianças** | Trezentas e onze saem correndo por entre as pernas dele. Uma volta e lhe devolve uma estrela de papel. Kooka se senta. A luta acaba, e o que acontece depois é conversa |
+| **Alguém ficou no lugar de Amaro** | Ele aceita. Fecha as portas e vai embora, satisfeito, pra debaixo do mundo. O personagem dorme e não envelhece. **Dá pra buscar**, e é outra campanha |
 | **Perderam** | De manhã a cama do imperador está feita. O continente acorda sem nenhuma criança, e muito, muito quieto. O gato arranha uma porta pintada na parede |
 
 **Se Armando sobreviver**, ofereça-lhe a cadeira vazia. Ele recusa. Aceita, em vez disso, um armário no quarto de Amaro, com a porta encostada. Uma vez por mês ele rosna. Amaro grita, e **vem gente**.

@@ -264,11 +264,11 @@
     "#c4a65e"
    ],
    "capital": "Acampamento da Lua Alta",
-   "governo": "Assembleia das três linhagens que restaram, agora com um assento reservado pro imperador, vazio.",
-   "povos": "ferais lobos, queixadas e sucuris, espinhados, capivanos e enxertados de fronteira",
+   "governo": "Assembleia das três linhagens que restaram, com um assento reservado pro imperador, vazio, e um quarto banco, baixinho, que os suricatos trouxeram de casa.",
+   "povos": "ferais lobos, queixadas, sucuris e, há um ano, suricatos, espinhados, capivanos e enxertados de fronteira",
    "quer": "Que o menino passe uma estação com a matilha do avô. Ou que não volte de lá.",
    "costume": "Abraço demorado é revista.",
-   "texto": "O avô do imperador é daqui, e ninguém em Urrana deixa ninguém esquecer. Eram doze matilhas, e hoje são três: em 415 o tirano mandou navios, com uma pergunta, e as doze preferiram não responder. Metade dos que restaram quer proteger o menino por quem morreram. A outra metade quer saber por que ele ainda usa sapato. Fica do outro lado do mar, onde sempre ficou. O que mudou é que agora se vai a pé.",
+   "texto": "O avô do imperador é daqui, e ninguém em Urrana deixa ninguém esquecer. Eram doze matilhas, e das doze restam três: em 415 o tirano mandou navios, com uma pergunta, e as doze preferiram não responder. Metade dos que restaram quer proteger o menino por quem morreram. A outra metade quer saber por que ele ainda usa sapato. Fica do outro lado do mar, onde sempre ficou. O que mudou é que agora se vai a pé.",
    "lugares": [
     [
      "Pedra do Avô",
@@ -284,11 +284,15 @@
     ],
     [
      "As Doze Fogueiras",
-     "Três com gente em volta. Nove com a lenha arrumada, acesas toda noite por quem não é parente. A décima terceira também está acesa, e essa ninguém sabe quem acende."
+     "Três com gente em volta. Nove com a lenha arrumada, acesas toda noite por quem não é parente. A décima terceira já estava acesa antes de haver quem a acendesse. Quando os suricatos chegaram, foram direto pra ela e se sentaram."
     ],
     [
      "Praia da Mordida",
      "A ponta da ponte ainda tem marca de dente."
+    ],
+    [
+     "As Tocas",
+     "Cento e quarenta portas redondas num barranco, e uma pessoa em pé em cima de cada uma. Elas se revezam. Você foi visto há dez minutos."
     ]
    ],
    "esconde": "O avô feral está vivo, sabe quem matou o próprio filho, e só conta pro neto.",
@@ -314,18 +318,25 @@
      "Dona Laçada",
      "sucuri, guarda as nove fogueiras vazias",
      "uma criança de qualquer uma das nove"
+    ],
+    [
+     "Dona Areia",
+     "suricata, matriarca, conta todo mundo três vezes por dia",
+     "que a conta dê certo"
     ]
    ],
    "boatos": [
     "As três matilhas já sabem quem deu o golpe. Estão esperando o Jardim dizer.",
     "O Velho Trovão ensina uma cantiga pela metade. A outra metade está no palácio.",
     "Um dos cães da alfândega é um ministro.",
-    "Viram uma onça, uma só, na beira do rio. Foi um tronco. Todo mundo foi conferir."
+    "Viram uma onça, uma só, na beira do rio. Foi um tronco. Todo mundo foi conferir.",
+    "Nasceu o quinto suricato na família de um queixada. A avó queixada diz que o nariz é dela. Não é."
    ],
    "ganchos": [
     "Uma matilha jovem quer trazer o menino à força, por amor.",
     "O nome na Pedra do Avô está errado de propósito. Quem o corrigir começa uma guerra.",
-    "Chegou uma carta do imperador. Está em branco. Tem cheiro de choro."
+    "Chegou uma carta do imperador. Está em branco. Tem cheiro de choro.",
+    "Um suricato de vigia aponta pro mar e grita *lá vêm eles*. Não há ninguém. Ele repete, todo dia, à mesma hora, e a hora está diminuindo."
    ]
   },
   {
@@ -1006,7 +1017,7 @@
    "nome": "Noitibó",
    "plural": "Noitibós",
    "origem": "Os trinta filhos de urutau com pálido",
-   "texto": "Os urutaus viam tudo e foram mortos por isso, até o último. Dos pálidos sobrou um. Mas havia trinta pessoas que eram filhas dos dois povos: tinham bico, não tinham olhos e viviam de vigiar a noite pelos outros. Foram à coroação de luto. Beberam em pé, em silêncio, a mesma taça. De manhã tinham **plumagem de luar, asas que não fazem som e, no rosto que era cego, um disco prateado que enxerga o que já passou**.",
+   "texto": "Os urutaus viam tudo e foram mortos por isso, até o último. Dos pálidos sobrou um. Mas havia trinta pessoas que eram filhas dos dois povos: tinham bico, não tinham olhos e viviam de vigiar a noite pelos outros. Foram à coroação de luto. Beberam em pé, em silêncio, a mesma taça. De manhã tinham **plumagem de luar, asas que não fazem som e, no rosto que era cego, um disco prateado que enxerga o que já passou**. Ficaram no meio do caminho: andam como gente, vestem casaco e têm mão de segurar xícara. A cabeça, o bico, as penas e os pés são de ave.",
    "vive": "São trinta. Todos se conhecem, e nenhum dorme longe dos outros mais de uma lua. Cumprem duas tradições inteiras com trinta pessoas: de dia viram galho, como os avós de um lado; de noite escutam, como os avós do outro. Guardam o último depoimento dos urutaus, decorado, em trinta partes. Só dá pra ouvi-lo com todos na sala.",
    "tracos": [
     [
@@ -1049,8 +1060,8 @@
    "grupo": "antigo",
    "nome": "Feral",
    "plural": "Ferais",
-   "origem": "De Urrana: lobos, queixadas e sucuris",
-   "texto": "Eram doze linhagens. Em 415, o tirano mandou gente ao outro lado do mar perguntar por um homem que um dia tinha uivado embaixo de uma janela do Espinho. Nenhuma matilha respondeu. Voltaram com navios. **Restaram três linhagens: os lobos, os queixadas e as sucuris.** O avô do imperador é um lobo, e isso mudou o jeito como são recebidos na porta. Mudou menos depois da porta.",
+   "origem": "De Urrana: lobos, queixadas e sucuris. E, sem explicação, suricatos",
+   "texto": "Eram doze linhagens. Em 415, o tirano mandou gente ao outro lado do mar perguntar por um homem que um dia tinha uivado embaixo de uma janela do Espinho. Nenhuma matilha respondeu. Voltaram com navios. **Restaram três linhagens: os lobos, os queixadas e as sucuris.** O avô do imperador é um lobo, e isso mudou o jeito como são recebidos na porta. Mudou menos depois da porta. Em 416 apareceu, do nada, uma quarta: os **suricatos**. Ninguém sabe de onde.",
    "tracos": [
     [
      "Segunda pele",
@@ -1064,7 +1075,7 @@
    "peso": "Com Corpo 2 ou menos, Raiz (2) ou a fera vem sem convite.",
    "trato": "Não fale do imperador como se fosse mérito deles.",
    "vive": "Vão a banquete com a roupa certa, o sorriso certo e as unhas pintadas de preto, pra ninguém reparar no tamanho. Em casa, em Urrana, ainda acendem doze fogueiras. Nove não têm ninguém em volta, e todo mundo cuida delas.",
-   "nomes": "Rauá, Trovão, Caetetu, Dona Laçada, Uivo, Cerdas",
+   "nomes": "Rauá, Trovão, Caetetu, Dona Laçada, Uivo, Cerdas, Vigia, Dona Areia, Terceiro-Turno",
    "linhagens": [
     [
      "Lobo",
@@ -1086,6 +1097,20 @@
      "feral_sucuri",
      "Alta, lenta, paciente. Gosta de poltrona perto do fogo.",
      "Na segunda pele, troque Corte por Preso. O alvo só sai com Lâmina ou Raiz (3)."
+    ],
+    [
+     "Suricato",
+     "nova",
+     "feral_suricato",
+     "Em pé, sempre em pé. Apresenta a família inteira antes de dizer o próprio nome.",
+     "Quando você está de vigia, ninguém do grupo é surpreendido. Na segunda pele, os 2 dados vão pra Olho em vez de Lâmina."
+    ],
+    [
+     "Meio-suricato",
+     "nova",
+     "meio_suricato",
+     "Filho de suricato com qualquer outro povo. Tem a cara do outro lado e as manchas deste. Também fica em pé.",
+     "Escolha o outro povo e troque Segunda pele ou Faro por um traço dele. De vigia, você rola 1 dado a mais em Olho."
     ]
    ]
   },
@@ -2934,32 +2959,40 @@
    "nomeq": 9,
    "guarda": 3,
    "dano": 5,
-   "texto": "Cinco metros, curvada, porque nenhum teto lhe basta. O corpo é pelo preto e colcha de retalho, e não se vê onde um vira o outro. Os chifres são quatro colunas de cama, quebradas. A boca é comprida como a de um jacaré e sorri antes de abrir. Metade do rosto está coberta por uma máscara de ferrugem que não é dela. Na barriga há duas portas de armário, e pela fresta vê-se um céu com estrelinhas de papel, e **gente pequena dormindo**.",
+   "texto": "Um **bruxo** de três metros, de colete abotoado e cabelo começando a branquear. Tem cara de homem de quarenta e tantos anos que não dorme há muito tempo, e um sorriso que não combina com ela. Tem escama roxa na mandíbula, dente de jacaré, uma cauda que derruba mesa, antenas de pluma e quatro asas de **mariposa**, com um olho aberto em cada uma. Quem o olha por mais tempo repara no resto: a orelha caída, o pelo roxo dos ombros, da mão e das pernas, as duas presas de baixo. **Já foi um bicho-papão**, e dos grandes. Um lado do rosto está coberto por uma máscara de ferrugem que não é dele. O forro do casaco é uma noite com estrelinhas de papel e **gente pequena dormindo**.",
    "hab": [
     [
-     "Três sustos por rodada",
-     "Age três vezes: agarra, apaga uma luz ou fala no ouvido de alguém."
+     "Três feitiços por rodada",
+     "Age três vezes: agarra, sopra uma luz ou fala no ouvido de alguém."
     ],
     [
      "Eu sei do que é",
-     "Sabe o maior medo de cada um. Quando o disser em voz alta, a pessoa ganha 1 de **Medo** (Raiz, 3, resiste). O Medo é uma pilha: com 3, você perde 1 dado em tudo; com 5, volta a ter seis anos, e alguém precisa lhe dar a mão."
+     "Os olhos das asas veem o maior medo de cada um. Quando ele o disser em voz alta, a pessoa ganha 1 de **Medo** (Raiz, 3, resiste). O Medo é uma pilha: com 3, você perde 1 dado em tudo; com 5, volta a ter seis anos, e alguém precisa lhe dar a mão."
+    ],
+    [
+     "Pó de mariposa",
+     "Uma vez por rodada, sem gastar ação, bate as asas. Quem estiver perto faz Raiz (2) ou boceja, e perde 1 dado até o fim da rodada seguinte. No segundo bocejo, dorme até que alguém o sacuda."
     ],
     [
      "Garras do outro",
      "A mão esquerda é ferrugem e prata. Quem levar 3 Cortes ou mais de uma vez também fica Preso."
     ],
     [
-     "Portas da barriga",
-     "Uma vez por luta, abre as duas. Quem estiver na frente faz Raiz (3) ou entra. Lá dentro ninguém se fere. Lá dentro ninguém cresce."
+     "Cauda de jacaré",
+     "Quem o atacar pelas costas e errar leva 2 Cortes e cai."
+    ],
+    [
+     "Portas do casaco",
+     "Uma vez por luta, abre as duas abas, que rangem feito armário. Quem estiver na frente faz Raiz (3) ou entra. Lá dentro ninguém se fere. Lá dentro ninguém cresce."
     ],
     [
      "Mais escuro",
      "Cada luz apagada na sala lhe dá 1 de Guarda, até 5. A última vela é sempre a mais difícil."
     ]
    ],
-   "fraq": "São dois, num corpo só, e querem coisas diferentes. Conte ao **eco** o que ele não sabe, e a máscara racha: −1 de Guarda por verdade, até três. Agradeça ao **papão**, a sério, pelo susto que o fez pedir colo um dia, e ele segura a própria mão por uma rodada. Com as três verdades ditas e um obrigado, o pacto se desfaz.",
-   "sinal": "Uma criança que não acorda, e que está sorrindo. Embaixo da cama, a poeira foi varrida.",
-   "como": "Vem à noite, uma casa por noite, sempre a mesma hora: a do segundo medo, depois que a mãe já foi embora do quarto. Não persegue quem foge. Senta na beira da cama vazia e espera.",
+   "fraq": "**É mariposa.** Uma luz acesa agora mesmo o chama: a primeira das três ações dele é ir até ela, mesmo que não queira. E são dois num corpo só, que querem coisas diferentes. Conte ao **eco** o que ele não sabe, e a máscara racha: −1 de Guarda por verdade, até três. Agradeça ao **papão**, a sério, pelo susto que o fez pedir colo um dia, e ele segura a própria mão por uma rodada. Com as três verdades ditas e um obrigado, o pacto se desfaz.",
+   "sinal": "Uma mariposa grande, parada na lâmpada do quarto, que não voa quando se acende a luz. Dias depois, uma criança que não acorda, e que está sorrindo. Embaixo da cama, a poeira foi varrida.",
+   "como": "Vem à noite, uma casa por noite, sempre à mesma hora: a do segundo medo, depois que a mãe já foi embora do quarto. Entra do tamanho de uma mariposa e só cresce no escuro. É educado. Não persegue quem foge. Senta na beira da cama vazia, que range, e espera.",
    "deixa": "Uma lamparina de cabeceira que nunca apaga e que, uma vez por estação, mostra o que há de verdade embaixo da cama. Quase sempre são meias.",
    "var": [
     {
@@ -2970,7 +3003,7 @@
      "nomeq": 6,
      "guarda": 2,
      "dano": 3,
-     "muda": "Chamava-se **Armando**. É peludo, corcunda, do tamanho de um guarda-roupa, com pantufas. Se o pacto se desfizer, é ele que sobra, sentado no chão, com vergonha. Não luta contra quem lhe oferecer a ponta do cobertor."
+     "muda": "Chamava-se **Armando**. É peludo, corcunda, do tamanho de um guarda-roupa, de pantufas. Se o pacto se desfizer, é ele que sobra, sentado no chão, com vergonha. Não luta contra quem lhe oferecer a ponta do cobertor."
     },
     {
      "id": "kooka_eco",

@@ -2,7 +2,7 @@
 
 # Inferno Abissal: Bestiário
 
-*Trinta coisas que saíram de baixo, e o que fazer com cada uma.*
+*Trinta e duas coisas que saíram de baixo, e o que fazer com cada uma.*
 
 > **Só pra quem vai mestrar.** A fraqueza de cada criatura está escrita aqui. Os jogadores devem descobri-la apanhando, perguntando ou lendo o que um morto anotou.
 
@@ -22,10 +22,11 @@ Cada verbete traz também o **sinal**, que você mostra antes de a criatura apar
 |---|---|
 | **Cidade do império** | Papa-tripas, Querubim, Arauto, Harpia de Sino, Vigia-Pupila, Peixe-de-Paletó, Ama-Seca, Dentinhos |
 | **Prédio público** | Quimera de Repartição, O Corredor, Pescador de Nomes, Bocarra |
-| **Estrada e campo** | A Procissão, Montaria, Touro-Fornalha, Toco-Faminto, Figueira-Forca, Serpe sem Fim |
+| **Estrada e campo** | A Procissão, Montaria, Touro-Fornalha, Toco-Faminto, Figueira-Forca, Serpe sem Fim, Tigre de Lava |
 | **Leito seco e mar** | Cardume de Ar, Lanterneiro, Quimera de Naufrágio, Baleia-Caldeira |
 | **Cemitério e ruína** | Lesma-Lápide, O Avesso, Engole-Choro, Brasa-Penada |
-| **Túnel, mina e Boca** | Escorpião de Magma, Quatro-Fomes, Lesma-Lume, Dragão-Carvoeiro |
+| **Túnel, mina e Boca** | Escorpião de Magma, Quatro-Fomes, Lesma-Lume, Dragão-Carvoeiro, Listra-Viva |
+| **Um morro que não estava no mapa** | Dente-de-Vulcão. Não acampe |
 
 ### Famílias
 
@@ -37,6 +38,13 @@ Cada verbete traz também o **sinal**, que você mostra antes de a criatura apar
 | **Quimeras** | Quimera de Repartição, Quimera Cismada, Quimera de Naufrágio, Quatro-Fomes |
 | **Harpias** | Harpia de Sino, Harpia Viúva |
 | **Lesmas** | Lesma-Lápide, Mãe-Lesma, Lesma-Lume |
+| **Tigres** | Tigre de Lava, Filhote de Brasa, Listra-Viva, Dente-de-Vulcão, O Extinto |
+
+### Os onze
+
+Os tigres têm uma conta própria, e ela pode render uma campanha. Subiram onze. Um cresceu até virar morro. Um apagou no lago. De um só restaram as listras. **Sobram oito**, e cada um guarda uma coisa que era do circo: um arco, um tambor, um pedaço de lona, um banquinho, uma cartola, um cartaz, um chicote que nunca foi usado, uma bota. Junte as oito e saberá como era o número. Faça-o inteiro na beira da Boca, e **alguém lá de baixo assobia de volta**.
+
+Se é ela, é com você. O livro só garante que os oito vão descer correndo, e que nenhum papa-tripas vai querer estar na frente.
 
 ## O gás de baixo
 
@@ -798,6 +806,92 @@ Não cospe fogo. Come. Foi trazido de baixo pra manter a fornalha acesa e engole
 **Alvo** 13 · **Vida** 40 · **Dano** 2d10 · *variante de Dragão-Carvoeiro*
 
 Tem o tamanho de um porco e fome de graveto. Segue quem lhe der um. Cresce depressa demais, e o império paga caro por ele.
+
+</div>
+
+<div class="entrada">
+
+### Tigre de Lava
+
+<img src="arte/tigrelava.png" alt="Tigre de Lava" align="right" height="150">
+
+**Alvo** 16 · **Vida** 90 · **Dano** 3d10 · *caçador*
+
+Eram onze, de um circo que nunca teve jaula. Quando a Boca se abriu, o mais novo caiu com a lona, e a domadora desceu pra buscá-lo. Os outros dez desceram atrás dela. **Subiram onze. Ela não.** O pelo virou pedra preta, e as listras são rachaduras: o que se vê por elas é o que ele tem no lugar do sangue.
+
+**Sinal.** Vidro no chão, em forma de pata. O gado da rua inteira olhando pro mesmo lado.
+
+- **Emboscada.** No escuro, fecha os olhos e as listras se apagam. Asa ou Punho (16), ou ele age primeiro, e o primeiro golpe causa o dobro.
+- **Pegada.** Onde pisa fica uma poça de lava por três rodadas: 1d10 em quem passar. Ele anda em círculo, e sabe por quê.
+- **Lava no lugar do sangue.** Quem o ferir de perto leva 1d10 do que espirra. De longe, não.
+- **Agarrar pela nuca.** Se acertar duas vezes seguidas o mesmo alvo, leva-o embora na boca, sem ferir, pra algum lugar quente. É assim que se carrega filhote.
+
+**Como age.** Caça sozinho, ao entardecer, e nunca mais do que come. O império tentou alistá-lo. Faltam três papa-tripas na lista daquele dia.
+
+**Fraqueza.** Água fecha as rachaduras: um balde o deixa lento por uma rodada, e um rio o deixa de pedra por uma hora. E o **assobio**: três notas, o da domadora. Ele se senta, vira a cabeça e procura quem assobiou. Quando vê que não é ela, fica pior.
+
+**Deixa.** Uma garra corta metal, se a mão aguentar o calor. Uma listra, arrancada inteira, serve de lampião por dez anos.
+
+</div>
+
+<div class="entrada variante">
+
+#### Filhote de Brasa
+
+<img src="arte/tigrelava_filhote.png" alt="Filhote de Brasa" align="right" height="100">
+
+**Alvo** 13 · **Vida** 25 · **Dano** 1d10 · *variante de Tigre de Lava*
+
+Nasceu lá embaixo e nunca viu circo. Acha que toda bota é brinquedo e que todo assobio é pra ele. Queima o colchão, a cortina e o coração de quem o levar pra casa. A mãe está sempre a menos de cem metros.
+
+</div>
+
+<div class="entrada variante">
+
+#### Listra-Viva
+
+<img src="arte/listraviva.png" alt="Listra-Viva" align="right" height="100">
+
+**Alvo** 17 · **Vida** 35 · **Dano** 2d10 · *variante de Tigre de Lava*
+
+O tigre queimou até o fim, e as listras continuaram andando. Não tem corpo: arma comum passa entre uma listra e outra. Entra por fresta, grade e buraco de fechadura. Areia ou cinza jogada em cima lhe dá forma por uma rodada, e aí se pode ferir.
+
+</div>
+
+<div class="entrada">
+
+### Dente-de-Vulcão
+
+<img src="arte/dentevulcao.png" alt="Dente-de-Vulcão" align="right" height="150">
+
+**Alvo** 18 · **Vida** 320 · **Dano** 5d10 · *chefe*
+
+O mais velho dos onze, o que abria o espetáculo. Continuou crescendo. O lombo virou montanha, com cratera e fumaça, e os dois dentes de cima chegam ao chão. Há um povoado de salamandros na encosta esquerda, que paga imposto e não sabe a quem. **Ele dorme há seis anos.** O mapa o chama de morro.
+
+**Sinal.** O morro não estava aí no mapa do ano passado. À noite, ele ronrona, e as janelas tremem no mesmo compasso.
+
+- **Erupção.** Uma vez por luta, ou quando a Vida cair à metade: 6d10 em todos a cinquenta metros. Asa (17), metade. Depois chove pedra por três rodadas, 1d10 cada.
+- **Dentes de montanha.** O golpe atravessa parede, escudo e quem estiver atrás. O segundo da fila leva metade.
+- **Tremor.** Quando anda, todos fazem Punho (15) ou caem. Casa velha não faz teste.
+- **Ninguém fere um morro.** Do chão, só se alcançam as patas: metade do dano. Quem subir pela encosta, com Asa (15) por rodada, por duas rodadas, chega à cratera e bate pra valer.
+
+**Como age.** Dorme. Acorda com fome, com frio, ou com música de circo. Não distingue império de rebelde, nem os vê.
+
+**Fraqueza.** A cratera é a garganta dele. Tampada com pedra, gelo ou um sino grande, a erupção sai pra dentro: 100 de dano. Ou não o acordem. Ou aprendam o número de abertura: um tambor, um arco, três notas. Ele ainda sabe o papel, e o papel dele acaba numa reverência.
+
+**Deixa.** Meio dente faz uma ponte. A Última Varanda pagaria qualquer coisa pela cratera: dá pra aquecer uma cidade nela, se alguém convencer o dono.
+
+</div>
+
+<div class="entrada variante">
+
+#### O Extinto
+
+<img src="arte/dentevulcao_extinto.png" alt="O Extinto" align="right" height="100">
+
+**Alvo** 17 · **Vida** 220 · **Dano** 4d10 · *variante de Dente-de-Vulcão*
+
+Um dos onze apagou, no Lago de Vidro Quente, e o frio entrou pelas rachaduras. Tem listra azul, anda sem fazer barulho e procura calor: tira 1 de Fogo de cada um que ferir. Não entra em erupção. Quem lhe acender a cratera de volta ganha um aliado do tamanho de um bairro, ou um problema.
 
 </div>
 

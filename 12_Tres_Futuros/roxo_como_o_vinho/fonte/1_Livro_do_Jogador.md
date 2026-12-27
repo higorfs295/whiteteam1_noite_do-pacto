@@ -162,6 +162,8 @@ Nem todos. Este livro não finge que estão todos aqui: o **Livro do Mundo** diz
 
 **Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de enxertado com eco não tem filhos. Mistura não herda a mudança do banquete: filho de bugbear nasce goblin, e isso tem sido uma alegria nas maternidades. Em todas as outras misturas, é só questão de coragem.
 
+**Com suricato, a conta é outra.** O sangue deles ganha sempre. Filho de suricato com qualquer povo nasce **suricato** ou, no mínimo, **meio-suricato**. Na dúvida, role 1d6: de 1 a 4, suricato; 5 ou 6, meio. Vale também pros filhos do meio-suricato. Nunca se viu nascer um que não ficasse em pé.
+
 ## Os doze ofícios
 
 {{OFICIOS}}

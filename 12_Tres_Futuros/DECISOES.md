@@ -10,14 +10,16 @@
 
 **Pedido, na terceira versão:** no Roxo, quem morreu, quem evoluiu no banquete e no quê, os cinco mareanos com título, as linhagens de abelhudo, as três de feral, os espinhados como raça oficial, a princesa ferrenha escondida e Kooka; no Cemitério, a saída de onze povos sem explicação, o geminado como monstro, a única segunda via como personagem pronto e um vilão nascido da Mordida com o Contágio; no Inferno, os últimos e as avulsas fora das mãos do jogador, os números a um terço, o fim dos jejuadores e os Danados.
 
+**Pedido, na quarta versão:** Kooka mais perto da Cuca, como bruxo, homem e adulto, grande e ameaçador sem exagero, com traços de jacaré e de mariposa, tudo em roxo, e ainda com algo do bicho-papão que foi. Sem caldeirão, cantiga, sono de sete anos, pantufa, chifre nem barba; os noitibós a meio caminho entre ave e gente; os ferais suricatos, sem origem explicada, com o sangue que vence qualquer mistura; no Inferno, monstros de lava derivados de tigre.
+
 **Invenção, a aprovar pela equipe:**
 
 | Jogo | O que eu inventei |
 |---|---|
 | **Todos** | As regras; os nomes e textos de povos novos, ofícios, poderes, reinos, facções, criaturas e personagens |
-| **Vinho** | O nome **Amaro Espinheiro**; que o golpe final foi do pai dele, **Sarmento**, e que os dois morreram juntos; que a regência atacou sabendo da criança; a videira com dois nomes; o que cada arma divina faz e quanto custa; Baco voltando |
+| **Vinho** | O nome **Amaro Espinheiro**; que o golpe final foi do pai dele, **Sarmento**, e que os dois morreram juntos; que a regência atacou sabendo da criança; a videira com dois nomes; o que cada arma divina faz e quanto custa; Baco voltando; que a cara de Kooka é a que as crianças imaginam; a praia, a vigia, a conta e a décima terceira fogueira dos suricatos |
 | **Cemitério** | Como os dois morrem; que a última ordem foi *comam* e ninguém a desfez; as duas mãos e a palavra *chega*; o que acontece em cada terra de fora; as cartas que a Liga recolhe |
-| **Inferno** | Os sete regentes, com nome, passado e fraqueza; as quinze letras; as Listas; a regra do Banquete e como se escapa dele; os nomes de tudo o que subiu |
+| **Inferno** | Os sete regentes, com nome, passado e fraqueza; as quinze letras; as Listas; a regra do Banquete e como se escapa dele; os nomes de tudo o que subiu; os onze tigres de um circo sem jaula e a domadora que não voltou |
 
 ## Três sistemas, e não um livro de cenário
 
@@ -76,7 +78,11 @@ Pra cada povo que falta inventei uma causa curta, porque os jogadores vão pergu
 
 **Linhagens com regra própria.** Vespa, joaninha e formiga mudam um traço do abelhudo. As duas raras têm uma habilidade que nenhum outro povo tem, como pedido, e o preço dela é acabar.
 
-**Kooka** é o último bicho-papão somado ao que restou de Quebranto na Raiz do Mundo. Não é ele: é o rancor do exílio, de antes do fim. Assim Quebranto continua morto, e o pacto pedido existe. Quem a vence batendo não vence: na simulação, quatro iniciantes perdem sempre. Ela se desfaz cama por cama.
+**Kooka** é o último bicho-papão somado ao que restou de Quebranto na Raiz do Mundo. Não é ele: é o rancor do exílio, de antes do fim. Assim Quebranto continua morto, e o pacto pedido existe. Quem só bate não vence: na simulação, quatro iniciantes perdem sempre. Ele se desfaz com luz, com três verdades e com um obrigado.
+
+**A cara de Kooka** junta três coisas, e a história explica por quê. *Bicho-papão:* tamanho, pelo roxo, orelha caída e presas de baixo, que vieram do corpo de Armando. *Cuca:* bruxo, jacaré, e o hábito de levar criança. *Mariposa:* asas com olho, antenas, o pó que dá sono e a fraqueza, que é não resistir a uma luz recém-acesa. A figura da bruxa com cabeça de jacaré e a origem ibérica (o Coco e a Coca) apareceram numa busca rápida em [Prepara Enem](https://www.preparaenem.com/folclore/cuca.htm) e num [artigo da Nuntius Antiquus, da UFMG](https://periodicos.ufmg.br/index.php/nuntius_antiquus/article/view/17100). [Li só os resumos da busca. A ligação da Cuca com mariposa veio do pedido, e não achei fonte.]
+
+**Suricatos.** O pedido diz *por algum motivo*, e o livro respeita: ninguém sabe. O do mestre dá três explicações possíveis, cada uma com pista, e nenhuma é a certa. Entraram como linhagem dos ferais, e não como povo à parte, porque é o que são. O **meio-suricato** é outra linhagem, com um traço emprestado do outro povo. Ficaram por último na conta das doze matilhas de propósito: a décima terceira fogueira já estava acesa no texto antigo. Como a mistura vira assunto político, o livro avisa que são povo, e não praga.
 
 **O spriggan** usa os elementos pedidos: teixo ou carvalho branco, runas de Ogham, luz nas fendas que muda com a emoção, galhada e folhas que não caem. [Awen, Ogham e Cernunnos vieram do pedido e de memória. Não conferi fontes.]
 
@@ -105,6 +111,8 @@ Os papa-tripas seguem a descrição pedida: cinco braços, um no topo da cabeça
 A polícia estava fraca na simulação: um deles caía em duas rodadas. Subi Alvo, Vida e dano. Agora uma dupla custa, em média, uma queda a um grupo iniciante.
 
 **Danados.** Descendem de quem estava contaminado pela mordida quando a Boca se abriu. Tomei as duas mordidas que o universo tem, a dos lobos e a das garras de Quebranto. Saiu daí a ligação deles com o imperador: eles o ouvem, e ele os sente.
+
+**Os onze tigres.** Dois verbetes e três variantes, pra caberem em qualquer ponto da campanha: o Filhote de Brasa cabe na primeira sessão, e o Dente-de-Vulcão é um morro com povoado em cima. Todos vêm da mesma história, e quem juntar as oito lembranças do circo pode chamar a domadora. O que responde lá de baixo fica com cada mesa.
 
 **Os últimos a um terço.** Humanos de 9.000 pra 3.000, fadas de 412 pra 137, ferrenhos de 73 pra 24. As asas do imperador continuam com 412 penas: são das mortas também.
 

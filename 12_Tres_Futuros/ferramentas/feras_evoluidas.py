@@ -4,7 +4,7 @@ feras_evoluidas.py — quem mudou de raça, quem sobrou sozinho e os dois vilõe
   Roxo        os que beberam na coroação (spriggan, bugbear, ogro, troll de pedra, noitibó),
               os cinco mareanos, o último pálido, o casal gremlin e Kooka
   Cemitério   Lupércio Duas-Mortes, Uivado, Geminado (agora criatura) e a segunda via
-  Inferno     Danados
+  Inferno     Danados e os tigres de lava
 
 FIGURAS: id -> fn(), figura inteira. Os povos com o corpo comum da pasta 09 estão em gente_futura.py.
 """
@@ -283,41 +283,65 @@ def trollpedra(q=0):
 
 
 def noitibo(q=0):
-    """O último cruzamento de urutau e pálido, depois da taça: silêncio com asas."""
-    W, H = 150, 136
+    """Metade de cada lado: fica em pé, usa casaco e tem mão, como gente; tem disco, bico, pena e pé de ave."""
+    W, H = 150, 150
     base = _camada(W, H)
-    p, c, luz = "#8c94c0", "#d8dcf4", "#f4f0d0"
-    for d in (-1, 1):
+    p, casaco, claro, luz, osso = "#8c94c0", "#34345c", "#d8dcf4", "#f4f0d0", "#c8b48a"
+    for d in (-1, 1):                                                                   # asas, saindo das costas
         a = _camada(W, H)
-        for fila, (n, comp, k) in enumerate(((8, 66, -.3), (7, 50, -.12), (6, 32, .12))):
+        for fila, (n, comp, k) in enumerate(((8, 68, -.3), (7, 52, -.1), (6, 34, .14))):
             for i in range(n):
-                g = math.radians(-52 + i * (134 / n) + fila * 5)
-                l = comp * (1 - .035 * i)
-                x, y = 75 + d * 12, 52
-                nx, ny = -math.sin(g) * 6, math.cos(g) * 6
+                g = math.radians(-46 + i * (124 / n) + fila * 6)
+                l = comp * (1 - .025 * i)
+                x, y = 75 + d * 11, 60
+                nx, ny = -math.sin(g) * 5.5, math.cos(g) * 5.5
                 a.pol([(x, y), (x + d * (math.cos(g) * l * .7 + nx), y + math.sin(g) * l * .7 + ny), (x + d * math.cos(g) * l, y + math.sin(g) * l), (x + d * (math.cos(g) * l * .7 - nx), y + math.sin(g) * l * .7 - ny)], tom(p, k))
                 if fila < 2 and i % 2:
                     a.luz(luz, (round(x + d * math.cos(g) * l * .86), round(y + math.sin(g) * l * .86)))
         _sobe(base, a)
-    s = _camada(W, H)
-    s.pol([(62, 92), (88, 92), (98, 126), (86, 118), (75, 133), (64, 118), (52, 126)], tom(p, -.35))
-    for x in (67, 83):
-        s.lin([(x, 108), (x, 124)], "#c8b48a", 3, True).lin([(x - 5, 129), (x, 124), (x + 5, 129)], "#c8b48a", 2).lin([(x, 124), (x, 130)], "#c8b48a", 2)
-    s.pol(_curva([(56, 56), (75, 46), (94, 56), (93, 84), (86, 106), (75, 112), (64, 106), (57, 84), (56, 56)], 5), "#4a4a78").pol([(64, 58), (86, 58), (82, 100), (75, 106), (68, 100)], c)
-    for y in range(62, 100, 6):
-        for x in range(67 + (y // 6 % 2) * 3, 84, 6):
-            s.lin([(x - 2, y), (x, y + 2), (x + 2, y)], tom(p, -.1))
-    s.lin([(57, 60), (75, 72), (93, 60)], "#c8ccd8", 2).el(71, 69, 79, 77, "#f0ecd8").luz("#ffffff", (74, 72), (75, 71))
+    s = _camada(W, H).pol([(60, 104), (90, 104), (97, 134), (86, 126), (75, 141), (64, 126), (53, 134)], tom(p, -.35))         # cauda
+    for d in (-1, 1):                                                                   # coxa de pena, canela e garra de ave
+        s.pol(_curva([(75 + d * 3, 104), (75 + d * 17, 104), (75 + d * 15, 120), (75 + d * 9, 127), (75 + d * 5, 119), (75 + d * 3, 104)], 4), tom(p, .08))
+        x = 75 + d * 10
+        s.lin([(x, 124), (x + d, 140)], osso, 4, True)
+        for k in (-8, 0, 8):
+            s.lin([(x + d, 139), (x + d + k, 146)], osso, 3, True).px("#241a2c", (x + d + k, 147), (x + d + k, 148))
+    _sobe(base, s)
+    for d in (-1, 1):                                                                   # braço de gente coberto de pena, mão de quatro dedos
+        s = _camada(W, H)
+        _membro(s, [(75 + d * 16, 62), (75 + d * 25, 78), (75 + d * 22, 94)], p, 6.5, 4.5)
+        for k in range(5):
+            x, y = 75 + d * (18 + min(k, 3) * 2), 62 + k * 6
+            s.pol([(x, y), (x + d * 8, y + 3), (x + d * 6, y + 13), (x + d, y + 8)], tom(p, .22 if k % 2 else -.12))
+        s.el(75 + d * 22 - 4, 93, 75 + d * 22 + 4, 101, osso)
+        for k in (-4, -1, 2, 5):
+            s.lin([(75 + d * 22 + k * .7, 98), (75 + d * 22 + k, 107)], osso, 2).px("#241a2c", (round(75 + d * 22 + k), 108), (round(75 + d * 22 + k), 109))
+        _sobe(base, s)
+    s = _camada(W, H).pol(_curva([(57, 60), (75, 52), (93, 60), (91, 82), (96, 114), (85, 108), (80, 112), (75, 96), (70, 112), (65, 108), (54, 114), (59, 82), (57, 60)], 5), casaco)        # casaco aberto
+    s.pol(_curva([(65, 58), (85, 58), (84, 80), (75, 104), (66, 80), (65, 58)], 4), claro)
+    for y in range(64, 98, 6):
+        for x in range(68 + (y // 6 % 2) * 3, 83, 6):
+            if s.img.getpixel((x, y))[:3] != (52, 52, 92):
+                s.lin([(x - 2, y), (x, y + 2), (x + 2, y)], tom(p, -.05))
+    s.lin([(59, 84), (91, 84)], "#c8ccd8", 3).el(71, 80, 79, 88, "#f0ecd8").luz("#ffffff", (74, 83), (75, 82))
+    for d in (-1, 1):
+        for y in (68, 76, 94, 102):
+            s.luz(luz, (75 + d * 13, y))
+        for k in range(4):                                                              # gola de pluma
+            s.pol([(75 + d * k * 5, 56 + k), (75 + d * (k * 5 + 6), 55 + k), (75 + d * (k * 5 + 4), 68 - k)], tom(claro, -.1 * (k % 2)))
     _sobe(base, s)
     h = _camada(W, H)
     for d in (-1, 1):
-        h.pol([(75 + d * 10, 18), (75 + d * 25, -4 + 6), (75 + d * 22, 26)], p)
-    h.pol(_curva([(52, 34), (57, 17), (75, 10), (93, 17), (98, 34), (90, 52), (75, 58), (60, 52), (52, 34)], 5), p)
-    h.el(57, 17, 93, 53, "#9aa0c8").el(60, 20, 90, 50, "#f0f0fa").el(66, 26, 84, 44, "#d0d8f4", False)          # o disco
+        h.pol([(75 + d * 10, 14), (75 + d * 25, 1), (75 + d * 21, 24)], p)
+    h.pol(_curva([(54, 30), (59, 14), (75, 7), (91, 14), (96, 30), (92, 46), (84, 54), (75, 58), (66, 54), (58, 46), (54, 30)], 5), p)
+    for d in (-1, 1):                                                                   # pluma da bochecha, caída como cabelo
+        for k in range(3):
+            h.pol([(75 + d * (20 - k * 3), 36 + k * 6), (75 + d * (28 - k * 4), 50 + k * 5), (75 + d * (15 - k * 3), 46 + k * 5)], tom(p, .16 - .12 * k))
+    h.el(58, 14, 92, 46, "#9aa0c8").el(61, 17, 89, 43, "#f0f0fa").el(67, 22, 83, 38, "#d0d8f4", False)                  # o disco
     for i in range(12):
         a = i * math.pi / 6
-        h.luz(luz, (round(75 + math.cos(a) * 16), round(35 + math.sin(a) * 16)))
-    h.luz("#ffffff", *[(75 + a, 35 + b) for a in (-1, 0, 1) for b in (-1, 0, 1)]).lin([(64, 24), (71, 22)], "#ffffff", 2).pol([(71, 50), (79, 50), (75, 60)], "#c8b48a")
+        h.luz(luz, (round(75 + math.cos(a) * 14.5), round(30 + math.sin(a) * 13.5)))
+    h.luz("#ffffff", *[(75 + a, 30 + b) for a in (-1, 0, 1) for b in (-1, 0, 1)]).lin([(65, 21), (71, 19)], "#ffffff", 2).pol([(70, 43), (80, 43), (77, 50), (75, 54), (73, 50)], osso).lin([(71, 46), (79, 46)], tom(osso, -.35))
     _sobe(base, h)
     return base.img
 
@@ -519,100 +543,190 @@ def _colcha(s, x0, y0, x1, y1, passo=13, semente=0):
     s.img = Image.alpha_composite(s.img, Image.composite(n.img, vazio, a))
 
 
+def _escama(s, x0, y0, x1, y1, cor, passo=8):
+    """Meias-luas em fileira, só onde já existe corpo."""
+    for j, y in enumerate(range(y0, y1, passo - 2)):
+        for x in range(x0 + (j % 2) * passo // 2, x1, passo):
+            if 2 < x < s.w - 5 and 2 < y < s.h - 3 and all(s.img.getpixel((x + k, y))[3] for k in (-2, 0, 4)):
+                s.lin([(x - 2, y), (x, y + 2), (x + 2, y + 2), (x + 4, y)], tom(cor, -.36)).px(tom(cor, .3), (x, y), (x + 1, y))
+
+
+def _asa_mariposa(s, d, x, y, cor, z=1.0):
+    """Um par de asas de um lado só: a de cima com o olho, a de baixo com a cauda. O pó cai da borda."""
+    d *= z
+    cima = _curva([(x, y), (x + d * 34, y - 46 * z), (x + d * 86, y - 66 * z), (x + d * 122, y - 56 * z), (x + d * 118, y - 20 * z), (x + d * 100, y + 16 * z), (x + d * 62, y + 34 * z), (x + d * 20, y + 26 * z), (x, y)], 7)
+    baixo = _curva([(x, y + 14 * z), (x + d * 44, y + 26 * z), (x + d * 86, y + 34 * z), (x + d * 92, y + 70 * z), (x + d * 74, y + 96 * z), (x + d * 70, y + 128 * z), (x + d * 58, y + 100 * z), (x + d * 32, y + 92 * z), (x + d * 10, y + 58 * z), (x, y + 14 * z)], 7)
+    s.pol(baixo, tom(cor, -.22)).pol(cima, cor)
+    for pts, k in (([(x + d * 12, y - 6 * z), (x + d * 48, y - 36 * z), (x + d * 112, y - 48 * z)], .3), ([(x + d * 14, y + 8 * z), (x + d * 60, y + 22 * z), (x + d * 106, y - 4 * z)], -.35), ([(x + d * 14, y + 40 * z), (x + d * 46, y + 72 * z), (x + d * 72, y + 92 * z)], .16)):
+        s.lin(_curva(pts, 8), tom(cor, k), 3)
+    for k in range(9):                                                                  # franja clara da borda
+        px, py = cima[len(cima) * (3 + k) // 16]
+        s.el(px - 3, py - 3 * z, px + 3, py + 3 * z, "#d8b878")
+    for cx, cy, r in ((x + d * 80, y - 22 * z, 17 * z), (x + d * 56, y + 60 * z, 12 * z)):              # os olhos da asa: abertos, com pupila de jacaré
+        s.el(cx - r - 3, cy - r - 2, cx + r + 3, cy + r + 2, "#1c1220").el(cx - r, cy - r + 1, cx + r, cy + r - 1, "#d89a3a", False).el(cx - r + 4, cy - r + 5, cx + r - 4, cy + r - 5, "#ffe04a", False).pol([(cx, cy - r + 4), (cx + 3, cy), (cx, cy + r - 4), (cx - 3, cy)], "#120a14", False).luz("#ffffff", (cx - 5, cy - 5 * z), (cx - 4, cy - 5 * z), (cx - 5, cy - 4 * z))
+    return s
+
+
+def _cabeca_kooka():
+    """A cabeça sozinha, centrada em x=150: cara de homem feito, grisalho, presa de papão, escama na mandíbula e meia máscara."""
+    W, H, X = 300, 110, 150
+    pele, pelo, v, fer = "#a88ab0", "#5a4a78", "#6a3a8e", "#9a5230"
+    h = _camada(W, H)
+    h.pol(_curva([(120, 44), (118, 24), (132, 8), (152, 2), (172, 9), (183, 26), (181, 50), (176, 62), (170, 50), (130, 50), (124, 60), (120, 44)], 5), "#3a2c56")       # cabelo de trás
+    for d in (-1, 1):
+        h.pol([(X + d * 24, 30), (X + d * 40, 32), (X + d * 45, 50), (X + d * 38, 62), (X + d * 28, 48)], pelo).pol([(X + d * 29, 37), (X + d * 38, 39), (X + d * 40, 50), (X + d * 36, 55)], tom(pelo, .3), False)
+    h.pol(_curva([(126, 32), (138, 20), (162, 20), (174, 32), (174, 50), (169, 65), (161, 78), (150, 83), (139, 78), (131, 65), (126, 50), (126, 32)], 5), pele).lin([(147, 78), (153, 78)], tom(pele, -.25))
+    e = _camada(W, H)                                                                   # escama da têmpora ao queixo
+    e.pol([(126, 38), (133, 42), (132, 52), (136, 64), (143, 81), (138, 77), (130, 64), (126, 50)], v)
+    e.pol([(174, 48), (169, 56), (164, 66), (157, 81), (162, 77), (171, 62)], v)
+    _escama(e, 124, 38, 178, 82, v, 5)
+    h.img.alpha_composite(e.img)
+    for d in (-1, 1):                                                                   # crista curta na mandíbula, e as sobrancelhas
+        for k in range(3):
+            h.pol([(X + d * (25 - k * 5), 53 + k * 6), (X + d * (32 - k * 5), 56 + k * 6), (X + d * (22 - k * 5), 58 + k * 6)], tom(v, -.25))
+    h.pol([(128, 31), (131, 28), (148, 38), (148, 42), (134, 37)], "#2a1e40", False)
+    h.el(132, 40, 146, 49, "#ffe04a").pol([(139, 40), (141, 44), (139, 49), (137, 44)], "#14100a", False).luz("#ffffff", (136, 42), (135, 42)).lin([(131, 41), (147, 41)], "#241a2c", 2)
+    h.lin([(133, 51), (145, 51)], "#6a4a78", 2).lin([(147, 40), (149, 45)], "#7a5a88")
+    h.pol([(148, 54), (153, 54), (150, 57)], tom(pele, -.3))
+    h.pol(_curva([(133, 59), (142, 62), (150, 63), (159, 62), (169, 56), (163, 67), (150, 70), (139, 67), (133, 59)], 4), "#5a0c1c", False)                      # o sorriso, comprido demais
+    for i in range(8):
+        x = 137 + i * 4
+        y = 62 - (i > 5) * (i - 5) * 1.6
+        h.pol([(x - 2, y), (x + 2, y), (x, y + 4)], "#fff8e8", False)
+        if 0 < i < 7:
+            h.pol([(x, 69), (x + 3, 69), (x + 2, 65)], "#fff8e8", False)
+    for x in (137, 164):                                                                # as duas presas de baixo, de família
+        h.pol([(x - 3, 65), (x + 3, 65), (x + (x > 150) * 2 - 1, 52)], "#241a2c", False).pol([(x - 2, 65), (x + 2, 65), (x + (x > 150) * 2 - 1, 54)], "#fff8e8", False)
+    # meia máscara de ferrugem, no lado que não é dele
+    h.pol([(153, 27), (164, 24), (177, 32), (178, 50), (169, 56), (158, 53), (152, 44), (156, 36)], fer).lin([(153, 27), (156, 36), (152, 44), (158, 53)], "#ff4a5a").pol([(158, 41), (171, 37), (172, 46), (162, 49)], "#120608", False).luz("#ff4a5a", *[(k, 43) for k in range(162, 170)], *[(k, 42) for k in range(164, 169)]).luz("#ffffff", (166, 43))
+    for x, y in ((160, 30), (173, 36), (172, 51)):
+        h.px("#e8b890", (x, y), (x + 1, y))
+    # franja bagunçada
+    for pts in ([(150, 4), (128, 14), (122, 36), (132, 28)], [(154, 3), (138, 16), (134, 35), (145, 25)], [(156, 3), (152, 16), (150, 31), (158, 20)], [(158, 4), (168, 14), (173, 29), (177, 18)], [(150, 3), (142, -1), (136, 6), (146, 12)], [(160, 3), (170, 0), (174, 9), (164, 12)]):
+        h.pol(pts, "#4a3a6a")
+    for pts in ([(127, 26), (131, 14), (139, 8), (133, 24)], [(176, 24), (172, 13), (165, 8), (171, 23)], [(147, 6), (143, 18), (145, 27), (150, 14)]):      # mechas grisalhas
+        h.pol(pts, "#b8b0c4", False)
+    h.lin([(134, 55), (143, 56)], "#6a4a78").lin([(152, 57), (156, 61)], "#6a4a78", 2).lin([(145, 57), (141, 61)], "#6a4a78", 2)                             # olheira e vinco da boca
+    h.lin([(142, 30), (152, 31)], "#7a5a88").lin([(143, 34), (150, 35)], "#7a5a88")
+    return h
+
+
 def kooka(q=0):
-    W, H = 260, 236
+    """Um bruxo grande, de meia-idade, de costas largas e colete justo. Do papão ficaram o pelo, a orelha caída, as presas e os pés; do pesadelo vieram escama, cauda e asas."""
+    W, H, X = 392, 344, 196
     base = _camada(W, H)
-    pelo, fer, pr = "#241c30", "#9a5230", "#c8ccd8"
-    # pernas dobradas, porque nenhum teto basta
-    for d, x in ((-1, 92), (1, 158)):
+    pele, pelo, osso, v, preto, fer, pr = "#a88ab0", "#5a4a78", "#e8dcc0", "#6a3a8e", "#241a30", "#9a5230", "#c8ccd8"
+    for d in (-1, 1):
         s = _camada(W, H)
-        _membro(s, [(125 + d * 18, 158), (x + d * 24, 170), (x + d * 10, 206)], tom(pelo, .06), 24, 14)
-        s.el(x + d * 12 - 22, 202, x + d * 12 + 22, 226, tom(pelo, .06))
-        for k in (-14, -3, 8, 17):
-            s.pol([(x + d * 12 + k - 4, 216), (x + d * 12 + k + 4, 216), (x + d * 12 + k * 1.15, 233)], "#e8dcc0")
-        _pelo(s, x - 50, 140, x + 60, 226, "#4a3c60", 150, 6, 3 + d)
+        _asa_mariposa(s, d, X + d * 16, 140, "#684a72", 1.38)
         _sobe(base, s)
-    # a colcha que arrasta atrás
-    s = _camada(W, H).pol(_curva([(60, 84), (30, 130), (22, 180), (10, 222), (40, 214), (62, 226), (84, 208), (125, 216), (166, 208), (188, 226), (210, 214), (240, 222), (228, 180), (220, 130), (190, 84), (125, 70), (60, 84)], 5), "#6a4a8a")
-    _colcha(s, 4, 66, 250, 230, 14)
-    velho = base.img
-    base = _camada(W, H)
-    _sobe(base, s)
-    base.img = Image.alpha_composite(base.img, velho)
-    # tronco curvado
+    # cauda de jacaré, com a serra em cima
     s = _camada(W, H)
-    s.pol(_curva([(58, 96), (78, 66), (125, 54), (172, 66), (192, 96), (190, 140), (172, 176), (125, 188), (78, 176), (60, 140), (58, 96)], 6), pelo)
-    _colcha(s, 56, 52, 196, 96, 13, 2)
-    m = _camada(W, H).pol(_curva([(50, 92), (70, 82), (96, 98), (125, 88), (154, 98), (180, 82), (200, 92), (198, 150), (172, 182), (125, 194), (78, 182), (52, 150), (50, 92)], 5), pelo)
-    a = s.img.getchannel("A")
-    s.img = Image.alpha_composite(s.img, Image.composite(m.img, Image.new("RGBA", (W, H)), a))
-    _pelo(s, 56, 84, 196, 188, "#4a3c60", 420, 7, 11)
+    pts = [(212, 236), (262, 306), (326, 318), (370, 288), (368, 244), (348, 230)]
+    c = _curva(pts, 12)
+    for i in range(6, len(c) - 3, 4):
+        (x, y), (ax, ay) = c[i], c[i + 1]
+        m = math.hypot(ax - x, ay - y) or 1
+        ux, uy = (ax - x) / m, (ay - y) / m
+        r = 25 - 21 * i / len(c)
+        s.pol([(x - ux * 7 + uy * r * .6, y - uy * 7 - ux * r * .6), (x + uy * (r + 13), y - ux * (r + 13)), (x + ux * 7 + uy * r * .6, y + uy * 7 - ux * r * .6)], tom(v, -.35))
+    _membro(s, pts, v, 24, 3)
+    _escama(s, 200, 220, 384, 340, v, 9)
     _sobe(base, s)
-    # o armário na barriga: céu de papel e gente dormindo
-    s = _camada(W, H).ret(88, 106, 162, 180, "#5a3420").ret(93, 111, 157, 176, "#141a44", False)
-    for i, (x, y, r) in enumerate(((102, 120, 5), (117, 116, 3), (133, 122, 6), (149, 117, 4), (110, 132, 3), (125, 136, 4), (146, 134, 3), (99, 142, 3), (138, 144, 3))):
-        s.lin([(x, 111), (x, y)], "#6a70a0")
-        _estrela(s, x, y, r, "#ffe48a" if i % 3 else "#fff8e0")
-    for i, (x, y, c) in enumerate(((97, 162, "#e8b48c"), (115, 158, "#8a5a3c"), (133, 163, "#a8c8a0"), (104, 170, "#d8a8c0"), (124, 170, "#e8c8a0"), (143, 169, "#7a4a2c"))):
-        s.pol([(x - 5, y + 8), (x - 4, y + 2), (x + 12, y + 2), (x + 13, y + 8)], RETALHO[i], False).el(x - 3, y - 2, x + 4, y + 5, c, False).lin([(x - 1, y + 2), (x, y + 2)], "#2a1a2a").pol([(x - 3, y), (x, y - 4), (x + 4, y)], ("#3a2a1a", "#e8c050", "#1a1420")[i % 3], False)
-    for d, x0, x1 in ((-1, 90, 70), (1, 160, 180)):                                    # as portas, entreabertas
-        s.pol([(x0, 107), (x1, 98), (x1, 189), (x0, 179)], "#7a4a2c").pol([((x0 * 3 + x1) / 4, 114), ((x0 + x1 * 3) / 4, 110), ((x0 + x1 * 3) / 4, 138), ((x0 * 3 + x1) / 4, 138)], "#8f5a38").pol([((x0 * 3 + x1) / 4, 146), ((x0 + x1 * 3) / 4, 147), ((x0 + x1 * 3) / 4, 177), ((x0 * 3 + x1) / 4, 171)], "#8f5a38").el(x1 - 3 - d * 5, 139, x1 + 2 - d * 5, 144, "#e0b050")
+    # o casaco aberto: por fora preto, por dentro a noite com estrela de papel e gente dormindo
+    s = _camada(W, H).pol(_curva([(150, 126), (128, 178), (104, 240), (82, 310), (104, 302), (126, 318), (152, 306), (196, 314), (240, 306), (266, 318), (288, 302), (310, 310), (288, 240), (264, 178), (242, 126), (196, 112), (150, 126)], 5), "#141a44")
+    for x, y, r in ((130, 218, 6), (262, 214, 6), (146, 194, 4), (246, 190, 4), (116, 252, 5), (276, 250, 5), (142, 250, 3), (252, 246, 3), (128, 276, 3), (266, 276, 3)):
+        s.lin([(x, y - 18), (x, y)], "#6a70a0")
+        _estrela(s, x, y, r, "#ffe48a" if r > 3 else "#fff8e0")
+    for i, (x, y, c2) in enumerate(((108, 292, "#e8b48c"), (128, 298, "#8a5a3c"), (262, 298, "#a8c8a0"), (284, 292, "#d8a8c0"))):
+        s.pol([(x - 7, y + 10), (x - 6, y + 3), (x + 9, y + 3), (x + 10, y + 10)], RETALHO[i], False).el(x - 4, y - 3, x + 5, y + 6, c2, False).lin([(x - 2, y + 2), (x + 1, y + 2)], "#2a1a2a").pol([(x - 4, y - 1), (x, y - 6), (x + 5, y - 1)], ("#3a2a1a", "#e8c050", "#1a1420", "#a84a2a")[i], False)
     _sobe(base, s)
-    # braços: o direito é dela, o esquerdo não
+    for d in (-1, 1):                                                                   # as abas, viradas pra fora
+        s = _camada(W, H).pol(_curva([(X + d * 44, 122), (X + d * 70, 150), (X + d * 86, 200), (X + d * 104, 260), (X + d * 128, 320), (X + d * 106, 314), (X + d * 88, 260), (X + d * 70, 200), (X + d * 54, 156), (X + d * 44, 122)], 6), preto)
+        s.el(X + d * 65 - 4, 172, X + d * 65 + 4, 180, "#e0b050")                        # puxador de armário no lugar do botão
+        _sobe(base, s)
+    # pernas: calça que não aguentou, pelo e pé de bicho
+    for d in (-1, 1):
+        s = _camada(W, H)
+        _membro(s, [(X + d * 16, 218), (X + d * 28, 260), (X + d * 27, 312)], pelo, 16, 11)
+        _pelo(s, X + d * 26 - 20, 214, X + d * 26 + 20, 322, pelo, 150, 7, 5 + d)
+        s.pol([(X - d * 2, 214), (X + d * 34, 216), (X + d * 46, 274), (X + d * 39, 266), (X + d * 33, 284), (X + d * 26, 268), (X + d * 18, 281), (X + d * 10, 262)], "#1a1424")
+        x = X + d * 32
+        s.pol(_curva([(x - 21, 330), (x - 19, 314), (x, 306), (x + 19, 314), (x + 21, 330), (x, 334), (x - 21, 330)], 4), tom(pelo, .05))
+        for u in (-15, -5, 5, 15):
+            s.pol([(x + u - 4, 326), (x + u + 4, 326), (x + u * 1.2, 341)], osso)
+        _sobe(base, s)
+    # tronco: colete abotoado, camisa e gravata
+    s = _camada(W, H).pol(_curva([(148, 136), (168, 120), (196, 116), (224, 120), (244, 136), (240, 166), (231, 196), (230, 232), (196, 240), (162, 232), (161, 196), (152, 166), (148, 136)], 5), "#46265a")
+    s.pol([(172, 118), (220, 118), (197, 176)], "#d8ccd0").pol([(191, 122), (202, 122), (204, 152), (197, 172), (189, 152)], fer).pol([(190, 116), (203, 116), (201, 126), (192, 126)], tom(fer, -.2)).lin([(196, 176), (196, 238)], "#2e1640", 2)
+    s.pol([(172, 118), (164, 128), (184, 152), (197, 178), (190, 150)], "#5a3470").pol([(220, 118), (228, 128), (209, 152), (197, 178), (203, 150)], "#5a3470")
+    for y in (188, 204, 220):
+        s.el(198, y - 3, 205, y + 4, "#e0b050")
+    s.lin(_curva([(200, 206), (216, 216), (229, 206)], 5), "#e0b050", 2)
+    _sobe(base, s)
+    # braço direito, de papão: manga estourada, garra aberta, e a luz que ele acabou de tirar de um quarto
     s = _camada(W, H)
-    _membro(s, [(70, 84), (34, 104), (26, 146), (32, 164)], tom(pelo, .05), 20, 12)
-    _garras(s, 32, 168, -1, 5, 12, 26, "#e8dcc0", tom(pelo, .08), .34)
-    _pelo(s, 4, 70, 90, 178, "#4a3c60", 170, 6, 4)
+    _membro(s, [(148, 144), (98, 186), (64, 152)], pelo, 16, 12)
+    _pelo(s, 40, 128, 160, 206, pelo, 190, 7, 7)
+    _membro(s, [(150, 140), (122, 166)], preto, 18, 17)
+    for u in range(5):
+        s.pol([(108 + u * 6, 164 + u * 4), (115 + u * 6, 167 + u * 4), (103 + u * 6, 180 + u * 4)], preto)
+    s.el(46, 130, 80, 162, pelo)
+    for a in (-2.85, -2.35, -1.85, -1.35, -.5):
+        x, y = 63 + math.cos(a) * 14, 145 + math.sin(a) * 13
+        s.lin([(x, y), (x + math.cos(a) * 13, y + math.sin(a) * 13)], tom(pelo, .08), 9, True)
+        x, y = x + math.cos(a) * 11, y + math.sin(a) * 11
+        s.pol([(x - math.sin(a) * 4, y + math.cos(a) * 4), (x + math.sin(a) * 4, y - math.cos(a) * 4), (x + math.cos(a + .25) * 21, y + math.sin(a + .25) * 21)], osso)
     _sobe(base, s)
     s = _camada(W, H)
-    _membro(s, [(180, 84), (218, 98), (228, 132)], tom(pelo, .05), 20, 14)
-    _pelo(s, 160, 70, 250, 130, "#4a3c60", 90, 6, 6)
-    _membro(s, [(226, 122), (230, 140), (224, 160)], fer, 13, 12)
-    s.pol([(228, 124), (242, 128), (240, 158), (228, 170)], pr)
-    for y in (130, 142, 154):
-        s.lin([(214, y), (240, y + 2)], "#5a3020", 2).px("#ffe0c0", (219, y - 2), (235, y))
-    s.el(210, 152, 238, 178, "#3a2830").pol([(224, 153), (238, 158), (237, 172), (224, 178)], pr)
-    for i, (a0, c2) in enumerate(((2.35, fer), (2.0, fer), (1.65, fer), (1.3, pr), (.95, pr))):
-        x, y = 224 + math.cos(a0) * 12, 166 + math.sin(a0) * 12
-        s.pol([(x - math.sin(a0) * 4, y + math.cos(a0) * 4), (x + math.sin(a0) * 4, y - math.cos(a0) * 4), (224 + math.cos(a0) * 46, 166 + math.sin(a0) * 46)], c2).luz("#ff4a5a", (round(224 + math.cos(a0) * 45), round(166 + math.sin(a0) * 45)))
+    mx, my = 52, 84
+    for d in (-1, 1):
+        s.pol([(mx, my), (mx + d * 20, my - 15), (mx + d * 23, my), (mx + d * 9, my + 9)], "#ffe48a").pol([(mx + d, my + 6), (mx + d * 13, my + 19), (mx + d * 2, my + 19)], "#e8a83a").lin([(mx + d, my - 4), (mx + d * 7, my - 13)], "#5a3a1a").luz("#ffffff", (mx + d * 14, my - 5), (mx + d * 15, my - 4))
+    s.lin([(mx, my - 5), (mx, my + 15)], "#5a3a1a", 3)
     _sobe(base, s)
-    # chifres: quatro colunas de cama, quebradas
+    # braço esquerdo: do cotovelo pra baixo é do outro
     s = _camada(W, H)
-    for x, a0, k in ((96, -.74, 50), (112, -.26, 45), (138, .26, 44), (154, .74, 46)):
-        dx, dy = math.sin(a0), -math.cos(a0)
-        y = 52
-        s.lin([(x, y), (x + dx * k, y + dy * k)], "#8a5a34", 7, True)
-        for t0 in (.25, .5, .75):
-            cx, cy = x + dx * k * t0, y + dy * k * t0
-            s.el(cx - 6, cy - 4, cx + 6, cy + 4, "#a87044")
-        cx, cy = x + dx * k, y + dy * k
-        s.pol([(cx - 5, cy + 3), (cx - 4, cy - 6), (cx - 1, cy), (cx + 2, cy - 9), (cx + 5, cy + 2)], "#d8a870")
+    _membro(s, [(244, 144), (290, 182), (308, 218)], fer, 15, 13)
+    _membro(s, [(242, 140), (274, 168)], preto, 18, 17)
+    for u in range(5):
+        s.pol([(264 + u * 5, 182 - u * 5), (270 + u * 5, 177 - u * 5), (277 + u * 6, 194 - u * 6)], preto)
+    s.pol([(303, 184), (314, 200), (321, 222), (309, 232), (303, 208)], pr)
+    for y in (200, 214):
+        s.lin([(289, y + 3), (319, y - 1)], "#5a3020", 3).px("#ffe0c0", (298, y - 3), (299, y - 3), (316, y - 3))
+    s.el(292, 214, 326, 246, "#3a2830").pol([(309, 215), (326, 224), (325, 240), (309, 246)], pr)
+    for a0, c2, l in ((2.6, fer, 48), (2.15, fer, 60), (1.75, fer, 64), (1.35, pr, 62), (.95, pr, 54)):
+        x, y = 309 + math.cos(a0) * 13, 231 + math.sin(a0) * 13
+        px, py = 309 + math.cos(a0) * l, 231 + math.sin(a0) * l
+        s.pol([(x - math.sin(a0) * 5, y + math.cos(a0) * 5), (x + math.sin(a0) * 5, y - math.cos(a0) * 5), (px, py)], c2).luz("#ff4a5a", (round(px - math.cos(a0)), round(py - math.sin(a0))))
     _sobe(base, s)
-    # cabeça: boca comprida, meia máscara
+    # a juba, por cima dos ombros
+    s = _camada(W, H).lin([(X, 98), (X, 120)], tom(pele, -.2), 24, True)
+    s.pol(_curva([(126, 160), (126, 134), (144, 114), (170, 106), (184, 118), (196, 130), (208, 118), (222, 106), (248, 114), (266, 134), (266, 160), (250, 150), (232, 146), (214, 136), (196, 144), (178, 136), (160, 146), (142, 150), (126, 160)], 5), pelo)
+    for i in range(16):
+        x = 128 + i * 9.1
+        y = (157, 154, 150, 147, 144, 140, 138, 141, 141, 138, 140, 144, 147, 150, 154, 157)[i]
+        s.pol([(x - 6, y - 10), (x + 6, y - 10), (x + (i - 7.5) * .9, y + 8 + i % 3 * 3)], tom(pelo, -.14 if i % 2 else .08))
+    _pelo(s, 120, 104, 272, 160, pelo, 280, 8, 4)
+    _sobe(base, s)
+    s = _camada(W, H)
+    s.img.alpha_composite(_cabeca_kooka().img, (X - 150, 32))
+    _sobe(base, s)
+    # antenas de pluma
     s = _camada(W, H)
     for d in (-1, 1):
-        s.pol([(125 + d * 28, 56), (125 + d * 50, 42), (125 + d * 44, 66), (125 + d * 28, 74)], pelo)
-    s.pol(_curva([(90, 60), (102, 40), (125, 36), (148, 40), (160, 60), (160, 78), (150, 92), (125, 96), (100, 92), (90, 78), (90, 60)], 5), pelo)
-    _pelo(s, 88, 34, 162, 70, "#4a3c60", 90, 5, 8)
-    # mandíbulas
-    s.pol(_curva([(92, 76), (82, 92), (86, 106), (108, 116), (142, 116), (164, 106), (168, 92), (158, 76), (125, 72), (92, 76)], 5), tom(pelo, .12))
-    s.pol([(88, 90), (104, 84), (125, 82), (146, 84), (162, 90), (158, 104), (125, 111), (92, 104)], "#5a0c1c", False).pol([(104, 104), (125, 98), (146, 104), (125, 111)], "#b04a5a", False)
-    for i in range(12):
-        x = 91 + i * 6.2
-        y = 89 - math.sin((i + .3) / 12 * math.pi) * 6
-        s.pol([(x - 3, y), (x + 3, y), (x, y + 9)], "#f8f0dc", False)
-        if 0 < i < 11:
-            y = 104 + math.sin(i / 11 * math.pi) * 6
-            s.pol([(x - 3, y), (x + 3, y), (x, y - 8)], "#e8dcc0", False)
-    s.lin([(88, 90), (82, 82)], "#5a0c1c", 2).lin([(162, 90), (168, 82)], "#5a0c1c", 2).el(112, 72, 119, 77, "#120a18", False).el(131, 72, 138, 77, "#120a18", False)
-    # o olho dela, e o olho que não é
-    s.el(98, 50, 117, 68, "#f0e0a0").el(104, 55, 112, 64, "#120a18", False).luz("#ffffff", (106, 57), (107, 57)).lin([(94, 52), (118, 46)], "#4a3c60", 4)
-    s.pol([(126, 36), (148, 40), (161, 60), (160, 78), (144, 84), (128, 78), (130, 58)], fer).lin([(126, 36), (131, 48), (127, 60), (130, 78)], "#ff4a5a").luz("#ffd0c0", (130, 48), (128, 62))
-    s.pol([(136, 56), (152, 50), (153, 62), (139, 66)], "#120608", False).luz("#ff4a5a", *[(k, 58) for k in range(142, 149)], *[(k, 59) for k in range(143, 148)]).luz("#ffffff", (145, 58))
-    for x, y in ((135, 44), (152, 50), (156, 70), (141, 76)):
-        s.px("#e8b890", (x, y), (x + 1, y)).px("#5a2a18", (x, y + 1))
-    s.lin([(142, 68), (138, 80)], "#6a3018", 2)
+        a = [(round(x), round(y)) for x, y in _curva([(X + d * 6, 36), (X + d * 11, 17), (X + d * 30, 8), (X + d * 56, 10), (X + d * 72, 26)], 9)]
+        s.lin(a, "#e8c890", 3)
+        for i in range(7, len(a) - 1, 2):
+            x, y = a[i]
+            u = 10 - 9 * abs(i / len(a) - .6)
+            s.lin([(x, y), (x + d * 3, y + u)], "#d8b070", 2).lin([(x, y), (x + d * 3, max(1, y - u * .7))], "#d8b070", 2)
     _sobe(base, s)
+    p = _camada(W, H)                                                                   # o pó que dá sono
+    for i in range(70):
+        x, y = 14 + (i * 53) % 364, 170 + (i * 37) % 164
+        if not base.img.getpixel((x, y))[3]:
+            p.luz("#ffe9a8" if i % 3 else "#d0a0e8", (x, y))
+    base.img = Image.alpha_composite(base.img, p.img)
     return base.img
 
 
@@ -876,6 +990,280 @@ def danado(q=0):
     return base.img
 
 
+# ---------------------------------------------------------------- Roxo: suricatos
+def suricato(q=0, meio=False):
+    """De vigia. O inteiro é bicho em corpo de gente: focinho, listra, garra. O meio é gente com orelha, mancha e cauda."""
+    W, H, X = 142, 178, 70
+    base = _camada(W, H)
+    p, cl, esc, lis = "#c49a62", "#f0dfbc", "#2e221e", "#7e5a38"
+    pele, cab = "#b27c56", "#9a6a3a"
+    pano, colete, calca = ("#8a3e4e", "#e4d6ba", "#3e3a52") if meio else ("#6f7e40", "#d8c490", "#4e4436")
+    # cauda fina, de ponta preta
+    s = _camada(W, H)
+    pts = [(80, 112), (104, 134), (118, 116), (114, 88), (122, 72)]
+    _membro(s, pts, p, 5.5, 2.6)
+    _membro(s, [(115, 92), (115, 82), (122, 70)], esc, 3.6, 2.8)
+    _sobe(base, s)
+    # pernas
+    for d in (-1, 1):
+        s = _camada(W, H)
+        x = X + d * 12
+        if meio:
+            _membro(s, [(X + d * 7, 110), (X + d * 11, 134), (x, 156)], calca, 8, 6.5)
+            s.pol([(x - 7, 150), (x + 7, 150), (x + 8 + d * 4, 168), (x - 8 + d * 4, 168)], "#5a3a28").lin([(x - 6, 154), (x + 6, 154)], "#c8a060", 2)
+        else:
+            _membro(s, [(X + d * 7, 110), (X + d * 13, 132), (X + d * 9, 150)], p, 8, 4.5)           # canela de bicho, pelo à mostra
+            _pelo(s, X + d * 11 - 10, 126, X + d * 11 + 10, 156, p, 34, 4, 3)
+            s.pol([(X + d * 1, 106), (X + d * 17, 108), (X + d * 22, 136), (X + d * 16, 133), (X + d * 11, 139), (X + d * 5, 133)], calca)
+            s.pol(_curva([(x - 8, 166), (x - 6, 155), (x + 2, 152), (x + 8, 158), (x + 10, 166), (x - 8, 166)], 4), p)
+            for k in (-6, -1, 4, 9):
+                s.pol([(x + k - 1.5, 163), (x + k + 1.5, 163), (x + k * 1.15, 171)], esc)
+        _sobe(base, s)
+    # tronco
+    s = _camada(W, H).pol(_curva([(49, 66), (60, 59), (80, 59), (91, 66), (88, 86), (90, 118), (70, 122), (50, 118), (52, 86), (49, 66)], 5), pano)
+    s.pol([(62, 59), (78, 59), (76, 116), (64, 116)], colete)
+    if not meio:                                                                        # peito de pelo claro, aberto
+        s.pol([(61, 58), (79, 58), (75, 84), (70, 90), (65, 84)], cl)
+        _pelo(s, 62, 58, 78, 90, cl, 40, 4, 2)
+    else:
+        for y in (76, 86, 96):
+            s.el(68, y - 1, 72, y + 3, "#7a4a2a")
+        s.pol([(60, 58), (70, 70), (80, 58), (84, 64), (72, 78), (68, 78), (56, 64)], "#d8a03a")                 # lenço
+    s.lin([(52, 66), (88, 104)], "#5a3a22", 4)
+    for k in (.25, .5, .75):
+        s.ret(52 + 36 * k - 3, 66 + 38 * k - 2, 52 + 36 * k + 3, 66 + 38 * k + 5, "#8a5a34")
+    s.lin([(51, 107), (89, 107)], "#4a2e1c", 5).ret(66, 104, 74, 111, "#e0b050").ret(54, 108, 63, 118, "#8a5a34").lin([(55, 111), (62, 111)], "#4a2e1c")
+    _sobe(base, s)
+    # braço da luneta
+    def antebraco(s, a, b):
+        cor = p if not meio else pele
+        _membro(s, [a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 2), b], cor, 5.4, 4.2)
+        if not meio:
+            for k in (.25, .5, .75):                                                    # listra
+                x, y = a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k + 1
+                s.lin([(x - 4, y - 2), (x + 4, y + 2)], lis, 2)
+    def mao(s, x, y, d):
+        s.el(x - 5, y - 5, x + 5, y + 5, p if not meio else pele)
+        for k in (-4, -1, 2, 5):
+            s.lin([(x + k * .8, y), (x + d * 6, y + k)], p if not meio else pele, 2)
+            if not meio:
+                s.lin([(x + d * 6, y + k), (x + d * 10, y + k + 1)], esc, 2)
+    s = _camada(W, H)
+    antebraco(s, (99, 86), (82, 94))
+    _membro(s, [(88, 67), (98, 78), (99, 86)], pano, 7, 6)
+    s.lin([(66, 100), (92, 88)], "#a8742e", 7, True).lin([(62, 102), (68, 99)], "#e0b050", 9, True).lin([(80, 94), (84, 92)], "#e0b050", 8)
+    mao(s, 82, 94, -1)
+    _sobe(base, s)
+    # braço do cajado, com o sino do alarme
+    s = _camada(W, H).lin([(28, 24), (31, 168)], "#7a5230", 4, True).lin([(28, 26), (20, 20), (14, 26)], "#7a5230", 3, True)
+    s.pol([(10, 28), (18, 28), (22, 41), (6, 41)], "#e0b050").el(12, 40, 16, 45, "#8a5a24").lin([(8, 38), (20, 38)], "#fff0b0")
+    s.pol([(28, 34), (40, 38), (29, 46)], "#c84a3a")
+    _sobe(base, s)
+    s = _camada(W, H)
+    antebraco(s, (40, 84), (31, 70))
+    _membro(s, [(53, 67), (43, 78), (40, 86)], pano, 7, 6)
+    s.el(25, 63, 36, 75, p if not meio else pele)
+    for k in range(4):
+        s.lin([(25, 65 + k * 3), (33, 64 + k * 3)], tom(p if not meio else pele, .12), 2)
+        if not meio:
+            s.px(esc, (24, 65 + k * 3), (23, 65 + k * 3))
+    _sobe(base, s)
+    # cabeça
+    h = _camada(W, H)
+    if meio:
+        h.lin([(70, 52), (70, 62)], tom(pele, -.15), 10, True)
+        h.pol(_curva([(50, 34), (51, 16), (62, 7), (78, 7), (89, 16), (90, 34), (92, 54), (84, 50), (56, 50), (48, 54), (50, 34)], 5), cab)            # cabelo, atrás
+        for d in (-1, 1):                                                               # orelha de suricato, redonda e baixa
+            h.el(X + d * 21 - 7, 21, X + d * 21 + 7, 35, p).el(X + d * 21 - 4, 24, X + d * 21 + 4, 33, esc, False)
+        h.pol(_curva([(54, 26), (62, 16), (78, 16), (86, 26), (85, 40), (78, 50), (70, 55), (62, 50), (55, 40), (54, 26)], 5), pele)
+        for d in (-1, 1):                                                               # a mancha, em gota, como sombra de olho
+            h.pol(_curva([(X + d * 4, 32), (X + d * 9, 27), (X + d * 15, 30), (X + d * 16, 38), (X + d * 11, 37), (X + d * 6, 37), (X + d * 4, 32)], 4), "#5e3a2c", False)
+            h.pol([(X + d * 5, 33), (X + d * 9, 30), (X + d * 13, 33), (X + d * 9, 36)], "#fbf4e4", False).ret(X + d * 9 - 1, 31, X + d * 9 + 1, 35, "#6a3a12", False).px("#120a08", (X + d * 9, 32), (X + d * 9, 33), (X + d * 9, 34)).luz("#ffffff", (X + d * 9 - 1, 31))
+            h.lin([(X + d * 4, 27), (X + d * 13, 24)], "#6a4424", 2)
+            h.px(tom(pele, .25), (X + d * 11, 42), (X + d * 12, 42)).px(tom(pele, -.2), (X + d * 8, 41), (X + d * 10, 43))
+        h.lin([(70, 36), (69, 41), (72, 42)], tom(pele, -.3)).lin([(64, 47), (70, 49), (77, 46)], "#6a2a2a", 2).px("#fbf4e4", (69, 48), (71, 48))
+        for m in ([(52, 30), (54, 14), (66, 6), (72, 9), (62, 18)], [(68, 6), (82, 8), (90, 20), (88, 32), (80, 17)], [(64, 8), (74, 6), (73, 20), (66, 15)]):
+            h.pol(m, tom(cab, .12))
+        h.lin([(56, 12), (62, 8)], tom(cab, .45), 2).lin([(78, 9), (85, 15)], tom(cab, .45), 2)
+    else:
+        h.lin([(70, 50), (70, 62)], p, 15, True)
+        for d in (-1, 1):
+            h.el(X + d * 21 - 6, 22, X + d * 21 + 6, 36, esc).el(X + d * 21 - 3, 25, X + d * 21 + 3, 33, "#6a4c3e", False)
+        h.pol(_curva([(50, 26), (55, 13), (70, 6), (85, 13), (90, 26), (87, 38), (79, 46), (75, 57), (70, 60), (65, 57), (61, 46), (53, 38), (50, 26)], 6), p)
+        _pelo(h, 50, 8, 90, 46, p, 90, 4, 6)
+        h.pol(_curva([(63, 34), (70, 28), (77, 34), (78, 46), (74, 57), (70, 59), (66, 57), (62, 46), (63, 34)], 5), cl)                                          # focinho comprido e claro
+        for d in (-1, 1):
+            h.pol([(X + d * 9, 38), (X + d * 19, 36), (X + d * 16, 46), (X + d * 9, 51)], tom(p, .22), False)                                                                       # bochecha
+            h.pol(_curva([(X + d * 4, 29), (X + d * 9, 20), (X + d * 16, 21), (X + d * 19, 31), (X + d * 14, 35), (X + d * 7, 35), (X + d * 4, 29)], 5), esc, False)  # a mancha
+            h.el(X + d * 10 - 4, 24, X + d * 10 + 4, 32, "#e8a038", False).el(X + d * 10 - 2, 25, X + d * 10 + 2, 31, "#120a08", False).luz("#ffffff", (X + d * 10 - 1, 26), (X + d * 10, 26)).lin([(X + d * 5, 22), (X + d * 15, 20)], tom(p, .3), 2)
+        h.pol([(64, 47), (76, 47), (73, 53), (67, 53)], esc).luz("#ffffff", (67, 48), (68, 48)).lin([(70, 53), (70, 56)], esc).lin([(65, 57), (70, 56), (75, 57)], esc)
+        for m in ([(58, 14), (60, 2), (67, 7), (68, 16)], [(64, 15), (69, 0), (75, 6), (74, 17)], [(71, 16), (79, 2), (82, 9), (82, 15)]):                     # topete
+            h.pol(m, lis)
+    _sobe(base, h)
+    if not meio:                                                                        # lenço de família
+        s = _camada(W, H).pol([(56, 58), (63, 57), (70, 66), (77, 57), (84, 58), (85, 66), (74, 80), (70, 84), (66, 80), (55, 66)], "#c8583a").lin([(60, 64), (69, 76)], "#f0d8a0").lin([(80, 64), (71, 76)], "#f0d8a0")
+        _sobe(base, s)
+    return base.img
+
+
+# ---------------------------------------------------------------- Inferno: os onze tigres
+def _listras(s, x0, x1, topo, base_y, cor, n=7, luz=None, inclina=5):
+    """Listras de tigre, em cunha, que descem do lombo e só pintam onde existe corpo."""
+    m = _camada(s.w, s.h)
+    pts = []
+    for i in range(n):
+        x = x0 + (x1 - x0) * i / (n - 1)
+        k = .62 if i % 2 else .9
+        a = _curva([(x, topo), (x + inclina, topo + (base_y - topo) * .4), (x - inclina * .4, topo + (base_y - topo) * k)], 5)
+        m.lin(a[:len(a) // 2 + 1], cor, 5).lin(a[len(a) // 2:], cor, 3)
+        pts += [(round(px), round(py)) for px, py in a[::2]]
+    a = s.img.getchannel("A")
+    s.img = Image.alpha_composite(s.img, Image.composite(m.img, Image.new("RGBA", s.img.size), a))
+    if luz:
+        s.luz(luz, *[k for k in pts if 0 <= k[0] < s.w and 0 <= k[1] < s.h and s.img.getpixel(k)[3]])
+
+
+def _tigre(s, pele, lava, claro, olho, sabre=9, W=210):
+    """Um tigre andando pra direita, em 210x150. A listra é a lava: por isso ela é clara, e o bicho é que é escuro."""
+    k = _camada(W, 150)
+    _membro(k, [(44, 74), (20, 66), (10, 44), (22, 26)], pele, 7, 4.5)                    # cauda
+    for i, (x, y) in enumerate(_curva([(44, 74), (20, 66), (10, 44), (22, 26)], 3)[1:]):
+        k.lin([(x - 6, y - 2), (x + 6, y + 2)], lava, 2)
+    k.pol([(16, 30), (20, 10), (24, 18), (30, 6), (30, 28)], lava).pol([(20, 28), (23, 18), (27, 28)], claro, False)
+    _sobe(s, k)
+    for pts, c in (([(60, 86), (52, 104), (64, 122), (58, 138)], -.22), ([(140, 88), (150, 108), (146, 124), (150, 138)], -.22), ([(48, 82), (36, 104), (48, 122), (40, 140)], .03), ([(126, 86), (122, 108), (130, 124), (126, 140)], .03)):
+        k = _camada(W, 150)
+        _membro(k, pts, tom(pele, c), 15, 8)
+        x, y = pts[-1]
+        k.el(x - 10, y - 6, x + 15, y + 7, tom(pele, c))
+        for d in (2, 7, 12):
+            k.pol([(x + d - 2, y + 3), (x + d + 2, y + 3), (x + d + 3, y + 10)], claro, False)
+        _listras(k, x - 8, x + 12, y - 44, y - 6, lava, 3, None, 3)
+        _sobe(s, k)
+    k = _camada(W, 150)
+    k.pol(_curva([(34, 78), (44, 56), (74, 50), (106, 56), (136, 44), (156, 54), (154, 88), (132, 104), (96, 98), (62, 104), (40, 96), (34, 78)], 6), pele).pol(_curva([(60, 98), (96, 92), (136, 98), (120, 106), (80, 104)], 4), tom(pele, .1))
+    _listras(k, 46, 150, 46, 104, lava, 9, claro)
+    _sobe(s, k)
+    k = _camada(W, 150)
+    for x in (148, 176):
+        k.el(x - 7, 22, x + 7, 38, pele).el(x - 3, 26, x + 3, 34, lava, False)
+    k.pol(_curva([(138, 52), (144, 34), (162, 27), (180, 34), (188, 50), (184, 70), (172, 82), (152, 80), (140, 70), (138, 52)], 5), pele)
+    for d, x in ((-1, 140), (1, 188)):                                                    # suíças em chama
+        k.pol([(x, 52), (x + d * 11, 60), (x + d * 2, 64), (x + d * 9, 76), (x - d * 3, 74), (x - d * 6, 56)], lava)
+    for a, b in (([(162, 27), (162, 40)], 4), ([(153, 30), (156, 41)], 3), ([(171, 30), (168, 41)], 3), ([(141, 48), (150, 52)], 3), ([(186, 48), (177, 52)], 3), ([(142, 58), (150, 60)], 2), ([(186, 58), (178, 60)], 2)):
+        k.lin(a, lava, b).luz(claro, a[0], a[1])
+    k.el(152, 56, 176, 78, tom(pele, .22)).pol([(158, 54), (170, 54), (164, 62)], "#1a0c0c").lin([(164, 61), (164, 66)], "#1a0c0c")
+    k.pol([(154, 66), (174, 66), (170, 82), (158, 82)], claro, False).pol([(156, 68), (172, 68), (169, 80), (159, 80)], lava if sabre > 40 else "#ff7a1a", False)
+    for x in (156, 172):
+        k.pol([(x - 3, 65), (x + 3, 65), (x, 65 + sabre)], "#fff4dc")
+    for x in (161, 167):
+        k.pol([(x - 1, 82), (x + 2, 82), (x, 76)], "#fff4dc", False)
+    for x in (154, 174):
+        k.pol([(x - 6, 49), (x + 5, 47), (x + 4, 53), (x - 4, 53)], "#120606", False).luz(olho, *[(x + a, 50) for a in range(-3, 4)], *[(x + a, 51) for a in range(-2, 3)]).luz("#ffffff", (x, 50))
+    _sobe(s, k)
+    return s
+
+
+def _pingos(s, pts):
+    for x, y in pts:
+        s.pol([(x - 2, y), (x + 2, y), (x, y + 6)], "#ff7a1a").luz("#ffe08a", (x, y + 2))
+
+
+def tigrelava(q=0):
+    s = _camada(210, 150)
+    k = _camada(210, 150)                                                                # a pegada que ele deixa
+    for x in (44, 66, 132, 156):
+        k.el(x - 14, 138, x + 22, 148, "#c8421a").el(x - 6, 141, x + 14, 146, "#ffb040", False)
+    _sobe(s, k)
+    _tigre(s, "#2e2426", "#ff7a1a", "#ffd45a", "#fff0a0", 13)
+    k = _camada(210, 150)
+    _pingos(k, ((164, 86), (92, 106), (118, 104)))
+    _sobe(s, k)
+    return s.img
+
+
+def tigrelava_filhote(q=0):
+    """Onze passos de comprimento de uma jaula que não existe mais: este nasceu depois dela."""
+    base = _camada(96, 84)
+    p, l, c = "#4a3634", "#ff8a2a", "#ffe08a"
+    s = _camada(96, 84)
+    _membro(s, [(24, 58), (8, 52), (8, 34)], p, 5, 3), s.pol([(3, 36), (7, 22), (13, 36)], l)
+    for x in (28, 58):
+        s.lin([(x, 62), (x, 76)], p, 11, True).el(x - 8, 70, x + 9, 82, p)
+    s.pol(_curva([(18, 58), (28, 44), (50, 42), (68, 50), (68, 68), (46, 74), (24, 72), (18, 58)], 5), p)
+    _listras(s, 26, 62, 40, 70, l, 5, c, 3)
+    _sobe(base, s)
+    h = _camada(96, 84)
+    for x in (44, 80):
+        h.el(x - 8, 8, x + 8, 24, p).el(x - 4, 12, x + 4, 20, l, False)
+    h.el(38, 12, 86, 56, p).el(50, 36, 74, 54, tom(p, .28)).pol([(58, 36), (66, 36), (62, 41)], "#1a0c0c").lin([(57, 46), (62, 44), (67, 46)], "#1a0c0c", 2).pol([(57, 47), (60, 47), (58, 51)], "#fff4dc", False).pol([(64, 47), (67, 47), (66, 51)], "#fff4dc", False)
+    for a in ([(62, 12), (62, 22)], [(54, 14), (56, 22)], [(70, 14), (68, 22)], [(39, 34), (46, 35)], [(85, 34), (78, 35)], [(41, 41), (47, 41)], [(83, 41), (77, 41)]):
+        h.lin(a, l, 3).luz(c, a[1])
+    for x in (52, 72):
+        h.el(x - 6, 24, x + 6, 36, "#ffe8a0", False).ret(x - 2, 26, x + 2, 34, "#1a0c0c", False).luz("#ffffff", (x - 1, 28), (x, 28))
+    _sobe(base, h)
+    return base.img
+
+
+def dentevulcao(q=0, frio=False):
+    """O mais velho dos onze. Cresceu tanto que o lombo virou cratera, e o dente, montanha."""
+    W, H = 240, 210
+    base = _camada(W, H)
+    pele, lava, claro, olho = ("#22262e", "#5a6a7e", "#a8c0d8", "#8ad8ff") if frio else ("#3a2a28", "#ff5a1a", "#ffc84a", "#ffffff")
+    k = _camada(W, H)
+    if not frio:
+        for x, y, r in ((92, 22, 13), (108, 12, 11), (76, 12, 9), (120, 26, 9), (98, 4, 8)):
+            k.el(x - r, y - r + 4, x + r, y + r + 4, "#6a5a5a")
+    k.pol([(58, 122), (74, 74), (84, 44), (92, 50), (102, 42), (112, 48), (120, 72), (140, 118)], tom(pele, -.05))
+    for a in ([(84, 46), (80, 74), (68, 100), (66, 120)], [(102, 44), (100, 70), (108, 92), (102, 118)], [(112, 48), (120, 80), (128, 116)]):
+        r = _curva(a, 7)
+        k.lin(r, lava, 5).luz(claro, *[(round(x), round(y)) for x, y in r[::2]])
+    k.pol([(84, 44), (92, 50), (102, 42), (112, 48), (106, 54), (90, 55)], claro if not frio else "#3a4654", False)
+    for x, y in ((66, 92), (124, 90), (76, 70), (134, 108)):
+        k.pol([(x - 8, y + 6), (x - 2, y - 10), (x + 6, y + 5)], tom(pele, .12))
+    _sobe(base, k)
+    t = _camada(210, 150)
+    _tigre(t, pele, lava, claro, olho, 46)
+    base.img.alpha_composite(t.img, (6, 58))
+    if not frio:
+        k = _camada(W, H)
+        for x, y in ((92, 30), (108, 34), (84, 18), (118, 16), (72, 32), (130, 38)):
+            k.pol([(x - 2, y - 2), (x + 3, y - 1), (x + 1, y + 3)], "#ff7a1a").luz("#ffe08a", (x, y))
+        _sobe(base, k)
+    return base.img
+
+
+def listraviva(q=0):
+    """Só as listras. O bicho que as usava já queimou inteiro."""
+    t = _camada(210, 150)
+    _tigre(t, "#3a2a28", "#ff00ff", "#ff00ff", "#ff00ff", 14)
+    s = _camada(210, 150)
+    corpo_, tinta = t.img.load(), s.img.load()
+    for y in range(150):
+        for x in range(210):
+            r, g, b, a = corpo_[x, y]
+            if not a:
+                continue
+            if r > 120 and b > 120 and g < 140:                                           # era listra: fica, acesa
+                tinta[x, y] = (255, 168 if (x + y) % 5 else 224, 58 if (x * 3 + y) % 4 else 120, 255)
+            elif r > 230 and g > 220:
+                tinta[x, y] = (255, 244, 220, 255)                                        # dente e pupila
+            elif (x + 2 * y) % 9 == 0:
+                tinta[x, y] = (232, 120, 60, 90)                                          # o ar tremendo em volta
+    borda = _camada(210, 150)
+    borda.img = s.img.point(lambda v: v)
+    solido = borda.img.getchannel("A").point(lambda v: 255 if v > 200 else 0)
+    from PIL import ImageChops
+    volta = solido
+    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        m = Image.new("L", solido.size, 0)
+        m.paste(solido, (dx, dy))
+        volta = ImageChops.lighter(volta, m)
+    fora = Image.new("RGBA", solido.size, (110, 24, 12, 255))
+    fora.putalpha(ImageChops.subtract(volta, solido))
+    return Image.alpha_composite(borda.img, fora)
+
+
 # ---------------------------------------------------------------- a cena da coroação
 def taca_da_coroacao():
     """O salão no minuto depois do brinde: a taça grande no meio, e em volta quem mudou."""
@@ -908,7 +1296,7 @@ def taca_da_coroacao():
         r = 30 + (i * 13) % 74
         l.luz("#f0a0f0" if i % 3 else "#fff0c0", (round(240 + math.cos(a) * r), round(48 + math.sin(a) * r * .55)))
     base.img = Image.alpha_composite(base.img, l.img)
-    for fn, x, y, k in ((ogro, 14, 84, 1), (spriggan, 88, 32, 1), (noitibo, 326, 12, .62), (trollpedra, 338, 84, 1), (bugbear, 276, 98, 1)):
+    for fn, x, y, k in ((ogro, 14, 84, 1), (spriggan, 88, 32, 1), (noitibo, 322, 4, .62), (trollpedra, 338, 84, 1), (bugbear, 276, 98, 1)):
         im = fn()
         if k != 1:
             im = im.resize((round(im.width * k), round(im.height * k)), Image.NEAREST)
@@ -922,6 +1310,9 @@ def taca_da_coroacao():
     return base.img
 
 
-FIGURAS = {f.__name__: f for f in (spriggan, spriggan_carvalho, bugbear, ogro, trollpedra, noitibo, austral, glacial, atlante, indico, tritao, musgo, gremlins, prego, kooka, kooka_papao, kooka_eco, kooka_colcha, lupercio, lupercio_dia, uivado, geminado, acanto, danado, taca_da_coroacao)}
+FIGURAS = {f.__name__: f for f in (spriggan, spriggan_carvalho, bugbear, ogro, trollpedra, noitibo, austral, glacial, atlante, indico, tritao, musgo, gremlins, prego, kooka, kooka_papao, kooka_eco, kooka_colcha, lupercio, lupercio_dia, uivado, geminado, acanto, danado, suricato, tigrelava, tigrelava_filhote, dentevulcao, listraviva, taca_da_coroacao)}
+FIGURAS["feral_suricato"] = FIGURAS.pop("suricato")
+FIGURAS["meio_suricato"] = lambda: suricato(0, True)
+FIGURAS["dentevulcao_extinto"] = lambda: dentevulcao(0, True)
 FIGURAS["geminado_acordo"] = lambda: geminado(0, True)
 DESENHO = {}

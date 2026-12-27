@@ -117,6 +117,10 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 
 ## Histórico de versões
 
+**Três futuros, quarta versão (27/12/2026)**
+- *Roxo como o Vinho*: Kooka redesenhado como bruxo, com traços de bicho-papão, jacaré e mariposa, poderes novos e mais falas. Chegaram os ferais suricatos e os meio-suricatos. Os noitibós ficaram a meio caminho entre ave e gente.
+- *Inferno Abissal*: os onze tigres de lava, com duas criaturas e três variantes. São 32 criaturas agora.
+
 **Três futuros, terceira versão (27/12/2026)**
 - *Roxo como o Vinho*: 26 povos. A tirania e o vinho da coroação mudaram quem existe: chegaram spriggans, bugbears, ogros, trolls de pedra e noitibós, os espinhados viraram povo oficial, e oito povos deixaram de ser jogáveis. Cinco sobreviventes mareanos e outros moradores têm verbete próprio. Evento secreto novo: *O Último Armário*.
 - *Cemitério das Fadas*: 17 povos. Onze saíram, e o livro não explica por quê. O geminado virou criatura, a única segunda via do mundo virou personagem pronto, e há o evento secreto *A Terceira Lua*.

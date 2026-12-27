@@ -253,6 +253,20 @@ Os números servem pra emergência. Quase todos eles são uma conversa.
 
 </div>
 
+## De onde vieram os suricatos
+
+**Não há resposta oficial, e isso é de propósito.** Se a sua mesa perguntar, escolha uma das três, ou deixe que os jogadores acertem sem querer.
+
+| Se for | A pista | O que muda |
+|---|---|---|
+| **De depois** | Dona Areia chama um jogador pelo apelido que ele só vai ganhar no mês que vem. O sangue ganha sempre porque, de onde vieram, já tinha ganhado | O que eles esperam no mar é o que os fez fugir. Já sabem a data. Perderam o papel |
+| **Da décima terceira matilha** | A fogueira que ninguém acendia. Na Pedra do Avô, embaixo dos doze nomes, há um risco | As doze apagaram uma, há muito tempo, e combinaram nunca contar. O Velho Trovão sabe por quê |
+| **Do vinho** | Na noite da coroação, um barril foi ao mar. Quarenta bichos beberam numa praia | A taça não muda só gente. Alguém vai querer repetir, e não vai ser por bondade |
+
+**Em qualquer dos casos,** trate-os como povo e não como praga. Quem na mesa falar em *controlar* suricato está repetindo, palavra por palavra, o primeiro discurso do tirano. Deixe um espinhado perceber isso em voz alta.
+
+**Três usos rápidos.** Um suricato de vigia entrega o esconderijo dos jogadores por gentileza. Uma família lobo pede que alguém convença a filha a não casar, e a filha está atrás da porta. O grito do mar, que ninguém tinha ouvido, soa no meio de um brinde.
+
 ## O que cada reino esconde
 
 <div class="entrada">
@@ -308,6 +322,7 @@ Os números servem pra emergência. Quase todos eles são uma conversa.
 - Uma matilha jovem quer trazer o menino à força, por amor.
 - O nome na Pedra do Avô está errado de propósito. Quem o corrigir começa uma guerra.
 - Chegou uma carta do imperador. Está em branco. Tem cheiro de choro.
+- Um suricato de vigia aponta pro mar e grita *lá vêm eles*. Não há ninguém. Ele repete, todo dia, à mesma hora, e a hora está diminuindo.
 
 </div>
 

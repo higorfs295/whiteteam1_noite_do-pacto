@@ -194,6 +194,55 @@ Amaro o escreveu no segundo dia, com a letra ainda torta. A regência pediu que 
 
 **O vaso vazio.** Fica na entrada. É pra uma flor que ninguém viu: a de um carpinteiro que, dizem, era pai do imperador e morreu na estrada, antes da batalha. É o que dizem.
 
+## Os suricatos, de repente
+
+<div class="quadro media">
+
+<img src="arte/feral_suricato.png" alt="Terceiro-Turno, de vigia. Já viu você" height="170">
+
+*Terceiro-Turno, de vigia. Já viu você.*
+
+</div>
+
+**Ninguém contava com eles.** As doze matilhas de Urrana têm nome, fogueira e história de setecentos anos, e nenhuma história fala de suricato. Numa manhã de 416, com neblina, havia uns quarenta deles na praia, de todas as idades, com panela, mochila e criança no colo. Estavam em pé, em fila, olhando pro mar. Perguntaram-lhes de onde vinham. Eles se olharam.
+
+> "Daqui", disse a mais velha. "A gente não é daqui?"
+
+Eram quarenta. Um ano depois são quase trezentos, porque nasce muito e porque **quem casa com um deles entra na conta**.
+
+### O sangue que ganha sempre
+
+Todo povo tem filho misturado, e cada criança puxa pra um lado. As deles, não. Filho de suricato com lobo é suricato. Com enxertado, com goblin, com parreiral, também. Às vezes, com sorte ou azar, sai um **meio-suricato**, com um traço do outro povo, as manchas em volta dos olhos e a mania de ficar em pé.
+
+<div class="quadro media">
+
+<img src="arte/meio_suricato.png" alt="Meio enxertada, meio suricata. O pai jura que ela tem o queixo dele" height="170">
+
+*Meio enxertada, meio suricata. O pai jura que ela tem o queixo dele.*
+
+</div>
+
+| 1d6 | Quem nasceu |
+|---|---|
+| **1 a 4** | Suricato, inteiro |
+| **5 ou 6** | Meio-suricato, com um traço do outro lado da família |
+
+Isso virou assunto de jantar em três reinos. Os lobos, que são poucos, fazem contas em voz baixa. Um conselheiro da regência calculou em quantos séculos o mundo inteiro ficaria em pé, e mandaram-no descansar. Dona Silva, na cadeira dos espinhados, disse a única coisa sensata até agora: *já ouvi essa conversa, e era sobre nós*.
+
+### Como vivem
+
+| | |
+|---|---|
+| **A vigia** | Há sempre um acordado e em pé, em qualquer casa, a qualquer hora. Revezam-se em quatro turnos. Dormir no próprio turno é a única coisa que não se perdoa no mesmo dia |
+| **A conta** | De manhã, ao meio-dia e à noite, a matriarca conta todos. Se faltar um, param tudo. Se sobrar um, põem mais um prato |
+| **O alarme** | Têm um grito pra perigo do céu, um pro chão, um pro mar e um pra visita. O da visita é o mais alto |
+| **A toca** | Porta redonda, muitos quartos, nenhum corredor sem duas saídas |
+| **O escorpião** | Criam, assam e servem com limão. Tire o ferrão antes, a não ser que alguém importante esteja olhando |
+
+**Num banquete.** São os melhores convidados do Jardim e os piores segredos. Chegam em onze quando o convite diz dois. Percebem quem saiu da sala, por qual porta e com quem. E contam, porque pra eles avisar é carinho.
+
+**O que não gostam que perguntem.** Do que estão de vigia. Eles também não sabem. Só sabem que é por ali, na direção do mar, e que ainda não chegou.
+
 ## Como se vive
 
 | Situação | O costume |
@@ -411,23 +460,24 @@ A Corte da Geada já era um exílio elegante, e estava vazia desde 413. Quando a
 
 *Antes: Urrana.*
 
-O avô do imperador é daqui, e ninguém em Urrana deixa ninguém esquecer. Eram doze matilhas, e hoje são três: em 415 o tirano mandou navios, com uma pergunta, e as doze preferiram não responder. Metade dos que restaram quer proteger o menino por quem morreram. A outra metade quer saber por que ele ainda usa sapato. Fica do outro lado do mar, onde sempre ficou. O que mudou é que agora se vai a pé.
+O avô do imperador é daqui, e ninguém em Urrana deixa ninguém esquecer. Eram doze matilhas, e das doze restam três: em 415 o tirano mandou navios, com uma pergunta, e as doze preferiram não responder. Metade dos que restaram quer proteger o menino por quem morreram. A outra metade quer saber por que ele ainda usa sapato. Fica do outro lado do mar, onde sempre ficou. O que mudou é que agora se vai a pé.
 
 Em 415 vieram os navios. Perguntavam por um homem que um dia tinha uivado embaixo de uma janela do Espinho, e pelo filho dele. As doze matilhas sabiam. Nenhuma disse. No fim do inverno havia três. Quando a ponte de raiz chegou à praia, em 416, os batedores a morderam, por via das dúvidas, e tinha gosto de uva. O filho do Velho Trovão tinha ido embora por mar, vinte e cinco anos antes, com uma princesa que não podia dizer o nome dele. Ninguém esqueceu a música que tocava.
 
-**Capital:** Acampamento da Lua Alta. **Quem manda:** Assembleia das três linhagens que restaram, agora com um assento reservado pro imperador, vazio. **Quem mora:** ferais lobos, queixadas e sucuris, espinhados, capivanos e enxertados de fronteira.
+**Capital:** Acampamento da Lua Alta. **Quem manda:** Assembleia das três linhagens que restaram, com um assento reservado pro imperador, vazio, e um quarto banco, baixinho, que os suricatos trouxeram de casa. **Quem mora:** ferais lobos, queixadas, sucuris e, há um ano, suricatos, espinhados, capivanos e enxertados de fronteira.
 
 **Quer:** que o menino passe uma estação com a matilha do avô. Ou que não volte de lá. **Costume:** abraço demorado é revista.
 
 - **Pedra do Avô.** Tem um nome gravado, e o nome está errado.
 - **Feira dos Cheiros.** Compra-se linhagem a vista e a faro.
 - **A Ponta da Raiz.** Onde a ponte de videira encosta na praia. Tem alfândega, e um cachorro muito sério.
-- **As Doze Fogueiras.** Três com gente em volta. Nove com a lenha arrumada, acesas toda noite por quem não é parente. A décima terceira também está acesa, e essa ninguém sabe quem acende.
+- **As Doze Fogueiras.** Três com gente em volta. Nove com a lenha arrumada, acesas toda noite por quem não é parente. A décima terceira já estava acesa antes de haver quem a acendesse. Quando os suricatos chegaram, foram direto pra ela e se sentaram.
 - **Praia da Mordida.** A ponta da ponte ainda tem marca de dente.
+- **As Tocas.** Cento e quarenta portas redondas num barranco, e uma pessoa em pé em cima de cada uma. Elas se revezam. Você foi visto há dez minutos.
 
-**Gente:** **Velho Trovão**, avô do imperador, cego, enorme: quer abraçar o neto uma vez. **Rauá Capim-Alto**, loba, chefe das Lanternas, jovem e exausta: quer uma assembleia que termine. **Umbu**, capivana, juíza por insistência alheia: quer almoço. **Dona Laçada**, sucuri, guarda as nove fogueiras vazias: quer uma criança de qualquer uma das nove.
+**Gente:** **Velho Trovão**, avô do imperador, cego, enorme: quer abraçar o neto uma vez. **Rauá Capim-Alto**, loba, chefe das Lanternas, jovem e exausta: quer uma assembleia que termine. **Umbu**, capivana, juíza por insistência alheia: quer almoço. **Dona Laçada**, sucuri, guarda as nove fogueiras vazias: quer uma criança de qualquer uma das nove. **Dona Areia**, suricata, matriarca, conta todo mundo três vezes por dia: quer que a conta dê certo.
 
-**Dizem que:** *As três matilhas já sabem quem deu o golpe. Estão esperando o Jardim dizer.* *O Velho Trovão ensina uma cantiga pela metade. A outra metade está no palácio.* *Um dos cães da alfândega é um ministro.* *Viram uma onça, uma só, na beira do rio. Foi um tronco. Todo mundo foi conferir.*
+**Dizem que:** *As três matilhas já sabem quem deu o golpe. Estão esperando o Jardim dizer.* *O Velho Trovão ensina uma cantiga pela metade. A outra metade está no palácio.* *Um dos cães da alfândega é um ministro.* *Viram uma onça, uma só, na beira do rio. Foi um tronco. Todo mundo foi conferir.* *Nasceu o quinto suricato na família de um queixada. A avó queixada diz que o nariz é dela. Não é.*
 
 </div>
 

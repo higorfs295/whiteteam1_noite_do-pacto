@@ -527,7 +527,7 @@ Ficam parados por horas, encantados com o silêncio que há dentro de uma pedra.
 
 <img src="arte/noitibo.png" alt="Noitibó" align="right" height="150">
 
-**Os trinta filhos de urutau com pálido.** Os urutaus viam tudo e foram mortos por isso, até o último. Dos pálidos sobrou um. Mas havia trinta pessoas que eram filhas dos dois povos: tinham bico, não tinham olhos e viviam de vigiar a noite pelos outros. Foram à coroação de luto. Beberam em pé, em silêncio, a mesma taça. De manhã tinham **plumagem de luar, asas que não fazem som e, no rosto que era cego, um disco prateado que enxerga o que já passou**.
+**Os trinta filhos de urutau com pálido.** Os urutaus viam tudo e foram mortos por isso, até o último. Dos pálidos sobrou um. Mas havia trinta pessoas que eram filhas dos dois povos: tinham bico, não tinham olhos e viviam de vigiar a noite pelos outros. Foram à coroação de luto. Beberam em pé, em silêncio, a mesma taça. De manhã tinham **plumagem de luar, asas que não fazem som e, no rosto que era cego, um disco prateado que enxerga o que já passou**. Ficaram no meio do caminho: andam como gente, vestem casaco e têm mão de segurar xícara. A cabeça, o bico, as penas e os pés são de ave.
 
 São trinta. Todos se conhecem, e nenhum dorme longe dos outros mais de uma lua. Cumprem duas tradições inteiras com trinta pessoas: de dia viram galho, como os avós de um lado; de noite escutam, como os avós do outro. Guardam o último depoimento dos urutaus, decorado, em trinta partes. Só dá pra ouvi-lo com todos na sala.
 
@@ -567,7 +567,7 @@ Moram a bordo. Em terra, andam aos pares e dormem de botas. Quando um deles morr
 
 <img src="arte/feral.png" alt="Feral" align="right" height="150">
 
-**De Urrana: lobos, queixadas e sucuris.** Eram doze linhagens. Em 415, o tirano mandou gente ao outro lado do mar perguntar por um homem que um dia tinha uivado embaixo de uma janela do Espinho. Nenhuma matilha respondeu. Voltaram com navios. **Restaram três linhagens: os lobos, os queixadas e as sucuris.** O avô do imperador é um lobo, e isso mudou o jeito como são recebidos na porta. Mudou menos depois da porta.
+**De Urrana: lobos, queixadas e sucuris. E, sem explicação, suricatos.** Eram doze linhagens. Em 415, o tirano mandou gente ao outro lado do mar perguntar por um homem que um dia tinha uivado embaixo de uma janela do Espinho. Nenhuma matilha respondeu. Voltaram com navios. **Restaram três linhagens: os lobos, os queixadas e as sucuris.** O avô do imperador é um lobo, e isso mudou o jeito como são recebidos na porta. Mudou menos depois da porta. Em 416 apareceu, do nada, uma quarta: os **suricatos**. Ninguém sabe de onde.
 
 Vão a banquete com a roupa certa, o sorriso certo e as unhas pintadas de preto, pra ninguém reparar no tamanho. Em casa, em Urrana, ainda acendem doze fogueiras. Nove não têm ninguém em volta, e todo mundo cuida delas.
 
@@ -575,7 +575,7 @@ Vão a banquete com a roupa certa, o sorriso certo e as unhas pintadas de preto,
 - **Faro.** Você reconhece qualquer pessoa pelo cheiro, inclusive de máscara, e sente medo, veneno e mentira nervosa.
 - **O peso.** Com Corpo 2 ou menos, Raiz (2) ou a fera vem sem convite.
 
-*Não fale do imperador como se fosse mérito deles.* **Nomes:** Rauá, Trovão, Caetetu, Dona Laçada, Uivo, Cerdas.
+*Não fale do imperador como se fosse mérito deles.* **Nomes:** Rauá, Trovão, Caetetu, Dona Laçada, Uivo, Cerdas, Vigia, Dona Areia, Terceiro-Turno.
 
 **Escolha uma linhagem**, logo abaixo.
 
@@ -612,6 +612,30 @@ Vão a banquete com a roupa certa, o sorriso certo e as unhas pintadas de preto,
 *Ferais, linhagem comum.* Alta, lenta, paciente. Gosta de poltrona perto do fogo.
 
 **Muda:** Na segunda pele, troque Corte por Preso. O alvo só sai com Lâmina ou Raiz (3).
+
+</div>
+
+<div class="entrada variante">
+
+#### Suricato
+
+<img src="arte/feral_suricato.png" alt="Suricato" align="right" height="100">
+
+*Ferais, linhagem nova.* Em pé, sempre em pé. Apresenta a família inteira antes de dizer o próprio nome.
+
+**Muda:** Quando você está de vigia, ninguém do grupo é surpreendido. Na segunda pele, os 2 dados vão pra Olho em vez de Lâmina.
+
+</div>
+
+<div class="entrada variante">
+
+#### Meio-suricato
+
+<img src="arte/meio_suricato.png" alt="Meio-suricato" align="right" height="100">
+
+*Ferais, linhagem nova.* Filho de suricato com qualquer outro povo. Tem a cara do outro lado e as manchas deste. Também fica em pé.
+
+**Muda:** Escolha o outro povo e troque Segunda pele ou Faro por um traço dele. De vigia, você rola 1 dado a mais em Olho.
 
 </div>
 
@@ -820,6 +844,8 @@ A perda do mundo chegou lá em cima como silêncio: paravam de responder às can
 </div>
 
 **Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de enxertado com eco não tem filhos. Mistura não herda a mudança do banquete: filho de bugbear nasce goblin, e isso tem sido uma alegria nas maternidades. Em todas as outras misturas, é só questão de coragem.
+
+**Com suricato, a conta é outra.** O sangue deles ganha sempre. Filho de suricato com qualquer povo nasce **suricato** ou, no mínimo, **meio-suricato**. Na dúvida, role 1d6: de 1 a 4, suricato; 5 ou 6, meio. Vale também pros filhos do meio-suricato. Nunca se viu nascer um que não ficasse em pé.
 
 ## Os doze ofícios
 

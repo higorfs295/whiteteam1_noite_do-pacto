@@ -104,6 +104,43 @@ Amaro o escreveu no segundo dia, com a letra ainda torta. A regência pediu que 
 
 **O vaso vazio.** Fica na entrada. É pra uma flor que ninguém viu: a de um carpinteiro que, dizem, era pai do imperador e morreu na estrada, antes da batalha. É o que dizem.
 
+## Os suricatos, de repente
+
+{{FIG feral_suricato|Terceiro-Turno, de vigia. Já viu você|media}}
+
+**Ninguém contava com eles.** As doze matilhas de Urrana têm nome, fogueira e história de setecentos anos, e nenhuma história fala de suricato. Numa manhã de 416, com neblina, havia uns quarenta deles na praia, de todas as idades, com panela, mochila e criança no colo. Estavam em pé, em fila, olhando pro mar. Perguntaram-lhes de onde vinham. Eles se olharam.
+
+> "Daqui", disse a mais velha. "A gente não é daqui?"
+
+Eram quarenta. Um ano depois são quase trezentos, porque nasce muito e porque **quem casa com um deles entra na conta**.
+
+### O sangue que ganha sempre
+
+Todo povo tem filho misturado, e cada criança puxa pra um lado. As deles, não. Filho de suricato com lobo é suricato. Com enxertado, com goblin, com parreiral, também. Às vezes, com sorte ou azar, sai um **meio-suricato**, com um traço do outro povo, as manchas em volta dos olhos e a mania de ficar em pé.
+
+{{FIG meio_suricato|Meio enxertada, meio suricata. O pai jura que ela tem o queixo dele|media}}
+
+| 1d6 | Quem nasceu |
+|---|---|
+| **1 a 4** | Suricato, inteiro |
+| **5 ou 6** | Meio-suricato, com um traço do outro lado da família |
+
+Isso virou assunto de jantar em três reinos. Os lobos, que são poucos, fazem contas em voz baixa. Um conselheiro da regência calculou em quantos séculos o mundo inteiro ficaria em pé, e mandaram-no descansar. Dona Silva, na cadeira dos espinhados, disse a única coisa sensata até agora: *já ouvi essa conversa, e era sobre nós*.
+
+### Como vivem
+
+| | |
+|---|---|
+| **A vigia** | Há sempre um acordado e em pé, em qualquer casa, a qualquer hora. Revezam-se em quatro turnos. Dormir no próprio turno é a única coisa que não se perdoa no mesmo dia |
+| **A conta** | De manhã, ao meio-dia e à noite, a matriarca conta todos. Se faltar um, param tudo. Se sobrar um, põem mais um prato |
+| **O alarme** | Têm um grito pra perigo do céu, um pro chão, um pro mar e um pra visita. O da visita é o mais alto |
+| **A toca** | Porta redonda, muitos quartos, nenhum corredor sem duas saídas |
+| **O escorpião** | Criam, assam e servem com limão. Tire o ferrão antes, a não ser que alguém importante esteja olhando |
+
+**Num banquete.** São os melhores convidados do Jardim e os piores segredos. Chegam em onze quando o convite diz dois. Percebem quem saiu da sala, por qual porta e com quem. E contam, porque pra eles avisar é carinho.
+
+**O que não gostam que perguntem.** Do que estão de vigia. Eles também não sabem. Só sabem que é por ali, na direção do mar, e que ainda não chegou.
+
 ## Como se vive
 
 | Situação | O costume |

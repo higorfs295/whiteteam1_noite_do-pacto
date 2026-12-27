@@ -38,7 +38,7 @@ De três a seis pessoas. Uma é o **mestre**: descreve o mundo, faz o papel de t
 | **Livro do Jogador**: regras, povos, ofícios, equipamento, poderes | Todos |
 | **Livro do Mundo**: o império por dentro, província por província | Todos |
 | **Livro do Mestre**: a verdade, os regentes, a campanha, as tabelas | Só quem mestra |
-| **Bestiário**: trinta criaturas, com variantes | Só quem mestra |
+| **Bestiário**: trinta e duas criaturas, com variantes | Só quem mestra |
 | **Aventuras**: quatro prontas, em ordem | Só quem mestra |
 
 ### Antes de começar: o Pacto da Mesa

@@ -155,8 +155,13 @@ As asas do imperador são quatrocentas e doze penas de donas diferentes, costura
 | Harpia de Sino | 2 | 100% | 4 | 0,0 |
 | Quimera de Repartição | 2 | 100% | 9 | 0,5 |
 | Engole-Choro | 2 | 100% | 5 | 0,0 |
+| Filhote de Brasa | 1 | 100% | 2 | 0,0 |
+| Tigre de Lava | 2 | 100% | 7 | 0,2 |
+| Listra-Viva | 2 | 100% | 3 | 0,0 |
 | Figueira-Forca | 3 | 100% | 4 | 0,0 |
 | Dragão-Carvoeiro | 4 | 100% | 10 | 1,5 |
+| Dente-de-Vulcão | 5 | mais de 99% | 9 | 6,4 |
+| O Extinto | 4 | 100% | 9 | 5,3 |
 | Arauto do Nome | 1 | 100% | 3 | 0,0 |
 | Pescador de Nomes | 2 | 100% | 5 | 0,1 |
 | Serafim Fiscal | 2 | 100% | 6 | 0,2 |
@@ -255,6 +260,7 @@ Se alguém **cortar a vermelha**, ele grita o nome do gato, recupera 100 de Vida
 - O Cabo Sete achou uma bigorna enterrada e não sabe por que não contou.
 - Os oito mil assinaram. Dois são espiões, e um dos dois se arrependeu.
 - Um touro-fornalha se recusa a sair da forja. A brasa dele está falando ferrenho.
+- Um garoto de dez anos esconde um Filhote de Brasa no celeiro. A mãe já está na cerca. Os papa-tripas também.
 
 </div>
 
@@ -297,6 +303,7 @@ Se alguém **cortar a vermelha**, ele grita o nome do gato, recupera 100 de Vida
 - Alguém está mandando sinal de luz da torre, em código antigo.
 - Um barco de pedra sumiu com trinta pessoas e voltou com trinta e uma.
 - O Coletor finalmente chegou, desmaiado, com uma mala de documentos.
+- Alguém assobia três notas, toda noite, do fundo do lago. Os tigres da região vêm se deitar na margem e olham pra água até amanhecer.
 
 </div>
 

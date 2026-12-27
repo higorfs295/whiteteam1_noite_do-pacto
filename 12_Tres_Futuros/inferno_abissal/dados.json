@@ -233,7 +233,8 @@
    "ganchos": [
     "O Cabo Sete achou uma bigorna enterrada e não sabe por que não contou.",
     "Os oito mil assinaram. Dois são espiões, e um dos dois se arrependeu.",
-    "Um touro-fornalha se recusa a sair da forja. A brasa dele está falando ferrenho."
+    "Um touro-fornalha se recusa a sair da forja. A brasa dele está falando ferrenho.",
+    "Um garoto de dez anos esconde um Filhote de Brasa no celeiro. A mãe já está na cerca. Os papa-tripas também."
    ]
   },
   {
@@ -456,7 +457,8 @@
    "ganchos": [
     "Alguém está mandando sinal de luz da torre, em código antigo.",
     "Um barco de pedra sumiu com trinta pessoas e voltou com trinta e uma.",
-    "O Coletor finalmente chegou, desmaiado, com uma mala de documentos."
+    "O Coletor finalmente chegou, desmaiado, com uma mala de documentos.",
+    "Alguém assobia três notas, toda noite, do fundo do lago. Os tigres da região vêm se deitar na margem e olham pra água até amanhecer."
    ]
   },
   {
@@ -2176,6 +2178,101 @@
      "dano": "2d10",
      "papel": "filhote",
      "muda": "Tem o tamanho de um porco e fome de graveto. Segue quem lhe der um. Cresce depressa demais, e o império paga caro por ele."
+    }
+   ]
+  },
+  {
+   "id": "tigrelava",
+   "nome": "Tigre de Lava",
+   "papel": "caçador",
+   "alvo": 16,
+   "vida": 90,
+   "dano": "3d10",
+   "familia": "tigre",
+   "texto": "Eram onze, de um circo que nunca teve jaula. Quando a Boca se abriu, o mais novo caiu com a lona, e a domadora desceu pra buscá-lo. Os outros dez desceram atrás dela. **Subiram onze. Ela não.** O pelo virou pedra preta, e as listras são rachaduras: o que se vê por elas é o que ele tem no lugar do sangue.",
+   "hab": [
+    [
+     "Emboscada",
+     "No escuro, fecha os olhos e as listras se apagam. Asa ou Punho (16), ou ele age primeiro, e o primeiro golpe causa o dobro."
+    ],
+    [
+     "Pegada",
+     "Onde pisa fica uma poça de lava por três rodadas: 1d10 em quem passar. Ele anda em círculo, e sabe por quê."
+    ],
+    [
+     "Lava no lugar do sangue",
+     "Quem o ferir de perto leva 1d10 do que espirra. De longe, não."
+    ],
+    [
+     "Agarrar pela nuca",
+     "Se acertar duas vezes seguidas o mesmo alvo, leva-o embora na boca, sem ferir, pra algum lugar quente. É assim que se carrega filhote."
+    ]
+   ],
+   "fraq": "Água fecha as rachaduras: um balde o deixa lento por uma rodada, e um rio o deixa de pedra por uma hora. E o **assobio**: três notas, o da domadora. Ele se senta, vira a cabeça e procura quem assobiou. Quando vê que não é ela, fica pior.",
+   "sinal": "Vidro no chão, em forma de pata. O gado da rua inteira olhando pro mesmo lado.",
+   "como": "Caça sozinho, ao entardecer, e nunca mais do que come. O império tentou alistá-lo. Faltam três papa-tripas na lista daquele dia.",
+   "deixa": "Uma garra corta metal, se a mão aguentar o calor. Uma listra, arrancada inteira, serve de lampião por dez anos.",
+   "var": [
+    {
+     "id": "tigrelava_filhote",
+     "nome": "Filhote de Brasa",
+     "alvo": 13,
+     "vida": 25,
+     "dano": "1d10",
+     "papel": "filhote",
+     "muda": "Nasceu lá embaixo e nunca viu circo. Acha que toda bota é brinquedo e que todo assobio é pra ele. Queima o colchão, a cortina e o coração de quem o levar pra casa. A mãe está sempre a menos de cem metros."
+    },
+    {
+     "id": "listraviva",
+     "nome": "Listra-Viva",
+     "alvo": 17,
+     "vida": 35,
+     "dano": "2d10",
+     "papel": "fantasma",
+     "muda": "O tigre queimou até o fim, e as listras continuaram andando. Não tem corpo: arma comum passa entre uma listra e outra. Entra por fresta, grade e buraco de fechadura. Areia ou cinza jogada em cima lhe dá forma por uma rodada, e aí se pode ferir."
+    }
+   ]
+  },
+  {
+   "id": "dentevulcao",
+   "nome": "Dente-de-Vulcão",
+   "papel": "chefe",
+   "alvo": 18,
+   "vida": 320,
+   "dano": "5d10",
+   "familia": "tigre",
+   "texto": "O mais velho dos onze, o que abria o espetáculo. Continuou crescendo. O lombo virou montanha, com cratera e fumaça, e os dois dentes de cima chegam ao chão. Há um povoado de salamandros na encosta esquerda, que paga imposto e não sabe a quem. **Ele dorme há seis anos.** O mapa o chama de morro.",
+   "hab": [
+    [
+     "Erupção",
+     "Uma vez por luta, ou quando a Vida cair à metade: 6d10 em todos a cinquenta metros. Asa (17), metade. Depois chove pedra por três rodadas, 1d10 cada."
+    ],
+    [
+     "Dentes de montanha",
+     "O golpe atravessa parede, escudo e quem estiver atrás. O segundo da fila leva metade."
+    ],
+    [
+     "Tremor",
+     "Quando anda, todos fazem Punho (15) ou caem. Casa velha não faz teste."
+    ],
+    [
+     "Ninguém fere um morro",
+     "Do chão, só se alcançam as patas: metade do dano. Quem subir pela encosta, com Asa (15) por rodada, por duas rodadas, chega à cratera e bate pra valer."
+    ]
+   ],
+   "fraq": "A cratera é a garganta dele. Tampada com pedra, gelo ou um sino grande, a erupção sai pra dentro: 100 de dano. Ou não o acordem. Ou aprendam o número de abertura: um tambor, um arco, três notas. Ele ainda sabe o papel, e o papel dele acaba numa reverência.",
+   "sinal": "O morro não estava aí no mapa do ano passado. À noite, ele ronrona, e as janelas tremem no mesmo compasso.",
+   "como": "Dorme. Acorda com fome, com frio, ou com música de circo. Não distingue império de rebelde, nem os vê.",
+   "deixa": "Meio dente faz uma ponte. A Última Varanda pagaria qualquer coisa pela cratera: dá pra aquecer uma cidade nela, se alguém convencer o dono.",
+   "var": [
+    {
+     "id": "dentevulcao_extinto",
+     "nome": "O Extinto",
+     "alvo": 17,
+     "vida": 220,
+     "dano": "4d10",
+     "papel": "morto que anda",
+     "muda": "Um dos onze apagou, no Lago de Vidro Quente, e o frio entrou pelas rachaduras. Tem listra azul, anda sem fazer barulho e procura calor: tira 1 de Fogo de cada um que ferir. Não entra em erupção. Quem lhe acender a cratera de volta ganha um aliado do tamanho de um bairro, ou um problema."
     }
    ]
   },
