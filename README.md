@@ -28,6 +28,7 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 | Conhecer o mundo expandido | [`09_Universo_Expandido/`](09_Universo_Expandido/) |
 | Jogar o RPG de mesa | [`10_RPG_de_Mesa/`](10_RPG_de_Mesa/) |
 | Jogar o jogo 2D | [`11_Jogo_2D/`](11_Jogo_2D/) |
+| Jogar um dos três futuros (**spoiler** do RPG) | [`12_Tres_Futuros/`](12_Tres_Futuros/) |
 
 ## Estrutura
 
@@ -44,7 +45,8 @@ Material da equipe **White Team 1** para o Encontro 1 da trilha White Team do gr
 ├── 08_Identidade_e_Creditos/    guia do visual, logos, fontes e licenças das artes e dos ícones
 ├── 09_Universo_Expandido/       o mundo além da Noite do Pacto: povos, bestiário, mapas e arte
 ├── 10_RPG_de_Mesa/              livros, fichas, mesa de dados, escudo, cartas e marcadores
-└── 11_Jogo_2D/                  jogo de explorar, minerar e construir, em pixel art, num HTML só
+├── 11_Jogo_2D/                  jogo de explorar, minerar e construir, em pixel art, num HTML só
+└── 12_Tres_Futuros/             três RPGs em mundos alternativos (spoiler do livro 11 da pasta 10)
 ```
 
 ## Antes de apresentar
@@ -114,6 +116,10 @@ Os textos de licença estão em [`08_Identidade_e_Creditos/Licencas_das_artes/`]
 - **Arte dos agentes:** releiam a política da Riot antes de publicar a apresentação fora do grupo.
 
 ## Histórico de versões
+
+**Três futuros (27/12/2026)**
+- Pasta 12 com três RPGs independentes, um pra cada rota da aventura *O Enjeitado* quando o grupo foge: *Roxo como o Vinho*, *Cemitério das Fadas* e *Inferno Abissal*. Cada um tem regras, povos, reinos, mapas, fichas e livros próprios.
+- *Portas Fechadas* ganhou as três rotas, campanha por campanha, e a regra das Garras Demoníacas.
 
 **RPG pra iniciantes, segredos e correção de Lírio (26/12/2026)**
 - Os três eventos secretos do mestre ganharam falas, ações e cenas, e o livro deles foi de 21 pra 33 páginas.

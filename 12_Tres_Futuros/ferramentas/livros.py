@@ -1,0 +1,179 @@
+"""
+Monta os seis livros dos três jogos, em Markdown e em PDF. Uso: python3 livros.py [roxo|cemiterio|inferno] [--sem-pdf]
+
+  <jogo>/fonte/*.md    texto escrito à mão, com marcas {{ASSIM}}
+  <jogo>/dados.json    povos, ofícios, reinos, criaturas e personagens prontos
+  <jogo>/*.md          resultado, pra ler no GitHub (não edite)
+  <jogo>/pdf/*.pdf     resultado, pra imprimir
+
+A diagramação é a de 10_RPG_de_Mesa/ferramentas/gerar_livros.py: mesma página, mesmos
+verbetes, outra cor e outra capa. Só o que é de cada jogo mora aqui.
+"""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ.parent / "10_RPG_de_Mesa/ferramentas"))
+import gerar_livros as G
+from gerar_livros import tab, grade, pra_html, paginas_de, imprime
+import contas
+
+AVISO = "<!-- Gerado por 12_Tres_Futuros/ferramentas/livros.py. Edite fonte/ ou dados.json, não este arquivo. -->\n\n"
+# cor escura, cor de destaque, cor clara, fundo de tabela
+COR = {"roxo_como_o_vinho": ("#4A1D52", "#8A3A6E", "#EBD3F0", "#F6F1F7"), "cemiterio_das_fadas": ("#26403A", "#6B6420", "#DCE8C8", "#EFF3EE"), "inferno_abissal": ("#5A1216", "#A24410", "#FFD9A8", "#F8F0EC")}
+LEMA = {"roxo_como_o_vinho": "Um jogo de banquetes, duelos e certidões falsas", "cemiterio_das_fadas": "Um jogo de silêncio, sopa e gente que ainda bate à porta", "inferno_abissal": "Um jogo de resistência, brasa e nomes roubados"}
+ATR = {"roxo_como_o_vinho": ("Lâmina", "Língua", "Olho", "Raiz"), "cemiterio_das_fadas": ("Força", "Pés", "Cabeça", "Peito"), "inferno_abissal": ("Punho", "Asa", "Voz", "Cinza")}
+SIGLA = {j: j.split("_")[0] for j in COR}
+# capítulos que abrem página; os outros seguem na mesma
+ABRE = r"^(?!.*(oito povos|mundo, enx|O Domínio e|Império de|criaturas|Aventura|A verdade))"
+
+
+def img(i, alt, alt_px):
+    return f'<img src="arte/{i}.png" alt="{html.escape(alt)}" align="right" height="{alt_px}">'
+
+
+def caixa(classe, corpo):
+    return f'<div class="{classe}">\n\n{corpo}\n\n</div>'
+
+
+def especies(j, D):
+    return "\n\n".join(caixa("entrada povo", f"### {e['plural']}\n\n{img(e['id'], e['nome'], 150)}\n\n**{e['origem']}.** {e['texto']}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in e["tracos"])
+                             + f"\n- **O peso.** {e['peso']}\n\n*{e['trato']}*") for e in D["especies"])
+
+
+def oficios(j, D):
+    extra = lambda o: f"+1 em {o['arte']}" if "arte" in o else f"Meio: {o['meio']}" if "meio" in o else f"+2 em {o['atr']}"
+    return grade(f"### {o['nome']}\n\n*{o['quem']}*\n\n**{extra(o)}.** Leva {o['leva']}.\n\n**Dom: {o['dom'][0]}.** {o['dom'][1]}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in o["talentos"]) for o in D["oficios"])
+
+
+def reinos(j, D):
+    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n*Antes: {r['antes']}.*\n\n{r['texto']}\n\n**Capital:** {r['capital']}. **Quem manda:** {r['governo'].rstrip('.')}. **Quem mora:** {r['povos']}.\n\n**Quer:** {r['quer'][0].lower() + r['quer'][1:].rstrip('.')}. **Costume:** {r['costume'][0].lower() + r['costume'][1:]}\n\n"
+                             + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"])) for r in D["reinos"])
+
+
+def esconde(j, D):
+    return tab(["Lugar", "O que há por baixo"], [(f"**{r['nome']}**", r["esconde"]) for r in D["reinos"]])
+
+
+NUMEROS = {"roxo_como_o_vinho": (("corpo", "Corpo"), ("nomeq", "Nome"), ("guarda", "Guarda"), ("dano", "Dano")), "cemiterio_das_fadas": (("carne", "Carne"), ("golpe", "Golpe"), ("vem", "Vêm")), "inferno_abissal": (("alvo", "Alvo"), ("vida", "Vida"), ("dano", "Dano"))}
+
+
+def monstros(j, D):
+    s = []
+    for m in D["monstros"]:
+        linha = lambda x: " · ".join(f"**{r}** {x[k]}" for k, r in NUMEROS[j] if k in x)
+        s.append(caixa("entrada", f"### {m['nome']}\n\n{img(m['id'], m['nome'], 150)}\n\n{linha(m)} · *{m['papel']}*\n\n{m['texto']}\n\n" + "\n".join(f"- **{n}.** {t}" for n, t in m["hab"]) + f"\n\n**Fraqueza.** {m['fraq']}"))
+        for v in m.get("var", []):
+            s.append(caixa("entrada variante", f"#### {v['nome']}\n\n{img(v['id'], v['nome'], 100)}\n\n{linha({**m, **v})} · *variante de {m['nome']}*\n\n{v['muda']}"))
+    return "\n\n".join(s)
+
+
+def prontos(j, D):
+    def um(p):
+        v = p.get("atr") or p["dados"]
+        esp = next(e["id"] for e in D["especies"] if e["nome"] == p["especie"])
+        return (f"### {p['nome']}\n\n{img(esp, p['especie'], 110)}\n\n**{p['especie']}, {p['oficio']}.** " + ", ".join(f"{a} {x}" for a, x in zip(ATR[j], v)) + ".\n\n"
+                + (f"**Artes:** {p['artes']}.\n\n" if "artes" in p else f"**Meios:** {p['meios']}.\n\n" if "meios" in p else "") + f"**Talento:** {p['talento']}.\n\n*{p['segredo']}*")
+    return grade(um(p) for p in D["prontos"])
+
+
+def continentes(j, D):
+    """O que qualquer pessoa sabe de cada terra ocupada. O passado do regente fica no livro do mestre."""
+    return "\n\n".join(caixa("entrada", f"### {r['terra']}\n\n{img(r['id'], r['nome'], 150)}\n\n*Antes: {r['antes']}.* **{r['titulo']}: {r['nome']}** ({r['povo'][0].lower() + r['povo'][1:]}).\n\n{r['texto']}\n\n{r['mudou']}\n\n**A lei, pelo avesso.** {r['lei']}\n\n"
+                             + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"])) for r in D["regentes"])
+
+
+def regentes(j, D):
+    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n{img(r['id'], r['nome'], 150)}\n\n**Alvo** {r['alvo']} · **Vida** {r['vida']} · **Dano** {r['dano']} · *{r['povo']}, {r['terra']}*\n\n**Quem era.** {r['era']}\n\n**O que pediu.** {r['pediu']}\n\n"
+                             + "\n".join(f"- **{n}.** {t}" for n, t in r["hab"]) + f"\n\n**Fraqueza.** {r['fraq']}.\n\n**Pra soltar.** {r['solta']}") for r in D["regentes"])
+
+
+def empresta(j, D):
+    return tab(["Regente", "Empresta", "Na luta final"], [(f"**{r['nome']}**", r["empresta"][0], r["empresta"][1]) for r in D["regentes"]])
+
+
+def mapa(j, D, qual):
+    a, m = (("Mapa_das_Cortes", D["mapa"]) if qual == "MAPA" else ("Mapa_do_Mundo", D["mundo"]))
+    return caixa("mapona", f"![{m['nome']}. {m['sub']}]({a}.png)")
+
+
+def monta(j, nome):
+    D = contas.ler(j)
+    t = (RAIZ / j / f"fonte/{nome}.md").read_text(encoding="utf-8")
+
+    def marca(m):
+        k, arg = m[1], m[2] or ""
+        if k == "FIG":
+            i, leg, tam = arg.split("|")
+            return caixa(f"quadro {tam}", f'<img src="arte/{i}.png" alt="{html.escape(leg)}" height="{260 if tam == "grande" else 170}">\n\n*{leg}.*')
+        if k == "CONTAS":
+            return getattr(contas, arg)(j)
+        if k in ("MAPA", "MUNDO"):
+            return mapa(j, D, k)
+        return {"ESPECIES": especies, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
+    t = re.sub(r"\{\{(\w+)(?: ([^}]*))?\}\}", marca, t)
+    assert "{{" not in t, (j, nome)
+    return t
+
+
+def capa(titulo, sub, figs):
+    return (f'<section class="capa"><div class="sub">Pacto &amp; Brecha</div><h1>{html.escape(titulo)}</h1><div class="sub">{html.escape(sub)}</div>'
+            f'<div class="mapa"><img src="Cena.png" alt=""></div><div class="pe">White Team 1 · Noite do Pacto · um dos três futuros · jogo completo, sem teste em mesa ainda</div></section>')
+
+
+G.capa = capa
+CSS = """
+.mapona{margin:3mm 0 5mm;break-inside:avoid}.mapona p{margin:0}.mapona img{width:100%}
+.quadro{text-align:center;break-inside:avoid;margin:3mm 0 5mm}.quadro img{height:auto;width:auto;max-width:100%}.quadro.grande img{max-height:74mm}.quadro.media img{max-height:50mm}.quadro p{margin:0 0 2mm}
+.capa .mapa img{image-rendering:auto}
+"""
+
+
+def pagina(j, md, titulo, sub, paginas=None):
+    p, ts = pra_html(md, titulo, sub, None, True, ABRE, paginas)
+    e, d, c, f = COR[j]
+    for a, b in (("--navy:#12324A", f"--navy:{e}"), ("--ambar2:#94600E", f"--ambar2:{d}"), ("--realce:#FBE3B0", f"--realce:{c}"), ("--painel:#F1F3F5", f"--painel:{f}")):
+        assert a in p, a
+        p = p.replace(a, b)
+    return p.replace("</style>", CSS + "</style>", 1), ts
+
+
+def main():
+    so = [a for a in sys.argv[1:] if not a.startswith("--")]
+    trab, feitos = [], []
+    for j in COR:
+        if so and SIGLA[j] not in so:
+            continue
+        D = contas.ler(j)
+        (RAIZ / j / "pdf").mkdir(exist_ok=True)
+        for nome, quem in (("1_Livro_do_Jogador", "Livro do Jogador"), ("2_Livro_do_Mestre", "Livro do Mestre")):
+            md = monta(j, nome)
+            (RAIZ / j / f"{nome}.md").write_text(AVISO + md.strip() + "\n", encoding="utf-8")
+            if "--sem-pdf" in sys.argv:
+                continue
+            args = (j, md, D["titulo"], quem + ". " + (LEMA[j] if nome[0] == "1" else "Só quem mestra abre"))
+            h = RAIZ / j / f".{nome}.html"
+            p, ts = pagina(*args)
+            h.write_text(p, encoding="utf-8")
+            pdf = str(RAIZ / j / f"pdf/{D['titulo'].replace(' ', '_')}_{quem.split()[-1]}.pdf")
+            trab.append(dict(html=str(h), pdf=pdf, rodape=f"{D['titulo']}: {quem}"))
+            feitos.append((h, pdf, ts, args))
+    if trab:                       # duas passadas: a segunda escreve o índice com as páginas da primeira
+        try:
+            imprime(trab)
+            antes = {pdf: paginas_de(pdf, ts) for _, pdf, ts, _ in feitos}
+            for h, pdf, ts, args in feitos:
+                h.write_text(pagina(*args, paginas=antes[pdf])[0], encoding="utf-8")
+            imprime(trab)
+            for _, pdf, ts, _ in feitos:
+                assert paginas_de(pdf, ts) == antes[pdf], f"{pdf}: o índice não bate"
+        finally:
+            for h, *_ in feitos:
+                h.unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    main()

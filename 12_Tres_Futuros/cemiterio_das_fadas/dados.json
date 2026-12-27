@@ -1,0 +1,942 @@
+{
+ "titulo": "Cemitério das Fadas",
+ "ano": 417,
+ "mapa": {
+  "nome": "O Domínio dos Mortos",
+  "sub": "Ano 417 depois da Quebra. As manchas claras são o que ainda resiste",
+  "mar": [
+   "#6a8a86",
+   "#446260",
+   "#334e4e",
+   "#263e40",
+   "#1c3034"
+  ]
+ },
+ "reinos": [
+  {
+   "id": "dominio",
+   "nome": "O Domínio dos Mortos",
+   "cor": [
+    "#4a5248",
+    "#5a6456"
+   ],
+   "capital": "A Mesa Posta, que foi Nova Aurora",
+   "governo": "Nenhum. Foi por isso que ficou assim.",
+   "povos": "convivas",
+   "quer": "Comer.",
+   "costume": "Quem entra não fala alto, não acende luz e não aceita convite.",
+   "texto": "Quase tudo o que era território das fadas, e a cada mês um pouco mais. As torres ainda estão de pé, e na praça central há uma mesa comprida, com pratos, que ninguém recolhe. O dono da festa sumiu. Os convidados continuam com fome e já não esperam ninguém servir. **Eles não precisam respirar:** no verão, alguns entraram no mar andando. Hoje há convivas em quatro praias do outro lado.",
+   "lugares": [
+    [
+     "Praça do Sino",
+     "O sino toca sozinho. É a pior coisa que pode acontecer com você."
+    ],
+    [
+     "Canal Parado",
+     "Eles não nadam. Andam no fundo. Foi assim que chegaram ao resto do mundo."
+    ],
+    [
+     "O Palácio",
+     "Todas as janelas acesas. Ninguém acendeu."
+    ]
+   ],
+   "esconde": "Os convivas dão passagem a um gato branco. Quem anda atrás dele atravessa a cidade. Ele vai todo dia ao mesmo casebre, no mesmo bosque, e volta.",
+   "antes": "Nova Aurora, a Geleira, as Crateras e quase todo o resto",
+   "regioes": [
+    "cidade",
+    "geleira",
+    "nucleo"
+   ],
+   "xy": [
+    236,
+    163
+   ],
+   "icone": "tumulo"
+  },
+  {
+   "id": "calada",
+   "nome": "Serra Calada",
+   "cor": [
+    "#6a5a50",
+    "#84705f"
+   ],
+   "capital": "Galeria Nove",
+   "governo": "Um conselho de turnos: quem está acordado decide.",
+   "povos": "restantes, guarda-portões e ferrenhos",
+   "quer": "Carvão, sal e uma noite sem batida na porta.",
+   "costume": "Fala-se com as mãos. Aplaude-se esfregando os dedos.",
+   "texto": "Os ferrenhos fecharam as próprias minas por dentro. Não há bigorna batendo há um ano. Fazem as melhores portas do mundo e cobram por elas em silêncio: um dia de trabalho sem emitir som. As galerias de baixo ainda são deles. As encostas, não.",
+   "lugares": [
+    [
+     "A Porta Gorda",
+     "Sete palmos de ferro. Abre uma vez por semana."
+    ],
+    [
+     "Salão do Feltro",
+     "Tudo forrado. Aqui se pode rir."
+    ],
+    [
+     "Galeria Dez",
+     "Fechada. Pelo lado de fora."
+    ]
+   ],
+   "esconde": "A Galeria Dez tem oitocentos convivas ferrenhos, a família de quem guarda a porta. Descem comida.",
+   "antes": "Serra do Ferro-Velho",
+   "regioes": [
+    "ferro"
+   ],
+   "xy": [
+    346,
+    80
+   ],
+   "resta": [
+    346,
+    84,
+    44
+   ]
+  },
+  {
+   "id": "velas",
+   "nome": "Planalto das Velas",
+   "cor": [
+    "#7a828c",
+    "#9aa2ac"
+   ],
+   "capital": "Pavio",
+   "governo": "A fada mais velha ainda acesa.",
+   "povos": "apagados e costurados",
+   "quer": "Cera, asa e alguém que cante.",
+   "costume": "Cumprimenta-se encostando a testa, vela com vela.",
+   "texto": "As fadas que restaram ficaram sem brilho, porque é o brilho que os convivas farejam. Vivem no velho arquivo de Prata, queimam os livros aos poucos e discutem a ordem. Poesia primeiro ou contrato primeiro?",
+   "lugares": [
+    [
+     "A Estante que Falta",
+     "Já queimaram do A ao M."
+    ],
+    [
+     "Pátio das Asas",
+     "Penduradas em varal, à espera."
+    ],
+    [
+     "O Livro que Não Pega Fogo",
+     "Tentaram três vezes."
+    ]
+   ],
+   "esconde": "O livro que não queima é o registro do exílio, com as sete páginas do órfão. Nele falta só o nome.",
+   "antes": "Planalto de Prata",
+   "regioes": [
+    "prata"
+   ],
+   "xy": [
+    172,
+    52
+   ],
+   "icone": "vela",
+   "resta": [
+    172,
+    60,
+    26
+   ]
+  },
+  {
+   "id": "comarca",
+   "nome": "Comarca dos Lembrados",
+   "cor": [
+    "#8a8468",
+    "#a8a080"
+   ],
+   "capital": "Flor-de-Osso",
+   "governo": "Um prefeito esqueleto, reeleito desde que morreu.",
+   "povos": "lembrados e coveiros",
+   "quer": "Visita.",
+   "costume": "Levar flor é entrada, imposto e passaporte.",
+   "texto": "Os Campos Sem Nome viraram o maior cemitério das cortes, e ele também acordou. Mas acordou educado. Quem tinha alguém que lembrasse dele voltou com nome, modos e saudade. Convivas não comem osso. É o lugar mais seguro da região e o mais triste aos domingos.",
+   "lugares": [
+    [
+     "Alameda das Placas",
+     "Os moradores polem o próprio nome."
+    ],
+    [
+     "A Repartição",
+     "Emite segunda via de quem você era."
+    ],
+    [
+     "O Setor sem Flor",
+     "Ali os ossos não acordam. Ainda se tenta."
+    ]
+   ],
+   "esconde": "O lembrado que ninguém mais lembra desaba. O prefeito anda visitando os vivos à noite pra que sonhem com os mortos certos.",
+   "antes": "Campos Sem Nome",
+   "regioes": [
+    "semnome"
+   ],
+   "xy": [
+    300,
+    238
+   ],
+   "icone": "cruz",
+   "resta": [
+    300,
+    238,
+    36
+   ]
+  },
+  {
+   "id": "cinta",
+   "nome": "A Cinta de Sal",
+   "cor": [
+    "#c8c4b8",
+    "#e2ded2"
+   ],
+   "capital": "Marco Zero",
+   "governo": "O Alto Comando da Liga: três generais de três terras, que não se falam.",
+   "povos": "soldados de toda parte, enxames e ciborgues",
+   "quer": "Terminar a guerra que declarou, sem dizer que perdeu.",
+   "costume": "Pergunta-se duas vezes o nome. Quem demora na segunda não passa.",
+   "texto": "Um muro de sal com quatrocentos quilômetros, levantado quando o mundo declarou guerra ao império das fadas. O material estava ali: é o velho deserto, empilhado. Já recuou três vezes. A guerra acabou quando não sobrou ninguém do outro lado pra se render. O muro ficou. Virou emprego.",
+   "lugares": [
+    [
+     "Portão da Segunda Pergunta",
+     "Mil pessoas na fila. Um guichê."
+    ],
+    [
+     "A Terra do Meio",
+     "Um quilômetro entre o muro e o mato. Minado."
+    ],
+    [
+     "Rancho do General Terceiro",
+     "O único que ainda atende."
+    ]
+   ],
+   "esconde": "O sal acaba em quarenta dias, e só dois dos três generais sabem.",
+   "antes": "Deserto de Sal-Estático",
+   "regioes": [
+    "sal"
+   ],
+   "xy": [
+    402,
+    150
+   ],
+   "icone": "muro",
+   "resta": [
+    404,
+    150,
+    46
+   ]
+  },
+  {
+   "id": "porto",
+   "nome": "Porto Quarentena",
+   "cor": [
+    "#5a6a78",
+    "#74869a"
+   ],
+   "capital": "Quarenta",
+   "governo": "Uma médica do porto com autoridade pra afundar navio.",
+   "povos": "restantes, mareanos e contrabandistas",
+   "quer": "Que alguém fique quarenta dias sem adoecer.",
+   "costume": "Ninguém aperta mão. Trocam-se nós de corda.",
+   "texto": "A última saída por mar. Quem chega fica quarenta dias num barco ancorado, com comida, livro ruim e um sino. O porto existe pra salvar gente. Também existe pra decidir quem.",
+   "lugares": [
+    [
+     "A Fila dos Barcos",
+     "Sessenta e um, em meia-lua."
+    ],
+    [
+     "Armazém Sete",
+     "Troca-se tudo, menos a data de chegada."
+    ],
+    [
+     "O Farol Coberto",
+     "Só acende quando um barco é liberado."
+    ]
+   ],
+   "esconde": "No barco dezenove ninguém adoece. Nunca. A médica não sabe por quê, e tem uma fila de gente querendo provar o sangue deles.",
+   "antes": "Arquipélago das Âncoras",
+   "regioes": [
+    "ancoras"
+   ],
+   "xy": [
+    158,
+    246
+   ],
+   "icone": "barco"
+  },
+  {
+   "id": "mata",
+   "nome": "Mata dos Corvos",
+   "cor": [
+    "#33443c",
+    "#46594e"
+   ],
+   "capital": "Galho-Seco",
+   "governo": "O corvejo que tiver a coisa mais bonita.",
+   "povos": "corvejos e restantes foragidos",
+   "quer": "O que é seu, assim que você largar.",
+   "costume": "Roubar é grosseria. Esperar você morrer é cortesia.",
+   "texto": "O velho Espinhal secou em pé. Os corvos que limparam os campos de batalha comeram coisa que não deviam, e um dia começaram a conversar. Sabem onde caiu cada carroça, cada soldado e cada chave.",
+   "lugares": [
+    [
+     "Feira do Chão",
+     "Tudo com dono anterior."
+    ],
+    [
+     "A Árvore dos Relógios",
+     "Nenhum marca a mesma hora. Todos param na mesma."
+    ],
+    [
+     "Clareira do Casebre",
+     "Um casebre aos pedaços, com a mesa posta pra um."
+    ]
+   ],
+   "esconde": "Os corvejos viram o dono da festa ir embora. Vendem a direção por algo que você ame.",
+   "antes": "O Espinhal",
+   "regioes": [
+    "espinhal"
+   ],
+   "xy": [
+    112,
+    100
+   ],
+   "icone": "seca",
+   "resta": [
+    112,
+    104,
+    38
+   ]
+  },
+  {
+   "id": "toca",
+   "nome": "Toca Grande",
+   "cor": [
+    "#5c4a40",
+    "#765f50"
+   ],
+   "capital": "Terceiro Buraco",
+   "governo": "Um sindicato de coveiros. Greve é assunto de vida e morte.",
+   "povos": "coveiros, costurados e restantes",
+   "quer": "Enterrar todo mundo direito.",
+   "costume": "Quem morre aqui ganha cova, nome e uma piada.",
+   "texto": "Embaixo do velho Bosque dos cogumelos, os toupos que cavavam metrô passaram a cavar cova. Têm um plano: enterrar cada conviva, um por um, com o nome certo. São quarenta mil. Já fizeram trezentos e doze.",
+   "lugares": [
+    [
+     "O Livro-Caixa",
+     "Trezentos e doze nomes, e muito espaço."
+    ],
+    [
+     "Dormitório de Terra Fofa",
+     "O melhor sono da região."
+    ],
+    [
+     "Túnel Comprido",
+     "Passa por baixo da Cinta. Quase."
+    ]
+   ],
+   "esconde": "Enterrar com o nome certo funciona: aquele conviva não levanta mais. É a única cura em larga escala que existe, e ninguém acredita no sindicato.",
+   "antes": "Bosque de Baixo",
+   "regioes": [
+    "micelio"
+   ],
+   "xy": [
+    286,
+    196
+   ],
+   "icone": "cova"
+  }
+ ],
+ "especies": [
+  {
+   "id": "restante",
+   "nome": "Restante",
+   "plural": "Restantes",
+   "origem": "Humanos que não conseguiram sair a tempo",
+   "texto": "O nome veio dos relatórios da Liga: \"evacuados, 31 mil; restantes, 9 mil\". Aprenderam a dormir sentados e a dividir por quantos forem.",
+   "trato": "Quem os conhece não acorda um deles encostando a mão.",
+   "tracos": [
+    [
+     "Dividir",
+     "Uma ração sua alimenta duas pessoas."
+    ],
+    [
+     "Teimosia",
+     "Uma vez por noite, ignore uma marca de Carne."
+    ]
+   ],
+   "peso": "Você deixou alguém pra trás. Diga quem. O mestre vai anotar."
+  },
+  {
+   "id": "meiomordido",
+   "nome": "Meio-mordido",
+   "plural": "Meio-mordidos",
+   "origem": "Gente em quem o Contágio parou na metade",
+   "texto": "Têm a pele cinza-esverdeada de um lado, uma presa que não cabe na boca e muito cuidado. Sentem os convivas chegando como quem ouve chamarem o próprio nome na rua.",
+   "trato": "Dormem do lado de fora. Quase sempre por escolha.",
+   "tracos": [
+    [
+     "Um deles",
+     "Convivas só notam você se você correr, gritar ou sangrar."
+    ],
+    [
+     "Garra",
+     "Desarmado, você causa 1 de Carne a mais."
+    ]
+   ],
+   "peso": "Você começa com 3 marcas de Contágio que nunca saem. Sem comer carne por dois dias, role Peito ou ataque quem estiver perto."
+  },
+  {
+   "id": "coveiro",
+   "nome": "Coveiro",
+   "plural": "Coveiros",
+   "origem": "Toupos que trocaram o túnel pela cova",
+   "texto": "Baixos, largos, quase cegos à luz do dia. Contam piada em enterro porque acham falta de respeito fazer silêncio numa hora dessas.",
+   "trato": "Abrem a conversa medindo você com os olhos, da cabeça aos pés.",
+   "tracos": [
+    [
+     "Cavar",
+     "Em dez minutos você abre um buraco onde cabem quatro. Não faz Ruído."
+    ],
+    [
+     "Descanso merecido",
+     "O conviva que você enterra com o nome não volta."
+    ]
+   ],
+   "peso": "Sob luz forte, o seu dado de Cabeça cai um passo."
+  },
+  {
+   "id": "apagado",
+   "nome": "Apagado",
+   "plural": "Apagados",
+   "origem": "Feéricos que perderam o brilho pra não serem farejados",
+   "texto": "Cinza, sem asa, com uma vela presa ao cabelo. O que sobrou de magia cabe no tamanho daquela chama. Quando acendem de verdade, por um minuto são tudo o que eram.",
+   "trato": "Sopram a vela quando desconfiam de você.",
+   "tracos": [
+    [
+     "Acender",
+     "Uma vez por noite, brilhe: todos em volta rolam com um dado a mais por um minuto. O Ruído sobe 3."
+    ],
+    [
+     "Pés de poeira",
+     "Andar devagar nunca faz Ruído pra você."
+    ]
+   ],
+   "peso": "Convivas preferem você. Entre dois alvos, escolhem o apagado."
+  },
+  {
+   "id": "corvejo",
+   "nome": "Corvejo",
+   "plural": "Corvejos",
+   "origem": "Corvos que comeram o que não deviam",
+   "texto": "Do tamanho de uma criança, com casaco de várias pessoas e memória de quem coleciona. Falam por provérbios que acabaram de inventar.",
+   "trato": "Se um deles lhe der um presente, veja de quem era.",
+   "tracos": [
+    [
+     "Bater asa",
+     "Você voa, por um minuto de cada vez."
+    ],
+    [
+     "Eu vi onde caiu",
+     "Uma vez por saída, pergunte onde há uma coisa. O mestre diz o lugar e o que está em volta."
+    ]
+   ],
+   "peso": "Coisa brilhante solta: role Cabeça ou pegue."
+  },
+  {
+   "id": "costurado",
+   "nome": "Costurado",
+   "plural": "Costurados",
+   "origem": "Montados por cirurgiões com o que havia",
+   "texto": "Na guerra, os médicos da Liga juntaram metades. Alguns acordaram, agradeceram e perguntaram o nome de cada parte. São calmos, gentis e têm mãos de tamanhos diferentes.",
+   "trato": "Pedem licença às próprias mãos antes de usá-las.",
+   "tracos": [
+    [
+     "Peça de reposição",
+     "Você pode trocar um braço, uma perna ou um olho. Combine com o mestre o que a peça nova sabe fazer."
+    ],
+    [
+     "Não é bem um corpo",
+     "Contágio leva o dobro do tempo em você."
+    ]
+   ],
+   "peso": "Uma das suas metades tem família procurando."
+  },
+  {
+   "id": "guardaportao",
+   "nome": "Guarda-portão",
+   "plural": "Guarda-portões",
+   "origem": "Portões de cemitério que levantaram",
+   "texto": "Ferro batido, ombro largo, dobradiça que range. Passaram cem anos decidindo quem entra. Agora andam, e continuam decidindo.",
+   "trato": "Peça permissão. Funciona mais do que deveria.",
+   "tracos": [
+    [
+     "Fechado",
+     "Se você ficar parado numa passagem, só passa quem o derrubar."
+    ],
+    [
+     "Ferro",
+     "Convivas não conseguem lhe passar Contágio."
+    ]
+   ],
+   "peso": "Você range. Correr faz 2 de Ruído, e não 1."
+  },
+  {
+   "id": "lembrado",
+   "nome": "Lembrado",
+   "plural": "Lembrados",
+   "origem": "Ossos que acordaram porque alguém levava flor",
+   "texto": "Esqueletos com modos, flor no crânio e opinião sobre como as coisas eram. Não têm fome, nem frio, nem pressa. Têm medo de uma coisa só.",
+   "trato": "Pergunte sobre quem os visitava.",
+   "tracos": [
+    [
+     "Sem carne",
+     "Convivas o ignoram, e você não come nem se contagia."
+    ],
+    [
+     "Desmontar",
+     "Você passa por qualquer fresta, aos pedaços."
+    ]
+   ],
+   "peso": "Você só recupera Carne quando alguém diz o seu nome com carinho. Remédio não funciona."
+  }
+ ],
+ "oficios": [
+  {
+   "nome": "Batedor",
+   "quem": "Vai na frente, volta e diz quantos.",
+   "leva": "botas de feltro, giz, apito que ninguém deve ouvir",
+   "meio": "Andar leve d8",
+   "dom": [
+    "Ir na frente",
+    "Antes de o grupo entrar, pergunte duas coisas sobre o lugar."
+   ],
+   "talentos": [
+    [
+     "Rota de fuga",
+     "Você sempre sabe a saída mais próxima, e ela está aberta."
+    ],
+    [
+     "Isca",
+     "Puxe pra você todos os convivas de um lugar. O Ruído volta a 0 pros outros."
+    ],
+    [
+     "Dedo no lábio",
+     "Uma vez por saída, apague 3 de Ruído."
+    ]
+   ]
+  },
+  {
+   "nome": "Barbeiro",
+   "quem": "Cortava cabelo. Hoje corta o que for preciso.",
+   "leva": "navalha, álcool, cinto de couro pra morder",
+   "meio": "Cirurgia d8",
+   "dom": [
+    "Cortar a tempo",
+    "Garra num braço ou perna, dez minutos ou menos: você ampute e o Contágio para."
+   ],
+   "talentos": [
+    [
+     "Mão firme",
+     "Cada cura sua recupera 1 de Carne a mais."
+    ],
+    [
+     "Ler a mancha",
+     "Você sabe exatamente quantas horas faltam pra alguém."
+    ],
+    [
+     "Última barba",
+     "Quem você prepara pro enterro não volta como conviva."
+    ]
+   ]
+  },
+  {
+   "nome": "Cozinheiro",
+   "quem": "Faz sopa de botão. É boa.",
+   "leva": "panela que serve de capacete, colher, três temperos",
+   "meio": "Panela d8",
+   "dom": [
+    "Quente",
+    "Uma refeição sua recupera 2 de Carne ou 1 passo de Ânimo do abrigo."
+   ],
+   "talentos": [
+    [
+     "Render",
+     "Uma vez por dia, a Despensa não desce."
+    ],
+    [
+     "Cheiro forte",
+     "Prepare algo que esconde o grupo do faro por uma saída."
+    ],
+    [
+     "Receita de casa",
+     "Um prato, uma lembrança: a pessoa rola Peito com um dado a mais até o amanhecer."
+    ]
+   ]
+  },
+  {
+   "nome": "Ferrolheiro",
+   "quem": "Existe porta e existe porta fechada por você.",
+   "leva": "pregos na boca, martelo de borracha, tábua",
+   "meio": "Ferramentas d8",
+   "dom": [
+    "Fechar",
+    "Com uma ação e qualquer móvel, uma passagem aguenta três rodadas."
+   ],
+   "talentos": [
+    [
+     "Armadilha",
+     "Prepare uma por noite: 3 de Carne no primeiro que pisar."
+    ],
+    [
+     "Consertar",
+     "Suba um passo num dado de coisa quebrada, uma vez por dia."
+    ],
+    [
+     "Muro bom",
+     "Quando o Muro do abrigo fosse descer, role: 7 ou mais, não desce."
+    ]
+   ]
+  },
+  {
+   "nome": "Benzedeira",
+   "quem": "Não garante nada. Funciona às vezes. É mais do que os outros.",
+   "leva": "arruda, linha vermelha, lista de nomes",
+   "meio": "Reza d8",
+   "dom": [
+    "Chamar pelo nome",
+    "Diga o nome verdadeiro de um conviva. Ele para por uma rodada e olha pra você."
+   ],
+   "talentos": [
+    [
+     "Linha vermelha",
+     "Marque três pessoas ao anoitecer. A primeira que cairia hoje não cai."
+    ],
+    [
+     "Tirar o quebranto",
+     "No Chá de Nome, você rola com um dado a mais."
+    ],
+    [
+     "Quem vem lá",
+     "Você sente o Sineiro uma hora antes."
+    ]
+   ]
+  },
+  {
+   "nome": "Carregador",
+   "quem": "Leva a mochila, o ferido e, se precisar, os dois.",
+   "leva": "corda, ombro, uma foto que não é sua",
+   "meio": "Muque d8",
+   "dom": [
+    "Ninguém fica",
+    "Carregando alguém caído, você corre como se não carregasse."
+   ],
+   "talentos": [
+    [
+     "Cabe mais um",
+     "Você leva o dobro de coisas."
+    ],
+    [
+     "Na frente",
+     "Leve no lugar de alguém ao lado qualquer golpe, até um no peito."
+    ],
+    [
+     "Empurrar",
+     "Derrube até três convivas de uma vez, abrindo caminho."
+    ]
+   ]
+  }
+ ],
+ "monstros": [
+  {
+   "id": "conviva",
+   "nome": "Conviva",
+   "papel": "comum",
+   "carne": 3,
+   "golpe": 2,
+   "vem": "1d4 por vez",
+   "texto": "Foi gente. Tem a pele cinza-esverdeada, presas, garras e o dobro do músculo que precisa. Ainda veste a roupa do dia em que foi convidado. Antes tinha dono; agora só tem fome.",
+   "hab": [
+    [
+     "Agarrar",
+     "Se o golpe entrar inteiro, você está preso. No turno seguinte ele procura o peito."
+    ],
+    [
+     "Garra no peito",
+     "Preso e sem ajuda: 1 marca de Contágio, e o relógio começa."
+    ]
+   ],
+   "fraq": "Ouve muito, vê pouco e não abre porta que abre puxando.",
+   "var": [
+    {
+     "id": "conviva_alado",
+     "nome": "Conviva Feérico",
+     "carne": 3,
+     "golpe": 2,
+     "muda": "Pula de telhado em telhado e canta baixinho, com voz bonita. Quem escuta quer chegar perto (Peito, ou ande)."
+    },
+    {
+     "id": "conviva_bigorna",
+     "nome": "Conviva Ferrenho",
+     "carne": 6,
+     "golpe": 3,
+     "muda": "Lento. Atravessa parede de tijolo sem parar de andar. Golpe com sucesso parcial não o fere."
+    },
+    {
+     "id": "conviva_resto",
+     "nome": "Resto",
+     "carne": 1,
+     "golpe": 1,
+     "muda": "Seco de fome, com um ano de poeira. Parece morto de verdade. É por isso que funciona."
+    }
+   ]
+  },
+  {
+   "id": "sineiro",
+   "nome": "Sineiro",
+   "papel": "perseguidor",
+   "carne": 20,
+   "golpe": 3,
+   "vem": "um, quando o Ruído chega a 10",
+   "texto": "Leva nas costas o sino da torre. Onde ele toca, os outros vêm comer. Tem os olhos costurados, e foi ele quem costurou.",
+   "hab": [
+    [
+     "Badalada",
+     "No fim de cada rodada, chega 1d4 convivas."
+    ],
+    [
+     "Não cansa",
+     "Segue o grupo até o amanhecer ou até a água."
+    ]
+   ],
+   "fraq": "Encha o sino de pano, lama ou gente. Mudo, ele senta e chora."
+  },
+  {
+   "id": "revoada",
+   "nome": "Revoada de Dentes",
+   "papel": "enxame",
+   "carne": 4,
+   "golpe": 1,
+   "vem": "uma, ao entardecer",
+   "texto": "Cem corvos que não aprenderam a conversar. Têm os dentes de quem comeram.",
+   "hab": [
+    [
+     "Todos ao mesmo tempo",
+     "Ataca todo mundo no lugar, toda rodada."
+    ],
+    [
+     "Só sangue",
+     "Quem não está ferido não é atacado."
+    ]
+   ],
+   "fraq": "Fumaça. Ou uma coisa muito, muito brilhante jogada longe."
+  },
+  {
+   "id": "noivapoco",
+   "nome": "A Moça do Poço",
+   "papel": "assombro",
+   "carne": 5,
+   "golpe": 2,
+   "vem": "uma por abrigo",
+   "texto": "Mora na água de beber. Quem toma sonha com ela, e quem sonha se levanta de noite e abre a porta.",
+   "hab": [
+    [
+     "Sonho",
+     "Cada pessoa que bebeu rola Peito à noite. Em falha, tira uma tranca dormindo."
+    ],
+    [
+     "Puxar",
+     "Perto da água, prende e afoga: 2 de Carne por rodada."
+    ]
+   ],
+   "fraq": "Ela quer o anel que caiu lá dentro. Está no fundo, e alguém precisa descer."
+  },
+  {
+   "id": "carroca",
+   "nome": "Carroça de Buscar",
+   "papel": "máquina",
+   "carne": 12,
+   "golpe": 2,
+   "vem": "uma por noite, na estrada",
+   "texto": "Anda sozinha, com uma lanterna e uma sineta de sorvete. Recolhe os caídos e os devolve em pé.",
+   "hab": [
+    [
+     "Recolher",
+     "Quem estiver caído entra na carroça no fim da rodada. Dali a doze horas, desce sozinho."
+    ],
+    [
+     "Rodar",
+     "Não para. Só desvia de flor."
+    ]
+   ],
+   "fraq": "Tire uma roda (Ferramentas, 7 ou mais). Ou viaje nela, deitado, sem respirar alto."
+  },
+  {
+   "id": "banquete",
+   "nome": "O Banquete",
+   "papel": "chefe",
+   "carne": 24,
+   "golpe": 4,
+   "vem": "um só, na Praça do Sino",
+   "texto": "A mesa comprida do palácio e tudo o que se sentou nela e não se levantou mais. Cinco cabeças, uma toalha, pernas demais. Uma das cabeças usa coroa e pede desculpas pela bagunça.",
+   "hab": [
+    [
+     "Servir",
+     "Ataca duas pessoas por rodada, e uma delas perde o turno sendo passada adiante."
+    ],
+    [
+     "Lugar vago",
+     "Há sempre uma cadeira vazia. Quem senta nela não é atacado, e começa a gostar."
+    ],
+    [
+     "Cinco nomes",
+     "Cada cabeça chamada pelo nome fecha os olhos: 4 de Carne, sem rolar."
+    ]
+   ],
+   "fraq": "Os cinco nomes. Três estão no arquivo do Planalto, um na Comarca, e o último só o gato branco sabe onde está."
+  }
+ ],
+ "prontos": [
+  {
+   "nome": "Rosa Trinta-e-Um",
+   "especie": "Restante",
+   "oficio": "Cozinheiro",
+   "dados": [
+    "d6",
+    "d6",
+    "d8",
+    "d10"
+   ],
+   "meios": "Panela d8, Faca d6, Lábia d6",
+   "talento": "Render",
+   "segredo": "Deixou o irmão do outro lado da Cinta, no guichê, e disse que ia buscar água."
+  },
+  {
+   "nome": "Tatu Raso",
+   "especie": "Coveiro",
+   "oficio": "Ferrolheiro",
+   "dados": [
+    "d10",
+    "d6",
+    "d8",
+    "d6"
+   ],
+   "meios": "Ferramentas d8, Pá d6, Túnel d6",
+   "talento": "Muro bom",
+   "segredo": "Enterrou alguém com o nome errado, de propósito."
+  },
+  {
+   "nome": "Candeia",
+   "especie": "Apagado",
+   "oficio": "Benzedeira",
+   "dados": [
+    "d6",
+    "d8",
+    "d6",
+    "d10"
+   ],
+   "meios": "Reza d8, Cantar d6, Andar leve d6",
+   "talento": "Tirar o quebranto",
+   "segredo": "Dançou na festa em que tudo começou, e se divertiu."
+  },
+  {
+   "nome": "Seu Anísio",
+   "especie": "Lembrado",
+   "oficio": "Batedor",
+   "dados": [
+    "d6",
+    "d10",
+    "d8",
+    "d6"
+   ],
+   "meios": "Andar leve d8, História d6, Bengala d6",
+   "talento": "Rota de fuga",
+   "segredo": "A bisneta que levava flor sumiu há onze dias. Uma costela já caiu."
+  }
+ ],
+ "mundo": {
+  "nome": "Arrebol, quatro praias",
+  "sub": "O mesmo mundo, cinco anos depois. Verde-escuro é deles",
+  "terras": {
+   "cortes": [
+    "#141a16",
+    "#6a7a66"
+   ],
+   "urrana": [
+    "#5a5644",
+    "#b0aa8a"
+   ],
+   "vertice": [
+    "#3c444c",
+    "#a0acb4"
+   ],
+   "areal": [
+    "#86805e",
+    "#d8d2ac"
+   ]
+  },
+  "nomes": [
+   [
+    "O Domínio dos Mortos",
+    600,
+    470,
+    "cercado, e não adiantou"
+   ],
+   [
+    "Urrana",
+    430,
+    960,
+    "perdeu o norte. Uivam a noite toda, pra avisar"
+   ],
+   [
+    "Vértice",
+    1590,
+    150,
+    "sede da Liga. Diz que a praia dele não existe"
+   ],
+   [
+    "O Areal",
+    1120,
+    436,
+    "os mortos de lá estão ofendidos"
+   ],
+   [
+    "Os Tralhares",
+    1010,
+    956,
+    "perdidos em onze dias"
+   ],
+   [
+    "As Varandas",
+    228,
+    214,
+    "recolheram as escadas. Ninguém anda até lá"
+   ],
+   [
+    "O Mar-sem-Dono",
+    1690,
+    640,
+    "bloqueio da Liga, olhando pra cima d'água"
+   ]
+  ],
+  "praias": [
+   [
+    118,
+    162,
+    30
+   ],
+   [
+    284,
+    146,
+    24
+   ],
+   [
+    256,
+    212,
+    44
+   ],
+   [
+    338,
+    100,
+    20
+   ]
+  ]
+ }
+}

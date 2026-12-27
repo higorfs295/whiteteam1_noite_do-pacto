@@ -1,0 +1,873 @@
+{
+ "titulo": "Roxo como o Vinho",
+ "ano": 417,
+ "mapa": {
+  "nome": "As Cortes, enxertadas",
+  "sub": "Ano 417 depois da Quebra, ano 1 do Jardim Púrpura",
+  "mar": [
+   "#8a78b8",
+   "#5a4a8e",
+   "#443a76",
+   "#322c5e",
+   "#262348"
+  ]
+ },
+ "reinos": [
+  {
+   "id": "jardim",
+   "nome": "Jardim Púrpura",
+   "cor": [
+    "#6a3f7a",
+    "#7f5290"
+   ],
+   "capital": "Coroa-de-Cacho, onde ficava Nova Aurora",
+   "governo": "Um imperador de treze anos, uma regência de cinco cadeiras e um palácio com andaime.",
+   "povos": "púrpuros, espinhados, parreirais e enxertados",
+   "quer": "Chegar ao dia em que o menino faz dezoito sem ninguém ter que morrer por isso.",
+   "costume": "Toda promessa se faz com a taça erguida. Quem baixa a taça antes do fim retirou o que disse.",
+   "texto": "As cortes acabaram. O Espinho, a Maré e a Prata assinaram a mesma folha, com a mesma tinta, e a tinta era vinho. No lugar das três torres há um só palácio, em obras, agarrado por uma videira que ninguém plantou. As ruas cheiram a uva o ano inteiro.",
+   "lugares": [
+    [
+     "O Palácio em Andaime",
+     "Metade salão, metade obra. Os pedreiros ouvem tudo e cobram por isso."
+    ],
+    [
+     "A Adega Funda",
+     "Um barril por família nobre. O vinho lembra."
+    ],
+    [
+     "Canal dos Batizados",
+     "O antigo Canal dos Trocados. Agora dão certidão a quem nunca teve."
+    ]
+   ],
+   "esconde": "A videira brotou no lugar exato onde Quebranto caiu, e o palácio está sendo reconstruído em volta dela porque ninguém conseguiu cortá-la.",
+   "antes": "Nova Aurora, o Espinhal e o Planalto de Prata",
+   "regioes": [
+    "cidade",
+    "espinhal",
+    "prata"
+   ],
+   "xy": [
+    178,
+    96
+   ],
+   "icone": "parreira"
+  },
+  {
+   "id": "serra",
+   "nome": "Serra Vassala",
+   "cor": [
+    "#7a5a52",
+    "#967264"
+   ],
+   "capital": "Bigorna-Mansa",
+   "governo": "Uma governadora nomeada pelo Jardim e um conselho de forjas que não a cumprimenta.",
+   "povos": "juramentados e enxertados",
+   "quer": "Voltar a ter rei. Aceita qualquer um que não seja menino, fada nem gato.",
+   "costume": "Paga-se tributo em pregos. Este ano mandaram todos tortos.",
+   "texto": "A família real ferrenha morreu numa noite só. O que sobrou da Serra jurou obediência ao trono púrpura em troca de comida e de alguém que não perguntasse onde estavam os guardas. É a primeira vez que ferro e fada comem do mesmo prato, e ninguém gosta do tempero.",
+   "lugares": [
+    [
+     "Sala dos Martelos Parados",
+     "Nove tronos vazios. Num deles alguém deixa flor toda semana."
+    ],
+    [
+     "Alfândega do Vinho",
+     "Troca minério por barril, com lucro sempre do mesmo lado."
+    ],
+    [
+     "As Forjas Mudas",
+     "Trabalham à noite, com pano no martelo."
+    ]
+   ],
+   "esconde": "Uma princesa ferrenha de seis anos sobreviveu, avisada num sonho. As forjas a escondem e discutem o que fazer com ela.",
+   "antes": "Serra do Ferro-Velho",
+   "regioes": [
+    "ferro"
+   ],
+   "xy": [
+    342,
+    82
+   ]
+  },
+  {
+   "id": "vinagre",
+   "nome": "Ducado de Vinagre",
+   "cor": [
+    "#a8b088",
+    "#c4caa0"
+   ],
+   "capital": "Azedo",
+   "governo": "Uma duquesa que era conselheira da Corte de Prata e guardou as atas.",
+   "povos": "vinagres e púrpuros arrependidos",
+   "quer": "As três cortes de volta, a língua antiga, e um pedido de desculpas por escrito.",
+   "costume": "Recusar bebida é cumprimento. Aceitar é traição.",
+   "texto": "Quem não bebeu na coroação foi embora pro norte, pro gelo que era da Corte da Geada, com o que cabia na carroça. Sem o vinho, a magia deles azeda e o corpo envelhece. São pobres, cultos, rancorosos, e têm a única cópia de tudo o que o Jardim preferia esquecer.",
+   "lugares": [
+    [
+     "O Arquivo Frio",
+     "As atas das três cortes, congeladas pra não serem corrigidas."
+    ],
+    [
+     "Teatro da Coroa Falsa",
+     "Encenam a queda do menino toda sexta. Ingresso esgotado."
+    ],
+    [
+     "O Passo das Carroças",
+     "Contrabando de memória: lembrança por lenha."
+    ]
+   ],
+   "esconde": "Nas atas está a prova de que a Corte de Prata sabia do órfão exilado. A duquesa assinou o exílio.",
+   "antes": "Geleira da Memória",
+   "regioes": [
+    "geleira"
+   ],
+   "xy": [
+    258,
+    28
+   ]
+  },
+  {
+   "id": "urrana",
+   "nome": "Urrana Coroada",
+   "cor": [
+    "#a88a48",
+    "#c4a65e"
+   ],
+   "capital": "Acampamento da Lua Alta",
+   "governo": "Assembleia de matilhas, agora com um assento reservado pro imperador, vazio.",
+   "povos": "espinhados, ferais e enxertados",
+   "quer": "Que o menino passe uma estação com a matilha do avô. Ou que não volte de lá.",
+   "costume": "Abraço demorado é revista.",
+   "texto": "O avô do imperador era daqui, e ninguém em Urrana deixa ninguém esquecer. Pela primeira vez, um dos deles senta no trono das fadas. Metade das matilhas quer protegê-lo; a outra metade quer saber por que ele ainda usa sapato. Fica do outro lado do mar, onde sempre ficou. O que mudou é que agora se vai a pé.",
+   "lugares": [
+    [
+     "Pedra do Avô",
+     "Tem um nome gravado, e o nome está errado."
+    ],
+    [
+     "Feira dos Cheiros",
+     "Compra-se linhagem a vista e a faro."
+    ],
+    [
+     "A Ponta da Raiz",
+     "Onde a ponte de videira encosta na praia. Tem alfândega, e um cachorro muito sério."
+    ]
+   ],
+   "esconde": "O avô feral está vivo, sabe quem matou o próprio filho, e só conta pro neto.",
+   "antes": "Urrana"
+  },
+  {
+   "id": "rotulo",
+   "nome": "República do Rótulo",
+   "cor": [
+    "#4e5f78",
+    "#66789a"
+   ],
+   "capital": "Etiqueta",
+   "governo": "Um conselho de marcas registradas. O presidente é licenciado por mandato.",
+   "povos": "enxertados, taceiros e gente de toda parte",
+   "quer": "Registrar a marca \"Jardim Púrpura\" antes do Jardim.",
+   "costume": "Tudo tem rótulo, inclusive os convidados. Leia o seu antes de sorrir.",
+   "texto": "Engenheiros de Vértice vieram pela ponte magnética, acharam o deserto de sal vazio e o cercaram. Em um ano havia torres. Vendem de tudo a todo mundo, e principalmente vendem a mesma coisa duas vezes: metade do vinho imperial do mundo é falsificado aqui.",
+   "lugares": [
+    [
+     "Rua dos Genuínos",
+     "Quarenta lojas de vinho imperial. Uma é verdadeira."
+    ],
+    [
+     "Cartório de Marcas",
+     "Você pode registrar um cheiro. Alguém já registrou o do mar."
+    ],
+    [
+     "O Laboratório do Tom",
+     "Procura a fórmula do roxo."
+    ]
+   ],
+   "esconde": "O falso faz o contrário do verdadeiro: quem bebe esquece. Alguém no Jardim compra em grande quantidade.",
+   "antes": "Deserto de Sal-Estático",
+   "regioes": [
+    "sal"
+   ],
+   "xy": [
+    388,
+    160
+   ],
+   "icone": "torre"
+  },
+  {
+   "id": "testamento",
+   "nome": "Principado dos Testamenteiros",
+   "cor": [
+    "#cbb070",
+    "#e4cc90"
+   ],
+   "capital": "Última Folha",
+   "governo": "Um príncipe vivo e vinte e um mortos, que votam.",
+   "povos": "taceiros, abelhudos e inventariantes",
+   "quer": "Receber a taxa de sucessão, atrasada desde a primeira corte.",
+   "costume": "Pergunta-se \"de quem você é herdeiro?\" no lugar de \"tudo bem?\".",
+   "texto": "Decidem quem herda o quê, e o mundo inteiro finge que não depende deles. Foi um testamenteiro que leu em voz alta o nome do menino. Foi também um testamenteiro que pigarreou no meio.",
+   "lugares": [
+    [
+     "Sala das Árvores",
+     "A linhagem de todo mundo, em tapeçaria. Alguém puxou um fio."
+    ],
+    [
+     "Poço dos Bastardos",
+     "Joga-se o nome do pai. Às vezes ele responde."
+    ],
+    [
+     "Hospedaria do Espólio",
+     "Cada quarto foi de um rei, e cobra como se ainda fosse."
+    ]
+   ],
+   "esconde": "Existe um segundo testamento da nona princesa. Ele não desmente o menino; ele avisa.",
+   "antes": "Areal dos Testamentos"
+  },
+  {
+   "id": "colmeia",
+   "nome": "Colmeia Livre",
+   "cor": [
+    "#b88a2a",
+    "#d8aa42"
+   ],
+   "capital": "Favo-Mestre",
+   "governo": "Uma rainha eleita por zumbido. O mandato dura uma florada.",
+   "povos": "abelhudos e parreirais",
+   "quer": "Flor, e exclusividade na entrega de cartas.",
+   "costume": "Fofoca é imposto: entrou, conta uma.",
+   "texto": "Os Campos Sem Nome amanheceram floridos, e das flores saíram elas, falando. Em um ano viraram o correio do mundo. Uma abelhuda não mente sobre o que ouviu; só escolhe a quem contar primeiro. O lugar enfim ganhou nome, e faz questão dele.",
+   "lugares": [
+    [
+     "Agência Central do Pólen",
+     "Todas as cartas do continente passam por seis mãos daqui."
+    ],
+    [
+     "Jardim de Espera",
+     "Diplomatas aguardam audiência entre flores que tossem."
+    ],
+    [
+     "O Favo Lacrado",
+     "Notícias que elas decidiram não entregar."
+    ]
+   ],
+   "esconde": "As abelhudas nasceram do pólen da videira. Todas sonham a mesma coisa: um berço vazio.",
+   "antes": "Campos Sem Nome e as Crateras da Brasa",
+   "regioes": [
+    "semnome",
+    "nucleo",
+    "micelio"
+   ],
+   "xy": [
+    322,
+    220
+   ],
+   "icone": "colmeia"
+  },
+  {
+   "id": "cristal",
+   "nome": "Ilhas de Cristal",
+   "cor": [
+    "#9cc4d8",
+    "#c8e4ee"
+   ],
+   "capital": "Brinde",
+   "governo": "Uma mesa redonda. Quem racha sai.",
+   "povos": "taceiros",
+   "quer": "Que parem de brindar tão forte.",
+   "costume": "Fala-se baixo. Um grito já derrubou um governo, literalmente.",
+   "texto": "Na noite do massacre o palácio inteiro virou caco. Os cacos foram jogados ao mar, e o mar os devolveu de pé, nas antigas Âncoras. Os taceiros são os copos, espelhos e janelas daquela noite. Lembram do que refletiram, mas só contam a quem pergunta com jeito.",
+   "lugares": [
+    [
+     "A Mesa Redonda",
+     "Uma cadeira por ilha, e uma tapada com pano."
+    ],
+    [
+     "Praia dos Cacos",
+     "Ainda chega gente. Traga cobertor."
+    ],
+    [
+     "O Espelho Grande",
+     "Mostra a última coisa que viu. Está virado pra parede."
+    ]
+   ],
+   "esconde": "O Espelho Grande estava no quarto de Ysolde. Ele viu quem deu o último golpe em Quebranto.",
+   "antes": "Arquipélago das Âncoras",
+   "regioes": [
+    "ancoras"
+   ],
+   "xy": [
+    158,
+    246
+   ],
+   "icone": "taca"
+  }
+ ],
+ "especies": [
+  {
+   "id": "purpuro",
+   "nome": "Púrpuro",
+   "plural": "Púrpuros",
+   "origem": "Feéricos das três cortes que beberam na coroação",
+   "texto": "A pele tomou a cor do vinho na mesma noite. São elegantes, ansiosos e ainda se confundem na hora de dizer a que corte pertencem.",
+   "trato": "Nenhum deles consegue mentir com a taça erguida. Já aprenderam a beber rápido.",
+   "tracos": [
+    [
+     "Brinde",
+     "Uma vez por banquete, quando você ergue a taça, todos na sala precisam responder ou explicar por que não."
+    ],
+    [
+     "Meia asa",
+     "Você plana, não voa. Queda nunca lhe faz Corte."
+    ]
+   ],
+   "peso": "Com a taça na mão, mentir custa 1 Mancha."
+  },
+  {
+   "id": "espinhado",
+   "nome": "Espinhado",
+   "plural": "Espinhados",
+   "origem": "Filhos de feral com feérico, as antigas feras-de-espinho",
+   "texto": "Pelo com flor, dente e boas maneiras. Passaram a vida toda sendo a piada da corte. Agora o imperador é um quarto deles, e todo mundo ri mais baixo.",
+   "trato": "São convidados pra tudo e servidos por último.",
+   "tracos": [
+    [
+     "Faro de linhagem",
+     "Encostando em alguém, você sabe se essa pessoa mentiu sobre a própria família."
+    ],
+    [
+     "Eriçar",
+     "Quando levar Corte de perto, devolva 1."
+    ]
+   ],
+   "peso": "Quando alguém ofende o imperador, segure-se com Raiz + Sangue-frio (1) ou responda na hora."
+  },
+  {
+   "id": "juramentado",
+   "nome": "Juramentado",
+   "plural": "Juramentados",
+   "origem": "Ferrenhos que prestaram vassalagem",
+   "texto": "Baixos, largos e proibidos de usar o próprio brasão. Levam um lacre roxo no aro da testa, e o lacre coça quando pensam em rebelião. Coça bastante.",
+   "trato": "Guardas, ferreiros e credores. O Jardim deve a eles as dobradiças de todas as portas.",
+   "tracos": [
+    [
+     "Pele de bigorna",
+     "Você tem 1 quadrado a mais de Corpo."
+    ],
+    [
+     "Conhece a dobradiça",
+     "Uma vez por ato, abra, trave ou quebre uma porta sem rolar."
+    ]
+   ],
+   "peso": "Quebrar um juramento em voz alta custa 2 Cortes, e não de quem ouviu."
+  },
+  {
+   "id": "enxertado",
+   "nome": "Enxertado",
+   "plural": "Enxertados",
+   "origem": "Humanos com um ramo da videira plantado na pele",
+   "texto": "Foi a cura oferecida aos feridos da reconstrução: um ramo na carne, que fecha o corte e floresce em março. Funciona. O ramo também escuta, mas isso ninguém leu na bula.",
+   "trato": "São a maioria do continente, e quem faz o pão.",
+   "tracos": [
+    [
+     "Poda",
+     "Uma vez por banquete, arranque um broto e recupere 2 de Corpo."
+    ],
+    [
+     "Gente comum",
+     "Em meio a criados, guardas ou povo, ninguém nota você até você querer."
+    ]
+   ],
+   "peso": "A videira sabe onde você está. Perto dela, você tem 1 dado a menos pra se esconder."
+  },
+  {
+   "id": "parreiral",
+   "nome": "Parreiral",
+   "plural": "Parreirais",
+   "origem": "Gente que nasceu da videira, no primeiro outono",
+   "texto": "Têm um ano de idade e corpo de adulto. Sabem podar, cantar e fazer perguntas que ninguém quer responder no jantar. Nenhum deles teve infância e todos têm curiosidade sobre a sua.",
+   "trato": "Alguns nobres os tratam como mobília. É o último erro que cometem em jardim fechado.",
+   "tracos": [
+    [
+     "Raiz funda",
+     "Parado e descalço na terra, você ouve conversas a cinquenta passos."
+    ],
+    [
+     "Fruta da casa",
+     "Ofereça uma uva: quem come fica com 1 Embriaguez, ou perde 1, à sua escolha."
+    ]
+   ],
+   "peso": "Sem sol nem água por um dia, você tem 1 dado a menos em tudo."
+  },
+  {
+   "id": "vinagre",
+   "nome": "Vinagre",
+   "plural": "Vinagres",
+   "origem": "Feéricos que recusaram o vinho",
+   "texto": "Envelhecem. Pra uma fada, isso é novidade, e eles a encaram com o humor de quem perdeu a casa e guardou a chave. Cabelo branco, língua afiada, memória perfeita.",
+   "trato": "Oficialmente exilados. Extraoficialmente, convidados: ninguém mais sabe usar os talheres antigos.",
+   "tracos": [
+    [
+     "Azedar",
+     "Uma vez por ato, cancele o efeito de um gole de vinho de alguém que você vê."
+    ],
+    [
+     "Eu estava lá",
+     "Pergunte ao mestre um fato verdadeiro sobre as três cortes, uma vez por banquete."
+    ]
+   ],
+   "peso": "Você não pode beber vinho pra ganhar dados."
+  },
+  {
+   "id": "abelhudo",
+   "nome": "Abelhudo",
+   "plural": "Abelhudos",
+   "origem": "Povo que saiu das flores da videira",
+   "texto": "Um palmo menores que um humano, listrados, ocupadíssimos. Carregam carta, pólen e a reputação de todo mundo. Falam no plural até se conhecerem melhor.",
+   "trato": "Não se fecha a janela na cara de um deles. A carta pode ser sua.",
+   "tracos": [
+    [
+     "Correio",
+     "Uma mensagem sua chega a qualquer lugar da cidade antes do fim do ato."
+    ],
+    [
+     "Zumbido",
+     "Junte dois abelhudos, ou um e uma flor, e você sabe quem entrou no prédio hoje."
+    ]
+   ],
+   "peso": "Se alguém perguntar direto o que você ouviu, você conta alguma coisa. Pode escolher qual."
+  },
+  {
+   "id": "taceiro",
+   "nome": "Taceiro",
+   "plural": "Taceiros",
+   "origem": "O cristal quebrado do palácio, de pé outra vez",
+   "texto": "Transparentes, delicados e muito difíceis de enganar com luz. O que sentem aparece na cor do líquido que têm dentro. Quase todos jogam mal cartas.",
+   "trato": "Oferecem-lhes cadeira, almofada e distância.",
+   "tracos": [
+    [
+     "Reflexo guardado",
+     "Você pode mostrar, na própria superfície, uma cena que viu hoje."
+    ],
+    [
+     "Tinir",
+     "Um toque seu faz calar uma sala. Uma vez por ato, interrompa uma cena."
+    ]
+   ],
+   "peso": "Você tem 1 quadrado a menos de Corpo."
+  }
+ ],
+ "oficios": [
+  {
+   "nome": "Copeiro",
+   "quem": "Prova antes. Serve depois. Sabe a diferença.",
+   "leva": "estojo de frascos, colher de prata que escurece, avental impecável",
+   "arte": "Etiqueta",
+   "dom": [
+    "Provar",
+    "Num gole ou mordida, você sabe o que há ali, quem preparou e, com 2 cachos, pra quem era."
+   ],
+   "talentos": [
+    [
+     "Dose exata",
+     "Prepare uma taça por banquete: sono, coragem, verdade ou enjoo. O alvo resiste com Raiz (2)."
+    ],
+    [
+     "Paladar de adega",
+     "Beber não lhe dá a primeira Embriaguez de cada ato."
+    ],
+    [
+     "Antídoto",
+     "Tire 2 Cortes ou 2 Embriaguez de alguém, uma vez por banquete."
+    ]
+   ]
+  },
+  {
+   "nome": "Duelista",
+   "quem": "Resolve em seis passos o que a corte discute em seis meses.",
+   "leva": "florete, luva pra jogar no chão, cicatriz com história",
+   "arte": "Duelo",
+   "dom": [
+    "Luva no chão",
+    "Desafie alguém diante de testemunhas: recusar custa 1 Mancha ao desafiado."
+   ],
+   "talentos": [
+    [
+     "Primeiro sangue",
+     "O seu primeiro golpe num duelo faz 1 Corte a mais."
+    ],
+    [
+     "Fio e palavra",
+     "Num duelo de lâmina, você pode fazer Mancha no lugar de Corte."
+    ],
+    [
+     "Segundo da dupla",
+     "Entre no duelo de um aliado e leve o golpe por ele."
+    ]
+   ]
+  },
+  {
+   "nome": "Genealogista",
+   "quem": "Todo trono é uma árvore. Você tem a tesoura.",
+   "leva": "rolo de linhagens, tinta de três épocas, lupa",
+   "arte": "Segredos",
+   "dom": [
+    "Parente distante",
+    "Uma vez por banquete, prove (ou invente com 2 cachos) que alguém da cena é parente de outra pessoa."
+   ],
+   "talentos": [
+    [
+     "Documento perfeito",
+     "Um papel seu resiste a qualquer exame até a próxima estação."
+    ],
+    [
+     "Nó da família",
+     "Ao usar um Segredo de família, ele não se gasta na primeira vez."
+    ],
+    [
+     "Sobrenome emprestado",
+     "Entre num banquete com outro nome. Vale até a sobremesa."
+    ]
+   ]
+  },
+  {
+   "nome": "Jardineiro",
+   "quem": "Cuida do que cresce, inclusive do que não devia.",
+   "leva": "tesoura de poda, sementes, joelhos sujos",
+   "arte": "Lavoura",
+   "dom": [
+    "Fala com raiz",
+    "Faça uma pergunta a uma planta por ato. Ela responde sobre o que pisou ali."
+   ],
+   "talentos": [
+    [
+     "Cerca viva",
+     "Feche uma passagem com ramos por um ato."
+    ],
+    [
+     "Poda drástica",
+     "Contra criaturas de planta, cada cacho extra vale 2 Cortes."
+    ],
+    [
+     "Estufa",
+     "Você cultiva uma flor rara por estação. Combine com o mestre o que ela faz."
+    ]
+   ]
+  },
+  {
+   "nome": "Confessor",
+   "quem": "Todo mundo precisa contar a alguém. Você tem cara de alguém.",
+   "leva": "banquinho dobrável, lenço, caderno que não abre pra mais ninguém",
+   "arte": "Leitura",
+   "dom": [
+    "Pode falar",
+    "Depois de cinco minutos a sós, a pessoa conta uma coisa que não pretendia. Você ganha um Segredo e o dever de guardá-lo."
+   ],
+   "talentos": [
+    [
+     "Absolvição",
+     "Tire 2 Manchas de alguém que admitiu a culpa em público."
+    ],
+    [
+     "Peso alheio",
+     "Leve uma Mancha no lugar de outra pessoa."
+    ],
+    [
+     "Sigilo",
+     "Ninguém consegue arrancar de você um Segredo, nem com vinho nem com ferro."
+    ]
+   ]
+  },
+  {
+   "nome": "Bobo",
+   "quem": "A única pessoa do palácio paga pra dizer a verdade.",
+   "leva": "guizo, máscara, contrato de imunidade com a última página faltando",
+   "arte": "Blefe",
+   "dom": [
+    "Era brincadeira",
+    "Uma vez por ato, diga uma verdade terrível em voz alta sem levar Mancha."
+   ],
+   "talentos": [
+    [
+     "Imitar",
+     "Você faz a voz de qualquer pessoa que ouviu por um minuto."
+    ],
+    [
+     "Rir por último",
+     "Quando um inimigo falhar perto de você, ele leva 1 Mancha."
+    ],
+    [
+     "Cambalhota",
+     "Saia de qualquer sala, cerco ou conversa sem rolar, uma vez por banquete."
+    ]
+   ]
+  }
+ ],
+ "monstros": [
+  {
+   "id": "vindimador",
+   "nome": "Vindimador",
+   "papel": "guarda",
+   "corpo": 4,
+   "nomeq": 0,
+   "guarda": 1,
+   "dano": 2,
+   "texto": "A guarda do palácio, trançada de videira. Só dá passagem a quem está na lista, e não sabe ler lista rasurada.",
+   "hab": [
+    [
+     "Lista",
+     "Ignora quem tiver convite em ordem."
+    ],
+    [
+     "Trançar",
+     "Dois juntos ganham 1 de Guarda."
+    ]
+   ],
+   "fraq": "Um convite escrito em qualquer coisa roxa o deixa em dúvida por um minuto.",
+   "var": [
+    {
+     "id": "podador",
+     "nome": "Podador",
+     "corpo": 5,
+     "guarda": 2,
+     "dano": 3,
+     "muda": "O vindimador que passou tempo demais perto das tesouras. Corta convidados que cresceram muito."
+    }
+   ]
+  },
+  {
+   "id": "mastim",
+   "nome": "Mastim-de-Parra",
+   "papel": "caçador",
+   "corpo": 5,
+   "nomeq": 0,
+   "guarda": 1,
+   "dano": 2,
+   "texto": "Um arbusto podado em forma de cachorro, que levou a forma a sério. Fareja quem mentiu o próprio sobrenome.",
+   "hab": [
+    [
+     "Farejar",
+     "Acha qualquer pessoa que tenha mentido o nome neste banquete."
+    ],
+    [
+     "Morder e enraizar",
+     "Se fizer Corte, o alvo não sai do lugar até gastar uma ação."
+    ]
+   ],
+   "fraq": "Atende por \"senta\", dito com convicção (Língua + Etiqueta, 2)."
+  },
+  {
+   "id": "mariposa",
+   "nome": "Mariposa-Mexerico",
+   "papel": "social",
+   "corpo": 1,
+   "nomeq": 2,
+   "guarda": 2,
+   "dano": 1,
+   "texto": "Entra pela janela do quarto errado. As manchas das asas são bocas, e cada uma repete, com a sua voz, a última coisa que você disse em particular.",
+   "hab": [
+    [
+     "Repetir",
+     "O dano dela é em Manchas, e ela escolhe a plateia."
+    ],
+    [
+     "Empoar",
+     "Quem respira o pó fala o que pensa até o fim da cena, se falhar em Raiz (1)."
+    ]
+   ],
+   "fraq": "Vai atrás da luz mais forte. Apague a sala e acenda o corredor."
+  },
+  {
+   "id": "barril",
+   "nome": "Barril de Safra Ruim",
+   "papel": "bruto",
+   "corpo": 8,
+   "nomeq": 0,
+   "guarda": 1,
+   "dano": 2,
+   "texto": "O vinho lembra. Este lembra de quem foi pisado junto com a uva, e quer sair.",
+   "hab": [
+    [
+     "Transbordar",
+     "Quem estiver perto ganha 1 Embriaguez por rodada."
+    ],
+    [
+     "Memória",
+     "Com 2 cachos em Olho, você vê no vinho a noite que ele não esquece."
+    ]
+   ],
+   "fraq": "Pare de lutar e pergunte o nome dele. Se a resposta for dita no brinde do banquete, o barril sossega."
+  },
+  {
+   "id": "pretendente",
+   "nome": "Pretendente de Mármore",
+   "papel": "duelista",
+   "corpo": 5,
+   "nomeq": 4,
+   "guarda": 2,
+   "dano": 3,
+   "texto": "Uma estátua que desceu do pedestal e jura ser o herdeiro verdadeiro. Há trinta e uma, todas do mesmo pai, e elas se odeiam.",
+   "hab": [
+    [
+     "Direito de sangue",
+     "Enquanto não perder o duelo de lei, metade da sala lhe obedece."
+    ],
+    [
+     "Pedra",
+     "O primeiro golpe de cada rodada não faz Corte."
+    ]
+   ],
+   "fraq": "Perde toda a Guarda diante de outra estátua com a mesma história."
+  },
+  {
+   "id": "videira",
+   "nome": "A Videira-Mãe",
+   "papel": "chefe",
+   "corpo": 14,
+   "nomeq": 8,
+   "guarda": 2,
+   "dano": 4,
+   "texto": "Cresceu onde ele caiu. No tronco ainda dá pra ver o rosto, com as duas metades em paz. Não quer mal a ninguém. Quer que todos fiquem.",
+   "hab": [
+    [
+     "Três ramos por rodada",
+     "Ela age três vezes: agarra, serve ou sonha."
+    ],
+    [
+     "Servir",
+     "Uma taça brota na mão de alguém: beber dá 2 dados e 2 Embriaguez."
+    ],
+    [
+     "Sonhar",
+     "Quem tem 4 ou mais de Embriaguez vê um berço, e perde a vez cantando."
+    ]
+   ],
+   "fraq": "Um nome. Ela dorme se alguém disser em voz alta o nome que o Enjeitado escolheria. Isso é o fim de uma campanha, não um truque."
+  }
+ ],
+ "prontos": [
+  {
+   "nome": "Benta Cascalho",
+   "especie": "Enxertado",
+   "oficio": "Copeiro",
+   "atr": [
+    1,
+    2,
+    3,
+    2
+   ],
+   "artes": "Etiqueta 3, Leitura 2, Lavoura 2, Blefe 1, Segredos 1, Fôlego 1",
+   "talento": "Antídoto",
+   "segredo": "Serviu o jantar na noite em que o palácio caiu, e não provou a sopa."
+  },
+  {
+   "nome": "Corino de Três Cortes",
+   "especie": "Púrpuro",
+   "oficio": "Bobo",
+   "atr": [
+    2,
+    3,
+    2,
+    1
+   ],
+   "artes": "Blefe 3, Encanto 2, Acrobacia 2, Etiqueta 1, Leitura 1, Furtividade 1",
+   "talento": "Imitar",
+   "segredo": "Sabe fazer a voz de Ysolde. Já respondeu a três cartas com ela."
+  },
+  {
+   "nome": "Dalva Prego-Torto",
+   "especie": "Juramentado",
+   "oficio": "Duelista",
+   "atr": [
+    3,
+    1,
+    2,
+    2
+   ],
+   "artes": "Duelo 3, Sangue-frio 2, Fôlego 2, Caça 1, Leitura 1, Etiqueta 1",
+   "talento": "Segundo da dupla",
+   "segredo": "Leva comida, toda semana, pra uma criança que não existe em registro nenhum."
+  },
+  {
+   "nome": "Septimus Azedo",
+   "especie": "Vinagre",
+   "oficio": "Genealogista",
+   "atr": [
+    1,
+    2,
+    3,
+    2
+   ],
+   "artes": "Segredos 3, Leitura 2, Blefe 2, Etiqueta 1, Encanto 1, Sangue-frio 1",
+   "talento": "Documento perfeito",
+   "segredo": "Falsificou uma linha da certidão do imperador. A linha falsa acabou sendo verdade."
+  }
+ ],
+ "mundo": {
+  "nome": "Arrebol enxertado",
+  "sub": "O mesmo mundo, cinco anos depois, com raiz no meio",
+  "terras": {
+   "cortes": [
+    "#5a2f6a",
+    "#c08ad0"
+   ],
+   "urrana": [
+    "#7a5a3a",
+    "#d8b070"
+   ],
+   "vertice": [
+    "#3a4658",
+    "#9ab0d0"
+   ],
+   "areal": [
+    "#a88848",
+    "#f8e4a8"
+   ]
+  },
+  "nomes": [
+   [
+    "Jardim Púrpura",
+    600,
+    462,
+    "os reinos das Cortes estão na outra folha"
+   ],
+   [
+    "Urrana Coroada",
+    430,
+    940,
+    "o avô do imperador é daqui"
+   ],
+   [
+    "Vértice",
+    1590,
+    150,
+    "matriz da República do Rótulo"
+   ],
+   [
+    "Principado dos Testamenteiros",
+    1080,
+    436,
+    "antes: o Areal dos Testamentos"
+   ],
+   [
+    "Os Tralhares",
+    1010,
+    956,
+    "vendem raiz a metro"
+   ],
+   [
+    "As Varandas",
+    228,
+    214,
+    "nenhuma raiz chegou lá, ainda"
+   ],
+   [
+    "O Mar-sem-Dono",
+    1690,
+    640,
+    "cobra pedágio nas pontes"
+   ]
+  ]
+ }
+}

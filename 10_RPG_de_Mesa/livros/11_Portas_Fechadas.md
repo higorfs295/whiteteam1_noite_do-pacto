@@ -340,7 +340,7 @@ Um ônibus que não circula há vinte e um anos vira a esquina com os faróis ac
 | 4. A lista | Ele mostra o que veio fazer | 20 min |
 | 5. A sopa acaba | A touca sai | 5 min |
 | 6. A luta | Três fases, ou quatro | 1 a 2 horas |
-| 7. O nome e o fim | Cinco finais | 20 min |
+| 7. O nome e o fim | Cinco finais, e três rotas pra quem fugir | 20 min |
 
 As durações são estimativas, sem teste em mesa.
 
@@ -360,7 +360,7 @@ As durações são estimativas, sem teste em mesa.
 
 > **Pra jogar bem este vilão.** O corpo dele nunca foi o problema, nem a mistura: há milhares de fadas-de-ferro vivendo bem. O abandono explica Quebranto. **Não o desculpa.** Ele teve uma escolha e uma lista. Ele é gentil de verdade, e vai matar milhares de pessoas de verdade. Jogue as duas coisas ao mesmo tempo, sem piscar.
 
-### As quatro formas
+### As cinco formas
 
 <div class="formas">
 
@@ -401,6 +401,16 @@ As durações são estimativas, sem teste em mesa.
 <img src="../../09_Universo_Expandido/Arte/grandes/quebranto_irado.png" alt="Irado" align="right" height="120">
 
 **Se Cromo for morto na frente dele.** Modo berserker. Recupera **metade da Vida máxima**, que era a que tinha emprestado ao gato. Age **três vezes** por rodada, anda 18 m e tem −2 na Defesa. Não fala, não negocia e não usa *O que eu digo*, *Tomar emprestado* nem *Corromper*. Perde 15 de Vida no fim de cada rodada. A *Segunda pele* se gasta: desta vez ele não levanta.
+
+</div>
+
+<div class="item">
+
+#### De mãos abertas
+
+<img src="../../09_Universo_Expandido/Arte/grandes/quebranto_pleno.png" alt="De mãos abertas" align="right" height="120">
+
+**Só se o grupo lutar e fugir.** As **Garras Demoníacas**, que ele não usou por gentileza. Perfuram o peito e contaminam: em até 72 horas, a vítima acorda e obedece. A regra está em *Rota do Cemitério*.
 
 </div>
 
@@ -786,7 +796,123 @@ Se foi empurrado pela escada, ele se segura na borda com a mão de prata e olha 
 
 #### O grupo foge
 
-O relógio anda: onze dias. Cada dia, uma aldeia come muito bem e perde os velhos. Avisem alguém. Quem acreditaria? A Corte de Prata acredita na hora. É aí que vocês percebem que ela sempre soube.
+Fugir é permitido, e muitas vezes é o mais sensato. Mas **ele não some porque vocês saíram**. O que acontece depende de como foi: veja *Se o grupo fugir*, logo adiante. Os quatro primeiros finais fecham a história. Este abre outra.
+
+### Se o grupo fugir
+
+São três rotas. Descubra qual é a sua com duas perguntas:
+
+| | Cromo está vivo | Cromo foi morto |
+|---|---|---|
+| **Ninguém lutou** | **Rota do Vinho** | (não acontece) |
+| **Lutaram e saíram no meio** | **Rota do Cemitério** | **Rota do Abismo** |
+
+O relógio anda por **campanha**, não por sessão. Uma campanha vale mais ou menos um ano no mundo [PREMISSA: se as suas forem mais curtas, conte por arco de história]. As outras aventuras do grupo continuam normais. A notícia chega pelas beiradas: um jornal embrulhando peixe, um mensageiro que não veio, uma cadeira vazia.
+
+Dá pra **interromper** qualquer rota: basta o grupo voltar ao casebre, ou ir atrás dele, antes da última linha da tabela. Ele estará mais forte a cada campanha: some 40 de Vida por linha que já aconteceu.
+
+No fim de cada rota há um mundo diferente, e cada um é **outro jogo**, com sistema, mapas, povos e livros próprios, na pasta [Três Futuros](../../12_Tres_Futuros/README.md).
+
+#### Rota do Vinho: fugiram sem lutar
+
+> Ele não vai atrás. Fica na porta, de avental, com a panela na mão. "Tudo bem", diz. "Todo mundo tem hora." Espera vocês sumirem entre as árvores. Então entra, lava os sete pratos, enxuga, guarda seis. Abre o caderno na primeira página.
+
+| Campanha | O que se sabe | Como contar |
+|---|---|---|
+| **1ª** | Feéricos importantes aparecem mortos. Vários, em lugares sem ligação | Em cada cena de crime há uma mesa posta e uma tigela lavada. Quem comeu daquela sopa reconhece o cheiro |
+| **2ª** | **Ysolde é assassinada.** Na mesma noite, a família real ferrenha inteira | Um personagem recebe o sonho, uma noite antes. Leia abaixo |
+| **3ª** | O império das fadas fecha as fronteiras. Lá dentro há uma ditadura, sem nome no cartaz | Cartas voltam com o carimbo "destinatário corrigido". Quem foge conta que ele pergunta o nome de cada um, na fila, e anota |
+| **4ª** | Contido. Quebranto está morto, e o palácio em obras. As cortes viraram uma só, o **Jardim Púrpura** | A coroação chega por convite. O imperador tem treze anos |
+
+**O sonho.** Sorteie, ou escolha quem foi mais gentil com ela. Chame a pessoa de lado, ou leia pra todos e deixe a mesa sofrer junto:
+
+> Ysolde está sentada na beira da sua cama, com a balança no colo. Um dos pratos está vazio. Ela não olha pra você. "Eu pesei errado uma vez", diz. "Faz sessenta anos. Dei o peso e não dei o resto." Atrás dela alguém lava louça.
+>
+> "Ele é muito educado. Vai bater antes de entrar. Escuta: não é pra vocês me salvarem. É pra vocês **correrem**. Hoje. Levem quem couber, não levem mala." Ela enfim olha. "Você está na lista. Eu vi a letra dele. É uma letra bonita."
+>
+> A água para de correr. "Vai", ela diz.
+
+Quem acordar e correr na hora se salva, com quem conseguir avisar em uma hora. Faça a cena: a quem você vai primeiro? O que fica? Quem ficar em casa encontra a mesa posta de manhã, e a luta é sozinha.
+
+**O novo imperador.** A nona princesa da Corte do Espinho teve um filho fora do casamento, com um feral, e nunca contou. Esse filho, uma **fera-de-espinho**, foi viver longe e formou família com uma mulher humana de quem ninguém sabe o nome. Só sobrou o menino deles. **Amaro** é quase todo humano: a pele levemente roxa, as presas, a cauda de lobo e umas vinhas que florescem no braço são o quarto de fada e o quarto de feral. Ele assume o trono, a Serra vira estado vassalo, e a ordem do mundo muda de lugar.
+
+**O que muda nas suas campanhas.** Não há mais três cortes pra jogar uma contra a outra: há uma, com regentes. Contrato feito com corte antiga precisa de carimbo novo. A Serra não assina nada sozinha. **O jogo desta rota é *Pacto & Brecha: Roxo como o Vinho*.**
+
+#### Rota do Cemitério: lutaram e fugiram no meio
+
+> Vocês correm. Ele não. Ouvem a voz dele atrás, no mesmo volume de sempre. "Vocês lutaram bem", diz. "Eu fiz devagar, pra vocês não ficarem tristes." Alguma coisa range, como faca saindo da gaveta. "Devia ter mostrado as mãos."
+
+**Ele facilitou.** Em nenhum momento usou as **Garras Demoníacas**. O grupo só descobre pelo que aparece depois, nos outros.
+
+<img src="../../09_Universo_Expandido/Arte/grandes/quebranto_pleno.png" alt="Quebranto com as Garras Demoníacas" align="right" height="220">
+
+- **O ataque.** Com as duas mãos, ele perfura o peito de um alvo só. Corpo resiste. Quem falhar sofre 6d8 e fica **contaminado**.
+- **O relógio.** Em até **72 horas** a vítima se transforma: pele cinza-esverdeada, presas, garras, o dobro do músculo. Come gente. **Obedece a Quebranto.** Marque três sinos, um a cada 24 horas. A cada sino, a pessoa ganha +1 em Corpo e perde uma lembrança. No terceiro, a ficha vai pro mestre.
+- **Passa adiante.** Quem foi transformado ainda vivo pode transformar outros do mesmo jeito.
+- **O sangue das duas casas.** Se a vítima for **ferrenha ou feérica**, inclusive mestiça, Quebranto recebe na hora **metade da Vida máxima dela**, e o máximo dele sobe junto. É por isso que ele começa pela própria família.
+- **O que segura o relógio.** Alguém que ama a pessoa passa a noite inteira acordado, dizendo o nome dela (Vontade, CD 16). Dando certo, o sino daquele dia não toca. Três noites seguidas curam. Falhar numa noite soma um sino. Magia de cura comum não alcança: ela fecha a ferida e deixa o resto.
+- **O conviva**, como passam a chamá-lo, usa os números de um bruto de ND 4 na tabela do *Manual do Mestre*, e ND 6 se era ferrenho.
+
+| Campanha | O que se sabe | Como contar |
+|---|---|---|
+| **1ª** | Gente morre, e **gente cinza ataca gente** nas estradas | O grupo reconhece um deles. Pode ser o barqueiro da aventura passada. Ainda está com o chapéu |
+| **2ª** | O império das fadas é isolado. Começa uma **guerra civil**, no meio do começo do fim | Metade das cortes quer se render. Ele aceita todas as rendições, com jantar |
+| **3ª** | **O mundo declara guerra** ao império, pra conter aquilo | Vértice, Urrana e o Areal no mesmo lado. O grupo é convocado como testemunha, e alguém pergunta por que fugiram |
+| **4ª** | Todo o território das fadas é ruína, com mortos-vivos **sem mestre**, que devoram sem escolher. É o **Domínio dos Mortos**, e ele cresce | Ninguém sabe onde Quebranto está. O gato foi visto |
+
+**O que muda nas suas campanhas.** As Cortes deixam de existir no mapa. Nova Aurora é uma mesa comprida que ninguém recolhe. Sal vale mais que ouro, e no verão seguinte os primeiros convivas saem do mar, andando, em outras terras. **O jogo desta rota é *Pacto & Brecha: Cemitério das Fadas*.**
+
+#### Rota do Abismo: Cromo morreu e todos fugiram
+
+**É a pior das três, e é a mais quieta.** Os jogadores não vão saber. Não avise que há uma rota.
+
+> Ninguém persegue vocês. É a primeira coisa estranha. A segunda é que, quando param pra respirar, já longe, dá pra ouvir. Não é um grito. É alguém chamando um gato pra dentro.
+
+**Só pro mestre.** Não leia isto à mesa, nem depois:
+
+> **Primeiro dia.** Ele costura. Já fez isso uma vez, e deu certo.
+>
+> **Segundo dia.** Descostura. Tinha errado o lado. Pede desculpa.
+>
+> **Terceiro dia.** Empresta tudo: a Vida do bosque, a das três aldeias mais perto, a dele. O pelo volta a brilhar por um minuto. É só o brilho.
+>
+> **Quarto dia.** Faz sopa. Põe dois pratos.
+>
+> **Quinto dia.** Ele chora sem parar, de um jeito que não tem mais nada de educado, e come. Tudo. Pra ele não ir embora de novo. Quando termina, há três caudas brancas costuradas nas costas dele, e uma ainda se mexe quando ele dorme.
+
+**O avô.** Depois disso ele vai à casa da mãe. O **imperador das fadas**, pai dela, está esperando, sentado, sem guarda. Pede perdão. Não explica, não negocia. Diz o que devia ter dito sessenta anos antes:
+
+> "Ela já tinha escolhido, sabe. Escreveu num papel e me deu pra guardar. Eu guardei. Foi a pior coisa que eu fiz, guardar." Ele estende o papel. "**Icarus.** Era pra ser Icarus."
+
+É a única vez que alguém lhe dá um nome, e chega tarde. O velho morre naquela noite. Anunciam que está *indisposto*, e ele fica indisposto por muito tempo.
+
+**O segundo nome.** Icarus começa pela lista. Quando chega a vez de **Ysolde**, ele a sentencia de pé, com ata e testemunha. As regras das fadas pedem que a sentença tenha assinatura completa, e um nome só não basta. Ele pensa um pouco. Assina o apelido que os empregados do corredor lhe davam. **Icarus Quebranto.** Nomeado duas vezes, e tendo devorado o único que o amava, ele muda.
+
+- **Quase três metros,** pele vermelha, chifres de touro, asas rosas de anjo e as três caudas brancas do Cromo.
+- **A espada também.** Berço-de-Garras come as costelas do antigo dono e vira **Cova-de-Garras**, foice e cetro, preta, laranja e roxa. Como foice, arranca. Como cetro, manda.
+- Assume o trono, abre a Raiz do Mundo e invade as outras terras. Em cada uma escolhe um **regente** do próprio povo de lá, e o transforma.
+
+| Campanha | O que se sabe | O que acontece |
+|---|---|---|
+| **1ª, a do casebre** | O grupo escapou. Fim da aventura | Os cinco dias, o avô, o nome |
+| **2ª** | Nada. Tudo vai bem. Se perguntarem, o melhor ano em muito tempo | Ele procura cada personagem. Aprende onde moram, o que comem, a que horas apagam a luz |
+| **3ª** | **Os personagens não acordam** | Na primeira cena, vão dormir. Não há rolagem |
+
+É a rota em que ele **mais demora** a agir, e é por isso que ninguém desconfia. Durante a segunda campanha, deixe **três** sinais, nunca explicados e nunca mais que três: uma tigela limpa na soleira, um pelo branco na manga de alguém, um vizinho novo muito educado que já foi embora.
+
+> **Converse antes, sem estragar.** Matar todos os personagens sem dado é a coisa mais dura deste livro. Na conversa de começo de campanha, pergunte se a mesa aceita uma história em que os heróis podem perder de vez. Se alguém disser que não, use a Rota do Cemitério. Na noite em que acontecer, diga na mesma hora que os personagens **voltam como Ecos** no jogo seguinte.
+
+**O jogo desta rota é *Pacto & Brecha: Inferno Abissal*.** A cena de dormir está pronta no fim do *Livro do Mestre* dele. Passa-se vinte e seis anos depois, e os mortos ainda respondem quando os dados saem iguais.
+
+#### As três rotas, lado a lado
+
+| | Vinho | Cemitério | Abismo |
+|---|---|---|---|
+| **Quem sobra no poder** | Um menino e cinco regentes | Ninguém | Ele |
+| **O mundo** | Reorganizado, em paz armada | Cercado, e o cerco vaza | Conquistado |
+| **O que aconteceu com Quebranto** | Morreu | Sumiu | Ganhou dois nomes |
+| **E o Cromo** | Vivo. Dorme no pé do trono | Vivo. Atravessa os mortos todo dia | Três caudas, e uma ainda ronrona |
+| **Tom do jogo** | Intriga, duelo e comédia de salão | Sobrevivência e luto | Rebelião |
 
 ### Depois
 

@@ -57,6 +57,8 @@ O mestre escolhe quanto essas histórias se tocam. **Separadas** é o padrão: c
 Três acontecimentos ficam fora do Bestiário, do Livro do Mundo e do jogo 2D. As regras e as fichas estão no livro *Portas Fechadas*, em `10_RPG_de_Mesa`; as criaturas, em `dados/monstros_secretos.json`.
 
 - **Os sete dias em branco, ano 377.** O príncipe herdeiro dos ferrenhos e a terceira princesa da Corte de Prata tiveram um filho, e morreram na hora em que ele nasceu. Ninguém o quis e ninguém lhe deu nome. Aos vinte e seis anos, **Quebranto** tentou exterminar os dois povos. Foi contido e jogado pra além da Raiz do Mundo. Está voltando.
+  - **O avô.** O pai da mãe dele é o **imperador das fadas**, que quase ninguém vê. Ele guarda há sessenta anos um papel com o nome que a filha tinha escolhido, e nunca contou.
+  - **Se o grupo fugir dele**, o mundo segue por uma de três rotas, e cada uma é um jogo próprio, em [`12_Tres_Futuros`](../12_Tres_Futuros/README.md). As rotas estão em *Portas Fechadas*, na seção *Se o grupo fugir*. **Nada do que está lá é oficial neste livro:** aqui o ano é 412, e nenhuma delas aconteceu ainda.
 - **Abaixo da Raiz.** A porta dos pálidos dá pro lado. Há outra que dá pra baixo, guardada por sete gárgulas nas cores do arco-íris. Depois dela há um viveiro de restos, três andares e um degrau. O que vem depois do degrau é desconhecido de propósito.
 - **O Hospital Santa Pata, na Zona Sem Sinal.** Funcionários de cobre, mercúrio, ouro e aço cumprem há vinte e um anos a ordem de não deixar bicho nenhum morrer. Uma velha senhora eco quer o filhote de panda de volta.
 

@@ -320,7 +320,7 @@ def cromo(q, v):
 def quebranto(q, v):
     """Fada-de-ferro (mesma paleta de "fadaferro" em gente.py) no porte de um tirano; o rosto de duas caras é uma máscara.
 
-    v: "" mascarado, "quebranto_anfitriao" antes da luta, "quebranto_semmascara" na segunda fase, "quebranto_irado" sem o Cromo.
+    v: "" mascarado, "quebranto_anfitriao" antes da luta, "quebranto_semmascara" na segunda fase, "quebranto_irado" sem o Cromo, "quebranto_pleno" com as Garras (só nos futuros).
     """
     if v == "quebranto_anfitriao":
         return _anfitriao(q).fim()
@@ -382,15 +382,21 @@ def quebranto(q, v):
     # aro rebitado do povo ferrenho, que nele virou coroa
     s.pol([(41, 11), (37, 2), (46, 7), (49, 1), (53, 7), (58, 2), (58, 11)], "#5a4a40").pol([(58, 5), (62, 8), (66, 7), (69, 9), (75, 8), (75, 11), (58, 11)] if nu or irado else [(58, 2), (63, 7), (67, 1), (70, 7), (79, 2), (75, 11), (58, 11)], "#c4ccdc")
     s.ret(40, 9, 76, 14, "#8d969e").px("#e4ecf0", (44, 11), (51, 11), (58, 11), (65, 11), (72, 11))
-    # Berço-de-Garras
-    x0, y0 = 93, 58 - q
-    s.lin([(x0 - 2, y0 + 10), (x0 + 2, y0 - 6)], "#4a2a24", 3, True).lin([(x0 - 7, y0 - 6), (x0 + 11, y0 - 2)], "#c8b898", 3, True)
-    s.pol([(x0, y0 - 6), (x0 + 3, y0 - 26), (x0 + 13, y0 - 50), (x0 + 15, y0 - 28), (x0 + 8, y0 - 5)], "#e0d4b8")
-    for k in range(6):
-        x, y = x0 + 2 + k * 1.8, y0 - 12 - k * 6
-        s.pol([(x, y), (x - 7, y - 6), (x + 1, y - 4)], "#3a2c34")
-    s.luz("#ff3a4a", (x0 + 5, y0 - 10), (x0 + 7, y0 - 18), (x0 + 9, y0 - 26), (x0 + 11, y0 - 34), (x0 + 12, y0 - 41))
-    s.pol([(x0 - 4, y0 - 3), (x0 + 3, y0 - 3), (x0 + 3, y0 + 4), (x0 - 4, y0 + 4)], pr)
+    if v == "quebranto_pleno":                                         # a espada fica na bainha: aqui são as mãos
+        for d, x0, y0 in ((-1, 24, 74 + q), (1, 92, 60 - q)):
+            s.el(x0 - 7, y0 - 6, x0 + 7, y0 + 7, "#2a1018").luz("#ff3a4a", (x0 - 2, y0 - 1), (x0 + 2, y0), (x0, y0 + 3))
+            for k, (a, b, c, e) in enumerate(((-9, 2, -15, 13), (-5, 6, -9, 21), (0, 7, -1, 25), (5, 6, 7, 21), (9, 1, 14, 10))):
+                s.pol([(x0 + a - 2, y0 + b - 2), (x0 + a + 3, y0 + b), (x0 + c, y0 + e)], "#1c0c14").lin([(x0 + a, y0 + b), (x0 + c, y0 + e)], "#c0182a").luz("#ff6a5a", (x0 + c, y0 + e))
+    else:
+        # Berço-de-Garras
+        x0, y0 = 93, 58 - q
+        s.lin([(x0 - 2, y0 + 10), (x0 + 2, y0 - 6)], "#4a2a24", 3, True).lin([(x0 - 7, y0 - 6), (x0 + 11, y0 - 2)], "#c8b898", 3, True)
+        s.pol([(x0, y0 - 6), (x0 + 3, y0 - 26), (x0 + 13, y0 - 50), (x0 + 15, y0 - 28), (x0 + 8, y0 - 5)], "#e0d4b8")
+        for k in range(6):
+            x, y = x0 + 2 + k * 1.8, y0 - 12 - k * 6
+            s.pol([(x, y), (x - 7, y - 6), (x + 1, y - 4)], "#3a2c34")
+        s.luz("#ff3a4a", (x0 + 5, y0 - 10), (x0 + 7, y0 - 18), (x0 + 9, y0 - 26), (x0 + 11, y0 - 34), (x0 + 12, y0 - 41))
+        s.pol([(x0 - 4, y0 - 3), (x0 + 3, y0 - 3), (x0 + 3, y0 + 4), (x0 - 4, y0 + 4)], pr)
     if nu:                                                             # as duas metades, no chão
         s.pol([(6, 92), (18, 88), (25, 95), (20, 104), (9, 103)], fe).pol([(11, 95), (17, 93), (17, 97), (12, 98)], "#1a0c0c", False)
         s.pol([(91, 90), (104, 93), (107, 102), (95, 104), (88, 98)], pr).pol([(95, 95), (101, 96), (100, 100), (95, 98)], "#10141f", False)

@@ -1,0 +1,40 @@
+"""
+Salva a arte de cada jogo em <jogo>/arte, ampliada 8 vezes. Uso: python3 arte.py
+
+Só o que o jogo usa: os povos, as criaturas com variantes e as figuras citadas com {{FIG}}.
+"""
+import json
+import re
+from pathlib import Path
+import feras_futuras as F
+from gente_futura import ROXO, CEMITERIO, INFERNO
+from gente import corpo
+from pixel import amplia
+
+RAIZ = Path(__file__).resolve().parent.parent
+GENTE = {"roxo_como_o_vinho": ROXO, "cemiterio_das_fadas": CEMITERIO, "inferno_abissal": INFERNO}
+
+
+def desenha(i, v=""):
+    return F.FIGURAS[i]() if i in F.FIGURAS else F.DESENHO[i](0, v)
+
+
+def main():
+    for j, gente in GENTE.items():
+        D = json.loads((RAIZ / j / "dados.json").read_text(encoding="utf-8"))
+        saida = RAIZ / j / "arte"
+        saida.mkdir(exist_ok=True)
+        fig = {e["id"]: corpo(gente[e["id"]], 0) for e in D["especies"]}
+        for m in D["monstros"]:
+            fig[m["id"]] = desenha(m["id"])
+            fig.update({v["id"]: desenha(m["id"], v["id"]) for v in m.get("var", [])})
+        fig.update({r["id"]: desenha(r["id"]) for r in D.get("regentes", [])})
+        for f in (RAIZ / j / "fonte").glob("*.md"):
+            fig.update({i: desenha(i) for i in re.findall(r"\{\{FIG (\w+)", f.read_text(encoding="utf-8")) if i not in fig})
+        for i, im in fig.items():
+            amplia(im, 8 if im.width < 200 else 4).save(saida / f"{i}.png", optimize=True)
+        print(j, len(fig), "figuras")
+
+
+if __name__ == "__main__":
+    main()

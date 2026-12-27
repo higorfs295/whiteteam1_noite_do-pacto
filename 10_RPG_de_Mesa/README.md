@@ -48,6 +48,7 @@ Os personagens prontos são de nível 3. O começo de *Sete Portas* diz como aju
 | Cartas de cláusulas, relíquias, implantes, objetos especiais, ferramentas e itens | | [pdf](mesa/Cartas.pdf) | Todos |
 | Marcadores de papel das criaturas, dos povos e dos personagens | | [pdf](mesa/Marcadores.pdf) | Mestre |
 | Cartas e marcadores de *Portas Fechadas*. **Spoiler** | | [pdf](mesa/Segredos_do_Mestre.pdf) | Mestre |
+| Os três jogos que nascem se o grupo fugir. **Spoiler** | [pasta 12](../12_Tres_Futuros/README.md) | | Mestre |
 | Mapas: mundo, Fundura, Cortes e Nova Aurora | | [pdf](mapas/Mapas.pdf) | A página 5 é só do mestre |
 
 A **mesa de dados** tem d4, d6, d8, d10, d12, d20, d100 e moeda; soma expressões como `2d6+1d8+3` e `4d6m3` (mantém os três maiores); controla iniciativa com os monstros do bestiário, relógio de badaladas e Brechas do mestre; sorteia nas tabelas do livro, separadas por terra; monta aventura e lugar inteiros num toque. O botão **Ferro!** para a cena.
