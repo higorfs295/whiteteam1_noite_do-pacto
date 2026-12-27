@@ -499,6 +499,11 @@ def amaro(sentado=False):
         s.lin(pts, vinha, 1).px("#7ac06a", *[(round((a + c) / 2) + 1, round((b + d) / 2)) for (a, b), (c, d) in zip(pts, pts[1:])])
     for x, y, c in ((25, 72, "#f4a0d4"), (30, 65, "#ffffff"), (31, 53, "#f4a0d4"), (66, 70, "#ffffff"), (62, 62, "#f4a0d4"), (61, 77, "#f4a0d4"), (54, 41, "#f4a0d4"), (59, 30, "#ffffff"), (42, 100, "#f4a0d4"), (39, 48, "#ffffff")):
         _flor(s, x, y, c)
+    # as armas divinas: o Toque do Delírio na mão esquerda dele (à direita de quem olha) e a Bênção de Baco no cinto
+    s.lin([(64, 66), (64, 80)], "#7a4a78", 9, True).lin([(60, 66), (69, 65)], "#d8b45a", 2).lin([(60, 72), (69, 71)], "#d8b45a").el(59, 76, 70, 88, "#7a4a78").el(62, 79, 67, 84, "#d8b45a").px("#a02a5a", (64, 81), (65, 81), (64, 82), (65, 82))
+    for i in range(4):
+        s.lin([(60 + i * 3, 86), (60 + i * 3, 90)], "#5a3460", 2).px("#d8b45a", (60 + i * 3, 92), (60 + i * 3, 91)).luz("#d88af0", (60 + i * 3, 86))
+    s.pol([(36, 82), (42, 82), (41, 98), (38, 104), (36, 98)], "#4a2a4e").lin([(36, 86), (42, 86)], "#d8b45a").lin([(34, 81), (44, 81)], "#8a6a3e", 3, True).lin([(39, 80), (40, 73)], "#6a4a2e", 3, True).el(37, 69, 43, 75, "#d8b45a").luz("#f0c0ff", (38, 70), (42, 71)).px("#5a7a4a", (33, 79), (45, 79))
     # coroa, um número maior que a cabeça
     s.pol([(31, 14), (29, 2), (37, 7), (41, 0), (46, 6), (51, 0), (55, 7), (63, 2), (61, 14)], "#d8b45a").lin([(31, 14), (40, 12), (52, 12), (61, 14)], vinha, 2, True)
     for x, y in ((35, 11), (46, 10), (57, 11)):

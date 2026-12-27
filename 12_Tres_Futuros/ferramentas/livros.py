@@ -61,6 +61,15 @@ def faccoes(j, D):
     return grade(f"### {f['nome']}\n\n{f['quem']}\n\n**Rosto:** {f['rosto']}. **Querem:** {f['quer'][0].lower() + f['quer'][1:]}.\n\n{f['faz']}." for f in D["faccoes"])
 
 
+def terras(j, D):
+    return "\n\n".join(caixa("entrada", f"### {r['nome']}\n\n*{r['antes']}.*\n\n{r['texto']}\n\n**Quem mora:** {r['quem'][0].lower() + r['quem'][1:]}. **Querem:** {r['quer'][0].lower() + r['quer'][1:]}.\n\n"
+                             + "\n".join(f"- **{n}.** {t}" for n, t in r["lugares"]) + gente_de(r)) for r in D["terras"])
+
+
+def terras_esconde(j, D):
+    return tab(["Terra", "O que há por baixo"], [(f"**{r['nome']}**", r["esconde"]) for r in D["terras"]])
+
+
 def faccoes_segredo(j, D):
     return tab(["Facção", "O que os outros não sabem"], [(f"**{f['nome']}**", f["segredo"]) for f in D["faccoes"]])
 
@@ -141,7 +150,7 @@ def monta(j, nome):
             return mapa(j, D, k)
         if k == "ESPECIES":
             return especies(j, D, arg)
-        return {"PODERES": poderes, "FACCOES": faccoes, "FACCOES_SEGREDO": faccoes_segredo, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
+        return {"PODERES": poderes, "FACCOES": faccoes, "FACCOES_SEGREDO": faccoes_segredo, "TERRAS": terras, "TERRAS_ESCONDE": terras_esconde, "OFICIOS": oficios, "REINOS": reinos, "ESCONDE": esconde, "MONSTROS": monstros, "PRONTOS": prontos, "CONTINENTES": continentes, "REGENTES": regentes, "EMPRESTA": empresta}[k](j, D)
     t = re.sub(r"\{\{(\w+)(?: ([^}]*))?\}\}", marca, t)
     assert "{{" not in t, (j, nome)
     return t

@@ -8,8 +8,9 @@ import re
 from pathlib import Path
 import feras_futuras as F
 import feras_abismo as A
+import feras_jardim as J
 from gente_futura import ROXO, CEMITERIO, INFERNO
-from gente import corpo
+from gente import corpo, POVOS
 from pixel import amplia
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -17,7 +18,12 @@ GENTE = {"roxo_como_o_vinho": ROXO, "cemiterio_das_fadas": CEMITERIO, "inferno_a
 
 
 def desenha(i, v=""):
-    return F.FIGURAS[i]() if i in F.FIGURAS else (A.DESENHO if i in A.DESENHO else F.DESENHO)[i](0, v)
+    for M in (J, A, F):                      # o módulo mais novo vence: J redesenha o pretendente
+        if i in getattr(M, "FIGURAS", {}):
+            return M.FIGURAS[i]()
+        if i in M.DESENHO:
+            return M.DESENHO[i](0, v)
+    raise KeyError(i)
 
 
 def pessoa(g):
@@ -29,7 +35,7 @@ def main():
         D = json.loads((RAIZ / j / "dados.json").read_text(encoding="utf-8"))
         saida = RAIZ / j / "arte"
         saida.mkdir(exist_ok=True)
-        fig = {e["id"]: pessoa(gente[e["id"]]) for e in D["especies"]}
+        fig = {e["id"]: pessoa(gente.get(e["id"]) or POVOS[e["id"]]) for e in D["especies"]}      # povo antigo usa o corpo da pasta 09
         for m in D["monstros"]:
             fig[m["id"]] = desenha(m["id"])
             fig.update({v["id"]: desenha(m["id"], v["id"]) for v in m.get("var", [])})

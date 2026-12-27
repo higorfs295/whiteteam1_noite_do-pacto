@@ -6,9 +6,9 @@
 
 ## O jogo
 
-Há um ano, alguém passou pelo reino das fadas matando quem mandava nele. Morreram os príncipes, os conselheiros, a família real da Serra inteira. Durante uma estação o império ficou fechado, sob um tirano de quem ninguém gosta de falar à mesa. Então ele morreu. O palácio estava no chão, três cortes estavam sem herdeiro, e no meio do entulho havia um menino.
+Durante três anos, alguém passou pelo reino das fadas matando quem mandava nele. Morreram os príncipes, os conselheiros, a família real da Serra inteira. Depois ele sentou no trono e trancou a porta. Em 416, três cortes que não se falavam cercaram o palácio. Lutaram uma noite inteira. De manhã o tirano estava **morto em batalha**, junto com onze mil pessoas, e no meio do entulho havia um menino.
 
-O menino se chama **Amaro Espinheiro**. É neto bastardo da nona princesa do Espinho, que teve um filho com um homem-lobo e nunca contou. Hoje existe uma corte só, o **Jardim Púrpura**, e ele senta no trono dela. A Serra dos ferrenhos virou estado vassalo. O resto do continente mandou presentes, espiões e contas a pagar.
+O menino se chama **Amaro Espinheiro**. É neto bastardo da nona princesa do Espinho, que teve um filho com um homem-lobo e nunca contou. Hoje existe uma corte só, o **Jardim Púrpura**, e ele senta no trono dela. A Serra dos ferrenhos virou estado vassalo. Uma videira que ninguém plantou cresceu no pátio, desceu por baixo do mar e ligou o mundo inteiro com **pontes de raiz**. De repente, todo mundo é vizinho. Todo mundo veio ver.
 
 Vocês foram convidados pro banquete.
 
@@ -16,7 +16,29 @@ Vocês foram convidados pro banquete.
 
 **Este jogo é sobre** o que as pessoas dizem segurando uma taça. Há monstro, há luta, mas uma reputação arruinada pesa tanto quanto uma costela quebrada, e os dois têm quadradinho na ficha.
 
-**É outro jogo.** Não usa as regras de *Pacto & Brecha*. Quem nunca abriu aquele livro pode começar por este. Precisa de um punhado de dados de seis faces, de preferência uns poucos roxos, da ficha e de alguém pra ser o mestre.
+### O que é preciso
+
+De três a seis pessoas. Uma é o **mestre**: descreve o mundo, faz o papel de todos os outros e aplica as regras. As demais criam um convidado cada. Uma sessão dura umas três horas. Tenham à mão:
+
+- um punhado de **dados de seis faces**, uns oito por pessoa, e alguns de outra cor pras taças;
+- a ficha, lápis, e **papéis pequenos** pros Segredos, que se dobram de verdade;
+- alguma coisa pra beber. Suco serve. A regra é do personagem, não de vocês.
+
+É outro jogo. Não usa as regras de *Pacto & Brecha*, e ninguém precisa conhecer aquele pra jogar este.
+
+### Os cinco livros
+
+| Livro | Quem lê |
+|---|---|
+| **Livro do Jogador**: regras, povos, ofícios, brindes, equipamento | Todos |
+| **Livro do Mundo**: os oito reinos das Cortes e as terras do outro lado das pontes | Todos |
+| **Livro do Mestre**: quem matou o tirano, a campanha, as tabelas | Só quem mestra |
+| **Bestiário**: vinte criaturas, com variantes | Só quem mestra |
+| **Aventuras**: quatro banquetes prontos, em ordem | Só quem mestra |
+
+### Pacto da Mesa
+
+Fala-se aqui de morte de família, exílio, bebida e gente adulta manipulando um menino. Antes da primeira taça, cada um diz o que fica de fora, sem explicar. Combinem um gesto que para tudo na hora. Duas regras já vêm escritas: **nada de violência gráfica nem de romance com o imperador**, que tem treze anos, e **ninguém precisa beber de verdade**.
 
 {{FIG amaro|Amaro Espinheiro, imperador do Jardim Púrpura, treze anos|grande}}
 
@@ -34,6 +56,14 @@ Quando algo é arriscado e interessante, junte dados de seis faces: um pra cada 
 | 4 | De virar canção | Recitar a árvore genealógica do inimigo, com rima, e acertar |
 
 Sobrou cacho? Peça mais: mais rápido, mais discreto, mais bonito. **Um cacho a mais, uma vantagem a mais.** Você descreve, o mestre concorda.
+
+**Situação.** Se o lugar ajuda (escuro, plateia do seu lado, plano que deu certo), role 1 dado a mais. Se atrapalha (chuva, sapato novo, ex-marido na sala), 1 a menos. Nunca mais de 2 pra cada lado.
+
+**Ajuda.** Um aliado que explique como ajuda lhe dá 1 dado e divide a borra: se azedar, azeda pros dois.
+
+**Contra alguém.** Quando duas pessoas disputam a mesma coisa, as duas rolam e quem tiver mais cachos leva. Empate: os dois conseguem metade, e isso costuma ser pior.
+
+**Em grupo.** Se todos fazem a mesma coisa, todos rolam. Se metade conseguir, o grupo consegue, e quem falhou conta qual foi o vexame.
 
 ### Borra
 
@@ -68,13 +98,16 @@ Só os jogadores rolam. Quando uma criatura ataca, você rola a defesa. Quando a
 
 ## Faça seu convidado
 
-1. **Povo.** Escolha um dos oito. Ele lhe dá dois traços e um peso.
-2. **Ofício.** Escolha um dos seis. Ele lhe dá 1 dom, 1 talento à escolha e +1 na Arte indicada.
+1. **Povo.** São vinte e nove. Vinte e um são os de sempre, e oito **a videira fez**. Cada um dá dois traços e um peso.
+2. **Ofício.** São doze. Cada um dá 1 dom, 1 talento à escolha entre cinco, e +1 na Arte indicada.
 3. **Atributos.** Distribua **3, 2, 2 e 1** entre Lâmina, Língua, Olho e Raiz.
 4. **Artes.** Três em **2** e três em **1**. O ofício soma 1 na dele. As outras ficam em 0, e você rola só o Atributo.
 5. **Corpo 5, Nome 5.** São os quadradinhos que você perde.
-6. **Dois Segredos.** Um sobre alguém da corte, um sobre outro jogador. Combine com ele, ou não combine e conte só ao mestre.
-7. **Uma frase:** por que você ainda não foi embora?
+6. **Dois Brindes**, de famílias diferentes. Estão mais adiante.
+7. **Equipamento.** O que o ofício leva, uma arma de até 40 rolhas, dois objetos comuns e 15 rolhas no bolso.
+8. **Dois Segredos.** Um sobre alguém da corte, um sobre outro jogador. Combine com ele, ou não combine e conte só ao mestre.
+9. **Onde você estava** na noite da batalha? Diga uma frase. Pode ser mentira.
+10. **Por que você ainda não foi embora?**
 
 | Atributo | Pra quê | Artes |
 |---|---|---|
@@ -93,17 +126,39 @@ Você evolui quando um banquete acaba. Marque **1 rolha** pra cada resposta sim:
 - Perdeu alguma coisa que lhe fazia falta?
 - Guardou um segredo que valia dinheiro?
 
-Com **4 rolhas**, apague-as e escolha: +1 numa Arte (até 4), um talento do seu ofício, ou +1 num Atributo (só uma vez a cada estação, até 5).
+Com **4 rolhas**, apague-as e escolha: +1 numa Arte (até 4), um talento do seu ofício, um Brinde novo, ou +1 num Atributo (só uma vez a cada estação, até 5).
 
-## Os oito povos
+**Mudar de ofício.** Entre uma estação e outra, você pode trocar um talento por outro, de qualquer ofício que tenha visto alguém praticar. Precisa de um mestre, de um motivo e de um jantar.
 
-Nenhum deles existia, deste jeito, há um ano. A videira mudou todo mundo que tocou.
+## Os povos da safra
 
-{{ESPECIES}}
+São oito, e nenhum existia deste jeito há um ano. A videira mudou todo mundo que tocou.
 
-## Os seis ofícios
+{{ESPECIES safra}}
+
+## Os povos de sempre
+
+O mundo não acabou. Todos os povos continuam aqui, com endereço, opinião e uma história nova pra contar. Muitos nem gostam de uva.
+
+{{ESPECIES antigo}}
+
+**Misturas.** Família misturada é a regra, e não a exceção: o próprio imperador é. Se seu convidado descende de dois povos, pegue **um traço de cada** e escolha um dos dois pesos. Filho de humano com eco não tem filhos. Em todas as outras misturas, é só questão de coragem.
+
+## Os doze ofícios
 
 {{OFICIOS}}
+
+## Os Brindes
+
+Desde a primeira safra, o que se diz com a taça erguida **acontece**. Não é figura de linguagem. Um Brinde é uma frase curta que você aprendeu a dizer com a voz certa. Pra usar, você precisa de uma taça com alguma coisa dentro, de alguém ouvindo e de coragem pra beber o que ele custa.
+
+**Custo.** Cada Brinde custa de 1 a 3 taças. Beba: a sua **Embriaguez sobe** esse tanto. Não rola dado, a menos que alguém queira resistir (Raiz, com tantos cachos quanto o custo).
+
+**Quem não bebe** paga em suco e em **Nome**: 1 Mancha por taça, porque brindar sem vinho exige se expor. Os que não se embriagam, como os nomeados, pagam assim também.
+
+{{PODERES}}
+
+**Brinde coletivo.** Se todos do grupo erguerem a taça juntos e disserem a mesma frase, o custo se divide. Se alguém não beber, os outros ficam sabendo.
 
 ## Lâmina, língua e lei
 
@@ -122,6 +177,27 @@ O adversário tem **Guarda**. Consiga tantos cachos quanto a Guarda e o golpe en
 ### Defender
 
 O ataque dele tem **Dano**. Role o Atributo e a Arte que explicam como você escapa. **Cada cacho tira 1 do Dano.** O que sobrar você marca.
+
+### Outras coisas que se fazem numa briga
+
+| Em vez de ferir, você pode | Cachos | Efeito |
+|---|---|---|
+| **Encurralar** | a Guarda dele | Ele não sai dali enquanto você também não sair |
+| **Desarmar** | a Guarda, mais 1 | A arma cai. Alguém vai olhar pra ela |
+| **Humilhar** | a Guarda | 1 Mancha em vez de Corte. Precisa de plateia |
+| **Cobrir** | nenhum | O próximo golpe contra um aliado vem em você |
+| **Virar a mesa** | 1 | Todos perdem o lugar. Quem estava ganhando deixa de estar |
+| **Chamar atenção** | 1 | A luta passa a ter testemunhas. Isso muda tudo |
+
+### Estados
+
+| Estado | O que faz | Como sai |
+|---|---|---|
+| **Preso** | 2 dados a menos em Lâmina | Lâmina ou Raiz (2) |
+| **Envergonhado** | 1 dado a menos em Língua | Um elogio sincero, ou o fim do ato |
+| **Envenenado** | 1 Corte no fim de cada ato | Antídoto, ou vomitar com Raiz (2) |
+| **Enfeitiçado** | Faz o que mandaram, do jeito que entender | Água fria, dor ou o próprio nome |
+| **Marcado de bolor** | Com 3 marcas, você fica | Sol da manhã tira uma |
 
 ### Duelo de verdade
 
@@ -170,9 +246,52 @@ Os tempos são estimativa. Entre um ato e outro há o **corredor**: cada jogador
 | 5 | Seu inimigo quer uma trégua de dez minutos |
 | 6 | O imperador, de pijama, quer saber se a guerra é por causa dele |
 
+### Intriga
+
+Uma **intriga** é um plano de vocês que leva mais de um banquete: casar alguém, derrubar um ministro, sumir com uma ata. Escreva o objetivo e desenhe **seis folhas de videira**.
+
+- Cada cena em que vocês avançam o plano enche uma folha. Uma grande vitória enche duas.
+- Cada vez que um inimigo descobre um pedaço, ele escreve **a dele** e também enche folhas.
+- Quem completar primeiro consegue. O outro vê, da janela, acontecer.
+
+Três folhas cheias já produzem um boato. O mestre diz qual, e ele chega aos ouvidos errados.
+
+### Processo
+
+O terceiro terreno, a lei, tem um jeito próprio de brigar. Um julgamento tem **três rodadas**: a prova, a testemunha e o parente. Em cada uma, cada lado escolhe quem fala, rola Olho ou Língua e compara cachos. Quem vencer duas ganha a causa. **Antes de cada rodada, qualquer lado pode oferecer um acordo.** É quase sempre a hora mais interessante.
+
 ### Casas e favores
 
 Anote sua relação com cada reino, de **−3 a +3**. Comece em 0, e em +1 com a sua terra. Subir pede um serviço. Descer pede uma piada infeliz. Com +2, pedem a sua opinião. Com −2, provam a sua comida antes de você, e não por gentileza.
+
+### O seu salão
+
+A partir do segundo banquete, vocês têm um **salão**: um lugar fixo onde recebem. Pode ser uma casa torta, uma barca, o porão de uma taverna. Diga de quem foi antes. Ele começa com **duas** coisas da lista e ganha outra a cada estação.
+
+| Cômodo | O que faz |
+|---|---|
+| **Adega** | Comecem cada banquete com uma garrafa que custa metade das taças num Brinde |
+| **Biblioteca** | Uma pergunta sobre lei, sangue ou história, por banquete |
+| **Cozinha** | Quem comer aqui conta uma coisa a mais do que pretendia |
+| **Estufa** | Uma flor rara por estação |
+| **Sala de esgrima** | Entre banquetes, alguém troca um talento de Lâmina por outro |
+| **Quarto de hóspedes** | Alguém importante sempre precisa dele. Vira Favor |
+| **Passagem** | Leva a um lugar da cidade, à escolha de vocês. Uma pessoa mais conhece |
+| **Capela** | Descansando aqui, recuperem 1 Mancha a mais |
+| **Copa** | Os criados de vocês sabem o que os criados dos outros sabem |
+| **Palco** | Uma vez por estação, encenem alguma coisa. O continente acredita um pouco |
+
+### Entre banquetes
+
+Cada um faz **uma** coisa: visitar uma Casa (+1, se levar presente), curar-se por completo, investigar um Segredo, cultivar, treinar, escrever a alguém. Quem escreve lê a carta em voz alta. A resposta chega no próximo ato, quase sempre na hora errada.
+
+### Viagem
+
+Atravessar uma ponte de raiz leva de quatro a nove dias a pé. Não role dia por dia. Cada viagem tem **três paradas**, e em cada uma, um jogador diferente responde a uma pergunta do mestre:
+
+1. *Quem está indo no sentido contrário, e por que com tanta pressa?*
+2. *O que a raiz fez com este trecho?*
+3. *O que vocês pagaram de pedágio, e qual de vocês vai sentir falta?*
 
 ## O que se leva
 
@@ -181,12 +300,25 @@ A moeda do continente é a **rolha**, carimbada pelo Jardim. Dez rolhas pagam um
 | Arma | Rolhas | O que faz |
 |---|---|---|
 | Faca de fruta | 3 | Cabe na manga, passa em qualquer revista |
-| Florete | 40 | Cachos extras valem dobrado no primeiro golpe da luta |
-| Alabarda de cerimônia | 60 | +1 de dano. Impossível esconder |
-| Tesoura de poda | 25 | +1 de dano contra planta, e contra vestido |
-| Pistola de rolha | 70 | +1 de dano a distância, um tiro por ato |
-| Leque de aço | 55 | Vale pra Lâmina e pra Língua |
+| Garrafa quebrada | 0 | 1 Corte a mais no primeiro golpe. Depois é só vidro |
+| Bengala | 12 | Ninguém a tira de você. Serve pra encurralar |
 | Luva de brocado | 20 | Bater com ela no rosto não fere. Obriga |
+| Tesoura de poda | 25 | +1 de dano contra planta, e contra vestido |
+| Rede de pescador | 25 | Prende com 1 cacho a menos |
+| Florete | 40 | Cachos extras valem dobrado no primeiro golpe da luta |
+| Leque de aço | 55 | Vale pra Lâmina e pra Língua |
+| Alabarda de cerimônia | 60 | +1 de dano. Impossível esconder |
+| Pistola de rolha | 70 | +1 de dano a distância, um tiro por ato |
+| Martelo da Serra | 65 | +2 de dano. Raiz mínima 2 pra erguer |
+| Chicote de cipó | 45 | Alcança cinco metros, e cumprimenta gente do outro lado da mesa |
+| Espada com bainha falsa | 90 | Parece bengala, guarda-chuva ou flauta |
+
+| Proteção | Rolhas | O que faz |
+|---|---|---|
+| Espartilho de barbatana | 30 | O primeiro Corte de cada luta vira 1 de Embriaguez, pelo susto |
+| Cota sob a camisa | 80 | Tira 1 do Dano. 1 dado a menos em Acrobacia |
+| Peitoral de gala | 120 | Tira 1 do Dano. +1 dado em Etiqueta com militares |
+| Manto pesado | 25 | Tira 1 do Dano, uma vez por ato. Depois está rasgado |
 
 | Objeto | Rolhas | O que faz |
 |---|---|---|
@@ -197,6 +329,17 @@ A moeda do continente é a **rolha**, carimbada pelo Jardim. Dez rolhas pagam um
 | Cera e sinete falso | 45 | 1 dado a mais em documento, até alguém comparar |
 | Muda de videira | 80 | Cresce numa noite. Não plante perto da cama |
 | Suco de uva | 1 | É só suco |
+| Lenço bordado | 5 | Deixado cair no lugar certo, começa uma conversa |
+| Sais | 8 | Acorda quem desmaiou, ou quem dormiu de bêbado |
+| Vela de abelhuda | 12 | Enquanto queima, ninguém fora da sala ouve |
+| Mapa das cozinhas | 20 | Todo palácio tem uma. Todas se ligam |
+| Vinho falso | 25 | Quem beber esquece a última hora |
+| Pó de Mariposa | 60 | Meia colher, e a pessoa pensa em voz alta |
+| Espelho de bolso | 10 | Taceiros contam o que ele viu, se pedirem direito |
+| Saleiro de Vinagre | 15 | Um círculo de sal mantém planta do lado de fora |
+| Bilhete de ida, em raiz | 40 | Uma viagem de ponte sem pedágio |
+| Buquê | 2 | O significado depende da flor. Consulte antes |
+| Caixinha de música | 35 | Quem a ouve lembra da mesma pessoa que você |
 
 | Raridade | O que faz | O defeito |
 |---|---|---|
@@ -204,32 +347,28 @@ A moeda do continente é a **rolha**, carimbada pelo Jardim. Dez rolhas pagam um
 | **Tesoura da Nona Princesa** | Corta qualquer laço: corda, promessa, casamento | Corta também o de quem usa |
 | **Manto Virado** | Do avesso, você é um criado | O manto escolhe quando desvirar |
 | **Selo das Três Cortes** | Um decreto verdadeiro, com força de lei | Só resta um pedaço de cera |
+| **Guizo do Primeiro Bobo** | Quem o ouvir ri, por uma rodada, de verdade | Você perde a graça até amanhã |
+| **Moldura Vazia** | Quem posar nela fica guardado ali, em segurança, por um dia | Sai com uma opinião nova sobre arte |
+| **Rolha Número Um** | Tapa qualquer coisa: garrafa, ferida, rachadura, boca | Alguém, um dia, vai querer tirá-la |
+| **Martelo de Quem Não Jurou** | Três cachos a mais contra quem quebrou promessa | Se você já quebrou uma, ele sabe |
 
-## O mundo, enxertado
+## As armas do imperador
 
-{{MAPA}}
+{{FIG bencao_de_baco|Bênção de Baco, o punhal|media}}
 
-É o mesmo Arrebol de sempre, com a mesma costa e as mesmas serras. O que mudou foi o que cresceu em cima. As raízes da videira desceram, passaram por baixo do mar e saíram do outro lado. Onde havia vinte dias de barco há uma **ponte de raiz**, e se vai a pé. Ninguém pediu licença, e as fronteiras novas foram desenhadas às pressas, por gente com sono.
+{{FIG toque_do_delirio|Toque do Delírio, a manopla da mão esquerda|media}}
 
-{{MUNDO}}
+O primeiro barril da primeira safra não tinha vinho. Tinha duas coisas que ninguém forjou, embrulhadas em folha de parreira, ainda mornas. Os velhos reconheceram os símbolos e desviaram os olhos: são de **Baco**, o deus que as antigas cortes expulsaram, porque toda festa dele acabava em verdade.
 
-**Três leis valem em todo lugar:**
+Serviram em Amaro como se tivessem sido medidas nele. São **relíquias divinas**. Não há outra dupla no mundo, e nenhum outro dono consegue usá-las sem consequência. Ele as traz sempre, e quase nunca as usa.
 
-1. **A taça erguida obriga.** O que se promete brindando vale. Quem quebra leva 1 Mancha sozinho, onde estiver, e a mão fica roxa até consertar.
-2. **Sangue abre porta.** Herança, título e perdão passam por família. Por isso todo mundo está pesquisando a sua.
-3. **O que se enterra brota.** Não esconda nada no chão.
+| | **Bênção de Baco** | **Toque do Delírio** |
+|---|---|---|
+| O que é | Punhal. Lâmina de vidro-vinho, cabo de parreira viva | Manopla da mão esquerda. Bronze roxo, uma uva de pedra em cada nó dos dedos |
+| No uso comum | O corte não sangra: escorre vinho. O ferido sente o que Amaro sente | Quem ela toca vê, por um instante, o que mais deseja |
+| O que contam dela | Já curou uma aldeia. Já fez um assassino chorar três dias | Já parou uma briga de quarenta pessoas. Uma delas não voltou bem |
 
-{{REINOS}}
-
-### O que todo mundo sabe
-
-| Ano | O que aconteceu |
-|---|---|
-| 413 | Feéricos importantes aparecem mortos. As cortes dizem que é coincidência |
-| 414 | Morrem Ysolde de Prata, Senhora do Pacto, e a família real ferrenha, na mesma noite |
-| 415 | O império fecha as fronteiras. Um tirano governa. Os livros o chamam de "o Período" |
-| 416 | O tirano morre. Três cortes viram uma. Um menino é encontrado, medido, reconhecido e coroado |
-| 417 | Agora. A videira deu a primeira safra |
+As regras completas estão no Livro do Mestre. O que os convidados precisam saber é o seguinte: quando o menino tira a luva comum da mão esquerda, **todo mundo na sala põe o copo na mesa**.
 
 ## Convidados prontos
 
@@ -244,3 +383,7 @@ A moeda do continente é a **rolha**, carimbada pelo Jardim. Dez rolhas pagam um
 - **Defender:** cada cacho tira 1 do Dano.
 - **Duelo:** Avançar vence Fintar, que vence Esperar, que vence Avançar. Quem vence tem 2 dados a mais.
 - **Segredo:** insinuar dá 3 dados. Contar faz 3 Manchas.
+- **Brinde:** beba o custo. Sem vinho, pague em Mancha.
+- **Intriga:** seis folhas. Três já viram boato.
+- **Corpo 0:** cai. **Nome 0:** riscado da lista.
+- **Uma noite de sono:** 1 Corpo. **Um banquete elogiado:** 1 Nome.
